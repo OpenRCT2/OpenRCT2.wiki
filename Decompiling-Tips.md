@@ -18,7 +18,7 @@ Lots of numbers and addresses in the [Tycoon Technical Depot][ttd] are written i
 
  [ttd]: http://freerct.github.io/RCTTechDepot-Archive/
 
-To convert between these, I find it very convenient to keep a Python REPL up and make transformations between the types as necessary. It's also easy to view the binary representation of a number.
+To convert between these, I find it very convenient to keep a Python REPL up and make transformations between the types as necessary. It's also easy to view the binary representation of a number. Alternatively Calculator can be used.
 
 ```
 # Print the decimal representation of a hex value:
@@ -43,6 +43,8 @@ You should brush up on how pointers work, if you are unfamiliar, or coming from 
 - Use the spacebar to shuffle between the graphical layout and the line-by-line instructions.
 
 - Press semicolon to add a comment at the end of a line.
+
+- Press x to show all read / write / offset / jump references to an address.
 
 - If you are trying to read from the binary, note every address in the code is `0x400000` higher than its physical address in the binary. So if you have an address at `0x900123` in the code and you want to read from it in an external program, start reading at `0x500123` instead.
 
