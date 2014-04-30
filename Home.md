@@ -9,3 +9,5 @@ Welcome to the OpenRCT2 wiki!
 ### Game Data
 
 - [[SV6 Ride Structure]]
+
+- [[Track Data]]
