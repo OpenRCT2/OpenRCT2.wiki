@@ -42,3 +42,7 @@ It is 608 bytes long. Addresses listed here are hex addresses. Leave a gap in be
     - bit 17 = cable lift
 
 - 200-203: 4 8-bit integers representing queue length
+
+#### More data about rides
+
+Additional data about rides is stored in an 8 byte wide struct starting at `0x97D218`. Byte 1 is the ride's minimum clearance.
