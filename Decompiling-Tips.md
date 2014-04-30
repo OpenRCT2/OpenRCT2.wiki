@@ -1,6 +1,6 @@
 Here are some tips you might find that come in handy while decompiling the game.
 
-First, get a copy of [IDA][ida]. You can use the free version, though it will prompt you to upgrade and you can't save the binary. That's ok because we don't really need to change the binary, just change it.
+First, get a copy of [IDA][ida]. You can use the free version, though it will prompt you to upgrade and you can't save the binary. That's ok because we don't really need to change the binary, just look at it.
 
  [ida]: https://www.hex-rays.com/products/ida/
 
