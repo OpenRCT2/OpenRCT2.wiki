@@ -41,6 +41,8 @@ It is 608 bytes long. Addresses listed here are hex addresses. Leave a gap in be
     - bit 15 = demolition prohibited (used when there are indestructible track pieces)
     - bit 17 = cable lift
 
+- 1F8, 1FA, 1FC: coordinates of cable lift hill's start position, 1FC is the elevation. see the copy at `0x6C5716`
+
 - 200-203: 4 8-bit integers representing queue length
 
 #### More data about rides
