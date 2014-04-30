@@ -325,3 +325,8 @@ More data about each track piece lives in a few different places in the game. Fi
 - **208:** something relating to vertical loops. same for both L and R
 - **224:** corkscrew down
 
+## Height/Direction Change Data
+
+Data about the height and direction change of track pieces is stored in 11-byte structs, beginning at 0x994e34. However, the structs here **do not** map 1:1 with track pieces. Instead, use the lookup table beginning at `0x994a38` to determine which struct corresponds to your given track piece.
+
+There are two lookup tables, one at `0x994a38` and one at `0x994632`. I am not sure yet which one is used in which situations, though it depends on whether a flag is set at bit 20 of the ride struct beginning at `0x97CF40`.
