@@ -46,6 +46,8 @@ You should brush up on how pointers work, if you are unfamiliar, or coming from 
 
 - Press x to show all read / write / offset / jump references to an address.
 
+- Press n to rename an address.
+
 - If you are trying to read from the binary, note every address in the code is `0x400000` higher than its physical address in the binary. So if you have an address at `0x900123` in the code and you want to read from it in an external program, start reading at `0x500123` instead.
 
 ### Finding that section of code you want to edit
