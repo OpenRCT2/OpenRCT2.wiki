@@ -1,0 +1,1 @@
+3C is a flag used to store the tile on which a ride is currently being constructed.
