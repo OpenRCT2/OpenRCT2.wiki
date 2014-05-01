@@ -14,6 +14,8 @@ Welcome to the OpenRCT2 wiki!
 
 - [[Strings used in the game]]
 
+[[Newly Identified Fields]] can be used to record new identified fields. These will be committed every so often to master.
+
 #### Check out the wiki locally
 
 You may find it more convenient to edit the wiki in a text editor on your own machine; if so, run `git clone git@github.com:IntelOrca/OpenRCT2.wiki.git`, edit, commit, and push as you see fit.
