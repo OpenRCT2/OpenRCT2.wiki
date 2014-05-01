@@ -1,0 +1,6 @@
+The following is a list of fields and addresses whose meaning has been identified but are not yet named in the code base. These values are collected here to be committed in regular batches. 
+
+***
+## New things
+* ride.var_001 identifies the rollercoaster type
+* ride.var_140 is the ride intensity level in hundreds (e.g. Intensity of 6.50 is 650)
