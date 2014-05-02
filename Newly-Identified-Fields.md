@@ -4,3 +4,6 @@ The following is a list of fields and addresses whose meaning has been identifie
 ## New things
 * ride.var_001 identifies the rollercoaster type
 * ride.var_140 is the ride intensity level in hundreds (e.g. Intensity of 6.50 is 650)
+
+* peep.7C[32] 256 bit array for rides been on.
+* peep.F9 favourite ride
