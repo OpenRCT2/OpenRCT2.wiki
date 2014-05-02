@@ -6,6 +6,8 @@ Welcome to the OpenRCT2 wiki!
 
 - [[Decompiling Tips]]
 
+- [[Coding Style]] 
+
 ### Game Data
 
 - [[SV6 Ride Structure]]
