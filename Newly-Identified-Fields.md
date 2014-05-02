@@ -9,3 +9,4 @@ The following is a list of fields and addresses whose meaning has been identifie
 * peep.A0 32 bit integer, cash in pocket
 * peep.A4 32 bit integer, cash spent
 * peep.F9 favourite ride
+* peep.1D (peep>pad_14[0x0A]) 8bit integer, states the direction the peep is facing (0x00 South, 0x08 West, 0x10 North, 0x18 East, [ref](http://koala.corsix.org/TH/directions.gif))
