@@ -7,4 +7,5 @@ The following is a list of fields and addresses whose meaning has been identifie
 
 * peep.1D (peep>pad_14[0x0A]) 8bit integer, states the direction the peep is facing (0x00 South, 0x08 West, 0x10 North, 0x18 East, [ref](http://koala.corsix.org/TH/directions.gif))
 * peep.30 - 8 bit integer, colour of t-shirt
+* peep.31 - 8 bit integer, colour of trousers
 * peep.39/3B/3D - signed 8 bit, growth rates for energy, happiness and nausea respectively (these values get added every 127 ticks, rates change over time) 
