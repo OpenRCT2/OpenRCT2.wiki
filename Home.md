@@ -14,6 +14,8 @@ Welcome to the OpenRCT2 wiki!
 
 - [[Track Data]]
 
+- [[game.cfg structure]]
+
 - [[Strings used in the game]]
 
 [[Newly Identified Fields]] can be used to record new identified fields. These will be committed every so often to master.
