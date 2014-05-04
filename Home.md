@@ -1,5 +1,10 @@
 Welcome to the OpenRCT2 wiki!
 
+### IRC
+Checkout **#OpenRCT2** on [freenode](http://freenode.net) where development chat takes place and where help can be found.
+
+### Pages
+
 - [[changes to original game]], for a list of changes and features that have been made and implemented so far.
 
 - [[features to implement]], for a list of features that are ready to be implemented right now without any more game functions being re-written.
