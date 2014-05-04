@@ -10,11 +10,11 @@ Once you have the IDC file, load it by clicking "File -> Load Script" and loadin
 
 ## Debugging in general
 
-RCT2 is written in [x86][x86], which is about as close to the actual CPU instructions as you are going to get. Each of the 8 CPU registers can store 32 bits (in this game), and you can perform operations on the actual bits contained in those registers. 
+RCT2 is written in [x86][x86], which is about as close to the actual CPU instructions as you are going to get. Each of the 8 CPU registers can store 32 bits (in this game), and you can perform operations on the actual bits contained in those registers.
 
 ### Hex/Decimal/Binary
 
-Lots of numbers and addresses in the [Tycoon Technical Depot][ttd] are written in hex. The prefix "0x" generally denotes a hex address. The letters used for hex are a superset of those used for decimal, so numbers which look like decimals ("12") can actually refer to a different value than you think (in this case, 0x12 = 1*16 + 2 = 18). In IDA these are represented as numbers with the letter "h" as a suffix, like "1Ah".
+Lots of numbers and addresses in the [Tycoon Technical Depot][ttd] are written in hex. The prefix "0x" generally denotes a hex address. The letters used for hex are a superset of those used for decimal, so numbers which look like decimals ("12") can actually refer to a different value than you think (in this case, 0x12 = 1\*16 + 2 = 18). In IDA these are represented as numbers with the letter "h" as a suffix, like "1Ah".
 
  [ttd]: http://freerct.github.io/RCTTechDepot-Archive/
 
@@ -31,9 +31,81 @@ To convert between these, I find it very convenient to keep a Python REPL up and
 '0b10010'
 ```
 
-### Pointers 
+## Converting from x86 to C
 
-You should brush up on how pointers work, if you are unfamiliar, or coming from a higher level language like Python. I haven't found a great tutorial for this yet, but [here's something on pointers that might help][ptr].
+### Subroutines
+
+The general unit of work in the x86 codebase is the subroutine. Subroutines are
+called like this:
+
+    call sub_6CFFFF
+
+This will cause execution to jump to the subroutine, and the subroutine will
+execute until a `retn` value is encountered.
+
+There are three functions in C you can use to replace a subroutine call.
+
+- **RCT2_CALLPROC_EBPSAFE**: Use this function if the subroutine does not
+  use any registers from the calling program. For example, if the subroutine
+  starts with a `pusha` instruction, this saves all of the registers from the
+  calling routine.
+
+        call sub_6CAB00
+
+    And then in the subroutine:
+
+        sub_6CAB00 proc near
+                   pusha
+
+    This generally means that the registers are saved. You may also see
+
+        sub_6CAB00 proc near
+                   push edx          ; Save this register before overwriting
+                   push eax
+
+                   ... Code in the function..
+
+                   pop edx
+                   pop eax           ; Restore the registers to their values
+                   retn
+
+
+- **RCT2_CALLPROC_X**: Use this function if the subroutine starts using
+  registers without loading any data first. For example:
+
+        sub_6CAB00 proc near
+                   add ebx, 7
+
+
+    This subroutine begins operating in whatever value is stored in ebx, so
+    it's safe to assume the caller has deliberately put a value there to be
+    manipulated.
+
+- **RCT2_CALLFUNC_X**: Use this function if the subroutine stores values in
+  registers to be used by the caller. For example
+
+        sub_6CAB00 proc near
+                   add ebx, ecx
+                   retn
+
+    It's safe to assume that ebx is being used by the calling program.
+
+### Pointers
+
+You should brush up on how pointers work, if you are unfamiliar, or coming from
+a higher level language like Python. I haven't found a great tutorial for this
+yet, but [here's something on pointers that might help][ptr].
+
+In IDA you can determine the presence of a pointer by the braces around an
+expression. In this case this generally means the value stored in the register
+is an address.
+
+    add [ebp+2], 7
+
+This means take the value stored in EBP (which should be an address like
+0x579992), add two to it (0x579994), and then add 7 to the value stored at
+address 0x579994. Sometimes a register represents an address, and sometimes it
+may represent an integer like the height of a ride.
 
  [x86]: http://www.cs.virginia.edu/~evans/cs216/guides/x86.html
  [ptr]: http://research.swtch.com/godata
@@ -58,4 +130,4 @@ You can also read through the code in the OpenRCT2 project, especially the addre
 
  [addresses]: https://github.com/IntelOrca/OpenRCT2/blob/master/src/addresses.h
 
-Another approach is to work backwards from the strings or windows that exist in the game to the subroutines that you want to change. That is, find a string like "Too high for supports!" and try to figure out where it is used in the game, by searching for the hex representation of its ID. 
+Another approach is to work backwards from the strings or windows that exist in the game to the subroutines that you want to change. That is, find a string like "Too high for supports!" and try to figure out where it is used in the game, by searching for the hex representation of its ID.
