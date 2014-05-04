@@ -2,3 +2,5 @@ The following is a list of fields and addresses whose meaning has been identifie
 
 ***
 ## New things
+
+* The last two bytes in the `rct_peep_thought` struct contain a time counter for each thought
