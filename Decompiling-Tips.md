@@ -121,6 +121,14 @@ may represent an integer like the height of a ride.
  [x86]: http://www.cs.virginia.edu/~evans/cs216/guides/x86.html
  [ptr]: http://research.swtch.com/godata
 
+### Nullsub
+
+If you see an instruction like this:
+
+    jz nullsub_65
+
+Something something something... [someone please fill in]
+
 ### IDA Tips
 
 - Use the spacebar to shuffle between the graphical layout and the line-by-line instructions.
