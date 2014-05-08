@@ -33,6 +33,12 @@ To convert between these, I find it very convenient to keep a Python REPL up and
 
 ## Converting from x86 to C
 
+### Registers
+
+The registers beginning with e and ending with x or i (edx, eax, ecx etc) are 32 bits each (4 bytes). The general purpose registers that are two letters ending in x (dx, ax, cx) are 16 bits each. The registers ending in "h" or "l" stand for "high" and "low" and are each 8 bits. 
+
+When converting to C, use an `int` type to represent a 32 bit register, a `short` to represent a 16 bit register, and `uint8` to represent a 8 bit register. 
+
 ### Subroutines
 
 The general unit of work in the x86 codebase is the subroutine. Subroutines are
