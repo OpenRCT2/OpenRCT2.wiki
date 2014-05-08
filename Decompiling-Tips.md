@@ -27,9 +27,14 @@ To convert between these, I find it very convenient to keep a Python REPL up and
 # Convert from decimal to hex:
 >>> hex(18)
 '0x12'
+# View binary representation of a number (works for hex or decimal)
 >>> bin(0x12)
 '0b10010'
 ```
+
+Note that RCT2 uses a [little endian][le] encoding for integers that span multiple bytes, so the most significant bit is in the 2nd byte of a 16-bit integer.
+
+ [le]: http://en.wikipedia.org/wiki/Endianness
 
 ## Converting from x86 to C
 
