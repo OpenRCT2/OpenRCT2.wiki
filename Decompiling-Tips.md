@@ -127,7 +127,7 @@ If you see an instruction like this:
 
     jz nullsub_65
 
-Something something something... [someone please fill in]
+This represents a call that actually existed in a version of the program but doesn't exist in the final version. In this case, if the flag is set to zero, execution will jump to the end of the subroutine (eg a `return` in C); otherwise it will proceed to the next instruction in the code.
 
 ### IDA Tips
 
