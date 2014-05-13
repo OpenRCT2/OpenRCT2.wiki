@@ -129,6 +129,20 @@ If you see an instruction like this:
 
 This represents a call that actually existed in a version of the program but doesn't exist in the final version. In this case, if the flag is set to zero, execution will jump to the end of the subroutine (eg a `return` in C); otherwise it will proceed to the next instruction in the code.
 
+#### imul exx, 260h
+
+If you see a set of instructions in the code that looks like this:
+
+```
+movzx edx, current_ride_index
+imul edx, 260h
+movzx edx, rides[edx]
+```
+
+This stores in edx the beginning of data from a ride instance. The ride instance data follows the layout described [here][sv6]. 
+
+ [sv6]: https://github.com/IntelOrca/OpenRCT2/wiki/SV6-Ride-Structure
+
 ### IDA Tips
 
 - Use the spacebar to shuffle between the graphical layout and the line-by-line instructions.
