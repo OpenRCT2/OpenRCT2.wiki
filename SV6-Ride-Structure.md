@@ -7,8 +7,8 @@ It is 608 bytes long. Addresses listed here are hex addresses. Leave a gap in be
 
 - 000: ride type
 - 001: subtype - a pointer to static information about the ride. For example, the data represented here would be for "Log Flume 7" in your park, and the subtype would point to static information about log flumes, for example the maximum height.
-- 004: Ride mode index - for example, the number "5" would correspond to "Boat hire mode"
-- 005: Colour scheme type
+- 004: Ride mode index, where the possible ride modes are described in [the enum here][ride-mode-enum] for example, the number "5" would correspond to "Boat hire mode"
+- 005: Colour scheme type. There are three possible color schemes, outlined in the following [enum][colour-scheme-enum].
 - 006-046: A 2-byte array of length 32, containing data about car colours for the ride.
 
 - 049: status
@@ -50,6 +50,9 @@ It is 608 bytes long. Addresses listed here are hex addresses. Leave a gap in be
 
 - 200-203: 4 8-bit integers representing queue length
 
+ [ride-mode-enum]: https://github.com/IntelOrca/OpenRCT2/commit/d0d51e477b5d75187b01d77ef122485d0683333a#diff-8a2ffb0f28487affcff74d84443be05cR205
+
+ [colour-scheme-enum]: https://github.com/IntelOrca/OpenRCT2/commit/d0d51e477b5d75187b01d77ef122485d0683333a#diff-8a2ffb0f28487affcff74d84443be05cR245
 #### More data about rides
 
 Additional data about rides is stored in an 8 byte wide struct starting at `0x97D218`. Byte 1 is the ride's minimum clearance.
