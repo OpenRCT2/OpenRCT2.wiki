@@ -1,6 +1,7 @@
-The SV6 ride structure is the same number of bytes as the SV4 format, but varies slightly from the [ride structure in RCT1][structure]. Here is everything we know about it
+The SV6 ride structure is the same number of bytes as the SV4 format, but varies slightly from the [ride structure in RCT1][structure]. Here is everything we know about it. Note, the canonical source of truth for this information is the code in [`src/ride.h`][ride.h].
 
  [structure]: http://freerct.github.io/RCTTechDepot-Archive/SV4.html
+ [ride.h]: /IntelOrca/OpenRCT2/blob/master/src/ride.h
 
 It is 608 bytes long. Addresses listed here are hex addresses. Leave a gap in between non-contiguous data.
 
