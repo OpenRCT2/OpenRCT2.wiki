@@ -121,6 +121,24 @@ may represent an integer like the height of a ride.
  [x86]: http://www.cs.virginia.edu/~evans/cs216/guides/x86.html
  [ptr]: http://research.swtch.com/godata
 
+#### What this means for OpenRCT2
+
+If you see a value like this in the code:
+
+```
+mov bh, byte ptr word_F440AE
+```
+
+This roughly says, the value at 0x00F440AE is an address to another point in the code. Look up that address, and copy the value into the register `bh`.
+
+This converts into code as 
+
+```
+int bh = RCT2_GLOBAL(RCT2_GLOBAL(0xF440AE, uint32), uint8)
+```
+
+Note the double call there to get the nested address.
+
 ### Nullsub
 
 If you see an instruction like this:
