@@ -129,12 +129,12 @@ If you see a value like this in the code:
 mov bh, byte ptr word_F440AE
 ```
 
-This roughly says, the value at 0x00F440AE is an address to another point in the code. Look up that address, and copy the value into the register `bh`.
+This roughly says, get the value at 0x00F440AE as a byte instead of a word and copy the value into the register `bh`.
 
 This converts into code as 
 
 ```
-int bh = RCT2_GLOBAL(RCT2_GLOBAL(0xF440AE, uint32), uint8)
+int bh = RCT2_GLOBAL(0x00F440AE, uint8);
 ```
 
 Note the double call there to get the nested address.
