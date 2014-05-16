@@ -25,6 +25,8 @@ Checkout **#OpenRCT2** on [freenode](http://freenode.net) where development chat
 
 - [[Widget colours]]
 
+- [[G1 Elements Layout]]
+
 [[Newly Identified Fields]] can be used to record new identified fields. These will be committed every so often to master.
 
 #### Check out the wiki locally
