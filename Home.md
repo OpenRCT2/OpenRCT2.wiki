@@ -27,7 +27,7 @@ Checkout **#OpenRCT2** on [freenode](http://freenode.net) where development chat
 
 - [[G1 Elements Layout]]
 
-[[Newly Identified Fields]] can be used to record new identified fields. These will be committed every so often to master.
+[[Newly Identified Fields]] can be used to record new identified fields. These will be committed every so often to master and the shared IDC database.
 
 #### Check out the wiki locally
 
