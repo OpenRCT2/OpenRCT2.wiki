@@ -118,6 +118,8 @@ This means take the value stored in EBP (which should be an address like
 address 0x579994. Sometimes a register represents an address, and sometimes it
 may represent an integer like the height of a ride.
 
+Always remember that pointers are unsigned do not try to use them as a signed integer otherwise you may end up at the wrong address.
+
  [x86]: http://www.cs.virginia.edu/~evans/cs216/guides/x86.html
  [ptr]: http://research.swtch.com/godata
 
