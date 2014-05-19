@@ -11,6 +11,8 @@ Checkout **#OpenRCT2** on [freenode](http://freenode.net) where development chat
 
 - [[Decompiling Tips IDA]]
 
+- [[Decompiling Tips OllyDbg]]
+
 - [[Coding Style]] 
 
 ### Game Data
