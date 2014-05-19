@@ -9,7 +9,7 @@ Checkout **#OpenRCT2** on [freenode](http://freenode.net) where development chat
 
 - [[features to implement]], for a list of features that are ready to be implemented right now without any more game functions being re-written.
 
-- [[Decompiling Tips]]
+- [[Decompiling Tips IDA]]
 
 - [[Coding Style]] 
 
