@@ -1,6 +1,7 @@
 Here are some tips you might find that come in handy while decompiling the game. See also [[Decompiling Tips IDA]] as a lot of those tips will be the same.
+Currently it is preferred to use IDA but if you want to use [OllyDbg](http://www.ollydbg.de/) here are a few tips. I would suggest using version 2.01 as it makes it a bit easier to read. Unlike with IDA you do not have any offsets labelled and there is no handy database to add on that will give them. You will have to decompile the code first and then trawl through the C libraries to see if an offset has been identified. You can use OllyDbg to debug original rct2 code and at the same time debug a decompiled C function. This is very handy for working out bugs. 
 
-Currently it is preferred to use IDA but if you want to use OllyDbg here are a few tips. Unlike with IDA you do not have any offsets labelled and there is no handy database to add on that will give them. You will have to decompile the code first and then trawl through the C libraries to see if an offset has been identified. You can use OllyDbg to run through original rct2 code and at the same time run through a decompiled C function.
+Olly is not nearly as powerful as IDA but it does have its features.
 
 ### Getting Around ###
 
