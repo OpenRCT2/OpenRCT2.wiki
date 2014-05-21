@@ -20,3 +20,5 @@ game flag 0x20h is a check for the tree height. 68b9b7 checks for this, and if s
 13628f9 is a way to index into the rides array at the ride subtype, and so on, and so forth with the other indexes there. 0x01362941 is a way to index and get the ride status
 
 65E7A3 is a function that applies an intensity penalty to a ride's excitement rating.
+
+0x97D4f0 is a 8-byte wide array, arranged by ride type. in the byte at f2, bit 7 (0x80) indicates whether a ride is a roller coaster, but also seems to be set for ghost house, log flume and river rapids. 
