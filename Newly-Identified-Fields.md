@@ -15,4 +15,4 @@ game flag 0x20h is a check for the tree height. 68b9b7 checks for this, and if s
 
 0x0138B616 is a store for `i`, which increments from 0 to MAX_RIDES in the update_ride_measurements function. i is stored and then retrieved after some work is done in that register
 
-location 656251 has to do with storing excitement, nausea, etc. 3 lines in a row writing edi+140h, edi+142h, edi+144h
+97E050 is a jump table where excitement gets set for different types of rides. Not sure how things are indexed into the jump table, but every subroutine from there ends up setting excitement near the bottom - see calls to edi+140h, edi+142h, edi+144h near the bottom of every subroutine there.
