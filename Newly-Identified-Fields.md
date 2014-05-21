@@ -14,3 +14,5 @@ dword_1358830 seems to store the upper boundary of the map? sub_68B93A checks wh
 game flag 0x20h is a check for the tree height. 68b9b7 checks for this, and if so, rides can't be taller than 0x12 units, of something.
 
 0x0138B616 is a store for `i`, which increments from 0 to MAX_RIDES in the update_ride_measurements function. i is stored and then retrieved after some work is done in that register
+
+location 656251 has to do with storing excitement, nausea, etc. 3 lines in a row writing edi+140h, edi+142h, edi+144h
