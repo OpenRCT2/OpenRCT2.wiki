@@ -12,7 +12,7 @@ It is 608 bytes long. Addresses listed here are hex addresses. Leave a gap in be
 - 005: Colour scheme type. There are three possible color schemes, outlined in the following [enum][colour-scheme-enum].
 - 006-046: A 2-byte array of length 32, containing data about car colours for the ride.
 
-- 049: status
+- 049: status. 0 = closed, 1 = open, 2 = test 
 
 - 06A: a 4 byte array of entrance map coordinates (probably)
 
