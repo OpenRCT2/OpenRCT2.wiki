@@ -22,6 +22,7 @@ Example G1 Element 4x4 pixels.
 000F: 0x84,0x00,0xff,0xff,0xa1,0xff      ;6 bytes in line 1
 0015: 0x81,0x03,0xff                     ;3 bytes in line 2
 0018: 0x81,0x03,0xa1                     ;3 bytes in line 3
+Total bytes: 27
 ```
 
 Final image. Note that blank areas will be whatever the current drawing area is.
@@ -31,4 +32,5 @@ blank,  0xff,  0xa1, 0xff
  0xff,  0xff,  0xa1, 0xff
 blank, blank, blank, 0xff
 blank, blank, blank, 0xa1
+Total bytes of info: 32 (Assumes 1 byte for if blank or not)
 ```
