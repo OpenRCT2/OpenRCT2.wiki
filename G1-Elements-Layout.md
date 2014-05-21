@@ -34,3 +34,5 @@ blank, blank, blank, 0xff
 blank, blank, blank, 0xa1
 Total bytes of info: 32 (Assumes 1 byte for if blank or not)
 ```
+
+Note that the final image has more bytes than the original image. For larger images with more blank areas this saving is bigger. We can therefore conclude that this technique was probably used to save on file size.
