@@ -166,7 +166,7 @@ This stores in edx the beginning of data from a ride instance. The ride instance
 If you see an instruction that looks like this:
 
 ```
-movzx ebx, offset sprites
+add ebx, offset sprites
 ```
 
 (where sprites is a named address in IDA, like 0x123456). This means, roughly, *add the register on the left to the value on the right, and store it in the register on the left. In this case, this would mean
