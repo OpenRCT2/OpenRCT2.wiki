@@ -12,3 +12,22 @@ When you have jumped to the correct line there are 2 bytes that inform you of th
 `line0:[no. bytes in data 1][gap length 1][data 1 of no. bytes length][no. bytes in gap 2]...line1:...`
 
 `[byte][byte][bytes*no.bytes][byte]...`
+
+Example G1 Element 4x4 pixels.
+
+```
+0000: 0x10,0x17,0x1D,0x20  ;4*2dwords
+0010: 0x01,0x01,0xff,0x82,0x00,0xa1,0xff ;7 bytes in line 0
+0017: 0x84,0x00,0xff,0xff,0xa1,0xff ;6 bytes in line 1
+001D: 0x81,0x03,0xff ;3 bytes in line 2
+0020: 0x81,0x03,0xa1 ;3 bytes in line 3
+```
+
+Final image. Note that blank areas will be whatever the current drawing area is.
+
+```
+blank,  0xff,  0xa1, 0xff
+ 0xff,  0xff,  0xa1, 0xff
+blank, blank, blank, 0xff
+blank, blank, blank, 0xa1
+```
