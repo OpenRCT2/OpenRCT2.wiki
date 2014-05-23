@@ -16,8 +16,8 @@ For the moment, the game is tied to Windows and the Windows build system, so you
 
 3. In VirtualBox click "Start"
 
-4. In the VM download Visual Studio 2012 Express from here: http://www.microsoft.com/en-us/download/details.aspx?id=34673 (just google "visual studio 2012 express"). Run the smaller .exe which will open the ISO and extract it in your VM
+4. In the VM download Visual Studio 2013 Express for Windows Desktop from here: http://www.visualstudio.com/de-de/downloads/download-visual-studio-vs#DownloadFamilies_2 (just google "visual studio 2013 express"). Run the smaller .exe which will open the ISO and extract it in your VM
 
-5. Open Visual Studio 2012 Express. Click "Open Solution", navigate to OpenRCT2 folder, click the "projects" folder and open the solution.
+5. Open Visual Studio 2013 Express. Click "Open Solution", navigate to OpenRCT2 folder, click the "projects" folder and open the solution.
 
 6. Click "Build"
