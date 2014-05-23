@@ -13,7 +13,10 @@ Checkout **#OpenRCT2** on [freenode](http://freenode.net) where development chat
 
 - [[Decompiling Tips OllyDbg]]
 
-- [[Coding Style]] 
+- [[Coding Style]]
+
+- OpenRCT2 with other operating systems:
+  * [[OpenRCT2 with Gentoo Linux]]
 
 ### Game Data
 
