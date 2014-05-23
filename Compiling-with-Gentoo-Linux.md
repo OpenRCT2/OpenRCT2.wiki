@@ -1,0 +1,6 @@
+1. Install crossdev: ```emerge sys-devel/crossdev```
+2. Build the mingw-w64 toolchain with: ```crossdev -t i686-w64-mingw32```. This will create a kind of "chroot" under ```/usr/i686-w64-mingw32/``` and install the cross-toolchain into ```/usr/bin/i686-w64-mingw32-[gcc,g++,...]```.
+3. Either pull the anyc-overlay with layman ```layman -a anyc``` or copy the content of https://github.com/anyc/anyc-overlay/tree/master/media-libs/libsdl2-mingw into your local overlay ```/usr/local/portage``` (see [Gentoo Wiki](http://wiki.gentoo.org/wiki/Overlay)).
+4. Cross-compile libsdl2: ```i686-w64-mingw32-emerge -av libsdl2```. This will install the library into ```/usr/i686-w64-mingw32/usr/``` hierarchy.
+5. Go into your OpenRCT2 directory and create a new folder "build". Go into ```build/``` and execute ```cmake -DCMAKE_TOOLCHAIN_FILE=../CMakeLists_mingw.txt -DCMAKE_BUILD_TYPE=Debug ..``` to create the Makefiles.
+6. Execute ```make``` (or ```make -jX``` to compile in parallel with X processes) to compile OpenRCT.
