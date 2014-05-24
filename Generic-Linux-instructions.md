@@ -25,7 +25,7 @@
 
 5. Build a wrapper that looks for the sdl2.pc file in the new directory
  ```
- echo -e "#! /bin/sh\\nexport PKG_CONFIG_LIBDIR=/usr/local/cross-tools/i686-w64-mingw32/lib/pkgconfig\\npkg-config \$@" > i686-w64-mingw32-pkg-config
+ echo -e "#! /bin/sh\nexport PKG_CONFIG_LIBDIR=/usr/local/cross-tools/i686-w64-mingw32/lib/pkgconfig\npkg-config \$@" > i686-w64-mingw32-pkg-config
  chmod +x i686-w64-mingw32-pkg-config
  mv i686-w64-mingw32-pkg-config /usr/local/bin/
  ```
