@@ -1,3 +1,5 @@
+## Compiling
+
 1. Install required packages with your package manager, e.g., for Ubuntu:
  ```
  apt-get install binutils-mingw-w64-i686 gcc-mingw-w64-i686 g++-mingw-w64-i686 wine
@@ -40,7 +42,8 @@
 
  or use `make -jX" to build in parallel with X processes.
 
-7. Assure the OpenRCT2 repository is accessible from a Wine path (add an entry in winecfg->Drives) and execute:
- ```
- wine openrct2.exe
- ```
+## Execute
+
+1. Go into the root directory of the repository and link the openrct2.dll from the build directory: ```ln -s build/openrct2.dll .```
+2. Make sure the repository is accessible in wine (i.e. one of the "Drives" in ```winecfg``` contains the OpenRCT2 directory.
+2. Start OpenRCT2: ```wine openrct2.exe```
