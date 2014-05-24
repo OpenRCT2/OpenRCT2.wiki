@@ -4,6 +4,9 @@
  ```
  apt-get install binutils-mingw-w64-i686 gcc-mingw-w64-i686 g++-mingw-w64-i686 wine
  ```
+  
+   _I also needed `apt-get install libc6-dev-i386`_
+
 
 2. Fetch precompiled SDL2 + headers for MinGW:
  ```
