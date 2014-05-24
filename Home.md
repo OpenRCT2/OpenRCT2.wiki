@@ -16,6 +16,7 @@ Checkout **#OpenRCT2** on [freenode](http://freenode.net) where development chat
 - [[Coding Style]]
 
 - OpenRCT2 with other operating systems:
+  * [[Generic Linux instructions]]
   * [[OpenRCT2 with Gentoo Linux]]
 
 ### Game Data
