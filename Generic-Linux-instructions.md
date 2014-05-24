@@ -39,3 +39,8 @@
  ```
 
  or use `make -jX" to build in parallel with X processes.
+
+7. Assure the OpenRCT2 repository is accessible from a Wine path (add an entry in winecfg->Drives) and execute:
+ ```
+ wine openrct2.exe
+ ```
