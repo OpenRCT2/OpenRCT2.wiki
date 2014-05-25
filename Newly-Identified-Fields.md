@@ -24,3 +24,5 @@ game flag 0x20h is a check for the tree height. 68b9b7 checks for this, and if s
 0x97D4f0 is a 8-byte wide array, arranged by ride type. in the byte at f2, bit 7 (0x80) indicates whether a ride is a roller coaster, but also seems to be set for ghost house, log flume and river rapids. 
 
 `0x01357846` is the number of guests outside the park, heading to the entrance
+
+`0x01357BC8` is the number of guests at the end of the last "cycle" - this is used to generate the up and down arrows indicating guest growth
