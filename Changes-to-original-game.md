@@ -5,4 +5,4 @@
 * Park window viewport is resizeable.
 * Screenshot format is now PNG
  * BMP still possible, but has to be configured in config.ini
-* Game configuration and screenshots are saved in C:\Users\<user>\Documents\OpenRCT2
+* Game configuration and screenshots are saved in < UserHomeFolder >\OpenRCT2
