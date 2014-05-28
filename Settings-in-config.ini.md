@@ -1,8 +1,8 @@
-# Sections
+### Sections
 * [general]
 * [sound]
 
-## [general]
+### [general]
 * ```game_path```: The path where RCT2 is installed (e.g. c:\program files (x86)\infogrames\rollercoaster tycoon 2)
 * ```screenshot_format```: Format of screenshots (PNG/BMP)
 * ```play_intro```: Play intro (true/false)
@@ -16,6 +16,6 @@
 * ```show_height_as_units```: Display height as units or real values (true/false)
 * ```save_plugin_data```: Save plugin data (?) (true/false)
 
-## [sound]
+### [sound]
 * ```sound_quality```: Sound quality (low/medium/high)
 * ```forced_software_buffering```: Force software buffering (true/false)
