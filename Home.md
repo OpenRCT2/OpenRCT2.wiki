@@ -19,6 +19,8 @@ Checkout **#OpenRCT2** on [freenode](http://freenode.net) where development chat
   * [[Generic Linux instructions]]
   * [[OpenRCT2 with Gentoo Linux]]
 
+- [[Settings in config.ini]] for a list of settings that can be configured in config.ini
+
 ### Game Data
 
 - [[SV6 Ride Structure]]
