@@ -18,6 +18,7 @@ Checkout **#OpenRCT2** on [freenode](http://freenode.net) where development chat
 - OpenRCT2 with other operating systems:
   * [[Generic Linux instructions]]
   * [[OpenRCT2 with Gentoo Linux]]
+  * [ArchLinux AUR Package](https://aur.archlinux.org/packages/openrct2-git/)
 
 - [[Settings in config.ini]] for a list of settings that can be configured in config.ini
 
