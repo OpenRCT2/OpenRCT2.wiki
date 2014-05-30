@@ -6,7 +6,7 @@
 * ```game_path```: The path where RCT2 is installed (e.g. c:\program files (x86)\infogrames\rollercoaster tycoon 2)
 * ```screenshot_format```: Format of screenshots (PNG/BMP)
 * ```play_intro```: Play intro (true/false)
-* ```confirmation_prompt```: Confirm saving game (true/false)
+* ```confirmation_prompt```: Show confirmation prompts, e.g., before loading another game or closing OpenRCT2  (true/false)
 * ```edge_scrolling```: Should the screen scroll when you reach the edge of the window? (true/false)
 * ```currency```: Currency format. (Too many to list here..., e.g. GBP, EUR, USD, ...)
 * ```measurement_format```: Format of measurement (imperial/metric)
