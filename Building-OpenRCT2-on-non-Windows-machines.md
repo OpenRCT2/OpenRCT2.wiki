@@ -2,6 +2,26 @@ For the moment, the game is tied to Windows and the Windows build system, so you
 
 ### Mac
 
+It's actually really easy to get OpenRCT2 running on Mac! You will need:
+
+- a copy of the game files, downloaded onto your machine.
+- Wine
+- OS X Developer Tools
+
+1. Open the Terminal, navigate to the directory containing openrct2, then run:
+    
+        bash install.sh && bash build.sh && wine openrct2.exe
+
+    The next time you run it all you have to do is run:
+   
+        bash build.sh && wine openrct2.exe
+
+    That's it! If you run into problems please paste all of the information you have into a github issue and we'll take a look.
+
+#### Getting a Windows VM up and running
+
+This isn't really recommended because the performance is so much worse than it is when running with Wine. However sometimes using Visual Studio can be useful to detect errors and things. Here are instructions if you'd like to do that.
+
 1. Download VirtualBox from here: https://www.virtualbox.org/wiki/Downloads
 
 2. Get a Windows 7 virtual machine instance from here: https://github.com/xdissent/ievms
