@@ -10,8 +10,8 @@ The following is a list of fields and addresses whose meaning has been identifie
   * var_124 and var_126 keep track of customers per hour in some way. Possibly historical data?
 
 * Window variables:
-  * var_48E seems to be taking care of tab icon animations
-  * var_492 is taking care of graph icon animation below walking guy animated by var_48E in park -> rating tab
+  * var_48E seems to be taking care of tab icon animations.
+  * var_492 is taking care of graph icon animation below walking guy animated by var_48E in park -> rating tab, but is also used for other purposes in other menus.
 
 dword_1358830 seems to store the upper boundary of the map? sub_68B93A checks whether coordinates ax and cx are on or off of the map and errors if they are.
 
