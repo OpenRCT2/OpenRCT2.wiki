@@ -9,6 +9,10 @@ The following is a list of fields and addresses whose meaning has been identifie
 * Ride variables:
   * var_124 and var_126 keep track of customers per hour in some way. Possibly historical data?
 
+* Window variables:
+  * var_48E seems to be taking care of tab icon animations
+  * var_492 is taking care of graph icon animation below walking guy animated by var_48E in park -> rating tab
+
 dword_1358830 seems to store the upper boundary of the map? sub_68B93A checks whether coordinates ax and cx are on or off of the map and errors if they are.
 
 game flag 0x20h is a check for the tree height. 68b9b7 checks for this, and if so, rides can't be taller than 0x12 units, of something.
