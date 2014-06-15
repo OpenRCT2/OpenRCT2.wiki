@@ -1,6 +1,3 @@
-VIIIc - KNOWN ISSUES
-------------------------------
-
 1. Some Coaster may show a different number of cars available in the 
 color menu then are actually available on the ride. 
 E.G. Corkscrew Roller coaster and "Crazy Caterpillar" 
@@ -31,21 +28,30 @@ of guests is checked at the end of a day. You may see your
 number of guests exceed 3000, and some time pass before the 
 objective is completed. 
 
-10. In the Rainbow Summit scenario, the description of "tall" means 
-building above the tree line.
+10. In the Rainbow Summit scenario, the description of "tall" means building above the tree line.
 
 11. When demolishing a pre-made ride that includes scenery that scenery will not be removed.
 
-12. In Windows XP there may be a small graphical corruption when viewing the dialog boxes. 
+12. In Windows XP there may be a small graphical corruption when viewing the dialog boxes.
 
-13. If you have a previous version of RollerCoaster Tycoon, do not install RCT2 into the same 
-folder. For best results install RCT2 into the default folder.
+12. The ride, Dinghy Slide is listed under Water Rides even though the ride does not involve water.  This will not affect the performance of the game.
 
-14. The Sky Tower Ride serves as a transport ride from one 
-location to another e.g. from the base of a cliff to the top.
+1. On some track rides, the cars may not appear until the ride has been opened and in some cases the cars disappear as you change the number of rides but reappear when you open the ride again.  This will not affect the performance of the game.
 
-15. If you are experiencing any sound issues, try toggling the 
-'Forced Software Buffer Mixing' option on the game's main options window.  
-This option may relieve sound interference.
+1. The support pylons for tracks with tight turns on some rides may appear to be off center.  This will not affect the performance of the game.
 
-[Wiki editor's note: The last three issues don't seem like issues.]
+1. Some scenery is too tall to fit within the scenery selection screen.  However, when placed in a park, the scenery will be completely displayed. This will not affect the performance of the game.
+
+1. When entering the text for some signs, you may enter more text than can be displayed on the sign.  This will not affect the performance of the game.
+
+1. Some rides allow you to add ramped tracks that are too high.
+
+1. Some rides or attractions may appear more than once in the attraction selection screen.  This will not affect the performance of the game.
+
+1. Some rides in the ride selection screen may be too large to fit within the available park space.
+
+1. Some pre-made hanging coasters do not change their operating modes even though that option has been selected.  This will not affect the performance of the game.
+
+1. Some rides allow the passenger compartment to exceed safe speeds and breakdown each time the ride is opened.  Re-edit the ride so the cars maintain a safe speed.
+
+1. In some rare occasions, the option to buy land may appear on the menu when there is no land to buy.  This will not affect the performance of the game.
