@@ -14,7 +14,7 @@ css1 is a [special WAV for sound effects](http:freerct.github.io/RCTTechDepot-Ar
 
 `css1.dat`
 
-The rest are seemingly just WAV files named as DATs. Check the header. `RIFF %. WAVEfmt`
+`css10` and `css16` are nearly empty, and are probably unused. The rest are seemingly just WAV files named as DATs. Check the header. `RIFF %. WAVEfmt`
 
 `css2.dat`
 
