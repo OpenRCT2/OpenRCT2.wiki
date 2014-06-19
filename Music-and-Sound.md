@@ -14,6 +14,8 @@ All tracks have names: both "_____ style" and an even more official name (check 
 
 "Blockbuster" being matched with "Jurrasic Style" is odd. If you consider [Jurassic Park](https://en.wikipedia.org/wiki/Jurassic_Park_(film)) and its theatrical success, it was a "blockbuster" in that sense. It also sounds somewhat like that film's [theme](https://www.youtube.com/watch?v=D8zlUUrFK-M).
 
+Here are [RCT2's credits](http://i.imgur.com/X9ke6OF.png), annotated with extra info about which songs are RCT2-only.
+
 Full sound listing:
 
 css1 is a [special WAV for sound effects](http:freerct.github.io/RCTTechDepot-Archive/css1dat.html)
