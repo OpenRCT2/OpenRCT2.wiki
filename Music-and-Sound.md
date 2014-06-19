@@ -2,11 +2,17 @@ Goal: lossless storage of RCT2 music (saving space compared to original WAV). A 
 
 Secondary goal if non-audio data is also stored in the WAVs: Lossless storage of all other data.
 
+Tertiary goal: Properly-tagged audio, with titles and composers listed, as well as being matched with the in-game title ("Summer Style" and "Mid Summer's Heat", for example).
+
 [TAK](http:wiki.hydrogenaudio.org/index.php?title=TAK#Windows) works perfectly and can restore the WAVs to checksum-identical original files, but it's not natively cross-platform and it's not available under the GNU Public License.
 
 [WavPack](http:www.wavpack.com/) has near-identical compression results to TAK or FLAC, while remaining in WAV format. Neither FLAC nor WavPack can restore the WAVs to what they were like TAK can.
 
-I have the real names for many of these already written down (from RCT1). (Ex. "Rock Style"). They have even more official names than "____ style" (check the sound credits) but it's impossible to be certain which title matches which song.
+All tracks have names: both "_____ style" and an even more official name (check the sound credits). Though it is impossible to be certain which title matches which song, we can guess. The results of such a guess are [here](http://i.imgur.com/Ku3R4ed.png) (a "?" in the song title indicates a lower level of certainty). These guesses were made thanks to a few factors: the RCT2 credits lists the songs in an order very similar to the filename order (css20 before css 21), the RCT1 credits omits RCT2-exclusive songs, and some songs are very easy to determine titles for (theme songs, carousel songs, Toccata, Searchlight Rag). The remaining song titles were guessed based on their relation to the "style" they represent. "Jungle Juice" is matched with "Jungle Drums Style", "Pharaoh's Tomb" is matched with "Egyptian Style", and so on.
+
+"Rock Style" 1 and 2 are perhaps the biggest guesses. I chose to title them in the order that the credits lists the two rock styles. (Rock Style 3 is known because it didn't appear in RCT1.) "Sweat Dreams" seems like a terrible title for "Candy Style", unless "sweat" is a misspelling of "sweet". But if you examine the 6 RCT2-only songs, the rest of the music matches up logically (ex. "Manic Mechanic" is "Mechanical Style"), leaving only "Candy Style" and "Sweat Dreams" to be matched.
+
+"Blockbuster" being matched with "Jurrasic Style" is odd. If you consider [Jurassic Park](https://en.wikipedia.org/wiki/Jurassic_Park_(film)) and its theatrical success, it was a "blockbuster" in that sense. It also sounds somewhat like that film's [theme](https://www.youtube.com/watch?v=D8zlUUrFK-M).
 
 Full sound listing:
 
