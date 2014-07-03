@@ -14,7 +14,7 @@ All tracks have names: both "_____ style" and an even more official name (check 
 
 "Blockbuster" being matched with "Jurrasic Style" is odd. If you consider [Jurassic Park](https://en.wikipedia.org/wiki/Jurassic_Park_(film)) and its theatrical success, it was a "blockbuster" in that sense. It also sounds somewhat like that film's [theme](https://www.youtube.com/watch?v=D8zlUUrFK-M).
 
-Here are [RCT2's credits](http://i.imgur.com/X9ke6OF.png), annotated with extra info about which songs are RCT2-only.
+Here are [RCT2's credits](http://i.imgur.com/X9ke6OF.png), annotated with extra info about which songs are RCT2-only. Update: [better listing](http://www.reddit.com/r/rct/comments/29hi1r/hypercorrect_rct2_track_listing_verified_by_the/) ([direct link](http://i.imgur.com/s9VngTD.png)), consistent with MusicBrainz and verified with the RCT2 soundtrack composer.
 
 Full sound listing:
 
