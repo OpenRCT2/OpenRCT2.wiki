@@ -10,3 +10,5 @@ Bugs introduced by OpenRCT2 should be reported under Issues.
 * Only 256 rides and shops can be built in a saved game.
 * Queues cannot get longer than 1000 people.
 * The maximum of years RCT2 supports is 8192. This means that 31 October, Year 8192 will be followed by 1 March, Year 1. Likewise, rides that are 8192 years old will be considered brand new the following year.
+* There are two Powered Launch modes in RCT2. One where the train passes the station (like the Turbine in the Six Flags Belgium scenario) and one where it doesn't (the famous Shuttle Loop from RCT1). Which one is available depends on the track type and is not changeable using the GUI (but can be changed by hacking the SV6 file or using a trainer).
+* Although the Have Fun! objective is present in RCT2, it is not selectable from the GUI (but can be changed by hacking the SV6 file or using the TRG Trainer).
