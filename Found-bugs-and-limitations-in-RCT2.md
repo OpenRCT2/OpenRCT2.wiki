@@ -5,6 +5,7 @@ Bugs introduced by OpenRCT2 should be reported under Issues.
 
 # Bugs
 * On long queue lines, guest will sometimes enter the queue path without joining the actual queue. Instead, they will walk to the entrance and then return.
+* Some rides are twice in the scenario editor selection list. Only of them can be selected, but when you go to the next step and them back, the selected rides counter at the bottom will count both of them.
 
 # Limitations
 * Only 256 rides and shops can be built in a saved game.
