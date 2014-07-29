@@ -1,7 +1,9 @@
 Welcome to the OpenRCT2 wiki!
 
-### IRC
+### IRC / Reddit
 Checkout **#OpenRCT2** on [freenode](http://freenode.net) where development chat takes place and where help can be found.
+
+The [OpenRCT2](http://www.reddit.com/r/openrct2) subreddit can be used to discuss less technical issues or items that don't warrant an issue.
 
 ### Pages
 
