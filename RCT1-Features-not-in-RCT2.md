@@ -6,6 +6,7 @@ This page tracks features that existed in RCT1 and its expansions, but are not p
 * The RCT1 main theme song is not anywhere in RCT2. It is the only music (except maybe sound effects) that is RCT1-exclusive.
 * The RCT1-style Shuttle Loop, which features a powered launch, an incomplete circuit, and the train going backwards and being stopped by station brakes, cannot exist in RCT2.
 * Finish building five coasters objective
+* You can turn the sound off
 
 ###RCT1 Features not in RCT2 that have been added by OpenRCT2
 
