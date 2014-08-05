@@ -6,6 +6,7 @@ Bugs introduced by OpenRCT2 should be reported under Issues.
 # Bugs
 * On long queue lines, guest will sometimes enter the queue path without joining the actual queue. Instead, they will walk to the entrance and then return.
 * Some rides are twice in the scenario editor selection list. Only of them can be selected, but when you go to the next step and them back, the selected rides counter at the bottom will count both of them.
+* When you select a saved ride with certain scenery, such as swamp goo, and hover it over the map without actually placing, the 'ghost' of the goo (the construction marker) doesn't go away. It can even be sold, although it hasn't cost you anything. This allows you to make a lot of money in a short time. A video with an explanation is here: https://www.youtube.com/watch?v=MpSpAXuqRGo
 
 # Limitations
 * Only 255 rides and shops can be built in a saved game.
