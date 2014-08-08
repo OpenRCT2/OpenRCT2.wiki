@@ -42,8 +42,9 @@ The [OpenRCT2](http://www.reddit.com/r/openrct2) subreddit can be used to discus
 
 #### Related Blogs
 
-[Mostly Prog](http://mostlyprog.wordpress.com) a blog by @duncanspumpkin .
-[Kevin Burke](https://kev.inburke.com/) a blog by @kevinburke .
+[Mostly Prog](http://mostlyprog.wordpress.com) a blog by @duncanspumpkin.
+
+[Kevin Burke](https://kev.inburke.com/) a blog by @kevinburke.
 
 #### Check out the wiki locally
 
