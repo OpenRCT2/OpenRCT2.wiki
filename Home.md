@@ -40,6 +40,11 @@ The [OpenRCT2](http://www.reddit.com/r/openrct2) subreddit can be used to discus
 
 [[Newly Identified Fields]] can be used to record new identified fields. These will be committed every so often to master and the shared IDC database.
 
+#### Related Blogs
+
+[Mostly Prog](http://mostlyprog.wordpress.com) a blog by @duncanspumpkin .
+[Kevin Burke](https://kev.inburke.com/) a blog by @kevinburke .
+
 #### Check out the wiki locally
 
 You may find it more convenient to edit the wiki in a text editor on your own machine; if so, run `git clone git@github.com:IntelOrca/OpenRCT2.wiki.git`, edit, commit, and push as you see fit.
