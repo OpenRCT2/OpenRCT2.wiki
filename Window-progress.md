@@ -1,14 +1,16 @@
 # Windows
 
-| Class | Window                   | Progress |
-|-------|--------------------------|----------|
-|     0 | Main window              |          |
-|     1 | Top toolbar              |          |
-|     2 | Bottom toolbar           |          |
+The following table shows which windows have been implemented and which haven't. Write notes for any outstanding issues with a particular window.
+
+| Class | Window                   | Progress | Notes
+|------:|--------------------------|----------|---------------------------
+|     0 | Main window              | Complete |
+|     1 | Top toolbar              | Complete |
+|     2 | Bottom toolbar           | Complete |
 |     3 |                          |          |
 |     4 |                          |          |
 |     5 | Tooltip                  |          |
-|     6 | Dropdown                 |          |
+|     6 | Dropdown                 | Complete |
 |     7 |                          |          |
 |     8 | About                    |          |
 |     9 | Music credits            |          |
@@ -16,32 +18,32 @@
 |    11 | Error                    |          |
 |    12 | Ride                     |          |
 |    13 | Ride construction        |          |
-|    14 | Save prompt              |          |
-|    15 | Ride list                |          |
+|    14 | Save prompt              | Complete |
+|    15 | Ride list                | Complete |
 |    16 | Construct ride           |          |
 |    17 |                          |          |
 |    18 | Scenery                  |          |
-|    19 | Options                  |          |
-|    20 | Footpath                 |          |
-|    21 | Land                     |          |
-|    22 | Water                    |          |
+|    19 | Options                  | Complete |
+|    20 | Footpath                 | Complete |
+|    21 | Land                     | Complete |
+|    22 | Water                    | Complete |
 |    23 | Peep                     |          |
-|    24 | Guest list               |          |
-|    25 | Staff list               |          |
+|    24 | Guest list               | Complete |
+|    25 | Staff list               | Complete |
 |    26 |                          |          |
-|    27 | Park information         |          |
+|    27 | Park information         | Complete | Bug: #278
 |    28 | Finances                 | Complete |
-|    29 | Title menu               |          |
-|    30 | Title exit               |          |
-|    31 | Recent news              |          |
-|    32 | Scenario select          |          |
+|    29 | Title menu               | Complete |
+|    30 | Title exit               | Complete |
+|    31 | Recent news              | Complete |
+|    32 | Scenario select          | Complete |
 |    33 | Track design list        |          |
 |    34 |                          |          |
-|    35 | New campaign             |          |
+|    35 | New campaign             | Complete | Bug: #279
 |    36 | Keyboard shortcut list   |          |
 |    37 | Change keyboard shortcut |          |
 |    38 | Map                      |          |
-|    39 | Title logo               |          |
+|    39 | Title logo               | Complete |
 |    40 | Banner                   |          |
 |    41 |                          |          |
 |    42 | Editor object selection  |          |
@@ -52,9 +54,8 @@
 |    47 |                          |          |
 |    48 |                          |          |
 |    49 |                          |          |
-|    50 | Clear scenery            |          |
-|-------|--------------------------|----------|
+|    50 | Clear scenery            | Complete |
+|       |                          |          |
 |    89 | Manage track design      |          |
-|-------|--------------------------|----------|
+|       |                          |          |
 |   110 | Cheats                   |          |
-|-------|--------------------------|----------|
