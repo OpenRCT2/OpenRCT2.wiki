@@ -1,5 +1,3 @@
-# Windows
-
 The following table shows which windows have been implemented and which haven't. Write notes for any outstanding issues with a particular window.
 
 | Class | Window                   | Progress | Notes
@@ -24,7 +22,7 @@ The following table shows which windows have been implemented and which haven't.
 |    17 |                          |          |
 |    18 | Scenery                  |          |
 |    19 | Options                  | Complete |
-|    20 | Footpath                 | Complete |
+|    20 | Footpath                 | Partial  |
 |    21 | Land                     | Complete |
 |    22 | Water                    | Complete |
 |    23 | Peep                     |          |
