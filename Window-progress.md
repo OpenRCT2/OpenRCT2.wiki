@@ -29,7 +29,7 @@ The following table shows which windows have been implemented and which haven't.
 |    24 | Guest list               | Complete |
 |    25 | Staff list               | Complete |
 |    26 |                          |          |
-|    27 | Park information         | Complete | Bug: #278
+|    27 | Park information         | Complete | [Bug #278](https://github.com/IntelOrca/OpenRCT2/issues/278)
 |    28 | Finances                 | Complete |
 |    29 | Title menu               | Complete |
 |    30 | Title exit               | Complete |
@@ -37,7 +37,7 @@ The following table shows which windows have been implemented and which haven't.
 |    32 | Scenario select          | Complete |
 |    33 | Track design list        |          |
 |    34 |                          |          |
-|    35 | New campaign             | Complete | Bug: #279
+|    35 | New campaign             | Complete | [Bug: #279](https://github.com/IntelOrca/OpenRCT2/issues/279)
 |    36 | Keyboard shortcut list   |          |
 |    37 | Change keyboard shortcut |          |
 |    38 | Map                      |          |
