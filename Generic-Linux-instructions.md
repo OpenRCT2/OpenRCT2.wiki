@@ -2,7 +2,7 @@
 
 1. Install required packages with your package manager, e.g., for Ubuntu:
  ```
- apt-get install binutils-mingw-w64-i686 gcc-mingw-w64-i686 g++-mingw-w64-i686 wine
+ apt-get install binutils-mingw-w64-i686 gcc-mingw-w64-i686 g++-mingw-w64-i686 wine cmake
  ```
   
    _I also needed `apt-get install libc6-dev-i386`_
