@@ -6,5 +6,7 @@
 * Screenshot format is now PNG
  * BMP still possible, but has to be configured in config.ini
 * Game configuration and screenshots are saved in < UserHomeFolder >\OpenRCT2
-* Ability to change language via the options window.
- * Languages stored as txt files in ./data/languages
+* Research and development and research funding can now be accessed in a standalone window as seen in RollerCoaster Tycoon 1.
+* Options window now uses a tab interface, as seen in Chris Sawyer's Locomotion.
+  * Ability to change language via the options window.
+    * Languages stored as txt files in `./data/languages`
