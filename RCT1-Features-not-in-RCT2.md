@@ -16,3 +16,4 @@ This page tracks features that existed in RCT1 and its expansions, but are not p
 
 * Using the mountain tool during the game
 * You can turn the sound off (in RCT1 this was in the menu bar, in OpenRCT2 this is in the Options window.)
+* RCT1 had a separate Research & Development window. In RCT2 this window was removed but all the features were kept, split up between the New Ride and the Finance window. OpenRCT2 restored the original window, but has kept the options in the New Ride and Finance windows as well (at least for the time being).
