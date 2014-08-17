@@ -7,10 +7,10 @@ The following table shows which windows have been implemented and which haven't.
 |     2 | Bottom toolbar           | Complete |
 |     3 |                          |          |
 |     4 |                          |          |
-|     5 | Tooltip                  |          |
+|     5 | Tooltip                  | Complete |
 |     6 | Dropdown                 | Complete |
 |     7 |                          |          |
-|     8 | About                    |          |
+|     8 | About                    | Complete |
 |     9 | Music credits            |          |
 |    10 | Publisher credits        |          |
 |    11 | Error                    |          |
@@ -25,7 +25,7 @@ The following table shows which windows have been implemented and which haven't.
 |    20 | Footpath                 | Partial  |
 |    21 | Land                     | Complete |
 |    22 | Water                    | Complete |
-|    23 | Peep                     |          |
+|    23 | Peep                     | In progress |
 |    24 | Guest list               | Complete |
 |    25 | Staff list               | Complete |
 |    26 |                          |          |
@@ -40,9 +40,9 @@ The following table shows which windows have been implemented and which haven't.
 |    35 | New campaign             | Complete | [Bug: #279](https://github.com/IntelOrca/OpenRCT2/issues/279)
 |    36 | Keyboard shortcut list   |          |
 |    37 | Change keyboard shortcut |          |
-|    38 | Map                      |          |
+|    38 | Map                      | Partial  |
 |    39 | Title logo               | Complete |
-|    40 | Banner                   |          |
+|    40 | Banner                   | Partial  |
 |    41 |                          |          |
 |    42 | Editor object selection  |          |
 |    43 | Editor invention list    |          |
