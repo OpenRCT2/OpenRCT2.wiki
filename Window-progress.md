@@ -18,7 +18,7 @@ The following table shows which windows have been implemented and which haven't.
 |    13 | Ride construction        |          |
 |    14 | Save prompt              | Complete |
 |    15 | Ride list                | Complete |
-|    16 | Construct ride           |          |
+|    16 | Construct ride           | Complete |
 |    17 |                          |          |
 |    18 | Scenery                  | In progress |
 |    19 | Options                  | Complete |
