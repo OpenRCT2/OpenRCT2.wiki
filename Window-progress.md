@@ -20,7 +20,7 @@ The following table shows which windows have been implemented and which haven't.
 |    15 | Ride list                | Complete |
 |    16 | Construct ride           |          |
 |    17 |                          |          |
-|    18 | Scenery                  |          |
+|    18 | Scenery                  | In progress |
 |    19 | Options                  | Complete |
 |    20 | Footpath                 | Partial  |
 |    21 | Land                     | Complete |
