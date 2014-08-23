@@ -11,6 +11,7 @@ This page tracks features that existed in RCT1 and its expansions, but are not p
 * RCT1 allowed steep hills in the Junior Coaster, which was called Steel Mini Roller Coaster in RCT1. RCT2 effectively split the Steel Mini Roller Coaster up into the Junior Coaster (with the ladybird and log trains, and the spiral lift hill) and Mini Coaster (with steep hills and rocket cars). The spinning cars that were in RCT1 were removed from the game altogether.
 * In RCT1 the player would choose a track type first and could change the vehicles later. In RCT2 this was mostly removed, requiring the player to choose a vehicle type first and making it impossible to switch later, even though the track type is both technically and realistically the same (easily visible when using a trainer).
 * Water in RCT1 was toggleable  between transparent and opaque. Using the different options gave the game a very different aesthetic.
+* Not a RCT1 feature but there has been a suggestion to implement some of these features from dev versions of RCT. [EVO of RCT](http://www.nicscorner.com/evo_of_rct.htm)
 
 ###RCT1 Features not in RCT2 that have been added by OpenRCT2
 
