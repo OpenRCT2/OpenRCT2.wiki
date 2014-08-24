@@ -1,7 +1,7 @@
 ## Building
 Compiling on Debian-based systems is quite simple, and can be done using the install.sh script in the root project directory.
 
-1. Run `bash install.sh && build.sh`
+1. Run `bash install.sh && bash build.sh`
 
 2. Create a symbolic link for `openrct2.dll` in the root directory:
 
