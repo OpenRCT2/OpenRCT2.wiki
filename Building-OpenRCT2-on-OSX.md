@@ -17,6 +17,11 @@ It's actually really easy to get OpenRCT2 running on Mac! You will need:
 2. Append `/usr/local/mingw-w32-bin_i686-darwin/bin/` to your `PATH` variable. Do this by adding the line `export PATH=/usr/local/mingw-w32-bin_i686-darwin/bin/:$PATH` to your .bashrc, .bash_profile or /etc/bashrc.
 
 3. Run `bash build.sh`
+
+4. Create a symbolic link for the `openrct2.dll`
+
+   ln -s build/openrct2.dll
+
 The next time you run it all you have to do is run:
    
         bash build.sh && wine openrct2.exe
