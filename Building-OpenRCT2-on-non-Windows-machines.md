@@ -8,11 +8,16 @@ It's actually really easy to get OpenRCT2 running on Mac! You will need:
 - Wine
 - OS X Developer Tools
 
-1. Open the Terminal, navigate to the directory containing openrct2, then run:
+1. Open the Terminal, navigate to the directory containing OpenRCT2, then run:
     
-        bash install.sh && bash build.sh && wine openrct2.exe
+        bash install.sh
 
-    The next time you run it all you have to do is run:
+   The script will install MinGW tools (binutils, cross-compilers, headers and libraries), MinGW SDL2 to and a MinGW pkgconfig. Furthermore it will install wine, cmake, and wget (needed for script).
+
+2. Append `/usr/local/mingw-w32-bin_i686-darwin/bin/` to your `PATH` variable. Do this by adding the line `export PATH=/usr/local/mingw-w32-bin_i686-darwin/bin/:$PATH` to your .bashrc, .bash_profile or /etc/bashrc.
+
+3. Run `bash build.sh`
+The next time you run it all you have to do is run:
    
         bash build.sh && wine openrct2.exe
 
