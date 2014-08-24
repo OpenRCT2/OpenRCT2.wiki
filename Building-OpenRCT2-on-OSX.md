@@ -8,9 +8,11 @@ It's actually really easy to get OpenRCT2 running on Mac! You will need:
 - Wine
 - OS X Developer Tools
 
+Here follows a step by step instruction:
+
 1. Open the Terminal, navigate to the directory containing OpenRCT2, then run:
     
-        bash install.sh
+        $ bash install.sh
 
    The script will install MinGW tools (binutils, cross-compilers, headers and libraries), MinGW SDL2 and a MinGW version of pkgconfig to /usr/local/. Furthermore it will install wine, cmake, and wget (needed for script).
 
@@ -20,13 +22,17 @@ It's actually really easy to get OpenRCT2 running on Mac! You will need:
 
 4. Create a symbolic link for the `openrct2.dll`
 
-   ln -s build/openrct2.dll
+   ```
+   $ ln -s build/openrct2.dll
+   ```
 
 The next time you run it all you have to do is run:
-   
-        bash build.sh && wine openrct2.exe
 
-    That's it! If you run into problems please paste all of the information you have into a github issue and we'll take a look.
+```
+$ bash build.sh && wine openrct2.exe
+```
+
+That's it! If you run into problems please paste all of the information you have into a github issue and we'll take a look.
 
 #### Getting a Windows VM up and running
 
