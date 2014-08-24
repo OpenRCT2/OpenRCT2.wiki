@@ -5,7 +5,9 @@ Compiling on Debian-based systems is quite simple, and can be done using the ins
 
 2. Create a symbolic link for `openrct2.dll` in the root directory:
 
+   ```
    ln -s build/openrct2.dll
+   ```
 
 3. run `wine openrct2.exe`
 
