@@ -1,5 +1,15 @@
-## Compiling
+## Building
+Compiling on Debian-based systems is quite simple, and can be done using the install.sh script in the root project directory.
 
+1. Run `bash install.sh && build.sh`
+
+2. Create a symbolic link for `openrct2.dll` in the root directory:
+
+   ln -s build/openrct2.dll
+
+3. run `wine openrct2.exe`
+
+## What the install script does
 1. Install required packages with your package manager, e.g., for Ubuntu:
  ```
  apt-get install binutils-mingw-w64-i686 gcc-mingw-w64-i686 g++-mingw-w64-i686 wine cmake
