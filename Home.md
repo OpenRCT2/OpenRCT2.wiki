@@ -18,8 +18,9 @@ The [OpenRCT2](http://www.reddit.com/r/openrct2) subreddit can be used to discus
 - [[Coding Style]]
 
 - OpenRCT2 with other operating systems:
-  * [[Generic Linux instructions]]
-  * [[OpenRCT2 with Gentoo Linux]]
+  * [[Building OpenRCT2 on OSX]]
+  * [[Building OpenRCT2 on Linux]]
+  * [[Building OpenRCT2 on Gentoo Linux]]
   * [ArchLinux AUR Package](https://aur.archlinux.org/packages/openrct2-git/)
 
 - [[Settings in config.ini]] for a list of settings that can be configured in config.ini
