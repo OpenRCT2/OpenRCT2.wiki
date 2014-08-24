@@ -1,5 +1,5 @@
 ## Building
-Compiling on Debian-based systems is quite simple, and can be done using the install.sh script in the root project directory. Users of a different Linux distribution are encouraged to adapt the script to also work for other systems, so that others may benefit from that.
+Compiling on Debian-based systems is quite simple, and can be done using the install.sh script in the root project directory. Users of a different Linux distribution are encouraged to adapt the script to also work for other systems, so that others may benefit from that. It may be as simple as replacing the install command for the packages with the package manager of your system.
 
 1. Run `bash install.sh && bash build.sh`
 
