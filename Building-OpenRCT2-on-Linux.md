@@ -1,7 +1,7 @@
 ## Building
 Compiling on Debian-based systems is quite simple, and can be done using the install.sh script in the root project directory. Users of a different Linux distribution are encouraged to adapt the script to also work for other systems, so that others may benefit from that. It may be as simple as replacing the install command for the packages with the package manager of your system.
 
-1. Run `$ bash install.sh && bash build.sh`
+1. `$ bash install.sh && bash build.sh`
 
 2. Create a symbolic link for `openrct2.dll` in the root directory:
 
@@ -9,7 +9,7 @@ Compiling on Debian-based systems is quite simple, and can be done using the ins
    $ ln -s build/openrct2.dll
    ```
 
-3. run `$ wine openrct2.exe`
+3. `$ wine openrct2.exe`
 
 ## What the install script does
 1. Install required packages with your package manager, e.g., for Ubuntu:
