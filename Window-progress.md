@@ -14,7 +14,7 @@ The following table shows which windows have been implemented and which haven't.
 |     9 | Music credits            |          |
 |    10 | Publisher credits        |          |
 |    11 | Error                    |          |
-|    12 | Ride                     |          |
+|    12 | Ride                     | In progress | @IntelOrca working on it
 |    13 | Ride construction        |          |
 |    14 | Save prompt              | Complete |
 |    15 | Ride list                | Complete |
