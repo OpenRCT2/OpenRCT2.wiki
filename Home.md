@@ -5,6 +5,10 @@ Checkout **#OpenRCT2** on [freenode](http://freenode.net) where development chat
 
 The [OpenRCT2](http://www.reddit.com/r/openrct2) subreddit can be used to discuss less technical issues or items that don't warrant an issue.
 
+### Compiling
+
+OpenRCT2 has been written in C99 for compiling primarily with Visual Studio 2013 Update 2 or newer (GCC is also supported). As OpenRCT2 matures it will become more platform/compiler independent see below for help with alternative operating systems. Please note older versions of Visual Studio 2013 may not compile correctly due to issues with handling C99.
+
 ### Pages
 
 - [[changes to original game]], for a list of changes and features that have been made and implemented so far.
@@ -16,10 +20,6 @@ The [OpenRCT2](http://www.reddit.com/r/openrct2) subreddit can be used to discus
 - [[Decompiling Tips OllyDbg]]
 
 - [[Coding Style]]
-
-- Compiling
-
-OpenRCT2 has been written in C99 for compiling primarily with Visual Studio 2013 Update 2 or newer (GCC is also supported). As OpenRCT2 matures it will become more platform independent see below for help with alternative operating systems. Please note older versions of Visual Studio 2013 may not compile correctly due to issues with handling C99.
  
 - OpenRCT2 with other operating systems:
   * [[Building OpenRCT2 on OSX]]
