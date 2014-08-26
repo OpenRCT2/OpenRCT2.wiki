@@ -2,9 +2,13 @@
 
 ***
 
-# Coding style can be based on the following example source code. `///` comments are just for the purpose of this coding style page.
+Coding style can be based on the following example source code. `///` comments are just for the purpose of this coding style page.
+
+- **Indent:** spaces
+- **Indent width:** 4ch
 
 ## Source files
+**example.c:**
 ```c
 /// Alphabetically ordered standard headers
 #include <stdlib.h>
@@ -40,12 +44,15 @@ rct_peep *example_create_guest(int spawnIndex);
  */
 rct_peep *example_get_last_guest()
 {
-
+    /// if statements with only one line underneath the if and the else (if present) can have braces omitted.
+    if (gNumGuests == 0)
+        return NULL;
 }
 
 ```
 
 ## Header files
+**example.h:**
 ```c
 #ifndef _EXAMPLE_H_
 #define _EXAMPLE_H_
