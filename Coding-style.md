@@ -1,11 +1,64 @@
-Trying to get a little order when it comes to code style. This is not much of an issue yet as we are still decompiling and there will be plenty of refactoring later. 
+# WIP
 
-These are some of the pointers IntelOrca himself had to say about coding style on IRC:
+***
 
-15:33 < IntelOrca> Currently code style is a bit inconsistent, generally because its not the main focus and most of the code will go through a large cleanup towards the end
+# Coding style can be based on the following example source code. `///` comments are just for the purpose of this coding style page.
 
-15:33 < IntelOrca> i have done a few things such as a lowercase g prefix for global variables
+## Source files
+```c
+/// Alphabetically ordered standard headers
+#include <stdlib.h>
+#include <string.h>
+/// Alphabetically ordered library headers
+#include <SDL/SDL.h>
+/// Alphabetically ordered application headers
+#include "addresses.h"
+#include "example.h"
+#include "window.h"
 
-15:34 < IntelOrca> prefix underscore for static global variables
+/// Global (extern) variables are prefixed with 'g', followed by title case.
+int gNumGuests = 0;
 
-15:34 < IntelOrca> prefix function names with module name, usually
+/// Local (static) variables are prefixed with '_', followed by lower camel case.
+static int _nextGuestIndex;
+
+/// Local function declarations
+rct_peep *example_get_last_guest();
+
+/// All functions should be prefixed with the name of the source file followed by '_'. In this case 'example_'. The name of the function should be lower case with underscores for spaces.
+/// Only local functions need documentation (javadoc style)
+/// Global functions should have their documentation in the header file.
+
+rct_peep *example_create_guest(int spawnIndex);
+{
+
+}
+
+/**
+ * Gets the last guest in the linked list of guests.
+ * @return A reference to the last peep.
+ */
+rct_peep *example_get_last_guest()
+{
+
+}
+
+```
+
+## Header files
+```c
+#ifndef _EXAMPLE_H_
+#define _EXAMPLE_H_
+
+/// Global (extern) variables
+extern int gNumGuests;
+
+/**
+ * Creates a new guest.
+ * @param spawnIndex The index of the spawn spot to create the guest at.
+ * @return A new peep. 
+ */
+rct_peep *example_create_guest(int spawnIndex);
+
+#endif
+```
