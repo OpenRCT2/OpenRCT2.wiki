@@ -17,6 +17,10 @@ The [OpenRCT2](http://www.reddit.com/r/openrct2) subreddit can be used to discus
 
 - [[Coding Style]]
 
+- Compiling
+
+OpenRCT2 has been written in C99 for compiling primarily with Visual Studio 2013 Update 2 or newer (GCC is also supported). As OpenRCT2 matures it will become more platform independent see below for help with alternative operating systems. Please note older versions of Visual Studio 2013 may not compile correctly due to issues with handling C99.
+ 
 - OpenRCT2 with other operating systems:
   * [[Building OpenRCT2 on OSX]]
   * [[Building OpenRCT2 on Linux]]
