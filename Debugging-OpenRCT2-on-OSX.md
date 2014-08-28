@@ -53,7 +53,9 @@ After this, you can set breakpoints as you like!
      $ sudo cp gdb /usr/local/mingw-w32-bin_i686-darwin/bin/i686-w64-mingw32-gdb
      ```
 
-     For more ease of use, I also used `--with-sysroot=/path/to/your/.wine/drive_c` as option with the `configure` script. To do this, go to the gdb subdirectory and run the same configure command as above, but now additionally with `--with-sysroot=/path/to/your/.wine/drive_c`. Having done this, you don't have to set the `sysroot` path everytime you start `gdb`
+     For more ease of use, I also used `--with-sysroot=/path/to/your/.wine/drive_c` as option with the `configure` script. To do this, go to the gdb subdirectory and run the same configure command as above, but now additionally with `--with-sysroot=/path/to/your/.wine/drive_c`. Now run `make` again. 
+
+     Having done this, you don't have to set the `sysroot` path everytime you start `gdb`
 
   2. #### Compiling gdbserver
 
