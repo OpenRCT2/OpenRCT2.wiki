@@ -47,7 +47,7 @@ After this, you can set breakpoints as you like!
 
      When that's done, go to the top-level directory again (`cd ..`) and run make again. Now it should compile.
 
-     When it's done, you can find `gdb` in the `gdb` subdirectory. Place the executable wherever you want. I placed it alongside the other MinGW toolchain binaries. (located in `/usr/local/mingw-w32-bin_i686-darwin/bin` if you ran the `install.sh` script):
+     When it's done, you can find `gdb` in the `gdb` subdirectory. Place the executable wherever you want. I placed it alongside the other MinGW toolchain binaries. (located in `/usr/local/mingw-w32-bin_i686-darwin/bin` if you ran the `install.sh` script for OpenRCT2):
 
      ```
      $ sudo cp gdb /usr/local/mingw-w32-bin_i686-darwin/bin/i686-w64-mingw32-gdb
@@ -64,3 +64,5 @@ After this, you can set breakpoints as you like!
      ```
 
      `i686-w64-mingw32-gcc` should be used automatically. If not, check if it's in your path.
+
+     The result is `gdbserver.exe`. This should be run with wine. Then, run `gdb` you've just compiled and connect to the server using the port shown after starting the server.
