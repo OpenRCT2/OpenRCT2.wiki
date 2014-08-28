@@ -16,3 +16,43 @@ In summary, the setup is as follows:
   6. run `set solib-search-path`
 
 After this, you can set breakpoints as you like!
+
+### Compiling gdbserver and gdb
+
+  1. First, we compile gdb. To do this, we need a gcc compiler. On later versions on OSX, gcc has been replaced with clang. So use a gcc compiler installed with MacPorts or HomeBrew. I used MacPorts' gcc49 package.
+
+     Compile gdb using the following command **in the root directory**. That is, in the directory gcc-[version], **and not gcc-[version]/gcc**:
+
+     ```
+     $ CXX=g++-mp-4.9 CC=/opt/local/bin/gcc-mp-4.9 CFLAGS="-I/opt/local/include -L/opt/local/lib" ./configure --target=i686-w64-mingw32 --disable-werror
+     ```
+
+     I set the `CFLAGS` variable so that it also includes `/opt/local/include` and `/opt/local/lib` in its library/header search paths. These are for MacPorts, but you have to set it to the correct directory yourself if you use a different system
+
+     Running this, you probably run into an error looking like this:
+
+     ```
+     Undefined symbols _bfd_mach_o_lookup_command in machoread.o
+     ```
+
+     This is because bfd (located in the subdirectory called `bfd`) hasn't been compiled with Mach-O, because we specified a custom target.
+
+     To workaround this problem, go to the `bfd` subdirectory, and run the same configure command above, except with `--enable-targets=all`. Then, still in the `bfd` subdirectory, run `make`.
+
+     When that's done, go to the top-level directory again (`cd ..`) and run make again. Now it should compile.
+
+     When it's done, you can find `gdb` in the `gdb` subdirectory. Place the executable wherever you want. I placed it alongside the other MinGW toolchain binaries. (located in `/usr/local/mingw-w32-bin_i686-darwin/bin` if you ran the `install.sh` script):
+
+     ```
+     $ sudo cp gdb /usr/local/mingw-w32-bin_i686-darwin/bin/i686-w64-mingw32-gdb
+     ```
+
+  2. Next, we compile `gdbserver`. This should be relatively painless, unlike the previous step.
+
+     ```
+     $ cd gdb/gdbserver
+     $ ./configure --host=i686-w64-mingw32
+     $ make
+     ```
+
+     `i686-w64-mingw32-gcc` should be used automatically. If not, check if it's in your path.
