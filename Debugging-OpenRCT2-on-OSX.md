@@ -12,8 +12,8 @@ In summary, the setup is as follows:
   3. Start `gdbserver.exe` using wine, e.g.: `wine gdbserver.exe :0 openrct2.exe`
      A port number will now be shown, this is the port you should connect to in step 4.
   4. Start `gdb` and connect to the server with `target remote :[gdbserver-port-number]`
-  5. run `set sysroot /path/to/sysroot` (most of the time this is `~/.wine/drive_c`)
-  6. run `set solib-search-path`
+  5. run `set sysroot /path/to/sysroot` (most of the time this is `~/.wine/drive_c`) in GDB
+  6. run `set solib-search-path` in GDB
 
 After this, you can set breakpoints as you like!
 
