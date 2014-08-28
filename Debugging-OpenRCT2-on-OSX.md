@@ -25,7 +25,7 @@ After this, you can set breakpoints as you like!
 
      Grab the gdb source from GNU: http://www.gnu.org/software/gdb/download/. I used version 7.8.
 
-     Compile gdb using the following command **in the root directory**. That is, in the directory gcc-[version], **and not gcc-[version]/gcc**:
+     Configure gdb using the following command **in the root directory**. That is, in the directory gcc-[version], **and not gcc-[version]/gcc**:
 
      ```
      $ CXX=g++-mp-4.9 CC=/opt/local/bin/gcc-mp-4.9 CFLAGS="-I/opt/local/include -L/opt/local/lib" ./configure --target=i686-w64-mingw32 --disable-werror
@@ -33,13 +33,15 @@ After this, you can set breakpoints as you like!
 
      I set the `CFLAGS` variable so that it also includes `/opt/local/include` and `/opt/local/lib` in its library/header search paths. These are for MacPorts, but you have to set it to the correct directory yourself if you use a different system
 
-     Running this, you probably run into an error looking like this:
+     Then, build it using `make`.
+
+     Running this, you may run into an error looking like this:
 
      ```
      Undefined symbols _bfd_mach_o_lookup_command in machoread.o
      ```
 
-     This is because bfd (located in the subdirectory called `bfd`) hasn't been compiled with Mach-O, because we specified a custom target.
+     This is because `bfd` (located in the subdirectory called `bfd`) hasn't been compiled with Mach-O, because we specified a custom target.
 
      To workaround this problem, go to the `bfd` subdirectory, and run the same configure command above, except with `--enable-targets=all`. Then, still in the `bfd` subdirectory, run `make`.
 
