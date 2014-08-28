@@ -19,7 +19,11 @@ After this, you can set breakpoints as you like!
 
 ### Compiling gdbserver and gdb
 
-  1. First, we compile gdb. To do this, we need a gcc compiler. On later versions on OSX, gcc has been replaced with clang. So use a gcc compiler installed with MacPorts or HomeBrew. I used MacPorts' gcc49 package.
+  1. #### Compiling gdb
+
+     First, we compile gdb. To do this, we need a gcc compiler and the gdb source code. On later versions on OSX, gcc has been replaced with clang. So use a gcc compiler installed with MacPorts or HomeBrew. I used MacPorts' gcc49 package.
+
+     Grab the gdb source from GNU: http://www.gnu.org/software/gdb/download/. I used version 7.8.
 
      Compile gdb using the following command **in the root directory**. That is, in the directory gcc-[version], **and not gcc-[version]/gcc**:
 
@@ -47,7 +51,9 @@ After this, you can set breakpoints as you like!
      $ sudo cp gdb /usr/local/mingw-w32-bin_i686-darwin/bin/i686-w64-mingw32-gdb
      ```
 
-  2. Next, we compile `gdbserver`. This should be relatively painless, unlike the previous step.
+  2. #### Compiling gdbserver
+
+     Next, we compile `gdbserver`. This should be relatively painless, unlike the previous step.
 
      ```
      $ cd gdb/gdbserver
