@@ -23,6 +23,7 @@ OpenRCT2 has been written in C99 for compiling primarily with Visual Studio 2013
  
 - OpenRCT2 with other operating systems:
   * [[Building OpenRCT2 on OSX]]
+  * [[Debugging OpenRCT2 on OSX]]
   * [[Building OpenRCT2 on Linux]]
   * [[Building OpenRCT2 on Gentoo Linux]]
   * [ArchLinux AUR Package](https://aur.archlinux.org/packages/openrct2-git/)
