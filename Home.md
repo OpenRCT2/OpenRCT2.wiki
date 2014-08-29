@@ -15,6 +15,8 @@ OpenRCT2 has been written in C99 for compiling primarily with Visual Studio 2013
 
 - [[features to implement]], for a list of features that are ready to be implemented right now without any more game functions being re-written.
 
+- [[Overall program structure]]
+
 - [[Decompiling Tips IDA]]
 
 - [[Decompiling Tips OllyDbg]]
