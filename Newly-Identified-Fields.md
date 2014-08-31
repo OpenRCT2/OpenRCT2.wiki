@@ -34,3 +34,5 @@ game flag 0x20h is a check for the tree height. 68b9b7 checks for this, and if s
 `0x01357846` is the number of guests outside the park, heading to the entrance
 
 `0x01357BC8` is the number of guests at the end of the last "cycle" - this is used to generate the up and down arrows indicating guest growth
+
+`0x0135832C` is the amount of money spent in the current day (RCT2_ADDRESS_CURRENT_EXPENDITURE), this is used to calculate the weekly profit graph.
