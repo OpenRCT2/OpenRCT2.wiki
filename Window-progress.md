@@ -15,7 +15,7 @@ The following table shows which windows have been implemented and which haven't.
 |    10 | Publisher credits        |          |
 |    11 | Error                    |          |
 |    12 | Ride                     | In progress | @IntelOrca working on it
-|    13 | Ride construction        |          |
+|    13 | Ride construction        | Research | @Balletie RE'ing GAME_COMMAND_3 (0x006C511D)
 |    14 | Save prompt              | Complete |
 |    15 | Ride list                | Complete |
 |    16 | Construct ride           | Complete |
