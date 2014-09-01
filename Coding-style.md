@@ -1,7 +1,3 @@
-# WIP
-
-***
-
 Coding style can be based on the following example source code. `///` comments are just for the purpose of this coding style page.
 
 - **Indent:** spaces
@@ -24,6 +20,7 @@ Coding style can be based on the following example source code. `///` comments a
 /// Alphabetically ordered application headers
 #include "addresses.h"
 #include "example.h"
+#include "park.h"
 #include "window.h"
 
 /// Global (extern) variables are prefixed with 'g', followed by title case.
@@ -54,6 +51,10 @@ rct_peep *example_get_last_guest()
     if (gNumGuests == 0)
         return NULL;
 
+    /// Flag checking and integers representing booleans do not need to use boolean comparison operators.
+    if (!(gParkFlags & PARK_FLAG_OPEN))
+        return;
+
     /// Do not place comments on the same line as a brace
     if (gNumGuests == 1) {
         return gSprites[_nextGuestIndex];
@@ -64,6 +65,7 @@ rct_peep *example_get_last_guest()
         /// Pointer asterisks are placed next to the variable name.
         /// E.g. int a, *ptrA, *ptrB
         rct_peep *peep = gSprites[_nextGuestIndex];
+        /// Always be explicit with NULL checks
         while (peep->next != NULL) {
             peep = peep->next;
         }
