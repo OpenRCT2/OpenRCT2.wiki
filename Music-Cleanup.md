@@ -2,7 +2,7 @@
 
 Lossless audio compression saves space compared to the original RCT2 WAV files. No audio data is lost; it is simply stored more efficiently.
 
-The RCT2 audio is stored without much metadata. Data about original composers, performing artists, and the title of each piece of music can be added to the RCT2 music.
+The RCT2 audio is stored without much metadata. Data about original composers, performing artists, and the title of each piece of music can be added to the RCT2 music. For an implementation of these suggestions, check [this project](https://github.com/RollingStar/RCT-Music-Patch).
 
 ###Compression methods
 
