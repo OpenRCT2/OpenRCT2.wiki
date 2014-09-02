@@ -59,3 +59,5 @@ It is 608 bytes long. Addresses listed here are hex addresses. Leave a gap in be
 #### More data about rides
 
 Additional data about rides is stored in an 8 byte wide struct starting at `0x97D218`. Byte 1 is the ride's minimum clearance.
+
+[Add by rcthelp]. We have resurrected the famous RCT Technical Information Depot (TID) at http://tid.rctspace.com . Hopefullt there is a lot of stuff there that can help you guys. Join the forums at rctspace.com, and contact DoctorJ (the owner of the TID) by Messenger.
