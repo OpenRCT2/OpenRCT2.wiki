@@ -14,6 +14,7 @@ This page tracks features that existed in RCT1 and its expansions, but are not p
 * Not a RCT1 feature but there has been a suggestion to implement some of these features from dev versions of RCT. [EVO of RCT](http://www.nicscorner.com/evo_of_rct.htm)
 * RCT1 featured an Easter Egg scenario called 'Mega Park' that was completely invisible in menus until all the original RCT1 scenarios had been won.
 * (requires verification) RCT1 allows parks where you can simultaneously charge for both Rides and Park Entrance. RCT2 allows one or the other, not both
+* In RCT1 the default 'work state' of a Handyman for Mowing Grass is ON. In RCT2, the default is OFF
 
 ###RCT1 Features not in RCT2 that have been added by OpenRCT2
 
