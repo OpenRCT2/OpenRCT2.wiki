@@ -9,6 +9,7 @@ Bugs introduced by OpenRCT2 should be reported under Issues.
 * When you select a saved ride with certain scenery, such as swamp goo, and hover it over the map without actually placing, the 'ghost' of the goo (the construction marker) doesn't go away. It can even be sold, although it hasn't cost you anything. This allows you to make a lot of money in a short time. A video with an explanation is here: https://www.youtube.com/watch?v=MpSpAXuqRGo
 * Alleged [assembly bug](https://github.com/IntelOrca/OpenRCT2/pull/397).
 * Peep AI pathfinding bug resulting in large numbers of park guests becoming 'lost' and walking in very tight loops. Causes a rapid degradation in Park Rating.
+* Rides (.TD6 files) saved in the Rollercoaster Designer and in Scenarios are sometimes stored with the wrong heights and path clearances so they cannot be placed back in parks exactly as they were originally built.
 
 # Limitations
 * Only 255 rides and shops can be built in a saved game.
