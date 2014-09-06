@@ -13,8 +13,8 @@ A specific window is normally done by a single user or multiple users working to
 | 0x0066EF38 | window_main_editor_open      | [qcz](https://github.com/qcz)                     |    |
 
 ### Translation
-| Description                  | Author                                            | PR |
-|------------------------------|---------------------------------------------------|----|
+| Language               | Author                                            | PR |
+|------------------------|---------------------------------------------------|----|
 | German                 | [saschagehlich](https://github.com/saschagehlich) | [#374](https://github.com/IntelOrca/OpenRCT2/pull/374) |
 | Hungarian              | [qcz](https://github.com/qcz)                     |    |
 ## Completed
