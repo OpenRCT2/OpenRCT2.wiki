@@ -3,8 +3,11 @@ The following table shows which windows have been implemented and which haven't.
 | Class | Window                   | Progress | Notes
 |------:|--------------------------|----------|---------------------------
 |     0 | Main window              | Complete |
+|     0 | Main window (editor)     | In progress | @qcz working on it
 |     1 | Top toolbar              | Complete |
+|     1 | Top toolbar (editor)     | In progress | @qcz working on it
 |     2 | Bottom toolbar           | Complete |
+|     2 | Bottom toolbar (editor)  | In progress | @qcz working on it
 |     3 |                          |          |
 |     4 |                          |          |
 |     5 | Tooltip                  | Complete |
