@@ -37,7 +37,7 @@ The following table shows which windows have been implemented and which haven't.
 |    32 | Scenario select          | Complete |
 |    33 | Track design list        |          |
 |    34 |                          |          |
-|    35 | New campaign             | Complete | [Bug: #279](https://github.com/IntelOrca/OpenRCT2/issues/279)
+|    35 | New campaign             | Complete |
 |    36 | Keyboard shortcut list   |          |
 |    37 | Change keyboard shortcut |          |
 |    38 | Map                      | Partial  |
