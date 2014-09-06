@@ -1,0 +1,59 @@
+The following table shows which windows have been implemented and which haven't. Write notes for any outstanding issues with a particular window.
+
+| Class | Window                   | Progress | Notes
+|------:|--------------------------|----------|---------------------------
+|     0 | Main window              | Complete |
+|     1 | Top toolbar              | Complete |
+|     2 | Bottom toolbar           | Complete |
+|     3 |                          |          |
+|     4 |                          |          |
+|     5 | Tooltip                  | Complete |
+|     6 | Dropdown                 | Complete |
+|     7 |                          |          |
+|     8 | About                    | Complete |
+|     9 | Music credits            |          |
+|    10 | Publisher credits        |          |
+|    11 | Error                    |          |
+|    12 | Ride                     | In progress | @IntelOrca working on it
+|    13 | Ride construction        | Research | @Balletie RE'ing GAME_COMMAND_3 (0x006C511D)
+|    14 | Save prompt              | Complete |
+|    15 | Ride list                | Complete |
+|    16 | Construct ride           | Complete |
+|    17 |                          |          |
+|    18 | Scenery                  | Complete | [#405](https://github.com/IntelOrca/OpenRCT2/issues/405)
+|    19 | Options                  | Complete |
+|    20 | Footpath                 | Partial  |
+|    21 | Land                     | Complete |
+|    22 | Water                    | Complete |
+|    23 | Peep / Staff             | In progress | @duncanspumpkin working on peep window
+|    24 | Guest list               | Complete |
+|    25 | Staff list               | Complete |
+|    26 |                          |          |
+|    27 | Park information         | Complete | [Bug #278](https://github.com/IntelOrca/OpenRCT2/issues/278)
+|    28 | Finances                 | Complete |
+|    29 | Title menu               | Complete |
+|    30 | Title exit               | Complete |
+|    31 | Recent news              | Complete |
+|    32 | Scenario select          | Complete |
+|    33 | Track design list        |          |
+|    34 |                          |          |
+|    35 | New campaign             | Complete | [Bug: #279](https://github.com/IntelOrca/OpenRCT2/issues/279)
+|    36 | Keyboard shortcut list   |          |
+|    37 | Change keyboard shortcut |          |
+|    38 | Map                      | Partial  |
+|    39 | Title logo               | Complete |
+|    40 | Banner                   | Partial  |
+|    41 |                          |          |
+|    42 | Editor object selection  |          |
+|    43 | Editor invention list    |          |
+|    44 |                          |          |
+|    45 | Editor scenario options  |          |
+|    46 | Edtior objective options |          |
+|    47 |                          |          |
+|    48 |                          |          |
+|    49 |                          |          |
+|    50 | Clear scenery            | Complete |
+|       |                          |          |
+|    89 | Manage track design      |          |
+|       |                          |          |
+|   110 | Cheats                   |          |
