@@ -15,7 +15,7 @@ This page tracks features that existed in RCT1 and its expansions, but are not p
 * RCT1 featured an Easter Egg scenario called 'Mega Park' that was completely invisible in menus until all the original RCT1 scenarios had been won.
 * (requires verification) RCT1 allows parks where you can simultaneously charge for both Rides and Park Entrance. RCT2 allows one or the other, not both
 * In RCT1 the default 'work state' of a Handyman for Mowing Grass is ON. In RCT2, the default is OFF
-* RCT1 'features' anti cheat/anti hack code that detects whether game files have been modified inside or outside the game. This prevented the creation of unofficial scenarios without the use of a patch (Drexler patch). RCT2 does not contain this anti-hack code, and includes a scenario editor.
+* RCT1 'features' anti cheat/anti hack code that detects whether game files have been modified inside or outside the game. This prevented the use of trainers and/or creation of unofficial scenarios without the use of a patch (Drexler patch). RCT2 does not contain this anti-hack code, and includes a scenario editor.
 
 ###RCT1 Features not in RCT2 that have been added by OpenRCT2
 
