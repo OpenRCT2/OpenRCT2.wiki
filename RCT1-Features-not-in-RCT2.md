@@ -16,6 +16,7 @@ This page tracks features that existed in RCT1 and its expansions, but are not p
 * (requires verification) RCT1 allows parks where you can simultaneously charge for both Rides and Park Entrance. RCT2 allows one or the other, not both
 * In RCT1 the default 'work state' of a Handyman for Mowing Grass is ON. In RCT2, the default is OFF
 * RCT1 'features' anti cheat/anti hack code that detects whether game files have been modified inside or outside the game. This prevented the use of trainers and/or creation of unofficial scenarios without the use of a patch (Drexler patch). RCT2 does not contain this anti-hack code, and includes a scenario editor.
+* In RCT1, the scenarios are listed in the order of how difficult they are to win (in the opinion of the game's creator). In RCT2, they are listed in alphabetical order within a set of 'Difficulty' tabs. However, the tab that they appear under is not computed, it is selected in the scenario/landscape designer. (The RCT1 method cannot be implemented easily, if at all, by OpenRCT2)
 
 ###RCT1 Features not in RCT2 that have been added by OpenRCT2
 
