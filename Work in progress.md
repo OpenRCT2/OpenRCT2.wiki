@@ -5,5 +5,9 @@ Before decompiling a new subroutine, please make sure it isn't already listed be
 A specific window is normally done by a single user or multiple users working together closely. Otherwise large conflicts can occur. Windows are listed in [[Window progress]].
 
 ## Work in progress
-
+| Address    | Description                  | Author                                            | PR |
+|------------|------------------------------|---------------------------------------------------|----|
+| 0x0069C35E | peep_update_days_in_queue    | [DutchRPW](https://github.com/DutchRPW)           |    |
+| 0x0069ED0B | move_sprite_to_list          | [vanderkleij](https://github.com/vanderkleij)     | [#404](https://github.com/IntelOrca/OpenRCT2/pull/404) |
+|            | German translation           | [saschagehlich](https://github.com/saschagehlich) | [#374](https://github.com/IntelOrca/OpenRCT2/pull/374) |
 ## Completed
