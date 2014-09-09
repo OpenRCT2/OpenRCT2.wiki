@@ -3,7 +3,7 @@ The SV6 ride structure is the same number of bytes as the SV4 format, but varies
  [structure]: http://freerct.github.io/RCTTechDepot-Archive/SV4.html
  [ride.h]: /IntelOrca/OpenRCT2/blob/master/src/ride.h
 
-The original TID has been updated and relaunched. There is addtional data about this structure (updated in August 2014) at [tid.rctspace.com][tid].
+The original RCT Technical Information Depot has been updated and relaunched. There is additional data about this structure (updated in August 2014) at [tid.rctspace.com][tid].
 
 [tid]: http://tid.rctspace.com/sv6/SV6ridestructure.html
 
