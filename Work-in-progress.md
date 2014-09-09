@@ -17,4 +17,5 @@ A specific window is normally done by a single user or multiple users working to
 |------------------------|---------------------------------------------------|----|
 | German                 | [saschagehlich](https://github.com/saschagehlich) | [#374](https://github.com/IntelOrca/OpenRCT2/pull/374) |
 | Hungarian              | [qcz](https://github.com/qcz)                     |    |
+| Swedish                | [Jinxit](https://github.com/Jinxit)               |    |
 ## Completed
