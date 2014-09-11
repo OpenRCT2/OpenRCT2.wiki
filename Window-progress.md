@@ -14,7 +14,7 @@ The following table shows which windows have been implemented and which haven't.
 |     6 | Dropdown                 | Complete |
 |     7 |                          |          |
 |     8 | About                    | Complete |
-|     9 | Music credits            | Complete | #415 
+|     9 | Music credits            | Complete | [#415](https://github.com/IntelOrca/OpenRCT2/pull/415)
 |    10 | Publisher credits        |          |
 |    11 | Error                    |          |
 |    12 | Ride                     | In progress | @IntelOrca working on it
