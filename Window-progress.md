@@ -14,7 +14,7 @@ The following table shows which windows have been implemented and which haven't.
 |     6 | Dropdown                 | Complete |
 |     7 |                          |          |
 |     8 | About                    | Complete |
-|     9 | Music credits            |          |
+|     9 | Music credits            | In progress | @hexdec working on it
 |    10 | Publisher credits        |          |
 |    11 | Error                    |          |
 |    12 | Ride                     | In progress | @IntelOrca working on it
