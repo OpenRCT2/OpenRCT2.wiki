@@ -1,62 +1,53 @@
-Welcome to the OpenRCT2 wiki!
-
-### IRC / Reddit
+## IRC / Reddit
 Checkout **#OpenRCT2** on [freenode](http://freenode.net) where development chat takes place and where help can be found.
 
 The [OpenRCT2](http://www.reddit.com/r/openrct2) subreddit can be used to discuss less technical issues or items that don't warrant an issue.
 
-### What shall I work on?
-Ensure that you do not work on something that someone else is already working on. All current pieces of work in progress are listed in [[Work in progress]].
-
-### Compiling
-
+## Compiling
 OpenRCT2 has been written in C99 for compiling primarily with Visual Studio 2013 Update 2 or newer (GCC is also supported). As OpenRCT2 matures it will become more platform/compiler independent see below for help with alternative operating systems. Please note older versions of Visual Studio 2013 may not compile correctly due to issues with handling C99.
 
-### Pages
+## What shall I work on?
+Ensure that you do not work on something that someone else is already working on. All current pieces of work in progress are listed in [[Work in progress]].
 
-- [[changes to original game]], for a list of changes and features that have been made and implemented so far.
+## Pages
+### General information
+* [[changes to original game]], for a list of changes and features that have been made and implemented so far.
+* [[Known Issues from the RCT2 Readme]]
+* [[Found bugs and limitations in RCT2]]
+* [[Settings in config.ini]] for a list of settings that can be configured in config.ini
 
-- [[features to implement]], for a list of features that are ready to be implemented right now without any more game functions being re-written.
+### Contributing
+* [[Work in progress]]
+* [[Window progress]]
+* [[Coding Style]]
+* [[Overall program structure]] (WIP)
+* [[features to implement]], for a list of features that are ready to be implemented right now without any more game functions being re-written.
+* [[Newly Identified Fields]] can be used to record new identified fields. These will be committed every so often to master and the shared IDC database.
 
-- [[Overall program structure]] (WIP)
+### OSX
+* [[Building OpenRCT2 on OSX]]
+* [[Debugging OpenRCT2 on OSX]]
 
-- [[Decompiling Tips IDA]]
+### Linux
+* [[Building OpenRCT2 on Linux]]
+* [[Building OpenRCT2 on Gentoo Linux]]
+* [ArchLinux AUR Package](https://aur.archlinux.org/packages/openrct2-git/)
 
-- [[Decompiling Tips OllyDbg]]
+### Decompiling
+* [[Decompiling Tips IDA]]
+* [[Decompiling Tips OllyDbg]]
 
-- [[Coding Style]]
- 
-- OpenRCT2 with other operating systems:
-  * [[Building OpenRCT2 on OSX]]
-  * [[Debugging OpenRCT2 on OSX]]
-  * [[Building OpenRCT2 on Linux]]
-  * [[Building OpenRCT2 on Gentoo Linux]]
-  * [ArchLinux AUR Package](https://aur.archlinux.org/packages/openrct2-git/)
+### RCT2 Technical Information
+* [[SV6 Ride Structure]]
+* [[TD6 format]]
+* [[Track Data]]
+* [[game.cfg structure]]
+* [[Strings used in the game]]
+* [[Widget colours]]
+* [[G1 Elements Layout]]
 
-- [[Settings in config.ini]] for a list of settings that can be configured in config.ini
-
-### Game Data
-
-- [[SV6 Ride Structure]]
-
-- [[Track Data]]
-
-- [[game.cfg structure]]
-
-- [[Strings used in the game]]
-
-- [[Widget colours]]
-
-- [[G1 Elements Layout]]
-
-[[Newly Identified Fields]] can be used to record new identified fields. These will be committed every so often to master and the shared IDC database.
-
-#### Related Blogs
-
-[Mostly Prog](http://mostlyprog.wordpress.com) a blog by @duncanspumpkin.
-
-[Kevin Burke](https://kev.inburke.com/) a blog by @kevinburke.
-
+## Blogs
+* [Mostly Prog](http://mostlyprog.wordpress.com) a blog by @duncanspumpkin.
+* [Kevin Burke](https://kev.inburke.com/) a blog by @kevinburke.
 #### Check out the wiki locally
-
 You may find it more convenient to edit the wiki in a text editor on your own machine; if so, run `git clone git@github.com:IntelOrca/OpenRCT2.wiki.git`, edit, commit, and push as you see fit.
