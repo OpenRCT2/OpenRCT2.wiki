@@ -23,3 +23,4 @@ A specific window is normally done by a single user or multiple users working to
 | Language               | Author                                            | PR |
 |------------------------|---------------------------------------------------|----|
 | Swedish                | [Jinxit](https://github.com/Jinxit)               | [#417](https://github.com/IntelOrca/OpenRCT2/pull/417) |
+| Dutch                  | [Gymnasiast](https://github.com/Gymnasiast) (with help from [xzbobzx](https://github.com/xzbobzx) and numerous reviewers) | [#413](https://github.com/IntelOrca/OpenRCT2/pull/413) |
