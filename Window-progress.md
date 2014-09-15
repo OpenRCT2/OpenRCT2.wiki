@@ -28,7 +28,8 @@ The following table shows which windows have been implemented and which haven't.
 |    20 | Footpath                 | Partial  |
 |    21 | Land                     | Complete |
 |    22 | Water                    | Complete |
-|    23 | Peep / Staff             | In progress | Peep window complete.
+|    23 | Peep                     | Complete |
+|    23 | Staff                    | In progress |
 |    24 | Guest list               | Complete |
 |    25 | Staff list               | Complete |
 |    26 |                          |          |
