@@ -14,8 +14,8 @@ The following table shows which windows have been implemented and which haven't.
 |     6 | Dropdown                 | Complete |
 |     7 |                          |          |
 |     8 | About                    | Complete |
-|     9 | Music credits            | Complete | [#415](https://github.com/IntelOrca/OpenRCT2/pull/415)
-|    10 | Publisher credits        |          |
+|     9 | Publisher credits        | In progress | @hexdec working on it
+|    10 | Music credits            | Complete | [#415](https://github.com/IntelOrca/OpenRCT2/pull/415)
 |    11 | Error                    |          |
 |    12 | Ride                     | Complete | [#469](https://github.com/IntelOrca/OpenRCT2/pull/469)
 |    13 | Ride construction        | Research | @Balletie RE'ing GAME_COMMAND_3 (0x006C511D)
