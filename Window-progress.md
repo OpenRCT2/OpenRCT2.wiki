@@ -39,7 +39,7 @@ The following table shows which windows have been implemented and which haven't.
 |    30 | Title exit               | Complete |
 |    31 | Recent news              | Complete |
 |    32 | Scenario select          | Complete |
-|    33 | Track design list        |          |
+|    33 | Track design list        | In progress | [@IntelOrca](https://github.com/IntelOrca)
 |    34 |                          |          |
 |    35 | New campaign             | Complete |
 |    36 | Keyboard shortcut list   |          |
