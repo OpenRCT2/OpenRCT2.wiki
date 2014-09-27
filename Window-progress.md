@@ -40,7 +40,7 @@ The following table shows which windows have been implemented and which haven't.
 |    31 | Recent news              | Complete |
 |    32 | Scenario select          | Complete |
 |    33 | Track design list        | In progress | [@IntelOrca](https://github.com/IntelOrca)
-|    34 |                          |          |
+|    34 | Track design place       |          | [@IntelOrca](https://github.com/IntelOrca)
 |    35 | New campaign             | Complete |
 |    36 | Keyboard shortcut list   |          |
 |    37 | Change keyboard shortcut |          |
@@ -58,6 +58,6 @@ The following table shows which windows have been implemented and which haven't.
 |    49 |                          |          |
 |    50 | Clear scenery            | Complete |
 |       |                          |          |
-|    89 | Manage track design      |          |
+|    89 | Manage track design      |          | [@IntelOrca](https://github.com/IntelOrca)
 |       |                          |          |
 |   110 | Cheats                   |          |
