@@ -22,7 +22,7 @@ The following table shows which windows have been implemented and which haven't.
 |    14 | Save prompt              | Complete |
 |    15 | Ride list                | Complete |
 |    16 | Construct ride           | Complete |
-|    17 |                          |          |
+|    17 | Demolish ride prompt     |          |
 |    18 | Scenery                  | Complete | [#405](https://github.com/IntelOrca/OpenRCT2/issues/405)
 |    19 | Options                  | Complete |
 |    20 | Footpath                 | Partial  |
@@ -32,7 +32,7 @@ The following table shows which windows have been implemented and which haven't.
 |    23 | Staff                    | In progress |
 |    24 | Guest list               | Complete |
 |    25 | Staff list               | Complete |
-|    26 |                          |          |
+|    26 | Fire staff prompt        |          |
 |    27 | Park information         | Complete | [Bug #278](https://github.com/IntelOrca/OpenRCT2/issues/278)
 |    28 | Finances                 | Complete |
 |    29 | Title menu               | Complete |
