@@ -11,3 +11,4 @@
 * Options window now uses a tab interface, as seen in Chris Sawyer's Locomotion.
   * Ability to change language via the options window.
     * Languages stored as txt files in `./data/languages`
+* Use + and - to change game speed.
