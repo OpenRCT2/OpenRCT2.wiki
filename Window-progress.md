@@ -61,3 +61,4 @@ The following table shows which windows have been implemented and which haven't.
 |    89 | Manage track design      |          | when editor is merged, [@IntelOrca](https://github.com/IntelOrca)
 |       |                          |          |
 |   110 | Cheats                   |          |
+|   111 | Research                 | Complete | 
