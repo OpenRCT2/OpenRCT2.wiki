@@ -29,7 +29,7 @@ The following table shows which windows have been implemented and which haven't.
 |    21 | Land                     | Complete |
 |    22 | Water                    | Complete |
 |    23 | Peep                     | Complete |
-|    23 | Staff                    | In progress |
+|    23 | Staff                    | Partial |
 |    24 | Guest list               | Complete |
 |    25 | Staff list               | Complete |
 |    26 | Fire staff prompt        |          |
@@ -42,7 +42,7 @@ The following table shows which windows have been implemented and which haven't.
 |    33 | Track design list        | Complete |
 |    34 | Track design place       | Complete |
 |    35 | New campaign             | Complete |
-|    36 | Keyboard shortcut list   |          |
+|    36 | Keyboard shortcut list   | In progress | @duncanspumpkin working on it
 |    37 | Change keyboard shortcut |          |
 |    38 | Map                      | Partial  |
 |    39 | Title logo               | Complete |
