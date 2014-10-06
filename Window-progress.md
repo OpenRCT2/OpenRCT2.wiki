@@ -43,7 +43,7 @@ The following table shows which windows have been implemented and which haven't.
 |    34 | Track design place       | Complete |
 |    35 | New campaign             | Complete |
 |    36 | Keyboard shortcut list   | In progress | @duncanspumpkin working on it
-|    37 | Change keyboard shortcut |          |
+|    37 | Change keyboard shortcut | In progress | @duncanspumpkin working on it
 |    38 | Map                      | Partial  |
 |    39 | Title logo               | Complete |
 |    40 | Banner                   | Partial  |
