@@ -42,7 +42,7 @@ The following table shows which windows have been implemented and which haven't.
 |    33 | Track design list        | Complete |
 |    34 | Track design place       | Complete |
 |    35 | New campaign             | Complete |
-|    36 | Keyboard shortcut list   | Complete | #509 issue with language.txt layout
+|    36 | Keyboard shortcut list   | Complete | [Bug #512](https://github.com/IntelOrca/OpenRCT2/issues/512) issue with language.txt layout
 |    37 | Change keyboard shortcut | Complete | 
 |    38 | Map                      | Partial  |
 |    39 | Title logo               | Complete |
