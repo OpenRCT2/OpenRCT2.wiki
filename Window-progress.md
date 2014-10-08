@@ -29,10 +29,10 @@ The following table shows which windows have been implemented and which haven't.
 |    21 | Land                     | Complete |
 |    22 | Water                    | Complete |
 |    23 | Peep                     | Complete |
-|    23 | Staff                    | Partial |
+|    23 | Staff                    | Partial | @duncanspumpkin working on it
 |    24 | Guest list               | Complete |
 |    25 | Staff list               | Complete |
-|    26 | Fire staff prompt        |          |
+|    26 | Fire staff prompt        | Complete | Will be merged as part of Staff pull.
 |    27 | Park information         | Complete | [Bug #278](https://github.com/IntelOrca/OpenRCT2/issues/278)
 |    28 | Finances                 | Complete |
 |    29 | Title menu               | Complete |
