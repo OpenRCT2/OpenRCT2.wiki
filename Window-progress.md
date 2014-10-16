@@ -63,4 +63,4 @@ The following table shows which windows have been implemented and which haven't.
 |   110 | Cheats                   | Partial  | This is a new window that will keep evolving
 |   111 | Research                 | Complete | New window.
 |   112 | Viewport                 | Partial  | New window.
-|   113 | Text Input               | Partial  | @duncanspumpkin working on it. This will replace the existing MS input prompt.
+|   113 | Text Input               | Complete | New window. This will replace the existing MS input prompt.
