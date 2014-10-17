@@ -28,7 +28,7 @@ The following table shows which windows have been implemented and which haven't.
 |    20 | Footpath                 | Partial  |
 |    21 | Land                     | Complete |
 |    22 | Water                    | Complete |
-|    23 | Peep                     | Complete |
+|    23 | Peep / Guest             | Complete | At present you open a guest window to open a staff window a new function should be added for opening a peep window that then splits into guest/staff.
 |    23 | Staff                    | Complete | 
 |    24 | Guest list               | Complete |
 |    25 | Staff list               | Complete |
