@@ -4,7 +4,7 @@ The following table shows which windows have been implemented and which haven't.
 |------:|--------------------------|----------|---------------------------
 |     0 | Main window              | Complete |
 |     0 | Main window (editor)     | In progress | @qcz working on it
-|     1 | Top toolbar              | Complete |
+|     1 | Top toolbar              | Partial | There are a whole host of tool related functions that for whatever reason are in this window. These have not been finished.
 |     1 | Top toolbar (editor)     | In progress | @qcz working on it
 |     2 | Bottom toolbar           | Complete |
 |     2 | Bottom toolbar (editor)  | In progress | @qcz working on it
@@ -46,7 +46,7 @@ The following table shows which windows have been implemented and which haven't.
 |    37 | Change keyboard shortcut | Complete | 
 |    38 | Map                      | Partial  |
 |    39 | Title logo               | Complete |
-|    40 | Banner                   | Partial  |
+|    40 | Banner                   | Partial  | @duncanspumpkin working on it
 |    41 | Window Map Tooltip       | Complete |
 |    42 | Editor object selection  |          |
 |    43 | Editor invention list    |          |
