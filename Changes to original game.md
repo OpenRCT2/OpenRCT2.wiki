@@ -4,6 +4,7 @@
 * Land tool limit is now 0 to 64 in game.
 * Place scenery random cluster tool available in game.
 * Park window viewport is resizeable.
+* Ability to open extra viewports.
 * Screenshot format is now PNG
  * BMP still possible, but has to be configured in config.ini
 * Game configuration and screenshots are saved in < UserHomeFolder >\OpenRCT2
