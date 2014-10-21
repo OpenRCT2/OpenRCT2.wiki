@@ -13,3 +13,5 @@
   * Ability to change language via the options window.
     * Languages stored as txt files in `./data/languages`
 * Use + and - to change game speed.
+* SC4 files can now also be opened as well as SV4 files in the scenario editor.
+  * Command line interface available: ```openrct2 edit ./forest_frontiers.sc4```
