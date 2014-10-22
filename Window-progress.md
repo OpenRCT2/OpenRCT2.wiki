@@ -47,6 +47,7 @@ The following table shows which windows have been implemented and which haven't.
 |    38 | Map                      | Partial  |
 |    39 | Title logo               | Complete |
 |    40 | Banner                   | Complete |
+|    40 | Sign                     |          | 0x6B9559
 |    41 | Window Map Tooltip       | Complete |
 |    42 | Editor object selection  |          |
 |    43 | Editor invention list    |          |
