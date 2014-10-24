@@ -3,7 +3,7 @@
 * [sound]
 
 ### [general]
-* ```game_path```: The path where RCT2 is installed (e.g. c:\program files (x86)\infogrames\rollercoaster tycoon 2)
+* ```game_path```: The path where RCT2 is installed (e.g. "c:\program files (x86)\infogrames\rollercoaster tycoon 2" or "C:\Program Files (x86)\Steam\steamapps\common\Rollercoaster Tycoon 2")
 * ```screenshot_format```: Format of screenshots (PNG/BMP)
 * ```play_intro```: Play intro (true/false)
 * ```confirmation_prompt```: Show confirmation prompts, e.g., before loading another game or closing OpenRCT2  (true/false)
