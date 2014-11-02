@@ -48,7 +48,7 @@ The following table shows which windows have been implemented and which haven't.
 |    39 | Title logo               | Complete |
 |    40 | Banner                   | Complete |
 |    40 | Sign (Large)             | Complete | 
-|    40 | Sign (Small/Fence)       |          | 0x6E5F52
+|    40 | Sign (Small/Fence)       | Complete |
 |    41 | Window Map Tooltip       | Complete |
 |    42 | Editor object selection  |          |
 |    43 | Editor invention list    |          |
