@@ -14,7 +14,7 @@ A specific window is normally done by a single user or multiple users working to
 | 0x006C0C3F | | [KingHual](https://github.com/KingHual) | |
 | 0x0066EF38 | window_main_editor_open      | [qcz](https://github.com/qcz)                     |    |
 | 0x006B5A2A | ride_ratings_update_all      | [IntelOrca](https://github.com/IntelOrca)         |    |
-| 0x006ABE4C | ride_update_all              | [IntelOrca](https://github.com/IntelOrca)         | [#544](https://github.com/IntelOrca/OpenRCT2/pull/544)   |
+| 0x006ABE4C | ride_update_all              | [IntelOrca](https://github.com/IntelOrca)         | [#548](https://github.com/IntelOrca/OpenRCT2/pull/548)   |
 
 ### Translation
 | Language               | Author                                            | PR |
