@@ -22,7 +22,7 @@ The following table shows which windows have been implemented and which haven't.
 |    14 | Save prompt              | Complete |
 |    15 | Ride list                | Complete |
 |    16 | Construct ride           | Complete |
-|    17 | Demolish ride prompt     |          |
+|    17 | Demolish ride prompt     | Complete |
 |    18 | Scenery                  | Complete | [#405](https://github.com/IntelOrca/OpenRCT2/issues/405)
 |    19 | Options                  | Complete |
 |    20 | Footpath                 | Partial  |
