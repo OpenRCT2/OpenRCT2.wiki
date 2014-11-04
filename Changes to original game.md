@@ -5,6 +5,8 @@
 * Place scenery random cluster tool available in game.
 * Park window viewport is resizeable.
 * Ability to open extra viewports.
+* Text input is no longer done through a MS Windows input box.
+* Cheats window.
 * Screenshot format is now PNG
  * BMP still possible, but has to be configured in config.ini
 * Game configuration and screenshots are saved in < UserHomeFolder >\OpenRCT2
