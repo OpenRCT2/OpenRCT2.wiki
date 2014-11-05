@@ -14,7 +14,7 @@ A specific window is normally done by a single user or multiple users working to
 | 0x0066EF38 | window_main_editor_open      | [qcz](https://github.com/qcz)                     |    |
 | 0x006B5A2A | ride_ratings_update_all      | [IntelOrca](https://github.com/IntelOrca)         |    |
 | 0x006B4800+| construction new ride        | [IntelOrca](https://github.com/IntelOrca)         |    |
-| 0x6e7de1 | Fix the viewport redraw issue   | [duncanspumpkin](https://github.com/duncanspumpkin)   | [#544] |
+| 0x6e7de1 | Fix the viewport redraw issue   | [duncanspumpkin](https://github.com/duncanspumpkin)   | [#544](https://github.com/IntelOrca/OpenRCT2/pull/544) |
 
 ### Translation
 | Language               | Author                                            | PR |
