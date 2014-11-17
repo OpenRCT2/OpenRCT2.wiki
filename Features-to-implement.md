@@ -2,9 +2,30 @@ The following is a list of features which can be implemented without any additio
 
 * ~~INI configuration file, stored in _(user's documents)/OpenRCT2_ or _(user's home directory)/.OpenRCT2_ if on UNIX. -I'll start work in this -[jvlomax](https://github.com/jvlomax)~~
 * ~~Save screenshot as 8bpp PNG, possibly using LodePNG.~~
+
+## Cheats
 * Modify the weather cheat to use a drop down box to select weather.
-* Add cheat to water all plants. (See peep_update_watering for help)
-* Add cheat to clear litter from all paths and empty all bins. (See peep_update_emptying_bin and peep_update_sweeping for help)
-* Add cheat to fix all broken scenery.
-* Add cheat to fix all rides.
-* Add cheat to erase ride breakdown history.
+* Water all plants. (See peep_update_watering for help)
+* Clear litter from all paths and empty all bins. (See peep_update_emptying_bin and peep_update_sweeping for help)
+* Fix all broken scenery.
+* Fix all rides.
+* Erase ride breakdown history.
+* Disable breakdowns.
+* Alter settings (forbid tree removal, high construction etc...)
+* Renew all rides.
+* Maximise park rating.
+* Set date.
+* Clear loan.
+* Make all items available.
+* Allow building while paused.
+
+## Hacks (don't count as cheats, separate window and more for sandboxing)
+* Edit park perimeter and entrance / exit and peep generators.
+* Ignore clearance rules. (No checks for if something already exists where you are building)
+* Ignore height limit rules. (Allow building to any height)
+* Post custom news item
+
+## Helpers
+* Add checkboxes to clear scenery for (include paths, fences / walls, small scenery, large scenery)
+* Drag a line of path (like track in OpenTTD)
+* Drag a line or rectangle of wall or roof for very quick scenery construction.
