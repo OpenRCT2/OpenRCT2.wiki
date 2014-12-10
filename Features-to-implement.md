@@ -5,9 +5,9 @@ The following is a list of features which can be implemented without any additio
 
 ## Cheats
 * Modify the weather cheat to use a drop down box to select weather.
-* Water all plants. (See peep_update_watering for help)
-* Clear litter from all paths and empty all bins. (See peep_update_emptying_bin and peep_update_sweeping for help)
-* Fix all broken scenery.
+* ~~Water all plants. (See peep_update_watering for help)~~
+* ~~Clear litter from all paths~~ and empty all bins. (See peep_update_emptying_bin and peep_update_sweeping for help)
+* ~~Fix all broken scenery~~.
 * Fix all rides.
 * Erase ride breakdown history.
 * Disable breakdowns.
