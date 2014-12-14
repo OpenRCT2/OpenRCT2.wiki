@@ -53,8 +53,8 @@ The following table shows which windows have been implemented and which haven't.
 |    42 | Editor object selection  |          | @qcz
 |    43 | Editor invention list    |          |
 |    44 |                          |          |
-|    45 | Editor scenario options  |          |
-|    46 | Editor objective options |          | [@IntelOrca](https://github.com/IntelOrca)
+|    45 | Editor scenario options  | In progress | [@IntelOrca](https://github.com/IntelOrca)
+|    46 | Editor objective options | Complete |
 |    47 |                          |          |
 |    48 |                          |          |
 |    49 |                          |          |
