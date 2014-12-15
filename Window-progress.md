@@ -51,7 +51,7 @@ The following table shows which windows have been implemented and which haven't.
 |    40 | Sign (Small/Fence)       | Complete |
 |    41 | Window Map Tooltip       | Complete |
 |    42 | Editor object selection  |          | @qcz
-|    43 | Editor invention list    |          |
+|    43 | Editor invention list    | In progress | [@IntelOrca](https://github.com/IntelOrca)
 |    44 |                          |          |
 |    45 | Editor scenario options  | Complete |
 |    46 | Editor objective options | Complete |
