@@ -51,8 +51,8 @@ The following table shows which windows have been implemented and which haven't.
 |    40 | Sign (Small/Fence)       | Complete |
 |    41 | Window Map Tooltip       | Complete |
 |    42 | Editor object selection  |          | @qcz
-|    43 | Editor invention list    | In progress | [@IntelOrca](https://github.com/IntelOrca)
-|    44 | Editor invention list dragged item | In progress |
+|    43 | Editor invention list    | Complete | 
+|    44 | Editor invention list dragged item | Complete |
 |    45 | Editor scenario options  | Complete |
 |    46 | Editor objective options | Complete |
 |    47 |                          |          |
@@ -60,7 +60,7 @@ The following table shows which windows have been implemented and which haven't.
 |    49 |                          |          |
 |    50 | Clear scenery            | Complete |
 |       |                          |          |
-|    89 | Manage track design      |          | when editor is merged, [@IntelOrca](https://github.com/IntelOrca)
+|    89 | Manage track design      | In progress | [@IntelOrca](https://github.com/IntelOrca)
 |       |                          |          |
 |   110 | Cheats                   | Partial  | This is a new window that will keep evolving
 |   111 | Research                 | Complete | New window.
