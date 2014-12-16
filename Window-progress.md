@@ -55,12 +55,10 @@ The following table shows which windows have been implemented and which haven't.
 |    44 | Editor invention list dragged item | Complete |
 |    45 | Editor scenario options  | Complete |
 |    46 | Editor objective options | Complete |
-|    47 |                          |          |
-|    48 |                          |          |
+|    47 | Manage track design      | Complete |
+|    48 | Delete track design prompt | Complete |
 |    49 |                          |          |
 |    50 | Clear scenery            | Complete |
-|       |                          |          |
-|    89 | Manage track design      | In progress | [@IntelOrca](https://github.com/IntelOrca)
 |       |                          |          |
 |   110 | Cheats                   | Partial  | This is a new window that will keep evolving
 |   111 | Research                 | Complete | New window.
