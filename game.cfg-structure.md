@@ -13,6 +13,7 @@ The game.cfg format doesn't seem to be available on the technical depot any more
 * offset 101-102: Mysterious offset that is changed when other settings are changed
 * offset 2152-2153: Expansion pack flags
 * offset 2154-2147: Game window resolution 
+* offset 2154: Options loaded first time.
 
 (all offsets are in decimal form)
 "Show real name of guests" does not seem to be stored in the config file
