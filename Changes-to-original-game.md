@@ -6,7 +6,7 @@
 * Park window viewport is resizeable.
 * Ability to open extra viewports.
 * Text input is no longer done through a MS Windows input box.
-* Cheats window.
+* Cheats window (CTRL-ALT-C).
 * Screenshot format is now PNG
  * BMP still possible, but has to be configured in config.ini
 * Game configuration and screenshots are saved in < UserHomeFolder >\OpenRCT2
@@ -17,3 +17,4 @@
 * Use + and - to change game speed.
 * SC4 files can now also be opened as well as SV4 files in the scenario editor.
   * Command line interface available: ```openrct2 edit ./forest_frontiers.sc4```
+* Random map generator available in scenario editor. (Accessible via the view menu)
