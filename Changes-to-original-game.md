@@ -1,7 +1,8 @@
 * Game runs in a resizeable window.
  * Fullscreen toggle supported.
 * Mountain tool available in game.
-* Land tool limit is now 0 to 64 in game.
+* The land and water tools now allow modifying areas up to 64x64 tiles.
+* The land ownership tool in the scenario editor now also allows modifying areas up to 64x64 tiles.
 * Place scenery random cluster tool available in game.
 * Park window viewport is resizeable.
 * Ability to open extra viewports.
