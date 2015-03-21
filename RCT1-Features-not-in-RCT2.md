@@ -2,6 +2,32 @@
 
 This page tracks features that existed in RCT1 and its expansions, but are not present in a normal installation of RCT2 and its expansions. Do not track features that were added in RCT2 that are not in RCT1.
 
+| RCT1 | OpenRCT2 | Plans |
+|------|----------|-------|
+| Mix & match paths | | TBD |
+| Many more ground types | | TBD |
+| RCT1 Theme Song | Opt-in from options | |
+| Powered launch modes | Both types now enabled for various RCs | |
+| Finish building 5 coasters | |
+| Have fun objective | Available in scenario editor | |
+| Locked and hidden scenarios | | Opt-out option and revamped scenario select window |
+| Junior RC, steep tracks | | Supported, but not constructable by conventional means |
+| Vehicles always changable | Opt-in from options | |
+| Ice Cream stalls could be coloured | | TBD |
+| Water (transparent / opaque) | | TBD |
+| Pay for rides AND park entrance | | Use two park flags to indicate free / pay for rides and park |
+| Handymen default to mow grass | | Opt-in option |
+| Mountain tool available in game | Always available | |
+| Disable sound | Sound and music can be disabled in options | |
+| Separate window for research & development | Opt-out from options | |
+| Finance button on toolbar | Opt-in from options | |
+|------|----------|-------|
+| RCT1 classic vehicles | | |
+| Wooden RC | | Extract from RCT1 data to vehicle object |
+| Steel RC | | Extract from RCT1 data to vehicle object |
+
+---
+
 * [Some paths are not in RCT2.](http://www.reddit.com/r/rct/comments/2cb121/rct_1_footpaths_in_rct_2/) Also, RCT1 allowed the player to [mix and match supports](http://i.imgur.com/HEZ0OXA.jpg) and paths. RCT2 pairs paths with supports and a queue line. Additional paths that recreate the potential paths possible in RCT1 could be made and inserted into RCT2 with the Visual Pathmaker. (http://forums.rctspace.com/index.php?showtopic=8278) 
 * Many ground types that were in RCT1, such as the rusted sides, are removed in RCT2 and instead added as walls. This removed some features such as using them for underground tunnels.
 * The RCT1 main theme song is not anywhere in RCT2. It is the only music (except maybe sound effects) that is RCT1-exclusive.
