@@ -8,6 +8,7 @@
 |`confirmation_prompt`|`0` (false), `1` (true)|`0`|Show confirmation prompts, regardless of changes to scenario (typically, RCT2 only prompts if there have been changes). Also adds a prompt before closing the game.|
 |`construction_marker_colour`|`0` (white), `1` (translucent)|`0`|Changes the color of the construction marker.|
 |`currency_format`|`GBP`, `USD`, `FRF`, `DEM`, `JPY`, `ESP`, `ITL`, `NLG`, `SEK`, `EUR`|`USD`|Changes what currency format is used. Purely visual, there is no exchange rate implementation.|
+|`debugging_tools`|`true`, `false`|`false`|Whether or not to enable debugging tools|
 |`edge_scrolling`|`true`, `false`|`true`|Whether or not the screen scrolls when the mouse is at the edge of the window|
 |`fullscreen_mode`|`0` (windowed), `1` (fullscreen, uses `fullscreen_height` and `fullscreen_width`), `2` (fullscreen, uses desktop resolution)|`0`|Whether or not the game is windowed or fullscreen, and which fullscreen mode to use|
 |`fullscreen_height`|any positive integer in pixels|native desktop resolution height (e.g. `1080` for 1920x1080)|Controls vertical size of game in fullscreen mode|
@@ -30,6 +31,7 @@
 |------|------------|-------|-----------|
 |`toolbar_show_finances`|`true`, `false`|`false`|Whether or not to show a separate button for the finance window in the toolbar|
 |`toolbar_show_research`|`true`, `false`|`true`|Whether or not to show a separate button for the research and development window in the toolbar|
+|`toolbar_show_cheats`|`true`, `false`|`false`|Whether or not to show a button for the cheat window in the toolbar|
 |`allow_subtype_switching`|`true`, `false`|`false`|Whether or not to allow switching train type on roller coasters that share the same track type (like in RCT1)|
 |`rct1_color_scheme`|`true`, `false`|`false`|Whether or not to use the original RCT1 style for the GUI|
 
