@@ -33,7 +33,7 @@
 |`toolbar_show_research`|`true`, `false`|`true`|Whether or not to show a separate button for the research and development window in the toolbar|
 |`toolbar_show_cheats`|`true`, `false`|`false`|Whether or not to show a button for the cheat window in the toolbar|
 |`allow_subtype_switching`|`true`, `false`|`false`|Whether or not to allow switching train type on roller coasters that share the same track type (like in RCT1)|
-|`rct1_color_scheme`|`true`, `false`|`false`|Whether or not to use the original RCT1 style for the GUI|
+|`rct1_colour_scheme`|`true`, `false`|`false`|Whether or not to use the original RCT1 style for the GUI|
 
 ## [sound]
 |option|legal values|default|description|
