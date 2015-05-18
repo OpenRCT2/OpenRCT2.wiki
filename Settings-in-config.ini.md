@@ -1,21 +1,50 @@
-### Sections
-* [general]
-* [sound]
+`config.ini` is the main configuration file for OpenRCT2. It is divided into sections. Most options can be changed in-game, however some must be changed directly. Any plain text editor will work (Notepad, Notepad++, vim, ect.). Values are case-sensitive. Illegal values will be reset to default on next launch.
 
-### [general]
-* ```game_path```: The path where RCT2 is installed (e.g. "c:\program files (x86)\infogrames\rollercoaster tycoon 2" or "C:\Program Files (x86)\Steam\steamapps\common\Rollercoaster Tycoon 2")
-* ```screenshot_format```: Format of screenshots (PNG/BMP)
-* ```play_intro```: Play intro (true/false)
-* ```confirmation_prompt```: Show confirmation prompts, e.g., before loading another game or closing OpenRCT2  (true/false)
-* ```edge_scrolling```: Should the screen scroll when you reach the edge of the window? (true/false)
-* ```currency```: Currency format. (Too many to list here..., e.g. GBP, EUR, USD, ...)
-* ```measurement_format```: Format of measurement (imperial/metric)
-* ```temperature_format```: Format of temperature (fahrenheit/celsius)
-* ```always_show_gridlines```: Show gridlines on map (true/false)
-* ```landscape_smoothing```: Smooth the landscape on screen (true/false)
-* ```show_height_as_units```: Display height as units or real values (true/false)
-* ```save_plugin_data```: Save plugin data (?) (true/false)
+## [general]
+|option|legal values|default|description|
+|------|------------|-------|-----------|
+|`always_show_gridlines`|`true`, `false`|`false`|Whether or not to show the gridlines for each tile|
+|`autosave`|`0` (every week), `1` (every 2 weeks), `2` (every month), `3` (every 4 months), `4` (every year),  `5` (never)|`2`|How often OpenRCT2 automatically saves. Will be saved as `autosave.sv6` (cannot be changed currrently)|
+|`confirmation_prompt`|`0` (false), `1` (true)|`0`|Show confirmation prompts, regardless of changes to scenario (typically, RCT2 only prompts if there have been changes). Also adds a prompt before closing the game.|
+|`construction_marker_colour`|`0` (white), `1` (translucent)|`0`|Changes the color of the construction marker.|
+|`currency_format`|`GBP`, `USD`, `FRF`, `DEM`, `JPY`, `ESP`, `ITL`, `NLG`, `SEK`, `EUR`|`USD`|Changes what currency format is used. Purely visual, there is no exchange rate implementation.|
+|`edge_scrolling`|`true`, `false`|`true`|Whether or not the screen scrolls when the mouse is at the edge of the window|
+|`fullscreen_mode`|`0` (windowed), `1` (fullscreen, uses `fullscreen_height` and `fullscreen_width`), `2` (fullscreen, uses desktop resolution)|`0`|Whether or not the game is windowed or fullscreen, and which fullscreen mode to use|
+|`fullscreen_height`|any positive integer in pixels|native desktop resolution height (e.g. `1080` for 1920x1080)|Controls vertical size of game in fullscreen mode|
+|`fullscreen_width`|any positive integer in pixels|native desktop resolution width (e.g. `1920` for 1920x1080)|Controls horizontal size of game in fullscreen mode|
+|`game_path`|full path to the RCT2 installation|varies|The full path to where the original `rct2.exe` is located. This should never be changed unless you know what you're doing.|
+|`landscape_smoothing`|`true`, `false`|`true`|Whether or not the transitions between two different land types should be "smoothed"|
+|`language`|`en-GB`, `en-US`, `de-DE`, `nl-NL`, `fr-FR`, `hu-HU`, `pl-PL`, `es-ES`, `sv-SE`, `10` (Italian)|`en-US`|Changes what language is used|
+|`measurement_format`|`IMPERIAL`, `METRIC`|`IMPERIAL`|Changes what measurement format is used for distances, speed, etc.|
+|`play_intro`|`true`, `false`|`false`|Whether or not to play the intro movie|
+|`save_plugin_data`|`true`, `false`|`false`|Whether or not to save custom object data in scenarios and save games. If a player opens a scenario with custom object data that they do not have, and that object is embedded in the scenario file, the game will automatically install it for them.|
+|`screenshot_format`|`PNG`, `BMP`|`PNG`|What format to save screenshots in. You should typically not need to change this.|
+|`show_height_as_units`|`true`, `false`|`false`|Whether or not to show height as either generic units or in whatever format is specified by `measurement_format`|
+|`temperature_format`|`FAHRENHEIT`, `CELSIUS`|`FAHRENHEIT`|Changes what format the temperature is displayed in|
+|`window_height`|any positive integer in pixels|`480`|Controls vertical size of game in windowed mode|
+|`window_snap_proximity`|`0` (disabled), any positive integer in pixels|`5`|Determines if in-game windows snap to each other, and if so at what distance|
+|`window_width`|any positive integer in pixels|`640`|Controls horizontal size of game in windowed mode|
 
-### [sound]
-* ```sound_quality```: Sound quality (low/medium/high)
-* ```forced_software_buffering```: Force software buffering (true/false)
+## [interface]
+|option|legal values|default|description|
+|------|------------|-------|-----------|
+|`toolbar_show_finances`|`true`, `false`|`false`|Whether or not to show a separate button for the finance window in the toolbar|
+|`toolbar_show_research`|`true`, `false`|`true`|Whether or not to show a separate button for the research and development window in the toolbar|
+|`allow_subtype_switching`|`true`, `false`|`false`|Whether or not to allow switching train type on roller coasters that share the same track type (like in RCT1)|
+|`rct1_color_scheme`|`true`, `false`|`false`|Whether or not to use the original RCT1 style for the GUI|
+
+## [sound]
+|option|legal values|default|description|
+|------|------------|-------|-----------|
+|`forced_software_buffering`|`true`, `false`|`false`|Whether or not to use software instead of hardware for sound processing. You should not need to change this on modern hardware.|
+|`sound_quality`|`0`|`0`|What "quality" mode is used for the sound. Does not seem to do anything, and changing the value just resets it.|
+|`title_music`|`0` (disabled), `1` (RCT1 theme), `2` (RCT2 theme), `3` (random)|`2`|What music to use on the main menu. `1` and `3` require that you copy `data\css17.dat` from your RCT1 installation to `data\css50.dat` in your RCT2 installation.|
+|`sound`|`true`, `false`|`true`|Whether or not to play game sounds and music|
+|`ride_music`|`true`, `false`|`true`|Whether or not to play ride music|
+
+## [cheat]
+|option|legal values|default|description|
+|------|------------|-------|-----------|
+|`fast_lift_hill`|`true`, `false`|`false`|Whether or not to allow setting lift hill speeds past the normal limit (up to 255)|
+|`disable_brakes_failure`|`true`, `false`|`false`|Whether or not to disable station brake failures and brake failures|
+|`disable_all_breakdowns`|`true`, `false`|`false`|Whether or not to disable all ride breakdowns|
