@@ -1,5 +1,5 @@
 # Can OpenRCT2 increase the number of ...
-Not yet... while the game still requires the original rct2.exe executable to run these hard coded limits can not be changed. This is because of two reasons:
+Not yet... while the game still requires the original rct2.exe executable to run these hard coded limits can not be changed. This is because:
 * Some of the game structures only allow usually one or two bytes for indexing.
 * The space allocated for these structures is fixed in the original game memory.
 * Saved games and scenarios would no longer be compatible with rct2.
