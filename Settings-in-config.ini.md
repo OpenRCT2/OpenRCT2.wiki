@@ -8,7 +8,6 @@
 |`confirmation_prompt`|`0` (false), `1` (true)|`0`|Show confirmation prompts, regardless of changes to scenario (typically, RCT2 only prompts if there have been changes). Also adds a prompt before closing the game.|
 |`construction_marker_colour`|`0` (white), `1` (translucent)|`0`|Changes the color of the construction marker.|
 |`currency_format`|`GBP`, `USD`, `FRF`, `DEM`, `JPY`, `ESP`, `ITL`, `NLG`, `SEK`, `EUR`|`USD`|Changes what currency format is used. Purely visual, there is no exchange rate implementation.|
-|`debugging_tools`|`true`, `false`|`false`|Whether or not to enable debugging tools|
 |`edge_scrolling`|`true`, `false`|`true`|Whether or not the screen scrolls when the mouse is at the edge of the window|
 |`fullscreen_mode`|`0` (windowed), `1` (fullscreen, uses `fullscreen_height` and `fullscreen_width`), `2` (fullscreen, uses desktop resolution)|`0`|Whether or not the game is windowed or fullscreen, and which fullscreen mode to use|
 |`fullscreen_height`|any positive integer in pixels|native desktop resolution height (e.g. `1080` for 1920x1080)|Controls vertical size of game in fullscreen mode|
@@ -19,6 +18,7 @@
 |`measurement_format`|`IMPERIAL`, `METRIC`|`IMPERIAL`|Changes what measurement format is used for distances, speed, etc.|
 |`play_intro`|`true`, `false`|`false`|Whether or not to play the intro movie|
 |`save_plugin_data`|`true`, `false`|`false`|Whether or not to save custom object data in scenarios and save games. If a player opens a scenario with custom object data that they do not have, and that object is embedded in the scenario file, the game will automatically install it for them.|
+|`debugging_tools`|`true`, `false`|`false`|Whether or not to enable debugging tools|
 |`screenshot_format`|`PNG`, `BMP`|`PNG`|What format to save screenshots in. You should typically not need to change this.|
 |`show_height_as_units`|`true`, `false`|`false`|Whether or not to show height as either generic units or in whatever format is specified by `measurement_format`|
 |`temperature_format`|`FAHRENHEIT`, `CELSIUS`|`FAHRENHEIT`|Changes what format the temperature is displayed in|
@@ -26,6 +26,8 @@
 |`window_snap_proximity`|`0` (disabled), any positive integer in pixels|`5`|Determines if in-game windows snap to each other, and if so at what distance|
 |`window_width`|any positive integer in pixels|`640`|Controls horizontal size of game in windowed mode|
 |`hardware_display`|`true`, `false`|`false`|Whether or not to use the GPU for graphics instead of the CPU|
+|`test_unfinished_tracks`|`true`, `false`|`false`|Whether or not to allow testing of incomplete circuits. Does not work when the coaster is in block section mode.|
+|`no_test_crashes`|`true`, `false`|`false`|Whether or not trains will crash while the coaster is in test mode|
 
 ## [interface]
 |option|legal values|default|description|
