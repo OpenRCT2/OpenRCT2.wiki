@@ -25,6 +25,7 @@
 |`window_height`|any positive integer in pixels|`480`|Controls vertical size of game in windowed mode|
 |`window_snap_proximity`|`0` (disabled), any positive integer in pixels|`5`|Determines if in-game windows snap to each other, and if so at what distance|
 |`window_width`|any positive integer in pixels|`640`|Controls horizontal size of game in windowed mode|
+|`hardware_display`|`true`, `false`|`false`|Whether or not to use the GPU for graphics instead of the CPU|
 
 ## [interface]
 |option|legal values|default|description|
