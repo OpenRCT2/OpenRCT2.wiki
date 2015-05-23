@@ -54,3 +54,4 @@
 |`fast_lift_hill`|`true`, `false`|`false`|Whether or not to allow setting lift hill speeds past the normal limit (up to 255)|
 |`disable_brakes_failure`|`true`, `false`|`false`|Whether or not to disable station brake failures and brake failures|
 |`disable_all_breakdowns`|`true`, `false`|`false`|Whether or not to disable all ride breakdowns|
+|`unlock_all_prices`|`true`, `false`|`false`|Whether or not to allow setting both an entrance fee and fee per ride|
