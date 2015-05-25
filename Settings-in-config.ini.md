@@ -28,6 +28,7 @@
 |`hardware_display`|`true`, `false`|`false`|Whether or not to use the GPU for graphics instead of the CPU|
 |`test_unfinished_tracks`|`true`, `false`|`false`|Whether or not to allow testing of incomplete circuits. Does not work when the coaster is in block section mode.|
 |`no_test_crashes`|`true`, `false`|`false`|Whether or not trains will crash while the coaster is in test mode|
+|`date_format`|`DD/MM/YY`, `MM/DD/YY`|`DD/MM/YY`|Changes what date format is used|
 
 ## [interface]
 |option|legal values|default|description|
