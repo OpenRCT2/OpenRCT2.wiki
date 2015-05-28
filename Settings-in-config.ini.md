@@ -56,3 +56,13 @@
 |`disable_brakes_failure`|`true`, `false`|`false`|Whether or not to disable station brake failures and brake failures|
 |`disable_all_breakdowns`|`true`, `false`|`false`|Whether or not to disable all ride breakdowns|
 |`unlock_all_prices`|`true`, `false`|`false`|Whether or not to allow setting both an entrance fee and fee per ride|
+
+##[twitch]
+|option|legal values|default|description|
+|------|------------|-------|-----------|
+|`channel`|any valid TwitchTV channel name|`""` (empty string)|The name of the TwitchTV channel that will be used for Twitch integration|
+|`follower_peep_names`|`true`, `false`|`true`|Whether or not to name peeps after channel followers|
+|`follower_peep_tracking`|`true`, `false`|`false`|Whether or not to automatically track peeps that are channel followers|
+|`chat_peep_names`|`true`, `false`|`true`|Whether or not to name peeps after users in channel chat|
+|`chat_peep_tracking`|`true`, `false`|`true`|Whether or not to automatically track peeps that are in channel chat|
+|`news`|`true`, `false`|`false`|Whether or not to display in-game news items from channel chat that start with "!news"|
