@@ -1,4 +1,4 @@
-To ease the importing and exporting of sprites in the game, OpenRCT2 has a tool that does exactly the. This page lists the commands the tool supports and the options you can use.
+This page documents the OpenRCT2's built-in tool for importing and exporting of sprites in the game.
 
 * **openrct2 sprite create `sprite file name`** Creates the file that contains the sprites. For the original game, it is called g1.dat, for the newly added graphics g2.dat is used.
 
