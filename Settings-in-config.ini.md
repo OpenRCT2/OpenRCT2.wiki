@@ -38,7 +38,7 @@
 |`toolbar_show_cheats`|`true`, `false`|`false`|Whether or not to show a button for the cheat window in the toolbar|
 |`allow_subtype_switching`|`true`, `false`|`false`|Whether or not to allow switching train type on roller coasters that share the same track type (like in RCT1)|
 |`console_small_font`|`true`, `false`|`false`|If enabled, the in-game console will use a different font in place of the standard RCT font|
-|`colour_scheme_preset`|`"*RCT2"`, `"*RCT1"`, the name of a custom theme, in quotes|`*RCT2`|Controls what color scheme is used for the GUI|
+|`current_theme`|`"*RCT2"`, `"*RCT1"`, the name of a custom theme, in quotes|`*RCT2`|Controls what color scheme is used for the GUI|
 
 ## [sound]
 |option|legal values|default|description|
