@@ -1,6 +1,6 @@
 This page documents OpenRCT2's built-in tool for importing and exporting of sprites in the game.
 
-* **openrct2 sprite create `sprite file name`** Creates the file that contains the sprites. For the original game, it is called g1.dat, for the newly added graphics g2.dat is used.
+* **openrct2 sprite create `sprite file name`** Creates the file that contains the sprites. For the newly added graphics the file g2.dat is used.
 
 * **openrct2 sprite append `sprite file name` `image to add`** Adds the specified image to the end of the sprite file. Since OpenRCT2 has a limited colour palette, the image has to be converted. Currently, there are three modes of conversion, which can be specified by the option `-m`:
     * `-m 0`: default. This mode behaves the same as the importer did before. Any pixels not present in the colour scheme will be ignored.
