@@ -9,6 +9,7 @@
 * Place scenery random cluster tool available in game.
 * Options window now uses a tab interface, as seen in Chris Sawyer's Locomotion.
   * Options window now available from the title screen.
+* Changing the window colours is possible. Presets for RCT1 and RCT2 colour schemes are included by default.
 
 ##Reintroduction of RCT1 features
 * Mountain tool available in game.
@@ -26,9 +27,14 @@
 * Random map generator available in scenario editor. (Accessible via the view menu)
 * Autosaving
 * Ability to open extra viewports.
+* Built-in Twitch streaming
+* In-game console, for advanced features like:
+ * Changing object selection while playing
+ * Changing research settings while playing
 
-##Language support
+##Localisation
 * OpenRCT2 currently supports nearly every European language that RCT2 supported
 * Improvements to original translations (GUI only for now)
 * Ability to change language via the options window.
 * Languages stored as txt files in `./data/languages`
+* Ability to show day after month (US format)
