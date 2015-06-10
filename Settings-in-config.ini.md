@@ -43,8 +43,6 @@
 ## [sound]
 |option|legal values|default|description|
 |------|------------|-------|-----------|
-|`forced_software_buffering`|`true`, `false`|`false`|Whether or not to use software instead of hardware for sound processing. You should not need to change this on modern hardware.|
-|`sound_quality`|`0`|`0`|What "quality" mode is used for the sound. Does not seem to do anything, and changing the value just resets it.|
 |`title_music`|`0` (disabled), `1` (RCT1 theme), `2` (RCT2 theme), `3` (random)|`2`|What music to use on the main menu. `1` and `3` require that you copy `data\css17.dat` from your RCT1 installation to `data\css50.dat` in your RCT2 installation.|
 |`sound`|`true`, `false`|`true`|Whether or not to play game sounds and music|
 |`ride_music`|`true`, `false`|`true`|Whether or not to play ride music|
