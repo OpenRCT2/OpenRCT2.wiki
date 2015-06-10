@@ -56,6 +56,7 @@
 |`disable_brakes_failure`|`true`, `false`|`false`|Whether or not to disable station brake failures and brake failures|
 |`disable_all_breakdowns`|`true`, `false`|`false`|Whether or not to disable all ride breakdowns|
 |`unlock_all_prices`|`true`, `false`|`false`|Whether or not to allow setting both an entrance fee and fee per ride|
+|`build_in_pause_mode`|`true`, `false`|`false`|Whether or not to allow building while the game is paused. Note that not all construction code is handled by OpenRCT2 yet, so some things won't work|
 
 ##[twitch]
 |option|legal values|default|description|
