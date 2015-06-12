@@ -8,7 +8,7 @@ When rct2.exe is no longer a dependency, these limits will be raised.
 
 # Limits
 * 128 ride types
-* 256 small scenery types
+* 252 small scenery types
 * 128 large scenery types
 * 128 wall types
 * 32 banner types
