@@ -8,19 +8,19 @@ When rct2.exe is no longer a dependency, these limits will be raised.
 
 # Limits
 * 128 ride types
-* 252 small scenery types
+* 256 small scenery types
 * 128 large scenery types
 * 128 wall types
 * 32 banner types
 * 16 path types
 * 15 path accessory types
 * 19 scenery sets
-* 1 park entrance types
+* 1 park entrance type
 * 255 rides
 * 10000 sprites
 * 1024 user strings
 * 250 banners
 * 256x256 map size
 * 4 stations per ride
-* 32 cars / trains per ride
+* 31 cars / trains per ride
 * and more...
