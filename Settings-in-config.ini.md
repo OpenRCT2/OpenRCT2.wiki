@@ -30,6 +30,8 @@
 |`no_test_crashes`|`true`, `false`|`false`|Whether or not trains will crash while the coaster is in test mode|
 |`date_format`|`DD/MM/YY`, `MM/DD/YY`|`DD/MM/YY`|Changes what date format is used|
 |`auto_staff`|`true`, `false`|`false`|Whether or not to automatically place newly hired staff members|
+|`last_run_version`|the last OpenRCT2 version|any string, in double quotes|Stores the last known version of OpenRCT2|
+|`title_sequence`|`3` (RCT2), `4` (OpenRCT2)|`4`|The park sequence to use on the title screen|
 
 ## [interface]
 |option|legal values|default|description|
