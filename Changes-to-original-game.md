@@ -27,7 +27,7 @@
 * Random map generator available in scenario editor. (Accessible via the view menu)
 * Autosaving
 * Ability to open extra viewports.
-* Built-in Twitch streaming
+* Built-in Twitch integration (chat driven interactions)
 * In-game console, for advanced features like:
  * Changing object selection while playing
  * Changing research settings while playing
