@@ -33,6 +33,7 @@
 |`last_run_version`|the last OpenRCT2 version|any string, in double quotes|Stores the last known version of OpenRCT2|
 |`title_sequence`|`3` (RCT2), `4` (OpenRCT2)|`4`|The park sequence to use on the title screen|
 |`invert_viewport_drag`|`false`, `true`|`false`|Whether or not to invert mouse dragging of the viewport|
+|`load_save_sort`|`0` (name, ascending), `1` (name, descending), `2` (date, ascending), `3` (date, descending)|`0`|The sorting order to use in the native load/save dialogs|
 
 ## [interface]
 |option|legal values|default|description|
