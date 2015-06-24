@@ -41,9 +41,10 @@
 |`toolbar_show_finances`|`true`, `false`|`false`|Whether or not to show a separate button for the finance window in the toolbar|
 |`toolbar_show_research`|`true`, `false`|`true`|Whether or not to show a separate button for the research and development window in the toolbar|
 |`toolbar_show_cheats`|`true`, `false`|`false`|Whether or not to show a button for the cheat window in the toolbar|
-|`allow_subtype_switching`|`true`, `false`|`false`|Whether or not to allow switching train type on roller coasters that share the same track type (like in RCT1)|
+|`select_by_track_type`|`true`, `false`|`false`|Whether or not to allow switching train type on roller coasters that share the same track type (like in RCT1)|
 |`console_small_font`|`true`, `false`|`false`|If enabled, the in-game console will use a different font in place of the standard RCT font|
 |`current_theme`|`"*RCT2"`, `"*RCT1"`, the name of a custom theme, in quotes|`"*RCT2"`|Controls what color scheme is used for the GUI|
+|`current_title_sequence`|`"*OPENRCT2"`, `"*RCT2"`, the name of a custom sequence, in quotes|`"*OPENRCT2"`|Controls what color scheme is used for the GUI|
 
 ## [sound]
 |option|legal values|default|description|
@@ -66,7 +67,7 @@
 ##[twitch]
 |option|legal values|default|description|
 |------|------------|-------|-----------|
-|`channel`|any valid TwitchTV channel name|`""` (empty string)|The name of the TwitchTV channel that will be used for Twitch integration|
+|`channel`|any valid TwitchTV channel name, in quotes|`""` (empty string)|The name of the TwitchTV channel that will be used for Twitch integration|
 |`follower_peep_names`|`true`, `false`|`true`|Whether or not to name peeps after channel followers|
 |`follower_peep_tracking`|`true`, `false`|`false`|Whether or not to automatically track peeps that are channel followers|
 |`chat_peep_names`|`true`, `false`|`true`|Whether or not to name peeps after users in channel chat|
