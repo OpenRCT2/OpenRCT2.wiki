@@ -25,7 +25,7 @@ The following table shows which windows have been implemented and which haven't.
 |    17 | Demolish ride prompt     | Complete |
 |    18 | Scenery                  | Complete | [#405](https://github.com/IntelOrca/OpenRCT2/issues/405)
 |    19 | Options                  | Complete |
-|    20 | Footpath                 | Partial  |
+|    20 | Footpath                 | Complete |
 |    21 | Land                     | Complete |
 |    22 | Water                    | Complete |
 |    23 | Peep / Guest             | Complete | At present you open a guest window to open a staff window a new function should be added for opening a peep window that then splits into guest/staff.
@@ -50,17 +50,27 @@ The following table shows which windows have been implemented and which haven't.
 |    40 | Sign (Large)             | Complete | 
 |    40 | Sign (Small/Fence)       | Complete |
 |    41 | Window Map Tooltip       | Complete |
-|    42 | Editor object selection  |          | @qcz
+|    42 | Editor object selection  | Complete | 
 |    43 | Editor invention list    | Complete | 
 |    44 | Editor invention list dragged item | Complete |
 |    45 | Editor scenario options  | Complete |
 |    46 | Editor objective options | Complete |
 |    47 | Manage track design      | Complete |
 |    48 | Delete track design prompt | Complete |
-|    49 |                          |          |
+|    49 | Install                  | Complete |
 |    50 | Clear scenery            | Complete |
 |       |                          |          |
 |   110 | Cheats                   | Partial  | This is a new window that will keep evolving
 |   111 | Research                 | Complete | New window.
 |   112 | Viewport                 | Partial  | New window.
 |   113 | Text Input               | Complete | New window. This will replace the existing MS input prompt.
+|   114 | Map Gen                  | Complete | New window. Always scope for more features.
+|   115 | Load Save                | Complete | New window.
+|   116 | Load Save Overwrite      | Complete | New window.
+|   117 | Title Options            | Complete | New window.
+|   118 | Land Rights              | Complete | New window.
+|   119 | Themes                   | Complete | New window.
+|   120 | Tile Inspector           | Partial  | New window. Requires more work to display more features.
+|   121 | Change Log               | Complete | New window.
+|   122 | Title Editor             | Complete | New window.
+|   123 | Title Command Editor     | Complete | New window.
