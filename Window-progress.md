@@ -4,10 +4,10 @@ The following table shows which windows have been implemented and which haven't.
 |------:|--------------------------|----------|---------------------------
 |     0 | Main window              | Complete |
 |     0 | Main window (editor)     | In progress | @qcz working on it
-|     1 | Top toolbar              | Partial | There are a whole host of tool related functions that for whatever reason are in this window. These have not been finished.
-|     1 | Top toolbar (editor)     | In progress | @qcz working on it
+|     1 | Top toolbar              | Partial | Toolup, tooldown still to implement
+|     1 | Top toolbar (editor)     | Partial | Integrated into none editor version
 |     2 | Bottom toolbar           | Complete |
-|     2 | Bottom toolbar (editor)  | In progress | @qcz working on it
+|     2 | Bottom toolbar (editor)  | Partial | A few CALLPROCS left.
 |     3 |                          |          |
 |     4 |                          |          |
 |     5 | Tooltip                  | Complete |
