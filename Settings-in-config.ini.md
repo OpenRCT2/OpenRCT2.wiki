@@ -34,6 +34,7 @@
 |`title_sequence`|`3` (RCT2), `4` (OpenRCT2)|`4`|The park sequence to use on the title screen|
 |`invert_viewport_drag`|`false`, `true`|`false`|Whether or not to invert mouse dragging of the viewport|
 |`load_save_sort`|`0` (name, ascending), `1` (name, descending), `2` (date, ascending), `3` (date, descending)|`0`|The sorting order to use in the native load/save dialogs|
+|`minimize_fullscreen_focus_loss`|`true`, `false`|`true`|Whether or not to minimize the game if focus is lost while in fullscreen mode|
 
 ## [interface]
 |option|legal values|default|description|
