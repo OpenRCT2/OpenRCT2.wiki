@@ -11,7 +11,7 @@ The following is a list of features which can be implemented without any additio
 * ~~Fix all rides.~~
 * ~~Erase ride breakdown history.~~
 * ~~Disable breakdowns.~~
-* Alter settings (forbid tree removal, high construction etc...)
+* ~~Alter settings (forbid tree removal, high construction etc...)~~
 * ~~Renew all rides.~~
 * ~~Maximise park rating.~~
 * Set date.
