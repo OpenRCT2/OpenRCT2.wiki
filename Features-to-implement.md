@@ -13,7 +13,7 @@ The following is a list of features which can be implemented without any additio
 * ~~Disable breakdowns.~~
 * Alter settings (forbid tree removal, high construction etc...)
 * ~~Renew all rides.~~
-* Maximise park rating.
+* ~~Maximise park rating.~~
 * Set date.
 * ~~Clear loan.~~
 * Make all items available.
