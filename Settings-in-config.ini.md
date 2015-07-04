@@ -26,6 +26,7 @@
 |`window_snap_proximity`|`0` (disabled), any positive integer in pixels|`5`|Determines if in-game windows snap to each other, and if so at what distance|
 |`window_width`|any positive integer in pixels|`640`|Controls horizontal size of game in windowed mode|
 |`hardware_display`|`true`, `false`|`false`|Whether or not to use the GPU for graphics instead of the CPU|
+|`uncap_fps`|`true`, `false`|`false`|Whether or not to limit the FPS|
 |`test_unfinished_tracks`|`true`, `false`|`false`|Whether or not to allow testing of incomplete circuits. Does not work when the coaster is in block section mode.|
 |`no_test_crashes`|`true`, `false`|`false`|Whether or not trains will crash while the coaster is in test mode|
 |`date_format`|`DD/MM/YY`, `MM/DD/YY`|`DD/MM/YY`|Changes what date format is used|
