@@ -1,6 +1,6 @@
 _Please note that because these cheats are not original game code, they may still have bugs associated with them. Please use at your own risk._
 
-The cheats menu is where one can find many of the newly implemented features in OpenRCT2. The Cheats Menu may be accessed with _CTRL-ALT-C_ on Windows or _CMD-CTRL-C_ on OS X.
+The cheats menu is where one can find many of the newly implemented features in OpenRCT2. The Cheats Menu may be accessed with _CTRL-ALT-C_ on Windows and Linux or _CMD-CTRL-C_ on OS X.
 
 ### Financial Cheats
 | Cheat | Usage |
