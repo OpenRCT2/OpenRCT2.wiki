@@ -16,12 +16,12 @@ The cheats menu is where one can find many of the newly implemented features in 
 | Hunger | Gives guests either the minimum or maximum possible hunger value. |
 | Thirst | Gives guests either the minimum or maximum possible thirst value. |
 | Nausea | Gives guests either the minimum or maximum possible nausea value. |
-| Nausea Tolerance | Gives guests either the minimum or maximum possible happiness value. |
+| Nausea Tolerance | Gives guests either the minimum or maximum possible nausea tolerance value. |
 | Bathroom | Gives guests either the minimum or maximum need for the bathroom. |
 | Preferred Intensity | Sets each guest's preferred intensity to either less than 15 or more than 1 |
 | Give All Guests | Give every guest an umbrella, a balloon, a park map, or any combination of the three. |
 | Large Tram | Sends 250 guests towards the park. |
-| Remove Guests | Removes all the guests from your park.
+| Remove Guests | Removes all the guests from your park and closes all attractions.
 | EXPLODE!!! | Some of the guests in your park start exploding. Pressing the button repeatedly increases the number of guests that explode. |
 
 ### Park Cheats
@@ -55,4 +55,4 @@ The cheats menu is where one can find many of the newly implemented features in 
 | Allow Building in Pause Mode | Allows most building actions in pause mode. _**NOTE:** Due to some original functions not being decompiled yet, not all actions are allowed in pause mode. This is a known limitation that will be fixed when the game is 100% decompiled._ |
 | Disable Brakes Failures | Disables ride breakdowns and crashes due to brake failure. |
 | Disable All Breakdowns | Prevents rides from breaking down. |
-| Allow Lift Hills and Launch Speeds up to 255mph. | Allows faster lift and launch speeds than the game will normally allow. |
+| Allow Lift Hills and Launch Speeds up to 255mph/410km/h | Allows faster lift and launch speeds than the game will normally allow. |
