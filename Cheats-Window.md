@@ -50,7 +50,7 @@ The cheats menu is where one can find many of the newly implemented features in 
 | Renew Rides | Sets the reliability of all rides to 100% and resets their built date to "this year". |
 | No Six Flags | Makes Six Flags ride designs editable. |
 | Fix All Rides | Fixes all broken down rides. |
-| All Destructable | ??? |
+| All Destructable | Allows all pre-existing rides in the park to be edited. |
 | Reset Crash Status | Reset the crash status of a ride so that it doesn't "look unsafe" to peeps. |
 | Allow Building in Pause Mode | Allows most building actions in pause mode. _**NOTE:** Due to some original functions not being decompiled yet, not all actions are allowed in pause mode. This is a known limitation that will be fixed when the game is 100% decompiled._ |
 | Disable Brakes Failures | Disables ride breakdowns and crashes due to brake failure. |
