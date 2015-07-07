@@ -29,7 +29,7 @@ The cheats menu is where one can find many of the newly implemented features in 
 | ------| ----- |
 | Close Park / Open Park | Forces the park to close or open. |
 | Win scenario | Win the scenario regardless of if the objective has been completed. |
-| Zero Clearance | Activates the Zero Clearance tool. Click on a tile to zero clearance for objects on that tile. |
+| Zero Clearance | Activates the Zero Clearance tool. Click on a tile to zero clearance for objects on that tile. **WARNING:** Very buggy. And soon to be replaced. |
 | Freeze Climate | Disables weather changes. |
 | Force Sun | Makes the weather sunny. |
 | Force Thunder | Makes the weather stormy. |
