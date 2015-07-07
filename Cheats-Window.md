@@ -22,7 +22,7 @@ The cheats menu is where one can find many of the newly implemented features in 
 | Give All Guests | Give every guest an umbrella, a balloon, a park map, or any combination of the three. |
 | Large Tram | Sends 250 guests towards the park. |
 | Remove Guests | Removes all the guests from your park.
-| EXPLODE!!! | Guests randomly start exploding. |
+| EXPLODE!!! | Some of the guests in your park start exploding. Pressing the button repeatedly increases the number of guests that explode. |
 
 ### Park Cheats
 | Cheat | Usage |
