@@ -18,7 +18,7 @@ The cheats menu is where one can find many of the newly implemented features in 
 | Nausea | Gives guests either the minimum or maximum possible nausea value. |
 | Nausea Tolerance | Gives guests either the minimum or maximum possible happiness value. |
 | Bathroom | Gives guests either the minimum or maximum need for the bathroom. |
-| Preferred Intensity | _**EDIT**_ |
+| Preferred Intensity | Sets each guest's preferred intensity to either less than 15 or more than 1 |
 | Give All Guests | Give every guest an umbrella, a balloon, a park map, or any combination of the three. |
 | Large Tram | Sends 250 guests towards the park. |
 | Remove Guests | Removes all the guests from your park.
@@ -34,7 +34,7 @@ The cheats menu is where one can find many of the newly implemented features in 
 | Force Sun | Makes the weather sunny. |
 | Force Thunder | Makes the weather stormy. |
 | Clear Grass | Makes the grass look like a finely groomed golf green. |
-| Mowed Grass | Makes the grass look like it has been mowed by handymen. |
+| Mowed Grass | Makes the grass look like it has been mowed by handymen (shows the stripes). |
 | Water Plants | Waters all flowers and plants in the park. |
 | Fix Vandalism | Repairs all broken benches and lamps in the park. |
 | Remove Litter | Removes all litter from footpaths. |
@@ -42,12 +42,12 @@ The cheats menu is where one can find many of the newly implemented features in 
 | Staff Speed | Select whether staff walk at normal or fast speed. |
 | Park Parameters... | Opens the park parameters options from the scenario editor. |
 | Force Park Rating | If the box is checked, keeps the park rating at the specified value. |
-| Unlock All Prices | ??? |
+| Unlock All Prices | Toggles RCT1-style pricing (e.g. both ride price and entrance price) |
 
 ### Ride Cheats
 | Cheat | Usage |
 | ------| ----- |
-| Renew Rides | Renews all rides' time until next breakdown. |
+| Renew Rides | Sets the reliability of all rides to 100% and resets their built date to "this year". |
 | No Six Flags | Makes Six Flags ride designs editable. |
 | Fix All Rides | Fixes all broken down rides. |
 | All Destructable | ??? |
