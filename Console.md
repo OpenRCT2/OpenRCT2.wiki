@@ -14,11 +14,3 @@ Pressing the ` ([grave](https://en.wikipedia.org/wiki/Grave_accent) or tilde) ke
 | `load_object <x>` | Loads an object `<x>` into the game by file name. `<x>` should be the filename of the object you want to load, without the ".dat" at the end. This should be used instead of `open object_selection`. |
 | `object_count` | Returns the total number of objects in each category. |
 | `twitch` | Related to the Twitch.tv API. Does nothing. |
-
-Windows that can be opened:
-* object_selection
-* inventions_list
-* scenario_options
-* options
-* themes
-* title_sequences
