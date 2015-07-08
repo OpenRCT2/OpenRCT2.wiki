@@ -1,4 +1,4 @@
-Pressing the ` ([grave](https://en.wikipedia.org/wiki/Grave_accent) or tilde) key brings up the in-game console. Here, there are a number of commands available:
+Pressing the ` ([grave](https://en.wikipedia.org/wiki/Grave_accent) or tilde) key brings up the in-game console. Here, there are a number of commands available. Pressing the grave key again or typing _hide_ will close the window.
 
 | Command | Usage |
 | --------| ----- |
