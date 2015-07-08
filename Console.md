@@ -4,13 +4,13 @@ Pressing the ` ([grave](https://en.wikipedia.org/wiki/Grave_accent) or tilde) ke
 | --------| ----- |
 | `clear` | Clears the terminal.|
 | `hide` | Hides the terminal. |
-| `echo <x>` | Echoes the input <x>. |
-| `help`, `help <x>` | Displays this list of commands. Alternatively, shows description and usage of command <x>. |
-| `get <x>` | Gets the value of the specified variable <x>. |
-| `set <x> <y>` | Sets the value <y> of the specified variable <x>. |
-| `open <x>` | Opens the specified window <x>. |
+| `echo <x>` | Echoes the input `<x>`. |
+| `help`, `help <x>` | Displays this list of commands. Alternatively, shows description and usage of command `<x>`. |
+| `get <x>` | Gets the value of the specified variable `<x>`. |
+| `set <x> <y>` | Sets the value <y> of the specified variable `<x>`. |
+| `open <x>` | Opens the specified window `<x>`. |
 | `variables` | Returns a list of all available variables. |
-| `load_object <x>` | Loads an object <x> into the game by file name. <x> should be the filename of the object you want to load, without the ".dat" at the end. This should be used instead of `open object_selection`. |
+| `load_object <x>` | Loads an object `<x>` into the game by file name. `<x>` should be the filename of the object you want to load, without the ".dat" at the end. This should be used instead of `open object_selection`. |
 | `object_count` | Returns the total number of objects in each category. |
 | `twitch` | Related to the Twitch.tv API. Does nothing. |
 
