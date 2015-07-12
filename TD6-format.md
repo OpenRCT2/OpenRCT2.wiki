@@ -8,3 +8,7 @@ TD6 files are stored using the Run Length Encoding format described in Tycoon Te
 
  [td6]: http://freerct.github.io/RCTTechDepot-Archive/TD6.html
  [checksum]: http://freerct.github.io/RCTTechDepot-Archive/checksum.html
+
+#### Run-Length Encoding Implementations
+
+There is a Go implementation of the run length encoding format available here: http://godoc.org/github.com/kevinburke/rct/rle
