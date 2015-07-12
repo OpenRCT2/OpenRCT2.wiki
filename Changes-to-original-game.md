@@ -19,7 +19,7 @@
 * OpenRCT2 allows switching to every vehicle that uses the same track (e.g. switching for Cheshire Cats to Oldtimers is now possible again).
 
 ##New features
-* [Cheats Window](https://github.com/OpenRCT2/OpenRCT2/wiki/Cheats-Menu) (CTRL-ALT-C for Windows, CMD-CTRL-C for OSX).
+* [Cheats Window](https://github.com/OpenRCT2/OpenRCT2/wiki/Cheats-Window) (Ctrl-alt-C for Windows and Linux, Cmd-Ctrl-C for OS X).
 * Screenshot format is now PNG
  * BMP still possible, but has to be configured in config.ini
 * Ability to take screenshots of the entire map
