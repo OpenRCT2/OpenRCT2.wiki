@@ -22,6 +22,7 @@
 * [Cheats Window](https://github.com/OpenRCT2/OpenRCT2/wiki/Cheats-Menu) (CTRL-ALT-C for Windows, CMD-CTRL-C for OSX).
 * Screenshot format is now PNG
  * BMP still possible, but has to be configured in config.ini
+* Ability to take screenshots of the whole map
 * Game configuration and screenshots are saved in < UserHomeFolder >\OpenRCT2
 * Use + and - to change game speed.
 * Random map generator available in scenario editor. (Accessible via the view menu)
