@@ -12,6 +12,7 @@ RCT2 was released in the following languages:
 * Korean
 * Traditional Chinese
 * Simplified Chinese
+* Japanese
 
 RCT2 used its own encoding, which is based on [Windows-1252](https://en.wikipedia.org/wiki/Windows-1252). It has support for characters used in the above languages, but not much more.
 
