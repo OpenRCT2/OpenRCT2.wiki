@@ -1,27 +1,15 @@
-Due to users working on the same routines, this page and [[Window progress]] shall be used to track what parts are being implemented and by who.
+Due to users working on the same routines, this page ~~and [[Window progress]]~~ shall be used to track what parts are being implemented and by who.
 
-Before decompiling a new subroutine, please make sure it isn't already listed below and then add with your name. Strike it out when you have completed it and it has been merged in. If you would like to submit a pull request but not have it merged in, mention this when submitting the pull request and it will be tagged with WIP.
+Before implementing a new subroutine, please make sure it isn't already listed below and then add with your name. Strike it out when you have completed it and it has been merged in. If you would like to submit a pull request but not have it merged in, mention this when submitting the pull request and it will be tagged with WIP.
 
-A specific window is normally done by a single user or multiple users working together closely. Otherwise large conflicts can occur. Windows are listed in [[Window progress]].
+~~A specific window is normally done by a single user or multiple users working together closely. Otherwise large conflicts can occur. Windows are listed in [[Window progress]].~~ All windows complete.
 
 ## Work in progress
-### Decompilation
+### Implementation
 | Address    | Description                  | Author                                            | PR |
 |------------|------------------------------|---------------------------------------------------|----|
-| 0x006C0C3F | | [KingHual](https://github.com/KingHual) | |
-| 0x0066EF38 | window_main_editor_open      | [qcz](https://github.com/qcz)                     |    |
-| 0x006B4800+| construction new ride        | [IntelOrca](https://github.com/IntelOrca)         |    |
 |  | Bugs   | [duncanspumpkin](https://github.com/duncanspumpkin)   |   |
 | 0x006D77F2 | vehicle_update               | [IntelOrca](https://github.com/IntelOrca)         |    |
 
 ### Translation
-| Language               | Author                                            | PR |
-|------------------------|---------------------------------------------------|----|
-| German                 | [saschagehlich](https://github.com/saschagehlich) | [#374](https://github.com/IntelOrca/OpenRCT2/pull/374) |
-| Hungarian              | [qcz](https://github.com/qcz)                     |    |
-## Completed
-### Translation
-| Language               | Author                                            | PR |
-|------------------------|---------------------------------------------------|----|
-| Swedish                | [Jinxit](https://github.com/Jinxit)               | [#417](https://github.com/IntelOrca/OpenRCT2/pull/417) |
-| Dutch                  | [Gymnasiast](https://github.com/Gymnasiast) (with help from [xzbobzx](https://github.com/xzbobzx) and numerous reviewers) | [#413](https://github.com/IntelOrca/OpenRCT2/pull/413) |
+Please refer to the [localisation project](https://github.com/OpenRCT2/Localisation). 
