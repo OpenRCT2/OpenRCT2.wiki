@@ -18,12 +18,13 @@ Ensure that you do not work on something that someone else is already working on
 
 ### Contributing
 * [[Work in progress]]
-* [[Window progress]]
+* ~~[[Window progress]]~~ All complete
 * [[Coding Style]]
 * [[Overall program structure]] (WIP)
-* [[features to implement]], for a list of features that are ready to be implemented right now without any more game functions being re-written.
-* [[Newly Identified Fields]] can be used to record new identified fields. These will be committed every so often to master and the shared IDC database.
+* [[Features to Implement]], for a list of features that are ready to be implemented right now without any more game functions being re-written.
+* ~~[[Newly Identified Fields]] can be used to record new identified fields. These will be committed every so often to master and the shared IDC database.~~ (No longer maintained)
 * [[Dithering Images]], for creating large images or realistic sprites that use the RCT2 palette.
+* Improve the wiki pages.
 
 ### OSX
 * [[Building OpenRCT2 on OSX]]
