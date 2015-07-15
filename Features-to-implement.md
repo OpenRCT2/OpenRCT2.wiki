@@ -20,9 +20,9 @@ The following is a list of features which can be implemented without any additio
 * ~~Allow building while paused.~~
 
 ## Hacks (don't count as cheats, separate window and more for sandboxing)
-* Edit park perimeter and entrance / exit and peep generators.
-* Ignore clearance rules. (No checks for if something already exists where you are building)
-* Ignore height limit rules. (Allow building to any height)
+* ~~Edit park perimeter and entrance / exit~~ and peep generators.
+* ~~Ignore clearance rules. (No checks for if something already exists where you are building)~~
+* ~~Ignore height limit rules. (Allow building to any height)~~
 * Post custom news item
 
 ## Helpers
