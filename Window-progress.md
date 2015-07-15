@@ -3,11 +3,11 @@ The following table shows which windows have been implemented and which haven't.
 | Class | Window                   | Progress | Notes
 |------:|--------------------------|----------|---------------------------
 |     0 | Main window              | Complete |
-|     0 | Main window (editor)     | In progress | @qcz working on it
-|     1 | Top toolbar              | Partial | Toolup, tooldown still to implement
-|     1 | Top toolbar (editor)     | Partial | Integrated into none editor version
+|     0 | Main window (editor)     | Complete |
+|     1 | Top toolbar              | Complete |
+|     1 | Top toolbar (editor)     | Complete | Integrated into none editor version
 |     2 | Bottom toolbar           | Complete |
-|     2 | Bottom toolbar (editor)  | Partial | A few CALLPROCS left.
+|     2 | Bottom toolbar (editor)  | Complete | 
 |     3 |                          |          |
 |     4 |                          |          |
 |     5 | Tooltip                  | Complete |
@@ -18,7 +18,7 @@ The following table shows which windows have been implemented and which haven't.
 |    10 | Music credits            | Complete | [#415](https://github.com/IntelOrca/OpenRCT2/pull/415)
 |    11 | Error                    | Complete |
 |    12 | Ride                     | Complete | [#469](https://github.com/IntelOrca/OpenRCT2/pull/469)
-|    13 | Ride construction        | Research | @Balletie RE'ing GAME_COMMAND_3 (0x006C511D)
+|    13 | Ride construction        | Complete | 
 |    14 | Save prompt              | Complete |
 |    15 | Ride list                | Complete |
 |    16 | Construct ride           | Complete |
@@ -33,7 +33,7 @@ The following table shows which windows have been implemented and which haven't.
 |    24 | Guest list               | Complete |
 |    25 | Staff list               | Complete |
 |    26 | Fire staff prompt        | Complete | 
-|    27 | Park information         | Complete | [Bug #278](https://github.com/IntelOrca/OpenRCT2/issues/278)
+|    27 | Park information         | Complete | 
 |    28 | Finances                 | Complete |
 |    29 | Title menu               | Complete |
 |    30 | Title exit               | Complete |
@@ -42,9 +42,9 @@ The following table shows which windows have been implemented and which haven't.
 |    33 | Track design list        | Complete |
 |    34 | Track design place       | Complete |
 |    35 | New campaign             | Complete |
-|    36 | Keyboard shortcut list   | Complete | [Bug #512](https://github.com/IntelOrca/OpenRCT2/issues/512) issue with language.txt layout
+|    36 | Keyboard shortcut list   | Complete | 
 |    37 | Change keyboard shortcut | Complete | 
-|    38 | Map                      | Partial  | @qcz working on the missing editor related functions
+|    38 | Map                      | Complete |
 |    39 | Title logo               | Complete |
 |    40 | Banner                   | Complete |
 |    40 | Sign (Large)             | Complete | 
@@ -60,12 +60,12 @@ The following table shows which windows have been implemented and which haven't.
 |    49 | Install                  | Complete |
 |    50 | Clear scenery            | Complete |
 |       |                          |          |
-|   110 | Cheats                   | Partial  | This is a new window that will keep evolving
+|   110 | Cheats                   | Partial  | New window that will keep evolving.
 |   111 | Research                 | Complete | New window.
-|   112 | Viewport                 | Partial  | New window.
-|   113 | Text Input               | Complete | New window. This will replace the existing MS input prompt.
+|   112 | Viewport                 | Complete | New window.
+|   113 | Text Input               | Complete | New window. This replaces the existing MS input prompt.
 |   114 | Map Gen                  | Complete | New window. Always scope for more features.
-|   115 | Load Save                | Complete | New window.
+|   115 | Load Save                | Complete | New window. This replaces the existing MS Load/Save dialog box.
 |   116 | Load Save Overwrite      | Complete | New window.
 |   117 | Title Options            | Complete | New window.
 |   118 | Land Rights              | Complete | New window.
