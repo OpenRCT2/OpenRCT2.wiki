@@ -8,7 +8,7 @@ RCT2 was released in the following languages:
 * Italian
 * Dutch
 * Swedish
-* Portuguese
+* (Brazilian?) Portuguese
 * Korean
 * Traditional Chinese
 * Simplified Chinese
