@@ -1,10 +1,18 @@
 ### Enabling Debugging Tools:
-* 
+* Open the options menu.
 
+![options](http://i.imgur.com/SKW67pI.png)
+* In the wrench tab, check the box for _Enable debugging tools_
 
-If you have the debugging tools enabled, you can open the console using the Debugging tools button in the toolbar. There is also a keyboard shortcut: it's the key that's between the Tab and Escape key. On US keyboards, this key is labelled with the ` ([grave](https://en.wikipedia.org/wiki/Grave_accent)) and ~ (tilde) symbols. Other layouts will most likely have different symbols printed on them, or might require pressing twice or together with the Alt Gr function key.
+![enable](http://i.imgur.com/pFcgVCH.png)
 
-##### Pressing the grave key again or typing _hide_ will close the window.
+*Click the gear icon in the menu bar that appears. Alternately, you may click and hold for a dropdown list with more items.
+
+![console](http://i.imgur.com/9LzTONd.png)
+
+There is also a keyboard shortcut: it's the key that's between the Tab and Escape key. On US keyboards, this key is labelled with the ` ([grave](https://en.wikipedia.org/wiki/Grave_accent)) and ~ (tilde) symbols. Other layouts will most likely have different symbols printed on them, or might require pressing twice or together with the Alt Gr function key.
+
+##### Pressing the grave key again or typing _hide_ or _quit_ will close the window.
 
 Here, there are a number of commands available.
 
