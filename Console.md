@@ -14,7 +14,7 @@ There is also a keyboard shortcut: it's the key that's between the Tab and Escap
 
 ##### Pressing the grave key again or typing _hide_ or _quit_ will close the window.
 
-Here, there are a number of commands available.
+### Available Commands
 
 | Command | Usage |
 | --------| ----- |
