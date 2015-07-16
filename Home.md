@@ -1,5 +1,5 @@
 ## IRC / Reddit
-Checkout **OpenRCT2** on [gitter](https://gitter.im/IntelOrca/OpenRCT2) where development chat takes place and where help can be found.
+Checkout **OpenRCT2** on [gitter](https://gitter.im/OpenRCT2/OpenRCT2) where development chat takes place and where help can be found.
 
 The [OpenRCT2](http://www.reddit.com/r/openrct2) subreddit can be used to discuss less technical issues or items that don't warrant an issue.
 
@@ -54,4 +54,4 @@ Ensure that you do not work on something that someone else is already working on
 * [Kevin Burke](https://kev.inburke.com/) a blog by @kevinburke.
 
 #### Check out the wiki locally
-You may find it more convenient to edit the wiki in a text editor on your own machine; if so, run `git clone git@github.com:IntelOrca/OpenRCT2.wiki.git`, edit, commit, and push as you see fit.
+You may find it more convenient to edit the wiki in a text editor on your own machine; if so, run `git clone git@github.com:OpenRCT2/OpenRCT2.wiki.git`, edit, commit, and push as you see fit.
