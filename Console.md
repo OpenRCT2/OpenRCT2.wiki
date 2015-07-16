@@ -1,3 +1,7 @@
+### Enabling Debugging Tools:
+* 
+
+
 If you have the debugging tools enabled, you can open the console using the Debugging tools button in the toolbar. There is also a keyboard shortcut: it's the key that's between the Tab and Escape key. On US keyboards, this key is labelled with the ` ([grave](https://en.wikipedia.org/wiki/Grave_accent)) and ~ (tilde) symbols. Other layouts will most likely have different symbols printed on them, or might require pressing twice or together with the Alt Gr function key.
 
 ##### Pressing the grave key again or typing _hide_ will close the window.
