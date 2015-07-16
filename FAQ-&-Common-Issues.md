@@ -6,4 +6,4 @@ To close the console, one may do any of the followng:
 * type _quit_
 * press the key between the _tab_ and _escape_ keys<sup>1</sup>
 
-<sup>1</sup>(On US keyboards, this key is labelled with the ` (grave) and ~ (tilde) symbols. Other layouts will most likely have different symbols printed on them, or might require pressing twice or together with the Alt Gr function key.)
+########<sup>1</sup>(On US keyboards, this key is labelled with the ` (grave) and ~ (tilde) symbols. Other layouts will most likely have different symbols printed on them, or might require pressing twice or together with the Alt Gr function key.)
