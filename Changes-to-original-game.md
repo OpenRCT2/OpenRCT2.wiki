@@ -29,7 +29,7 @@
 * Autosaving
 * Ability to open extra viewports.
 * Built-in Twitch integration (chat driven interactions)
-* In-game console, for advanced features like:
+* In-game [[Console]], for advanced features like:
  * Changing object selection while playing
  * Changing research settings while playing
 
