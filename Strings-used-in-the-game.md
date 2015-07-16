@@ -1,4 +1,6 @@
-Here are a list of strings used in the game. Generally they are referred to by their hex coordintes; for an example, see address `0x6c59f1` in the exe file, which sets the current string ID to "Too low!".
+Here are a list of strings used in RCT2. Generally they are referred to by their hex coordinates; for an example, see address `0x6c59f1` in the exe file, which sets the current string ID to "Too low!".
+
+This file does not include OpenRCT2's changes and additions to it. Open the english_uk.txt file for an up to date strings file.
 
 ```
 STR_0000    :
