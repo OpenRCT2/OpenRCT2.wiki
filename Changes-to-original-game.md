@@ -10,6 +10,7 @@
 * Options window now uses a tab interface, as seen in Chris Sawyer's Locomotion.
   * Options window now available from the title screen.
 * Changing the window colours is possible. Presets for RCT1 and RCT2 colour schemes are included by default.
+* Returning to ride selection window is now possible when choosing designs from a particular ride.
 
 ##Reintroduction of RCT1 features
 * Mountain tool available in game.
