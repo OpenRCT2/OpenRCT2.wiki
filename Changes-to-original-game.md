@@ -32,6 +32,7 @@
 * In-game [[Console]], for advanced features like:
  * Changing object selection while playing
  * Changing research settings while playing
+* Queue line paths can now build along with ordinary paths ([details](http://www.reddit.com/r/rct/comments/3do3m0/openrct2_i_just_added_a_feature_into_openrct2/) here)
 
 ##Localisation
 * OpenRCT2 currently supports nearly every European language that RCT2 supported
