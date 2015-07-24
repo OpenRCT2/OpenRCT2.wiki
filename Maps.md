@@ -50,6 +50,7 @@ Index | Description
 ## Path Elements
 
 Depending on if the path is a queue or not modifies the structure.
+
 | Byte | Offset Name | Notes
 |-----|-------------|------
 | 0 | Type | 0b??YY_YY?Q where Q is set if it is a queue
