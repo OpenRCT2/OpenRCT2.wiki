@@ -44,6 +44,7 @@ Ensure that you do not work on something that someone else is already working on
 * [[SV6 Ride Structure]]
 * [[TD6 format]]
 * [[Track Data]]
+* [[Maps]]
 * [[game.cfg structure]]
 * [[Strings used in the game]]
 * [[Widget colours]]
