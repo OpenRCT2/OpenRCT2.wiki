@@ -26,7 +26,7 @@
 * Ability to take screenshots of the entire map
 * Game configuration and screenshots are saved in < UserHomeFolder >\OpenRCT2
 * Use + and - to change game speed.
-* Random map generator available in scenario editor. (Accessible via the view menu)
+* Random [[map generation]] available in scenario editor. (Accessible via the view menu)
 * Autosaving
 * Ability to open extra viewports.
 * Built-in Twitch integration (chat driven interactions)
