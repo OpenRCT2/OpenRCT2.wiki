@@ -62,6 +62,15 @@ Depending on if the path is a queue or not modifies the structure.
 
 ## Track Elements
 
+The track element structure has two different forms depending on if its a maze or a regular ride.
+| Byte | Offset Name | Notes
+|-----|-------------|------
+| 4 | Type | Each track element has a different track element type. See [[Track Data]]
+| 5 | Sequence | 0bPPPP_SSSS where S is the sequence index for the track piece (A curve for example is made up of multiple tiles each tile increments the sequence number). P is an extra parameter, block breaks for example store the speed in this parameter.
+| 6 | Colour | 0bCCCC_EEEE where C are bits indicating the colour of the track piece. E are bits indicating extra information...
+| 5 - 6 | Maze Entry | See [[Maze]].
+| 7 | Ride Index | Index of the ride that the track is connected to 0xFF for nothing.
+
 ## Scenery Small (Single Tile) Elements
 
 ## Entrance Elements
