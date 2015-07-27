@@ -63,6 +63,7 @@ Depending on if the path is a queue or not modifies the structure.
 ## Track Elements
 
 The track element structure has two different forms depending on if its a maze or a regular ride.
+
 | Byte | Offset Name | Notes
 |-----|-------------|------
 | 4 | Type | Each track element has a different track element type. See [[Track Data]]
