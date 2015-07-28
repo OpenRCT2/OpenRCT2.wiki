@@ -74,6 +74,15 @@ The track element structure has two different forms depending on if its a maze o
 
 ## Scenery Small (Single Tile) Elements
 
+| Byte | Offset Name | Notes
+|-----|-------------|------
+| 0 | Type | 0bQQTT_TTRR where Q is the quadrant used by small tiles that take up a single quadrant.
+| 1 | Flags | 0bFFFF_XXXX where X is ???
+| 4 | Type | Index of the .DAT file that element represents. (Note 255 max small scenery)
+| 5 | Age | Used to show ageing of flowers.
+| 6 | Colour 1 | 0b???C_CCCC where C is colour 1
+| 7 | Colour 2 | 0b???C_CCCC where C is colour 2
+
 ## Entrance Elements
 
 ## Fence Elements
