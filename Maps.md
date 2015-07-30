@@ -85,6 +85,13 @@ The track element structure has two different forms depending on if its a maze o
 
 ## Entrance Elements
 
+| Byte | Offset Name | Notes
+|-----|-------------|------
+| 4 | Type | There are 3 different types of entrance: PARK, RIDE_ENTRANCE, RIDE_EXIT
+| 5 | Index | 0bSS??_IIII where I is the Index for which tile of the park entrance is shown. Park entrances are 3x1 middle tile is 0, left is 1, right is 2. S is the station number that the entrance/exit is connected to.
+| 6 | Path Type | The type of path that is used in the park entrance.
+| 7 | Ride Index | The ride index for the entrance/exit.
+
 ## Fence Elements
 
 ## Scenery Large (Multiple Tile) Elements
