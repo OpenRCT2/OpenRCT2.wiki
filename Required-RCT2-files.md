@@ -4,8 +4,8 @@ If you want to keep your OpenRCT2 install as clean as possible, you can extract 
 
 * Data:
  * g1.dat
- * CSS1.DAT - CSS9.DAT
- * CSS11.DAT - CSS15.DAT
+ * CSS1.DAT - CSS9.DAT (optional)
+ * CSS11.DAT - CSS15.DAT (optional)
  * CSS17.DAT - CSS46.DAT
 * ObjData:
  * The 772 default RCT2 objects. Easy to identify by sorting on date, since all 772 have the same timestamp.
