@@ -94,6 +94,15 @@ The track element structure has two different forms depending on if its a maze o
 
 ## Fence Elements
 
+| Byte | Offset Name | Notes
+|-----|-------------|------
+| 2 | Flags | 0bL?BG_SS?? S is top 2 bits of secondary colour.
+| Type | Type of fence, used to index into the loaded .DAT files. See [[Fence Object]]
+| 5 | Tertiary Colour | Tertiary Colour
+| 5 | Banner Index | If the fence has a banner.
+| 6 | Primary Colour | 0bSSSP_PPPP where P is primary colour and S is secondary colour (Note top 2 bits are in flags).
+| 7 | Animation?? | 0bLHHH_HLLL where L is ?? and H is ??.
+
 ## Scenery Large (Multiple Tile) Elements
 
 ## Banner Elements
