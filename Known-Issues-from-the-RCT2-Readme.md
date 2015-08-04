@@ -12,7 +12,7 @@ regions once the region is set for them to stay in the region.
 5. The "Grand Canyon" scenario's landscape cannot be altered.
 
 6. The Six Flags tracks cannot be saved or modified. When you view 
-one you will notice the save icon will not be enabled. (This setting has been disabled starting from PR #1694.)
+one you will notice the save icon will not be enabled. (This setting has been disabled starting from PR [#1694](https://github.com/OpenRCT2/OpenRCT2/pull/1694).)
 
 7. When creating a scenario and setting the objective to 
 "Number of Guests" there will also be an automatic objective of
