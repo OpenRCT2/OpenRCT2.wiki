@@ -12,7 +12,7 @@ regions once the region is set for them to stay in the region.
 5. The "Grand Canyon" scenario's landscape cannot be altered.
 
 6. The Six Flags tracks cannot be saved or modified. When you view 
-one you will notice the save icon will not be enabled. (This setting can be overridden by editing the .TD6 files using Greg Wolking RCT Track Decoder or by using the cheats window.)
+one you will notice the save icon will not be enabled. (This setting has been disabled starting from PR #1694.)
 
 7. When creating a scenario and setting the objective to 
 "Number of Guests" there will also be an automatic objective of
