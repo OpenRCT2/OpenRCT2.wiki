@@ -5,7 +5,7 @@ Each rct_map_element is made up of 8 bytes. There are 8 different types of map e
 
 | Byte | Offset Name | Notes
 |-----|-------------|------
-| 0 | Type | 0bXXYY_YYZZ where Y is the type (see table below), X is specific to type see below, Z is the rotation
+| 0 | Type | `0bXXYY_YYRR` where Y is the type (see table below), X is specific to type see below, R is the rotation
 | 1 | Flags | See table below
 | 2 | Base Height | The lowest point of the tile. Multiply by 8 to get real units.
 | 3 | Clearance Height | The highest point of the tile. Multiply by 8 to get real units.
@@ -41,11 +41,11 @@ Index | Description
 
 | Byte | Offset Name | Notes
 |-----|-------------|------
-| 0 | Type | 0bE?YY_YY?T where E is vertical edge style (extra bit), T is terrain style (extra bit)
-| 4 | Slope | 0bEEES_SSSS where E is the vertical edge style, S is slope
-| 5 | Terrain | 0bTTTW_WWWW where T is terrain style, W is water height.
+| 0 | Type | `0bE?YY_YY?T` where E is vertical edge style (extra bit), T is terrain style (extra bit)
+| 4 | Slope | `0bEEES_SSSS` where E is the vertical edge style, S is slope
+| 5 | Terrain | `0bTTTW_WWWW` where T is terrain style, W is water height.
 | 6 | Grass Length | 0 to 6 (0 = Mowed, 1 = Clear, 4 = Clumps)
-| 7 | Ownership | 0bOOOO_FFFF where O is ownership flags and F are park fence direction flags.
+| 7 | Ownership | `0bOOOO_FFFF` where O is ownership flags and F are park fence direction flags.
 
 ## Path Elements
 
@@ -53,10 +53,10 @@ Depending on if the path is a queue or not modifies the structure.
 
 | Byte | Offset Name | Notes
 |-----|-------------|------
-| 0 | Type | 0b??YY_YY2Q where Q is set if it is a queue, 2 is set when the path is 2+ sections wide (stops peeps from thinking its a junction)
-| 4 | Path Type | 0bTTTT_?SDD where S is set if the path is sloped. D is the direction of the slope or the direction of the path. T is the type of path.
-| 5 | Additions | 0b??SS_AAAA where A is the type of addition (See rct_path_bit_scenery_entry). S is the station number (rides can have up to 4 sets of stations).
-| 6 | Edges | 0bCCCC_SSSS where C are bits indicating if the corners are connected and S are bits indicating whether the edges are connected.
+| 0 | Type | `0b??YY_YY2Q` where Q is set if it is a queue, 2 is set when the path is 2+ sections wide (stops peeps from thinking its a junction)
+| 4 | Path Type | `0bTTTT_?SDD` where S is set if the path is sloped. D is the direction of the slope or the direction of the path. T is the type of path.
+| 5 | Additions | `0b??SS_AAAA` where A is the type of addition (See rct_path_bit_scenery_entry). S is the station number (rides can have up to 4 sets of stations).
+| 6 | Edges | `0bCCCC_SSSS` where C are bits indicating if the corners are connected and S are bits indicating whether the edges are connected.
 | 7 | Additions Status | For each of the 4 edges there are 2 bits to indicate if seat occupied (1 for occupied) / bin fullness (0 for full, 3 for empty).
 | 7 | Ride Index | Index of the ride that the queue is connected to 0xFF for nothing.
 
@@ -67,8 +67,8 @@ The track element structure has two different forms depending on if its a maze o
 | Byte | Offset Name | Notes
 |-----|-------------|------
 | 4 | Type | Each track element has a different track element type. See [[Track Data]]
-| 5 | Sequence | 0bPPPP_SSSS where S is the sequence index for the track piece (A curve for example is made up of multiple tiles each tile increments the sequence number). P is an extra parameter, for example brakes store the speed in this parameter.
-| 6 | Colour | 0bCCCC_EEEE where C are bits indicating the colour of the track piece. E are bits indicating extra information...
+| 5 | Sequence | `0bPPPP_SSSS` where S is the sequence index for the track piece (A curve for example is made up of multiple tiles each tile increments the sequence number). P is an extra parameter, for example brakes store the speed in this parameter.
+| 6 | Colour | `0bCCCC_EEEE` where C are bits indicating the colour of the track piece. E are bits indicating extra information...
 | 5 - 6 | Maze Entry | See [[Maze]].
 | 7 | Ride Index | Index of the ride that the track is connected to 0xFF for nothing.
 
@@ -76,19 +76,19 @@ The track element structure has two different forms depending on if its a maze o
 
 | Byte | Offset Name | Notes
 |-----|-------------|------
-| 0 | Type | 0bQQTT_TTRR where Q is the quadrant used by small tiles that take up a single quadrant.
-| 1 | Flags | 0bFFFF_XXXX where X is ???
+| 0 | Type | `0bQQTT_TTRR` where Q is the quadrant used by small tiles that take up a single quadrant.
+| 1 | Flags | `0bFFFF_XXXX` where X is ???
 | 4 | Type | Index of the .DAT file that element represents. (Note 255 max small scenery)
 | 5 | Age | Used to show ageing of flowers.
-| 6 | Colour 1 | 0b???C_CCCC where C is colour 1
-| 7 | Colour 2 | 0b???C_CCCC where C is colour 2
+| 6 | Colour 1 | `0b???C_CCCC` where C is colour 1
+| 7 | Colour 2 | `0b???C_CCCC` where C is colour 2
 
 ## Entrance Elements
 
 | Byte | Offset Name | Notes
 |-----|-------------|------
 | 4 | Type | There are 3 different types of entrance: PARK, RIDE_ENTRANCE, RIDE_EXIT
-| 5 | Index | 0bSS??_IIII where I is the Index for which tile of the park entrance is shown. Park entrances are 3x1 middle tile is 0, left is 1, right is 2. S is the station number that the entrance/exit is connected to.
+| 5 | Index | `0bSS??_IIII` where I is the Index for which tile of the park entrance is shown. Park entrances are 3x1 middle tile is 0, left is 1, right is 2. S is the station number that the entrance/exit is connected to.
 | 6 | Path Type | The type of path that is used in the park entrance.
 | 7 | Ride Index | The ride index for the entrance/exit.
 
@@ -96,20 +96,20 @@ The track element structure has two different forms depending on if its a maze o
 
 | Byte | Offset Name | Notes
 |-----|-------------|------
-| 2 | Flags | 0bL?BG_SS?? S is top 2 bits of secondary colour.
+| 2 | Flags | `0bL?BG_SS??` S is top 2 bits of secondary colour.
 | 4 | Type | Type of fence, used to index into the loaded .DAT files. See [[Fence Object]]
 | 5 | Tertiary Colour | Tertiary Colour
 | 5 | Banner Index | If the fence has a banner.
-| 6 | Primary Colour | 0bSSSP_PPPP where P is primary colour and S is secondary colour (Note top 2 bits are in flags).
-| 7 | Animation?? | 0bLHHH_HLLL where L is ?? and H is ??.
+| 6 | Primary Colour | `0bSSSP_PPPP` where P is primary colour and S is secondary colour (Note top 2 bits are in flags).
+| 7 | Animation?? | `0bLHHH_HLLL` where L is ?? and H is ??.
 
 ## Scenery Large (Multiple Tile) Elements
 
 | Byte | Offset Name | Notes
 |-----|-------------|------
-| 0 | Type | 0BBTT_TTRR B is for 2 highest bits of banner index (if used).
-| 4 - 5 | Type | 0bIIII_IITT_TTTT_TTTT Type of large scenery, used to index into the loaded .DAT files. See [[Large Scenery Object]] (Has space to go above the 128 maximum??). I is for Index of the multiple tile. I.e. 0 is for bottom left and counts up.
-| 6 | Primary Colour | 0bBBBP_PPPP where P is primary colour and B is middle 3 bits of banner index (if used).
-| 7 | Secondary Colour | 0bBBBS_SSSS where S is secondary colour and B is first 3 bits of banner index (if used).
+| 0 | Type | `0bBBTT_TTRR` B is for 2 highest bits of banner index (if used).
+| 4 - 5 | Type | `0bIIII_IITT_TTTT_TTTT` Type of large scenery, used to index into the loaded .DAT files. See [[Large Scenery Object]] (Has space to go above the 128 maximum??). I is for Index of the multiple tile. I.e. 0 is for bottom left and counts up.
+| 6 | Primary Colour | `0bBBBP_PPPP` where P is primary colour and B is middle 3 bits of banner index (if used).
+| 7 | Secondary Colour | `0bBBBS_SSSS` where S is secondary colour and B is first 3 bits of banner index (if used).
 
 ## Banner Elements
