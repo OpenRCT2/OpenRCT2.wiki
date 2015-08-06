@@ -54,7 +54,7 @@ Depending on if the path is a queue or not modifies the structure.
 | Byte | Offset Name | Notes
 |-----|-------------|------
 | 0 | Type | `0b??YY_YY2Q` where Q is set if it is a queue, 2 is set when the path is 2+ sections wide (stops peeps from thinking its a junction)
-| 4 | Path Type | `0bTTTT_?SDD` where S is set if the path is sloped. D is the direction of the slope or the direction of the path. T is the type of path.
+| 4 | Path Type | `0bTTTT_?SDD` where S is set if the path is sloped. D is the direction of the slope or the direction of the path. T is the type of path. See [[Path Object]]
 | 5 | Additions | `0b??SS_AAAA` where A is the type of addition (See rct_path_bit_scenery_entry). S is the station number (rides can have up to 4 sets of stations).
 | 6 | Edges | `0bCCCC_SSSS` where C are bits indicating if the corners are connected and S are bits indicating whether the edges are connected.
 | 7 | Additions Status | For each of the 4 edges there are 2 bits to indicate if seat occupied (1 for occupied) / bin fullness (0 for full, 3 for empty).
@@ -78,7 +78,7 @@ The track element structure has two different forms depending on if its a maze o
 |-----|-------------|------
 | 0 | Type | `0bQQTT_TTRR` where Q is the quadrant used by small tiles that take up a single quadrant.
 | 1 | Flags | `0bFFFF_XXXX` where X is ???
-| 4 | Type | Index of the .DAT file that element represents. (Note 255 max small scenery)
+| 4 | Type | Index of the .DAT file that element represents. (Note 255 max small scenery). See [[Small Scenery Object]]
 | 5 | Age | Used to show ageing of flowers.
 | 6 | Colour 1 | `0b???C_CCCC` where C is colour 1
 | 7 | Colour 2 | `0b???C_CCCC` where C is colour 2
