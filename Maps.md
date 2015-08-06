@@ -113,3 +113,10 @@ The track element structure has two different forms depending on if its a maze o
 | 7 | Secondary Colour | `0bBBBS_SSSS` where S is secondary colour and B is first 3 bits of banner index (if used).
 
 ## Banner Elements
+
+| Byte | Offset Name | Notes
+|-----|-------------|------
+| 4 | Index | Banner Index. Used to index into the gBanners array to get more information about the banner. See [[Banner Object]] for more information.
+| 5 | Position | Position on the path that the banner is used across.
+| 6 | Flags | `0bXXXX_NNNN` Where N is an edge that is able to be entered when set and no entry when unset. 
+| 7 | Unused | Not used
