@@ -1,0 +1,15 @@
+There are 11 different types of object:
+
+| Index | Object Type |
+|-------|-------------|
+| 0 | Ride |
+| 1 | Small Scenery |
+| 2 | Large Scenery (Multi-tile) |
+| 3 | Wall (Fence) |
+| 4 | Banner |
+| 5 | Path |
+| 6 | Path Bits |
+| 7 | Scenery Sets |
+| 8 | Park Entrances |
+| 9 | Water |
+| 10 | Scenario Text |
