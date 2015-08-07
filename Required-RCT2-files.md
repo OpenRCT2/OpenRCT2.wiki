@@ -16,4 +16,4 @@ If you want to keep your OpenRCT2 install as clean as possible, you can extract 
 
 If you start OpenRCT2 for the first time _after_ you extract these files, it should detect them automatically.
 
-* This timestamp varies between media. Usually it is from 2002 or 2003.
+\* This timestamp varies between media. Usually it is from 2002 or 2003.
