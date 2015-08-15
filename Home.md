@@ -11,10 +11,11 @@ Ensure that you do not work on something that someone else is already working on
 
 ## Pages
 ### General information
-* [[changes to original game]], for a list of changes and features that have been made and implemented so far.
+* [[Changes to original game]], for a list of changes and features that have been made and implemented so far.
 * [[Known Issues from the RCT2 Readme]]
 * [[Found bugs and limitations in RCT2]]
 * [[Settings in config.ini]] for a list of settings that can be configured in config.ini
+* [[Using multiplayer|Multiplayer]]
 
 ### Contributing
 * [[Work in progress]]
