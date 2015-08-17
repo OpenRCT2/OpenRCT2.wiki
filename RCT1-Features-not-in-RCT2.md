@@ -39,7 +39,6 @@ This page tracks features that existed in RCT1 and its expansions, but are not p
 * Not a RCT1 feature, but there has been a suggestion to implement some of these features from dev versions of RCT. [EVO of RCT](http://www.nicscorner.com/evo_of_rct.htm)
 * RCT1 featured an Easter Egg scenario called 'Mega Park' that was completely invisible in menus until all the original RCT1 scenarios had been won. In RCT2 this is no longer true as every scenario is available from the start.
 * RCT1 allows parks where you can simultaneously charge for both Rides and Park Entrance. RCT2 only allows one or the other, not both.
-* In RCT1 the default 'work state' of a handyman for mowing grass is **on**. In RCT2, the default is **off**, since handymen with moving grass set to on tend to spend almost all of their time mowing grass.
 * In RCT1, the scenarios are listed in the order of how difficult they are to win (in the opinion of the game's creator). In RCT2, they are listed in alphabetical order within a set of 'Difficulty' tabs. However, the tab that they appear under is not computed, it is selected in the scenario/landscape designer. (The RCT1 method cannot be implemented easily, if at all, by OpenRCT2)
 
 ###RCT1 Features not in RCT2 that have been added by OpenRCT2
@@ -51,3 +50,4 @@ This page tracks features that existed in RCT1 and its expansions, but are not p
 * There are two Powered Launch modes in RCT2. One where the train passes the station backwards (like the Turbine in the Six Flags Belgium scenario) and one where it doesn't (the famous Shuttle Loop from RCT1). For each roller coaster, only one type is available. This is not changeable using the GUI (but can be changed by hacking the SV6 file or using a trainer). For example: the Looping Roller Coaster can only use the new type while the Corkscrew Roller Coaster can only use the old one.
 * The "Have Fun!" objective is technically present in RCT2, but not selectable in the Scenario Editor (the TRG Trainer allowed changing the objective to "Have Fun!"). Various scenario designers opt to use an objective that cannot be failed (such as the "Build 10 Roller Coasters") in place of the "Have Fun!" objective.
 * The RCT1 main theme song is not anywhere in RCT2. It is the only music (except maybe sound effects) that is RCT1-exclusive.
+* In RCT1 the default 'work state' of a handyman for mowing grass is **on**. In RCT2, the default is **off**, since handymen with moving grass set to on tend to spend almost all of their time mowing grass. OpenRCT2 has an opt-in option to use the RCT1 'work state'.
