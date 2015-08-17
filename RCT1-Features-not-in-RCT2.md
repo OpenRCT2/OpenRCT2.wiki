@@ -16,7 +16,7 @@ This page tracks features that existed in RCT1 and its expansions, but are not p
 | Ice Cream stalls could be coloured | | TBD |
 | Water (transparent / opaque) | | TBD |
 | Pay for rides AND park entrance | | Use two park flags to indicate free / pay for rides and park |
-| Handymen default to mow grass | | Opt-in option |
+| Handymen default to mow grass | Opt-in option | |
 | Mountain tool available in game | Always available | |
 | Disable sound | Sound and music can be disabled in options | |
 | Separate window for research & development | Opt-out from options | |
