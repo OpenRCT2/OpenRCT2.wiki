@@ -20,6 +20,7 @@ RCT2 used its own encoding, which is based on [Windows-1252](https://en.wikipedi
 Starting from 0.0.3, OpenRCT2 supports UTF-8. In addition, languages that RCT2 supported will also use the translations in the .DAT files in OpenRCT2, extra languages will use British English.
 
 The languages that are available in OpenRCT2:
+
 **Fully Translated**
 * English (UK)
 * English (US)
