@@ -16,6 +16,7 @@ Ensure that you do not work on something that someone else is already working on
 * [[Found bugs and limitations in RCT2]]
 * [[Settings in config.ini]] for a list of settings that can be configured in config.ini
 * [[Using multiplayer|Multiplayer]]
+* [[Languages that can be currently used in OpenRCT2|Language support]]
 
 ### Contributing
 * [[Work in progress]]
