@@ -27,5 +27,5 @@ RollerCoaster Tycoon 2: Mini Game(RCT2:MG) is a demo released by Infogrames in 2
 
 * You can only use OpenRCT2 title sequence at the moment, using the Original RCT2 title sequence will crash the game.
 
-* To play scenarios provided with RCT2:MG, you **must** enable the "Allow loading files with incorrect checksums", since those scenarios are having different checksums than that from the original game.
+* To play scenarios provided with RCT2:MG, you **must** enable the "Allow loading files with incorrect checksums", since those scenarios have checksums that differ from those from the original game.
 
