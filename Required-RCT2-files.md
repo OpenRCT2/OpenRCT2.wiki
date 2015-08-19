@@ -2,6 +2,8 @@ _Note: this represents the needed files as of 30 July 2015._
 
 If you want to keep your OpenRCT2 install as clean as possible, you can extract the following files to the OpenRCT2 directories for a minimal install:
 
+## Normal Game
+
 * Data:
  * g1.dat
  * Optional: CSS1.DAT and CSS2.DAT (sound effects)
@@ -17,3 +19,13 @@ If you want to keep your OpenRCT2 install as clean as possible, you can extract 
 If you start OpenRCT2 for the first time _after_ you extract these files, it should detect them automatically.
 
 \* This timestamp varies between media. Usually it is from 2002 or 2003.
+
+## Mini Game 
+RollerCoaster Tycoon 2: Mini Game(RCT2:MG) is a demo released by Infogrames in 2002. It can be obtained freely from some game sites. 
+
+* Similar to the normal game, g1.dat is required. Other than that, ALL Objdata from RCT2:MG is needed to run the game.
+
+* You can only use OpenRCT2 title sequence at the moment, using the Original RCT2 title sequence will crash the game.
+
+* To play scenarios provided with RCT2:MG, you **must** enable the "Allow loading files with incorrect checksums", since those scenarios are having different checksums than that from the original game.
+
