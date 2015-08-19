@@ -10,7 +10,7 @@ If you want to keep your OpenRCT2 install as clean as possible, you can extract 
  * Optional: CSS3.DAT - CSS9.DAT, CSS11.DAT - CSS15.DAT and CSS18.DAT - CSS46.DAT (music styles)
  * Optional: CSS17.DAT (title screen music)
 * ObjData:
- * The 772 default RCT2 objects. Easy to identify by sorting on date, since all 772 have the same timestamp*.
+ * The 772 default RCT2 objects. Easy to identify by sorting on date, since all 772 have a similar timestamp*.
 * Scenarios
  * If you use the OpenRCT2 title sequence, no scenarios are needed. Six Flags Magic Mountain.SC6 is needed for the RCT2 title sequence.
 * Tracks
