@@ -21,7 +21,7 @@ The following is a list of features which can be implemented without any additio
 * ~~Maximise park rating.~~
 * Set date.
 * ~~Clear loan.~~
-* Make all items available.
+* ~~Make all items available.~~ (Via the Inventions List in the Debug menu.)
 * ~~Allow building while paused.~~
 
 ## Hacks (don't count as cheats, separate window and more for sandboxing)
