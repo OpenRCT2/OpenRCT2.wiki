@@ -3,6 +3,11 @@ The following is a list of features which can be implemented without any additio
 * ~~INI configuration file, stored in _(user's documents)/OpenRCT2_ or _(user's home directory)/.OpenRCT2_ if on UNIX. -I'll start work in this -[jvlomax](https://github.com/jvlomax)~~
 * ~~Save screenshot as 8bpp PNG, possibly using LodePNG.~~
 
+## Windows
+* New scenario select window that can categorise scenarios by game / expansion and then by difficulty. Including RCT1 scenarios as well with further placeholders for showing an image of map, author etc. - [Gymnasiast](https://github.com/Gymnasiast)
+* A mature window that opens when loading a park failed due to missing objects. Display the missing objects, and ignore / replace checkboxes (placeholder for now). Suggested in #1748 as a better alternative to the console.
+* A new credits window that displays all the contributors for OpenRCT2, the original authors of RCT2 and information about the default music tracks. OpenTTD used a scrolling textbox (if inspiration is needed).
+
 ## Cheats
 * Modify the weather cheat to use a drop down box to select weather.
 * ~~Water all plants. (See peep_update_watering for help)~~
