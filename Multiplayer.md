@@ -16,7 +16,7 @@ openrct2 --port 22050 <saved game path>
 OpenRCT2 also supports a headless mode where the game will run as a console application with no UI. This is useful for running dedicated game servers. This can be launched by the following command line:
 
 ```
-openrct2 --headless --port=11753 <saved game path>
+openrct2 --headless --port 11753 <saved game path>
 ```
 
 ## Starting the client
