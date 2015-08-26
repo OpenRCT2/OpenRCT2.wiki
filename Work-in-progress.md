@@ -1,3 +1,7 @@
+**This page is no longer maintained due to the lack of reverse engineers.**
+
+---
+
 Due to users working on the same routines, this page ~~and [[Window progress]]~~ shall be used to track what parts are being implemented and by who.
 
 Before implementing a new subroutine, please make sure it isn't already listed below and then add with your name. Strike it out when you have completed it and it has been merged in. If you would like to submit a pull request but not have it merged in, mention this when submitting the pull request and it will be tagged with WIP.
