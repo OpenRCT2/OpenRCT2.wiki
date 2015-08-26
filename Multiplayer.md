@@ -3,17 +3,32 @@
 OpenRCT2 now has initial support for co-op multiplayer. You can use or test it by clicking the "Multiplayer" button in the Main Title. ~~Using it requires use of the command line. You should open a command line window and navigate to the directory where OpenRCT2.exe is located. Alternatively, you could modify your shortcut (provided it's not a shortcut to the OpenRCT.net launcher).~~
 
 ## Starting the server
-To start the built-in server, click "Multiplayer" from the Main Title of OpenRCT2, and then select "Start Server". Specify the save that you want to host in the "Load Save" window to finish the start.
+To start the built-in server, click "Multiplayer" from the Main Title of OpenRCT2, and then select "Start Server". Specify the save that you want to host in the "Load Save" window to finish the start. The default port for OpenRCT2 is 11753, this can be changed by manually editing the config file in your OpenRCT2 user directory.
 
-You can also specify a port on which OpenRCT2 should listen for clients, This could be any port, provided it's not in use. Usually higher port numbers cause fewer problems. Also, make sure your firewall accepts connections on that port. If you're behind a router and want to allow clients to your server, set up port forwarding in your router.
+In order for the server to successfully accept clients, the port must be open for the server's own firewall and any router's firewall the computer is behind. Additionally if the server is behind a router with NAT enabled, the router must be configured to have the port forwarded to the server's local address.
 
-To start to server with port 22050, you have to launch OpenRCT2 in a command prompt window as follow (replace with another value if you wish):
+You can also launch a server by command line, e.g.
+```
+openrct2 --port 22050 <saved game path>
+```
 
-```openrct2.exe --port 22050```
+### Dedicated server
+OpenRCT2 also supports a headless mode where the game will run as a console application with no UI. This is useful for running dedicated game servers. This can be launched by the following command line:
+
+```
+openrct2 --headless --port=11753 <saved game path>
+```
 
 ## Starting the client
-To connect a server, click "Multiplayer" from the Main Title of OpenRCT2, and then select the server. If the server isn't on the list, click "New Server", and enter the IP/hostname of the server. After that, click on the entry to connect the server.
+To connect to a server, click "Multiplayer" from the Main Title of OpenRCT2, and then select the server. If the server is not on the list, click "New Server", and enter the IP/hostname of the server. After that, click on the entry to connect the server. If the server is not running on the default port, you can specify that after the IP address, e.g. ```127.0.0.1:22050```.
 
-To connect a server with the IP address 192.168.1.102 and listening on port 22050 in command prompt, type the following command (replace with the actual values of the server you want to connect to):
+To connect to a server by command line with the IP address 192.168.1.102 and listening on port 22050 in command prompt, type the following command (replace with the actual values of the server you want to connect to):
 
-```openrct2.exe --server 192.168.1.102 --port 22050```
+```
+openrct2 --server 192.168.1.102 --port 22050
+```
+
+**De-synchronisation**
+In order for network games to be reliable, they must stay synchronised. This works by each client always running the game slightly later than the server and never overtake its number of game ticks. When a player sends a game action (e.g. placing a path or opening a ride) - the action is sent to the server. The server then sends the action to all the clients - the clients then all run the action on precisely the same game tick as the server. So long as the game logic is deterministic, the games remain synchronised down to every peep position.
+
+Currently there are still bugs relating to the initial connection setup and some of the user actions which cause the game state to diverge between the server and the client. If the client detects that its game state is not the same as the server, it will automatically disconnect. The client is able to reconnect to the server if this happens.
