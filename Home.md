@@ -29,7 +29,7 @@ Ensure that you do not work on something that someone else is already working on
 * ~~[[Newly Identified Fields]] can be used to record new identified fields. These will be committed every so often to master and the shared IDC database.~~ (No longer maintained)
 * [[Dithering Images]], for creating large images or realistic sprites that use the RCT2 palette.
 * Improve the wiki pages.
-* Improve [[Language support]].
+* Improve [[Language support]] by helping to translate.
 
 ### OSX
 * [[Building OpenRCT2 on OSX]]
