@@ -21,7 +21,7 @@ If you start OpenRCT2 for the first time _after_ you extract these files, it sho
 \* This timestamp varies between media. Usually it is from 2002 or 2003.
 
 ## Mini Game 
-RollerCoaster Tycoon 2: Mini Game (RCT2:MG) is a demo released by Infogrames in 2002. It can be obtained at no cost from some game sites or [OpenRCT2.com mirror](https://openrct2.com/download-minigame). 
+RollerCoaster Tycoon 2: Mini Game (RCT2:MG) is a demo released by Infogrames in 2002. It can be obtained at no cost from some game sites or the [OpenRCT2.com website](https://openrct2.com/download-minigame). 
 
 * Similar to the normal game, g1.dat is required. Other than that, ALL Objdata from RCT2:MG is needed to run the game.
 
