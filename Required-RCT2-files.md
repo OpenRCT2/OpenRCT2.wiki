@@ -24,7 +24,7 @@ If you start OpenRCT2 for the first time _after_ you extract these files, it sho
 RollerCoaster Tycoon 2: Mini Game (RCT2:MG) is a demo released by Infogrames in 2002. It can be obtained at no cost from some game sites or one of the following links:
 * [OpenRCT2.com website](https://openrct2.com/download-minigame),
 * [OpenRCT.net mirror](http://openrct2.eu/RCT2_Demo.exe),
-* [Mega.nz mirror](* [OpenRCT.net mirror](http://openrct2.eu/RCT2_Demo.exe),),
+* [Mega.nz mirror](https://mega.nz/#!P8IgzJbB!wBIT90AXReO8VgrF53ulAHctrRWMsvmy0g1HPLv1T3M),
 * [Download Free Games mirror](http://www.download-free-games.com/dl/rollercoaster_tycoon2). 
 
 * Similar to the normal game, g1.dat is required. Other than that, ALL Objdata from RCT2:MG is needed to run the game.
