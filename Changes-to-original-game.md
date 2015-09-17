@@ -11,6 +11,10 @@
   * Options window now available from the title screen.
 * Changing the window colours is possible. Presets for RCT1 and RCT2 colour schemes are included by default.
 * Returning to ride selection window is now possible when choosing designs from a particular ride.
+* Themes and theme editor (change colour of each window type).
+* Always show the current day in the date (no need to invoke tooltip)
+* Added save as... and exit game commands to file menu.
+* Windows snap to each other and the screen.
 
 ##Reintroduction of RCT1 features
 * Mountain tool available in game.
@@ -18,26 +22,45 @@
 * SC4 files can now also be opened as well as SV4 files in the scenario editor.
   * Command line interface available: ```openrct2 edit ./forest_frontiers.sc4```
 * OpenRCT2 allows switching to every vehicle that uses the same track (e.g. switching for Cheshire Cats to Oldtimers is now possible again).
+* The "have fun" objective can now be selected in the scenario editor.
+* Enable traffic light UI via themes.
+* Allow both types of powered launch (with and without passing the station) for every roller coaster that supported one type in RCT2.
+* Finances and recent messages accessible by toolbar (if enabled in options).
 
 ##New features
+* Game configuration, cache, scores and screenshots now saved in user documents directory under OpenRCT2.
 * [Cheats Window](https://github.com/OpenRCT2/OpenRCT2/wiki/Cheats-Window) (Ctrl-alt-C for Windows and Linux, Cmd-Ctrl-C for OS X).
 * Screenshot format is now PNG
  * BMP still possible, but has to be configured in config.ini
 * Ability to take screenshots of the entire map
 * Game configuration and screenshots are saved in < UserHomeFolder >\OpenRCT2
-* Use + and - to change game speed.
+* Change game speed via toolbar.
 * Random [[map generation]] available in scenario editor. (Accessible via the view menu)
-* Autosaving
+* Auto-saving. (Frequency adjustable)
 * Ability to open extra viewports.
 * Built-in Twitch integration (chat driven interactions)
 * In-game [[Console]], for advanced features like:
  * Changing object selection while playing
  * Changing research settings while playing
 * Queue line paths can now build along with ordinary paths ([details](http://www.reddit.com/r/rct/comments/3do3m0/openrct2_i_just_added_a_feature_into_openrct2/) here)
+* Co-operative multiplayer or spectating
+ * Multiple clients
+ * Dedicated server support (headless mode)
+* Sandbox mode (edit park boundary)
+* Toggle support limits (build at any height)
+* Toggle disable clearance checks (place things in the same location as other things a.k.a zero clearance)
+* Custom title sequences (+ editor window)
+* Uncapped frame rate (extra draw frames between game ticks will be used to interpolate sprite movement for smoother look)
+* Hardware display (graphics routed through GPU to enable steam overlay and more compatible video capture)
+* Allow testing of incomplete tracks (non-blocked modes only)
+* Increased limits for maximum of circuits per roller coaster to 20 and people on mazes to 64
+* Clear scenery now has toggles for paths, small and large scenery.
 
 ##Localisation
-* OpenRCT2 currently supports nearly every European language that RCT2 supported
-* Improvements to original translations (GUI only for now)
+* UTF-8 support (+ TTF fonts for CJK + other character sets)
+* OpenRCT2 currently supports nearly every language that RCT2 supported
+* Improvements to original translations (including those stored in objects and scenarios)
 * Ability to change language via the options window.
 * Languages stored as txt files in `./data/languages`
 * Ability to show day after month (US format)
+* Additional currencies
