@@ -11,7 +11,6 @@
   * Options window now available from the title screen.
 * Changing the window colours is possible. Presets for RCT1 and RCT2 colour schemes are included by default.
 * Returning to ride selection window is now possible when choosing designs from a particular ride.
-* Themes and theme editor (change colour of each window type).
 * Always show the current day in the date (no need to invoke tooltip)
 * Added save as... and exit game commands to file menu.
 * Windows snap to each other and the screen.
