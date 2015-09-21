@@ -54,6 +54,7 @@
 * Allow testing of incomplete tracks (non-blocked modes only)
 * Increased limits for maximum of circuits per roller coaster to 20 and people on mazes to 64
 * Clear scenery now has toggles for paths, small and large scenery.
+* Day / night cycle (enable in options).
 
 ##Localisation
 * UTF-8 support (+ TTF fonts for CJK + other character sets)
