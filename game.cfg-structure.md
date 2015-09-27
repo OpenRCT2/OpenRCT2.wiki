@@ -9,7 +9,7 @@ The game.cfg format doesn't seem to be available on the technical depot any more
 | 28 | Seems to be a combination of settings including height labels, landscape smoothing, grid lines on landscape. |
 | 29-31 | Sound quality (0x02 0x03 0x00 == Low, 0x04 0x05 0x01 = Medium, 0x07 0x07 0x02 = high) |
 | 32 | Metric or imperial (0x00 = imperial, 0x01 = metric) |
-| 33 | Celsius of Fahrenheit (0x00 = Celsius, 0x01 = Fahrenheit) |
+| 33 | Celsius or Fahrenheit (0x00 = Celsius, 0x01 = Fahrenheit) |
 | 98 | "Scroll view when pointer at edge" (0x00 = off, 0x01 = on) |
 | 99 | In game currency. (C0 == £, C9 == €) |
 | 101-102 | Mysterious offset that is changed when other settings are changed |
