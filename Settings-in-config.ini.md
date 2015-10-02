@@ -39,6 +39,7 @@
 |`minimize_fullscreen_focus_loss`|`true`, `false`|`true`|Whether or not to minimize the game if focus is lost while in fullscreen mode|
 |`day_night_cycle`|`true`, `false`|`false`|Whether or not to cycle between day and night. Doesn't seem to do anything yet.|
 |`upper_case_banners`|`true`, `false`|`false`|Whether or not to display banners in uppercase, like in RCT1|
+|`allow_loading_with_incorrect_checksum`|`true`, `false`|`false`|Whether or not to allow OpenRCT2 to load files that have incorrect checksum values. Required for opening files from RCT2 Mini Game|
 
 ## [interface]
 |option|legal values|default|description|
@@ -73,6 +74,7 @@
 |`unlock_all_prices`|`true`, `false`|`false`|Whether or not to allow setting both an entrance fee and fee per ride|
 |`build_in_pause_mode`|`true`, `false`|`false`|Whether or not to allow building while the game is paused. Note that not all construction code is handled by OpenRCT2 yet, so some things won't work|
 |`ignore_ride_intensity`|`true`, `false`|`false`|Whether or not guests ignore a ride's intensity and nausea ratings|
+|`disable_vandalism`|`true`, `false`|`false`|Whether or not to disable guest vandalism|
 
 ##[twitch]
 |option|legal values|default|description|
@@ -89,3 +91,4 @@
 |------|------------|-------|-----------|
 |`player_name`|any string, in quotes|`"Player"`|The name of the player for multiplayer|
 |`default_port`|any number between 1 and 65535|`11753`|The port to use for multiplayer servers|
+|`stay_connected`|`true`, `false`|`false`|Whether or not to stay connected to a multiplayer server, even if an error/desync occurs|
