@@ -70,3 +70,21 @@ Assets are expected to be in specific places, so to launch it, following needs t
 * $build/../openrct2.exe has to be $repo/openrct2.exe (as of 976ea0d)
 Keep in mind you can symlink stuff and that filesystems are case sensitive!
 You can copy more of required data to possibly improve your experience.
+
+### Docker
+Docker is a nice way of doing things when you have problems installing all the dependencies or just want to test on clean system. Docker containers are ephemeral snapshots of a specified system (described via `Dockerfile`), where you can run your commands.
+
+Let's see example from our current `build.sh`:
+
+```
+PARENT=`readlink -f ../`
+chmod a+rwx `pwd`
+chmod g+s `pwd`
+docker run -u travis -v $PARENT:/work/openrct2 -w /work/openrct2/build -i -t openrct2/openrct2:32bit-only bash -c "cmake ../ $OPENRCT2_CMAKE_OPTS && make"
+```
+
+This runs specified command (`bash -c "cmake ../ $OPENRCT2_CMAKE_OPTS && make"`) interactively as a `travis` user (https://github.com/OpenRCT2/OpenRCT2/blob/develop/dockerfiles/32bit/Dockerfile#L7), having previously mounted your local (host's) `$PARENT` as container's `/work/openrct2`, and will use `/work/openrct2/build` as cwd.
+
+You may want to update mountpoints so you can reflect your local paths easily, especially when debugging.
+
+Apart from contents of mounted volumes, all results of commands you executed in this container will be gone after it exits.
