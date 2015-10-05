@@ -1,3 +1,5 @@
+# This is likely very outdated and concerns mingw target only, please consult https://github.com/OpenRCT2/OpenRCT2/wiki/Building-OpenRCT2-on-Linux
+
 ## Compiling
 
 1. Install crossdev and wine: ```emerge sys-devel/crossdev app-emulation/wine```
