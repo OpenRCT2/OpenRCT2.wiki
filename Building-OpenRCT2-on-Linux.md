@@ -1,16 +1,15 @@
-## Building
 Recently (in Sept 2015) OpenRCT2 build system has undergone quite a big overhaul.
 
 This was done in relation to new targets becoming available, mostly Linux.
 
 As you can now build OpenRCT2 for native system (well, an x86-compatible system is required), this has become a default setting. You can still build using mingw quite easily.
 
-### MinGW
+## MinGW
 To build using mingw toolchain, you will need the toolchain itself, cmake and some basic system utilities you likely already have (bash, unzip, wget, sha256sum).
 
 The `install.sh` script should largely handle that case. Said script should also download latest version of zip including precompiled libraries we use in the project and copy extracted contents to places where you could expect to find them.
 
-Keep in mind we have no capacity to test the script thoroughly and while some caution and code review has been applied, don't come crying if it eats your homework, but rather submit a patch.
+Keep in mind we have no capacity to test the script thoroughly and while some caution and code review has been applied, it's possible that the script doesn't work properly or even breaks things. We welcome any patch to solve these kinds of problems.
 
 The most competent part of the script has been written to support travis, if in doubt do as travis would do.
 
@@ -28,7 +27,7 @@ You can use either the script or invoke make directly.
 
 To launch the game, you would simply start `openrct2.exe` using wine or windows.
 
-### Linux
+## Linux
 To build natively on Linux, you will need a set of libraries set up. Since most distributions come with a package manager, we expect you to use that. Required libraries include:
 * `SDL2`
 * `SDL2_ttf`
@@ -71,7 +70,17 @@ Assets are expected to be in specific places, so to launch it, following needs t
 Keep in mind you can symlink stuff and that filesystems are case sensitive!
 You can copy more of required data to possibly improve your experience.
 
-### Docker
+###Compiling
+
+* 64-bit Ubuntu:
+Create a `build` directory and `cd` to it.
+```
+rm -R CMakeFiles CMakeCache.txt cmake_install.cmake
+PKG_CONFIG_PATH=/usr/lib/i386-linux-gnu/pkgconfig/:$PKG_CONFIG_PATH cmake ../
+make
+```
+
+## Docker
 Docker is a nice way of doing things when you have problems installing all the dependencies or just want to test on clean system. Docker containers are ephemeral snapshots of a specified system (described via `Dockerfile`), where you can run your commands.
 
 Let's see example from our current `build.sh`:
