@@ -40,7 +40,15 @@ Once in console, execute this command:
 ```
 download_depot 285330 285331
 ```
-Console should reply `Downloading 1109 MB` and when the download is complete: `Depot download complete : /home/<username>/.local/share/Steam/ubuntu12_32\steamapps\content\app_285330\depot_285331`. There are a lot of small files and it can take a while to download them all, even on good link and with ssd. Remember, the game will not show up in your `installed` list.
+Console should reply:
+```
+Downloading 1109 MB
+```
+When the download is complete, you should get following message:
+```
+Depot download complete : /home/<username>/.local/share/Steam/ubuntu12_32\steamapps\content\app_285330\depot_285331
+```
+There are a lot of small files and it can take a while to download them all, even on good link and with ssd. Remember, the game will not show up in your `installed` games list.
 
 ## Retail
 
