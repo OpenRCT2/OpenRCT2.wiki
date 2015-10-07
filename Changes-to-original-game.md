@@ -28,11 +28,10 @@
 
 ##New features
 * Game configuration, cache, scores and screenshots now saved in user documents directory under OpenRCT2.
-* [Cheats Window](https://github.com/OpenRCT2/OpenRCT2/wiki/Cheats-Window) (Ctrl-alt-C for Windows and Linux, Cmd-Ctrl-C for OS X).
+* [Cheats Window](https://github.com/OpenRCT2/OpenRCT2/wiki/Cheats-Window) (Ctrl-Alt-C for Windows and Linux, Cmd-Ctrl-C for OS X).
 * Screenshot format is now PNG
  * BMP still possible, but has to be configured in config.ini
 * Ability to take screenshots of the entire map
-* Game configuration and screenshots are saved in < UserHomeFolder >\OpenRCT2
 * Change game speed via toolbar.
 * Random [[map generation]] available in scenario editor. (Accessible via the view menu)
 * Auto-saving. (Frequency adjustable)
@@ -62,5 +61,4 @@
 * Improvements to original translations (including those stored in objects and scenarios)
 * Ability to change language via the options window.
 * Languages stored as txt files in `./data/languages`
-* Ability to show day after month (US format)
-* Additional currencies
+* Ability to show day after month (US format) and to show the year first (Korean format)
