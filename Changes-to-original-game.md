@@ -61,4 +61,4 @@
 * Improvements to original translations (including those stored in objects and scenarios)
 * Ability to change language via the options window.
 * Languages stored as txt files in `./data/languages`
-* Ability to show day after month (US format) and to show the year first (Korean format)
+* Ability to show day after month (US format) and to show the year first (Asian format)
