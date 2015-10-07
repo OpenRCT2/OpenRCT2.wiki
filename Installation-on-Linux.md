@@ -1,0 +1,59 @@
+Once you have compiled the game, you will need assets to properly launch it.
+
+This page will guide through ways you can use to provide said assets.
+
+# Installing the game
+
+## GOG
+
+GOG installers are simply self-extracting archives, packaged to Win32 PE.
+
+If you bought the game on GOG, you can either download it via website or using [`lgogdownloader`](https://github.com/Sude-/lgogdownloader) (check if your distribution already has a package available).
+
+To extract files from installer, you will need to use `wine` to launch it or use [`innoextract`](http://constexpr.org/innoextract/) (again, check if your distribution has a package available already).
+
+In future, perhaps using GOG Galaxy client would also become an option.
+
+## Steam
+
+If you bought the game through Steam, you will have to use their client to download the files.
+
+### Wine
+
+If you wish to use `wine`, please read how to install Steam on Linux, most comprehensive guides are:
+* [Valve Developer Community](https://developer.valvesoftware.com/wiki/Steam_under_Linux)
+* [ArchWiki](https://wiki.archlinux.org/index.php/Steam/Wine)
+
+Using `wine` version has the game listed in GUI, just click install and remember where to have you decided to install it.
+
+### Native
+
+When using native client, *with GUI* you can only install the games that match your current platform. RCT2 is not listed as available for Linux (*aka SteamOS*), so you won't see an 'Install' button.
+
+You will have to launch Steam with console enabled:
+```
+steam -console
+```
+You should now see additional "tab" in the top menu called `CONSOLE`. If you have `steam://` links installed, you can also try using [steam://open/console](steam://open/console)
+
+Once in console, execute this command:
+```
+download_depot 285330 285331
+```
+Console should reply `Downloading 1109 MB` and when the download is complete: `Depot download complete : /home/<username>/.local/share/Steam/ubuntu12_32\steamapps\content\app_285330\depot_285331`. There are a lot of small files and it can take a while to download them all, even on good link and with ssd. Remember, the game will not show up in your `installed` list.
+
+## Retail
+
+Use `wine` to execute Windows installer if there is any or copy the files if they are available like that.
+
+# Putting assets in proper places
+
+As of 2015-10-07, the game still need the `openrct2.exe` provided with the project, it has to be available in your current directory.
+
+Regardless of how have you installed the game in the first place, in your current directory you also need to have following paths (they can be symlinked) available:
+* `data` -> `OpenRCT2/data`
+* `Data` -> `RCT2/Data`
+* `ObjData` -> `RCT2/ObjData`
+* `Scenarios` -> `RCT2/Scenarios`
+* `Tracks` -> `RCT2/Tracks`
+* `Landscapes` -> `RCT2/Landscapes`
