@@ -7,7 +7,7 @@ The [OpenRCT2](http://www.reddit.com/r/openrct2) subreddit and [OpenRCT2/non-dev
 OpenRCT2 has been written in C99 for compiling primarily with Visual Studio 2015 or newer (GCC is also supported). As OpenRCT2 matures it will become more platform/compiler independent see below for help with alternative operating systems. Please note older versions of Visual Studio may not compile correctly due to issues with handling C99.
 
 ## What shall I work on?
-Ensure that you do not work on something that someone else is already working on. All current pieces of work in progress are listed in [[Work in progress]].
+Ensure that you do not work on something that someone else is already working on. To do so, please have a chat with developers at [OpenRCT2's gitter](https://gitter.im/OpenRCT2/OpenRCT2).~~All current pieces of work in progress are listed in [[Work in progress]].~~
 
 ## Pages
 ### General information
