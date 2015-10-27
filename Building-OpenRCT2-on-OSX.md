@@ -1,4 +1,5 @@
-For the moment, the game is tied to Windows and the Windows build system, so you'll need to run Visual Studio/Windows in a virtual machine. 
+Please see discussion in https://github.com/OpenRCT2/OpenRCT2/pull/1993 for native OSX build.
+
 
 ### Mac
 
