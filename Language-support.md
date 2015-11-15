@@ -30,6 +30,7 @@ The languages that are available in OpenRCT2:
 * Korean 
 
 **Work In Progress**
+* Czech
 * Finnish
 * French
 * Hungarian
