@@ -40,6 +40,8 @@
 |`day_night_cycle`|`true`, `false`|`false`|Whether or not to cycle between day and night. Doesn't seem to do anything yet.|
 |`upper_case_banners`|`true`, `false`|`false`|Whether or not to display banners in uppercase, like in RCT1|
 |`allow_loading_with_incorrect_checksum`|`true`, `false`|`false`|Whether or not to allow OpenRCT2 to load files that have incorrect checksum values. Required for opening files from RCT2 Mini Game|
+|`steam_overlay_pause`|`true`, `false`|`true`|Whether or not to pause the game if OpenRCT2 detects Steam's overlay open|
+|`window_scale`|any positive number, in 0.25 increments|`1.00`|The amount to scale the game by. Most useful when playing in extreme resolutions.|
 
 ## [interface]
 |option|legal values|default|description|
@@ -90,5 +92,13 @@
 |option|legal values|default|description|
 |------|------------|-------|-----------|
 |`player_name`|any string, in quotes|`"Player"`|The name of the player for multiplayer|
-|`default_port`|any number between 1 and 65535|`11753`|The port to use for multiplayer servers|
+|`default_port`|any integer between 1 and 65535|`11753`|The port to use for multiplayer servers|
 |`stay_connected`|`true`, `false`|`false`|Whether or not to stay connected to a multiplayer server, even if an error/desync occurs|
+|`advertise`|`true`, `false`|`false`|Whether or not to broadcast the server status on the local network (?)|
+|`maxplayers`|any integer greater than 1|`16`|The maximum number of clients that can connect|
+|`server_name`|any string, in double quotes|`"Server"`|The name of the server|
+|`server_description`|any string, in double quotes|`""`|The description of the server|
+|`master_server_url`|any string, in double quotes|`""`|The address of the master server|
+|`provider_name`|any string, in double quotes|`""`|The name of the server operator (?)|
+|`provider_email`|any string, in double quotes|`""`|The email of the server operator (?)|
+|`provider_website`|any string, in double quotes|`""`|The website address of the server operator (?)|
