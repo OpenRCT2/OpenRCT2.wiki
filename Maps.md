@@ -30,10 +30,7 @@ Index | Type
 
 Index | Description
 ------|---------
-0 | 
-1 |
-2 |
-3 |
+0 - 3 | Collision Detection. Each bit represents a quarter of the tile 1 == top right, 8 == top left. If set vehicles that are off rails will collide.
 4 | Ghost (Tile drawn white to indicate where construction will go)
 5 | Broken (Used to indicate benches, bins, etc. are broken)
 6 |
