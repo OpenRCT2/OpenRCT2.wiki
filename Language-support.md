@@ -35,6 +35,7 @@ The languages that are available in OpenRCT2:
 * French
 * Hungarian
 * Italian
+* Japanese
 * Russian
 * Spanish
 * Simplified Chinese
