@@ -6,6 +6,91 @@ As you can now build OpenRCT2 for native system (well, an x86-compatible system 
 
 This page tells you how to build the project. For instructions on how to get assets and run it check https://github.com/OpenRCT2/OpenRCT2/wiki/Installation-on-Linux.
 
+## Linux
+To build natively on Linux, you will need a set of libraries set up. Since most distributions come with a package manager, we expect you to use that. Required libraries include:
+* `SDL2`
+* `SDL2_ttf`
+* `speexdsp`
+
+Optional are:
+* `curl`
+* `openssl`
+* `jansson`
+
+### Install packages
+
+The exact package names will differ from distribution to distribution, but here's a short list of the common ones:
+* Debian (tested continuously on Ubuntu 14.04, as provided by travis):
+```
+sudo dpkg --add-architecture i386
+sudo apt-get update
+sudo apt-get install --no-install-recommends -y --force-yes cmake libsdl2-dev:i386 libsdl2-ttf-dev:i386 gcc-4.8 pkg-config:i386 g++-4.8-multilib gcc-4.8-multilib libjansson-dev:i386 libspeex-dev:i386 libspeexdsp-dev:i386 libcurl4-openssl-dev:i386 libcrypto++-dev:i386
+wget https://launchpad.net/ubuntu/+archive/primary/+files/libjansson4_2.7-1ubuntu1_i386.deb
+wget https://launchpad.net/ubuntu/+archive/primary/+files/libjansson-dev_2.7-1ubuntu1_i386.deb
+sudo dpkg -i libjansson4_2.7-1ubuntu1_i386.deb
+sudo dpkg -i libjansson-dev_2.7-1ubuntu1_i386.deb
+```
+* Arch (tested continuously with our own dockerfile and then travis)
+```
+yaourt -S --noconfirm lib32-jansson lib32-curl lib32-sdl2 lib32-sdl2_ttf lib32-speex
+```
+* Fedora (provided by one of our users):
+```
+sudo dnf install jansson-devel jansson-devel.i686 SDL2_ttf-devel SDL2_ttf-devel.i686 speex-devel speex-devel.i686 libcurl-devel libcurl-devel.i686 glibc-devel glibc-devel.i686 mingw32-gcc-c++ gcc gcc-c++ cmake
+```
+
+### Other required files
+
+You will also need a zipped archive with non-packaged dependencies (`cutest`, `lodepng`, `argparse`):
+```
+curl https://openrct2.website/files/orctlibs.zip -O
+unzip orctlibs.zip
+mv local lib
+```
+
+As mentioned earlier, we also have a dockerfile. This is useful when you cannot easily install i386 packages alongside x86_64 ones. (Ubuntu can be an example, depending what you else have installed.)
+
+To later run the binary, some filesystem preparation is required.
+
+Assets are expected to be in specific places, so to launch it, following needs to satisified:
+* `$build/data/` has to have contents of `$repo/data/`
+* `$build/openrct2.exe` has to be `$repo/openrct2.exe`
+* `$XDG_CONFIG_HOME/OpenRCT2/` (or `~/.config/OpenRCT2/` in its absence) has to have `config.ini` with `game_path` set to an RCT install.
+Keep in mind you can symlink stuff and that filesystems are case sensitive!
+You can copy more of required data to possibly improve your experience.
+
+### Compiling
+
+* 64-bit Ubuntu:
+Create a `build` directory and `cd` to it.
+```
+rm -R CMakeFiles CMakeCache.txt cmake_install.cmake
+PKG_CONFIG_PATH=/usr/lib/i386-linux-gnu/pkgconfig/:$PKG_CONFIG_PATH cmake ../
+make
+```
+
+### Known problems
+
+* Creating a release build with clang fails in runtime. GCC is capable of producing a working build, so this has low priority.
+
+## Docker
+Docker is a nice way of doing things when you have problems installing all the dependencies or just want to test on clean system. Docker containers are ephemeral snapshots of a specified system (described via `Dockerfile`), where you can run your commands.
+
+Let's see example from our current `build.sh`:
+
+```
+PARENT=`readlink -f ../`
+chmod a+rwx `pwd`
+chmod g+s `pwd`
+docker run -u travis -v $PARENT:/work/openrct2 -w /work/openrct2/build -i -t openrct2/openrct2:32bit-only bash -c "cmake ../ $OPENRCT2_CMAKE_OPTS && make"
+```
+
+This runs specified command (`bash -c "cmake ../ $OPENRCT2_CMAKE_OPTS && make"`) interactively as a `travis` user (https://github.com/OpenRCT2/OpenRCT2/blob/develop/dockerfiles/32bit/Dockerfile#L7), having previously mounted your local (host's) `$PARENT` as container's `/work/openrct2`, and will use `/work/openrct2/build` as cwd.
+
+You may want to update mountpoints so you can reflect your local paths easily, especially when debugging.
+
+Apart from contents of mounted volumes, all results of commands you executed in this container will be gone after it exits.
+
 ## MinGW
 To build using mingw toolchain, you will need the toolchain itself, cmake and some basic system utilities you likely already have (bash, unzip, wget, sha256sum).
 
@@ -28,79 +113,3 @@ make
 You can use either the script or invoke make directly.
 
 To launch the game, you would simply start `openrct2.exe` using wine or windows.
-
-## Linux
-To build natively on Linux, you will need a set of libraries set up. Since most distributions come with a package manager, we expect you to use that. Required libraries include:
-* `SDL2`
-* `SDL2_ttf`
-* `speex`
-
-Optional are:
-* `curl`
-* `openssl`
-* `jansson`
-
-The exact package names will differ from distribution to distribution, but here's a short list of the common ones:
-* Debian (tested continuously on Ubuntu 14.04, as provided by travis):
-```
-sudo dpkg --add-architecture i386
-sudo apt-get update
-sudo apt-get install --no-install-recommends -y --force-yes cmake libsdl2-dev:i386 libsdl2-ttf-dev:i386 gcc-4.8 pkg-config:i386 g++-4.8-multilib gcc-4.8-multilib libjansson-dev:i386 libspeex-dev:i386 libspeexdsp-dev:i386 libcurl4-openssl-dev:i386 libcrypto++-dev:i386
-wget https://launchpad.net/ubuntu/+archive/primary/+files/libjansson4_2.7-1ubuntu1_i386.deb
-wget https://launchpad.net/ubuntu/+archive/primary/+files/libjansson-dev_2.7-1ubuntu1_i386.deb
-sudo dpkg -i libjansson4_2.7-1ubuntu1_i386.deb
-sudo dpkg -i libjansson-dev_2.7-1ubuntu1_i386.deb
-```
-* Arch (tested continuously with our own dockerfile and then travis)
-```
-yaourt -S --noconfirm lib32-jansson lib32-curl lib32-sdl2 lib32-sdl2_ttf lib32-speex
-```
-* Fedora (provided by one of our users):
-```
-sudo dnf install jansson-devel jansson-devel.i686 SDL2_ttf-devel SDL2_ttf-devel.i686 speex-devel speex-devel.i686 libcurl-devel libcurl-devel.i686 glibc-devel glibc-devel.i686 mingw32-gcc-c++ gcc gcc-c++ cmake
-
-# Download the (magical) libraries zip file for argparse.h
-curl https://openrct2.website/files/orctlibs.zip -O
-unzip orctlibs.zip
-mv local lib
-```
-
-As mentioned earlier, we also have a dockerfile. This is useful when you cannot easily install i386 packages alongside x86_64 ones. (Ubuntu can be an example, depending what you else have installed.)
-
-To later run the binary, some filesystem preparation is required.
-
-Assets are expected to be in specific places, so to launch it, following needs to satisified:
-* $build/data/ has to have contents of $RCT2/Data/
-* $build/data/ (same as above) has to have contents of $repo/data/
-* $build/ObjData/ has to have contents of $RCT2/ObjData/
-* $build/../openrct2.exe has to be $repo/openrct2.exe (as of 976ea0d)
-Keep in mind you can symlink stuff and that filesystems are case sensitive!
-You can copy more of required data to possibly improve your experience.
-
-###Compiling
-
-* 64-bit Ubuntu:
-Create a `build` directory and `cd` to it.
-```
-rm -R CMakeFiles CMakeCache.txt cmake_install.cmake
-PKG_CONFIG_PATH=/usr/lib/i386-linux-gnu/pkgconfig/:$PKG_CONFIG_PATH cmake ../
-make
-```
-
-## Docker
-Docker is a nice way of doing things when you have problems installing all the dependencies or just want to test on clean system. Docker containers are ephemeral snapshots of a specified system (described via `Dockerfile`), where you can run your commands.
-
-Let's see example from our current `build.sh`:
-
-```
-PARENT=`readlink -f ../`
-chmod a+rwx `pwd`
-chmod g+s `pwd`
-docker run -u travis -v $PARENT:/work/openrct2 -w /work/openrct2/build -i -t openrct2/openrct2:32bit-only bash -c "cmake ../ $OPENRCT2_CMAKE_OPTS && make"
-```
-
-This runs specified command (`bash -c "cmake ../ $OPENRCT2_CMAKE_OPTS && make"`) interactively as a `travis` user (https://github.com/OpenRCT2/OpenRCT2/blob/develop/dockerfiles/32bit/Dockerfile#L7), having previously mounted your local (host's) `$PARENT` as container's `/work/openrct2`, and will use `/work/openrct2/build` as cwd.
-
-You may want to update mountpoints so you can reflect your local paths easily, especially when debugging.
-
-Apart from contents of mounted volumes, all results of commands you executed in this container will be gone after it exits.
