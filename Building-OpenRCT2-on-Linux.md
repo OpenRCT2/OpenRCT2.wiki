@@ -24,9 +24,10 @@ The exact package names will differ from distribution to distribution, but here'
 ```
 sudo dpkg --add-architecture i386
 sudo apt-get update
-sudo apt-get install --no-install-recommends -y --force-yes cmake libsdl2-dev:i386 libsdl2-ttf-dev:i386 \
-    pkg-config:i386 g++-multilib gcc-multilib libjansson-dev:i386 libspeex-dev:i386 libspeexdsp-dev:i386 \
-    libcurl4-openssl-dev:i386 libcrypto++-dev:i386
+sudo apt-get install --no-install-recommends -y --force-yes libjansson-dev:i386 \
+    cmake libsdl2-dev:i386 libsdl2-ttf-dev:i386 pkg-config:i386 gcc-multilib \
+    g++-multilib libspeex-dev:i386 libspeexdsp-dev:i386 libcurl4-openssl-dev:i386 \
+    libcrypto++-dev:i386
 ```
 If your `jansson` package is older than 2.7, you will need to use the one from newer ubuntu version. It should install without any additional dependencies.
 ```
@@ -37,12 +38,14 @@ sudo dpkg -i libjansson-dev_2.7-1ubuntu1_i386.deb
 ```
 * Arch (tested continuously with our own dockerfile and then travis)
 ```
-yaourt -S --noconfirm lib32-jansson lib32-curl lib32-sdl2 lib32-sdl2_ttf lib32-speex
+yaourt -S --noconfirm lib32-jansson lib32-curl lib32-sdl2 lib32-sdl2_ttf \
+    lib32-speex
 ```
 * Fedora (provided by one of our users):
 ```
-sudo dnf install jansson-devel jansson-devel.i686 SDL2_ttf-devel SDL2_ttf-devel.i686 mingw32-gcc-c++ \
-    speex-devel speex-devel.i686 libcurl-devel libcurl-devel.i686 glibc-devel glibc-devel.i686 gcc gcc-c++ cmake
+sudo dnf install jansson-devel jansson-devel.i686 SDL2_ttf-devel gcc gcc-c++ \
+    SDL2_ttf-devel.i686 mingw32-gcc-c++ speex-devel speex-devel.i686 \
+    libcurl-devel libcurl-devel.i686 glibc-devel glibc-devel.i686 cmake
 ```
 
 ### Other required files
