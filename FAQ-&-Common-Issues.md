@@ -1,6 +1,12 @@
 The following is a process of how to solve common problems with the game, providing that they have a solution.
 
-### Closing the console:
+### Can OpenRCT2 increase the number of ...?
+Not yet. See [here](https://github.com/OpenRCT2/OpenRCT2/wiki/Increasing-of-game-limits) why.
+
+### When using multiplayer, I get frequent desyncs.
+This is because the original RCT2 had no multiplayer, and was thus not set up to accomodate it. This doesn't mean we won't fix it, however. Most desync issues are already reported, but if it isn't, please report it.
+
+### How can I close the console?
 To close the console, one may do any of the following:
 * type _hide_, _quit_ or _exit_
 * press the key between the _tab_ and _escape_ keys<sup>1</sup>
