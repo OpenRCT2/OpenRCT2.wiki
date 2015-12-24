@@ -81,6 +81,7 @@ Accept: application/json
                 "guests": 1520,
                 "month": 46,
                 "day": 44564,
+                "cash": 5969616,
                 "parkValue": 1399430,
                 "mapSize": 126
             },
@@ -88,6 +89,7 @@ Accept: application/json
                 "month": "September",
                 "day": "21st",
                 "year": 5,
+                "cash": "596,961",
                 "parkValue": "139,943",
                 "guests": "1,520"
             },
