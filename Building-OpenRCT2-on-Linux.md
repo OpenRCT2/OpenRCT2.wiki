@@ -11,6 +11,7 @@ To build natively on Linux, you will need a set of libraries set up. Since most 
 * `SDL2`
 * `SDL2_ttf`
 * `speexdsp`
+* `fontconfig`
 
 Optional are:
 * `curl`
@@ -27,7 +28,7 @@ sudo apt-get update
 sudo apt-get install --no-install-recommends -y --force-yes libjansson-dev:i386 \
     cmake libsdl2-dev:i386 libsdl2-ttf-dev:i386 pkg-config:i386 gcc-multilib \
     g++-multilib libspeex-dev:i386 libspeexdsp-dev:i386 libcurl4-openssl-dev:i386 \
-    libcrypto++-dev:i386
+    libcrypto++-dev:i386 libfontconfig1-dev:i386 libfreetype6-dev:i386
 ```
 If your `jansson` package is older than 2.7, you will need to use the one from newer ubuntu version. It should install without any additional dependencies.
 ```
@@ -46,7 +47,7 @@ pacman -S --noconfirm gcc-multilib
 Then install packages:
 ```
 yaourt -S --noconfirm lib32-jansson lib32-curl lib32-sdl2 lib32-sdl2_ttf \
-    lib32-speex
+    lib32-speex lib32-fontconfig
 ```
 * Fedora (provided by one of our users):
 ```
