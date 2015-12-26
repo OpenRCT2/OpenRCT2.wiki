@@ -6,6 +6,11 @@ Not yet. See [here](https://github.com/OpenRCT2/OpenRCT2/wiki/Increasing-of-game
 ### When using multiplayer, I get frequent desyncs.
 This is because the original RCT2 had no multiplayer, and was thus not set up to accomodate it. This doesn't mean we won't fix it, however. Most desync issues are already reported, but if it isn't, please report it.
 
+### Why was the tutorial removed?
+The tutorials in RCT2 used a simple system that consisted of recorded keystrokes, mouse movements and mouse clicks. This required a fixed placement of interface buttons and also needed to be recorded separately for every resolution. Since OpenRCT2 has many interface additions, more flexible button placement and supports and infinite amount of resolutions, this system was not suitable.
+
+This does not mean OpenRCT2 won't have a tutorial, though. It does need a whole new implementation to work and it has lower priority than implementing the game itself, but we will want one in the end.
+
 ### How can I close the console?
 To close the console, one may do any of the following:
 * type _hide_, _quit_ or _exit_
