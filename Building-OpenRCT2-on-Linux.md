@@ -49,11 +49,12 @@ Then install packages:
 yaourt -S --noconfirm lib32-jansson lib32-curl lib32-sdl2 lib32-sdl2_ttf \
     lib32-speex lib32-fontconfig
 ```
-* Fedora (provided by one of our users):
+* Fedora (tested on 24 rawhide) (provided by one of our users):
 ```
 sudo dnf install jansson-devel jansson-devel.i686 SDL2_ttf-devel gcc gcc-c++ \
     SDL2_ttf-devel.i686 mingw32-gcc-c++ speex-devel speex-devel.i686 \
-    libcurl-devel libcurl-devel.i686 glibc-devel glibc-devel.i686 cmake
+    libcurl-devel libcurl-devel.i686 glibc-devel glibc-devel.i686 cmake \
+    fontconfig-devel.i686 freetype-devel.i686
 ```
 
 ### Other required files
