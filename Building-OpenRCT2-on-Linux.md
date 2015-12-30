@@ -53,8 +53,8 @@ yaourt -S --noconfirm lib32-jansson lib32-curl lib32-sdl2 lib32-sdl2_ttf \
 ```
 sudo dnf install jansson-devel jansson-devel.i686 SDL2_ttf-devel gcc gcc-c++ \
     SDL2_ttf-devel.i686 mingw32-gcc-c++ speex-devel speex-devel.i686 \
-    libcurl-devel libcurl-devel.i686 glibc-devel glibc-devel.i686 cmake \
-    fontconfig-devel.i686 freetype-devel.i686
+    speexdsp-devel speexdsp-devel.i686 libcurl-devel libcurl-devel.i686 \
+    glibc-devel glibc-devel.i686 cmake fontconfig-devel.i686 freetype-devel.i686
 ```
 
 ### Other required files
