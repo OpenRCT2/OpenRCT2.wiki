@@ -77,6 +77,8 @@ Assets are expected to be in specific places, so to launch it, following needs t
 Keep in mind you can symlink stuff and that filesystems are case sensitive!
 You can copy more of required data to possibly improve your experience.
 
+Before you start the game `./build_g2.sh` has to be executed once.
+
 ### Compiling
 
 * 64-bit Ubuntu:
