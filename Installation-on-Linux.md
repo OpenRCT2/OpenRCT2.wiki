@@ -2,6 +2,16 @@ Once you have compiled the game, you will need assets to properly launch it.
 
 This page will guide through ways you can use to provide said assets.
 
+# OpenRCT2-specific files
+
+We use a file called `g2.dat` to provide few graphic assets we need. To create the file, use `g2` target:
+
+```
+make g2
+```
+
+The file needs to be with the OpenRCT2 data directory. We search for few paths: `data/`, `/var/lib/openrct2`, `/usr/share/openrct2` and you can specify your own path with `--openrct-data-path=path`.
+
 # Installing the game
 
 ## GOG
