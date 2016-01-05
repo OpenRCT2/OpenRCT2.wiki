@@ -79,12 +79,18 @@ You can copy more of required data to possibly improve your experience.
 
 ### Compiling
 
-* 64-bit Ubuntu:
-Create a `build` directory and `cd` to it.
+The usual cmake-based build process:
 ```
-rm -R CMakeFiles CMakeCache.txt cmake_install.cmake
-PKG_CONFIG_PATH=/usr/lib/i386-linux-gnu/pkgconfig/:$PKG_CONFIG_PATH cmake ../
+rm -R CMakeFiles CMakeCache.txt cmake_install.cmake # only if you want to rebuild from scratch
+cmake ../
 make
+```
+
+If your distribution does not find required libraries make sure you have them available for x86 arch (32 bit).
+
+You may also have to specify `PKG_CONFIG_PATH` explictily when invoking `cmake`:
+```
+PKG_CONFIG_PATH=/usr/lib/i386-linux-gnu/pkgconfig/:$PKG_CONFIG_PATH cmake ../
 ```
 
 ### Known problems
