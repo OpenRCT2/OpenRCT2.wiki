@@ -20,8 +20,9 @@ Optional are:
 
 ## Apt-Get (Debian, Ubuntu)
 
+This solution is tested continuously by Travis.
+
 The exact package names will differ from distribution to distribution, but here's a short list of the common ones:
-* Debian (tested continuously on Ubuntu 14.04, as provided by travis):
 ```
 sudo dpkg --add-architecture i386
 sudo apt-get update
@@ -30,6 +31,8 @@ sudo apt-get install --no-install-recommends -y --force-yes libjansson-dev:i386 
     g++-multilib libspeex-dev:i386 libspeexdsp-dev:i386 libcurl4-openssl-dev:i386 \
     libcrypto++-dev:i386 libfontconfig1-dev:i386 libfreetype6-dev:i386
 ```
+This listing should work on Debian and Ubuntu.
+
 If your `jansson` package is older than 2.7, you will need to use the one from newer ubuntu version. It should install without any additional dependencies.
 ```
 wget https://launchpad.net/ubuntu/+archive/primary/+files/libjansson4_2.7-1ubuntu1_i386.deb
@@ -39,7 +42,7 @@ sudo dpkg -i libjansson-dev_2.7-1ubuntu1_i386.deb
 ```
 ## pacman/yaourt (Arch)
 
-(tested continuously with our own dockerfile and then travis)
+This solution is tested continuously with our own dockerfile and then travis.
 
 As with other distros, you'll need gcc capable of producing 32 bit binaries. The package is called `gcc-multilib`, but it conflicts with `gcc` which you probably have installed already. 
 
