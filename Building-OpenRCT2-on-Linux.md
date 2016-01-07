@@ -69,10 +69,11 @@ This install procedure has not been verified by a developer, if someone could co
 
 Basically run this command:
 ```
-sudo dnf install jansson-devel jansson-devel.i686 SDL2_ttf-devel gcc gcc-c++ \
+sudo dnf install gcc gcc-c++ jansson-devel jansson-devel.i686 SDL2_ttf-devel \
     SDL2_ttf-devel.i686 mingw32-gcc-c++ speex-devel speex-devel.i686 \
     speexdsp-devel speexdsp-devel.i686 libcurl-devel libcurl-devel.i686 \
-    glibc-devel glibc-devel.i686 cmake fontconfig-devel.i686 freetype-devel.i686
+    glibc-devel glibc-devel.i686 cmake fontconfig-devel.i686 freetype-devel.i686 \
+    libpng-devel libpng-devel.i686
 ```
 
 ### Other required files
