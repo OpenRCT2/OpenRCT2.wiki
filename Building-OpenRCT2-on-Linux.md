@@ -37,18 +37,29 @@ wget https://launchpad.net/ubuntu/+archive/primary/+files/libjansson-dev_2.7-1ub
 sudo dpkg -i libjansson4_2.7-1ubuntu1_i386.deb
 sudo dpkg -i libjansson-dev_2.7-1ubuntu1_i386.deb
 ```
-* Arch (tested continuously with our own dockerfile and then travis)
-As for the other distros, you'll need gcc capable of producing 32 bit binaries. The package is called `gcc-multilib`, but it conflicts with `gcc` which you probably have installed already. One way to solve this (based on our Dockerfiles) is:
+* Arch 
+
+(tested continuously with our own dockerfile and then travis)
+
+As with other distros, you'll need gcc capable of producing 32 bit binaries. The package is called `gcc-multilib`, but it conflicts with `gcc` which you probably have installed already. 
+
+The first thing your going to ened to do if you don't already have it done, is install [yaourt](https://wiki.archlinux.org/index.php/Yaourt#Installation)
+
+Once you have done that, you need to enable 32 bit libraries, by doing [this](https://wiki.archlinux.org/index.php/Multilib#Enabling)
+
+Then, run these commands (Replaces gcc with gcc-multilib):
 ```
-pacman -R --noconfirm gcc
-pacman -S gcc-libs-multilib
-pacman -S --noconfirm gcc-multilib
+pacman -R gcc gcc-libs
+pacman -S gcc-libs-multilib gcc-multilib
 ```
-Then install packages:
+Then install these packages (Uses yaourt to install the rest of the needed packages):
 ```
-yaourt -S --noconfirm lib32-jansson lib32-curl lib32-sdl2 lib32-sdl2_ttf \
+yaourt -S lib32-jansson lib32-curl lib32-sdl2 lib32-sdl2_ttf \
     lib32-speex lib32-fontconfig
 ```
+
+Make sure that if your not running as root or equivalent, you are on a user account with sudo access and prepend sudo to all of those commands.
+
 * Fedora (tested on 24 rawhide) (provided by one of our users):
 ```
 sudo dnf install jansson-devel jansson-devel.i686 SDL2_ttf-devel gcc gcc-c++ \
