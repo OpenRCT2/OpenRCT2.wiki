@@ -6,7 +6,7 @@ As you can now build OpenRCT2 for native system (well, an x86-compatible system 
 
 This page tells you how to build the project. For instructions on how to get assets and run it check https://github.com/OpenRCT2/OpenRCT2/wiki/Installation-on-Linux.
 
-## Linux
+## Required Packages (General)
 To build natively on Linux, you will need a set of libraries set up. Since most distributions come with a package manager, we expect you to use that. Required libraries include:
 * `SDL2`
 * `SDL2_ttf`
