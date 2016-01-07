@@ -43,9 +43,9 @@ sudo dpkg -i libjansson-dev_2.7-1ubuntu1_i386.deb
 
 As with other distros, you'll need gcc capable of producing 32 bit binaries. The package is called `gcc-multilib`, but it conflicts with `gcc` which you probably have installed already. 
 
-The first thing your going to ened to do if you don't already have it done, is install [yaourt](https://wiki.archlinux.org/index.php/Yaourt#Installation)
+The first thing your going to ened to do if you don't already have it done, is install [yaourt.](https://wiki.archlinux.org/index.php/Yaourt#Installation)
 
-Once you have done that, you need to enable 32 bit libraries, by doing [this](https://wiki.archlinux.org/index.php/Multilib#Enabling)
+Once you have done that, you need to enable 32 bit libraries, by doing [this.](https://wiki.archlinux.org/index.php/Multilib#Enabling)
 
 Then, run these commands (Replaces gcc with gcc-multilib):
 ```
