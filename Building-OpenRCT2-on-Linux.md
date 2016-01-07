@@ -61,7 +61,7 @@ yaourt -S lib32-jansson lib32-curl lib32-sdl2 lib32-sdl2_ttf \
     lib32-speex lib32-fontconfig
 ```
 
-Make sure that if your not running as root or equivalent, you are on a user account with sudo access and prepend sudo to all of those commands.
+When running yaourt, you MUST NOT be running as root, as it will NOT allow you do finish the install. pacman SHOULD be run as root via Sudo.
 
 ## DNF (Fedora, Tested on 24 rawhide):
 This install procedure has not been verified by a developer, if someone could confirm, that would be great.
