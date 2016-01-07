@@ -102,6 +102,11 @@ rm -R CMakeFiles CMakeCache.txt cmake_install.cmake # only if you want to rebuil
 cmake ../
 make
 ```
+If this is the first time you are building it, or you have added/removed an image resource, you also need to run:
+```
+make g2
+```
+
 
 If your distribution does not find required libraries make sure you have them available for x86 arch (32 bit).
 
