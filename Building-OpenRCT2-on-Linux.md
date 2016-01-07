@@ -52,8 +52,8 @@ Once you have done that, you need to enable 32 bit libraries, by doing [this.](h
 
 Then, run these commands (Replaces gcc with gcc-multilib):
 ```
-pacman -R gcc gcc-libs
-pacman -S gcc-libs-multilib gcc-multilib
+sudo pacman -R gcc gcc-libs
+sudo pacman -S gcc-libs-multilib gcc-multilib
 ```
 Then install these packages (Uses yaourt to install the rest of the needed packages):
 ```
