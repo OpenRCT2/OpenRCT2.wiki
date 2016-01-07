@@ -18,7 +18,7 @@ Optional are:
 * `openssl`
 * `jansson`
 
-### Install packages
+## Apt-Get (Debian, Ubuntu)
 
 The exact package names will differ from distribution to distribution, but here's a short list of the common ones:
 * Debian (tested continuously on Ubuntu 14.04, as provided by travis):
@@ -37,7 +37,7 @@ wget https://launchpad.net/ubuntu/+archive/primary/+files/libjansson-dev_2.7-1ub
 sudo dpkg -i libjansson4_2.7-1ubuntu1_i386.deb
 sudo dpkg -i libjansson-dev_2.7-1ubuntu1_i386.deb
 ```
-* Arch 
+## pacman/yaourt (Arch)
 
 (tested continuously with our own dockerfile and then travis)
 
