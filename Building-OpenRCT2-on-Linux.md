@@ -50,10 +50,10 @@ The first thing your going to ened to do if you don't already have it done, is i
 
 Once you have done that, you need to enable 32 bit libraries, by doing [this.](https://wiki.archlinux.org/index.php/Multilib#Enabling)
 
-Then, run these commands (Replaces gcc with gcc-multilib):
+Then, run these commands (Replaces gcc with gcc-multilib, and installs cmake):
 ```
 sudo pacman -R gcc gcc-libs
-sudo pacman -S gcc-libs-multilib gcc-multilib
+sudo pacman -S gcc-libs-multilib gcc-multilib cmake
 ```
 Then install these packages (Uses yaourt to install the rest of the needed packages):
 ```
