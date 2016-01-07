@@ -44,24 +44,25 @@ sudo dpkg -i libjansson-dev_2.7-1ubuntu1_i386.deb
 
 This solution is tested continuously with our own dockerfile and then travis.
 
-As with other distros, you'll need gcc capable of producing 32 bit binaries. The package is called `gcc-multilib`, but it conflicts with `gcc` which you probably have installed already. 
+As with other distros, you'll need gcc capable of producing 32-bit binaries. The package is called `gcc-multilib`, but it conflicts with `gcc` which you probably have installed already. 
 
-The first thing you're going to need to do if you don't already have it done, is install [yaourt.](https://wiki.archlinux.org/index.php/Yaourt#Installation)
+1. First install [yaourt](https://wiki.archlinux.org/index.php/Yaourt#Installation).
 
-Once you have done that, you need to enable 32 bit libraries, by doing [this.](https://wiki.archlinux.org/index.php/Multilib#Enabling)
+2. [Enable 32-bit libraries](https://wiki.archlinux.org/index.php/Multilib#Enabling).
 
-Then, run these commands (Replaces gcc with gcc-multilib, and installs cmake):
-```
-sudo pacman -R gcc gcc-libs
-sudo pacman -S gcc-libs-multilib gcc-multilib cmake
-```
-Then install these packages (Uses yaourt to install the rest of the needed packages):
-```
-yaourt -S lib32-jansson lib32-curl lib32-sdl2 lib32-sdl2_ttf \
-    lib32-speex lib32-fontconfig
-```
+3. Run the following commands (Replaces gcc with gcc-multilib, and installs cmake):
+    ```
+    sudo pacman -R gcc gcc-libs
+    sudo pacman -S gcc-libs-multilib gcc-multilib cmake
+    ```
+4. Install these packages (uses yaourt to install the remaining required packages):
 
-When running yaourt, you MUST NOT be running as root, as it will NOT allow you do finish the install. pacman SHOULD be run as root via Sudo.
+    ```
+    yaourt -S lib32-jansson lib32-curl lib32-sdl2 lib32-sdl2_ttf \
+        lib32-speex lib32-fontconfig
+    ```
+
+When running yaourt, you **MUST NOT** be running as root, as it will **NOT** allow you do finish the install process. pacman **SHOULD** be run as root via Sudo.
 
 ## DNF (Fedora, Tested on 24 rawhide):
 This install procedure has not been verified by a developer, if someone could confirm, that would be great.
