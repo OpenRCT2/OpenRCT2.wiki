@@ -60,7 +60,10 @@ yaourt -S lib32-jansson lib32-curl lib32-sdl2 lib32-sdl2_ttf \
 
 Make sure that if your not running as root or equivalent, you are on a user account with sudo access and prepend sudo to all of those commands.
 
-* Fedora (tested on 24 rawhide) (provided by one of our users):
+## DNF (Fedora, Tested on 24 rawhide):
+This install procedure has not been verified by a developer, if someone could confirm, that would be great.
+
+Basically run this command:
 ```
 sudo dnf install jansson-devel jansson-devel.i686 SDL2_ttf-devel gcc gcc-c++ \
     SDL2_ttf-devel.i686 mingw32-gcc-c++ speex-devel speex-devel.i686 \
