@@ -52,7 +52,7 @@ As with other distros, you'll need gcc capable of producing 32-bit binaries. The
 
 3. Run the following commands (Replaces gcc with gcc-multilib, and installs cmake):
     ```
-    sudo pacman -R gcc gcc-libs
+    sudo pacman -Rdd gcc gcc-libs
     sudo pacman -S gcc-libs-multilib gcc-multilib cmake
     ```
 4. Install these packages (uses yaourt to install the remaining required packages):
