@@ -33,8 +33,10 @@ $ make
 ```
 
 If this is your first time building, you'll have to build the `g2.dat` object file, too:
+```
 $ ln -s ../data
 $ make g2
+```
 
 This will likely fail the first time, as you will need to set the path to the original game's data files in `~/Library/Application Support/OpenRCT2/config.ini`. This file will be created when running OpenRCT2 for the first time, which `make g2` does.
 
