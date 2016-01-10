@@ -1,3 +1,5 @@
+# The information on this page is very outdated and concerns the mingw target only. Just use `lldb` for native builds.
+
 When debugging with `winedbg`, you probably found out that you can't:
 
   1. Set break/watch points (not even using the literal address),
