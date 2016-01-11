@@ -13,7 +13,7 @@ Before implementing a new subroutine, please make sure it isn't already listed b
 | Address    | Description                  | Author                                            | PR |
 |------------|------------------------------|---------------------------------------------------|----|
 |  | Bugs   | [duncanspumpkin](https://github.com/duncanspumpkin)   |   |
-| 0x006D77F2 | vehicle_update               | [IntelOrca](https://github.com/IntelOrca)         |    |
+|  | Misc             | [IntelOrca](https://github.com/IntelOrca)         |    |
 
 ### Translation
 Please refer to the [localisation project](https://github.com/OpenRCT2/Localisation). 
