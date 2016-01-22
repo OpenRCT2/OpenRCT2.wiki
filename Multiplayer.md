@@ -3,7 +3,7 @@
 OpenRCT2 now has initial support for co-op multiplayer. You can use or test it by clicking the "Multiplayer" button in the Main Title. ~~Using it requires use of the command line. You should open a command line window and navigate to the directory where OpenRCT2.exe is located. Alternatively, you could modify your shortcut (provided it's not a shortcut to the OpenRCT.net launcher).~~
 
 ## Starting the server
-To start the built-in server, click "Multiplayer" from the Main Title of OpenRCT2, and then select "Start Server". Specify the save that you want to host in the "Load Save" window to finish the start. The default port for OpenRCT2 is 11753, this can be changed by manually editing the config file in your OpenRCT2 user directory.
+To start the built-in server, click "Multiplayer" from the Main Title of OpenRCT2, and then select "Start Server". Specify the save that you want to host in the "Load Save" window to finish the start. The default port for OpenRCT2 is 11753 (TCP), this can be changed by manually editing the config file in your OpenRCT2 user directory.
 
 In order for the server to successfully accept clients, the port must be open for the server's own firewall and any router's firewall the computer is behind. Additionally if the server is behind a router with NAT enabled, the router must be configured to have the port forwarded to the server's local address.
 
