@@ -20,11 +20,12 @@
 * Research and development and research funding can now be accessed in a standalone window as seen in RollerCoaster Tycoon 1.
 * SC4 files can now also be opened as well as SV4 files in the scenario editor.
   * Command line interface available: ```openrct2 edit ./forest_frontiers.sc4```
-* OpenRCT2 allows switching to every vehicle that uses the same track (e.g. switching for Cheshire Cats to Oldtimers is now possible again).
+* OpenRCT2 allows switching to every vehicle that uses the same track (e.g. switching from Cheshire Cats to Vintage Cars is now possible again).
 * The "have fun" objective can now be selected in the scenario editor.
 * Enable traffic light UI via themes.
 * Allow both types of powered launch (with and without passing the station) for every roller coaster that supported one type in RCT2.
 * Finances and recent messages accessible by toolbar (if enabled in options).
+* Ability to group scenario list by origin, including unlocking of scenarios (optional).
 
 ##New features
 * Game configuration, cache, scores and screenshots now saved in user documents directory under OpenRCT2.
@@ -54,6 +55,7 @@
 * Increased limits for maximum of circuits per roller coaster to 20 and people on mazes to 64
 * Clear scenery now has toggles for paths, small and large scenery.
 * Day / night cycle (enable in options).
+* Support for Linux and OS X.
 
 ##Localisation
 * UTF-8 support (+ TTF fonts for CJK + other character sets)
@@ -62,3 +64,4 @@
 * Ability to change language via the options window.
 * Languages stored as txt files in `./data/languages`
 * Ability to show day after month (US format) and to show the year first (Asian format)
+* Additional currencies like Russian rouble and Czech koruna.
