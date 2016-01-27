@@ -28,6 +28,6 @@ Each commit (or set of commits, if pushed in bulk) has its own job.
 
 # OS X
 
-OS X build are provided courtesy of Travis-CI. From the [overview page](https://travis-ci.org/OpenRCT2/OpenRCT2/branches), select latest build on branch "develop", choose the job that was ran on OS X (example: https://travis-ci.org/OpenRCT2/OpenRCT2/jobs/101711015), scroll down to the last command `curl --upload-file OpenRCT2.dmg http://transfer.sh/OpenRCT2.dmg` and expand it, there will be a link to the build. Keep in mind these are valid only for two weeks.
+OS X build are provided courtesy of Travis-CI. They can be downloaded from [this overview page](https://openrct2.org/downloads), select latest build on branch "develop".
 
-Each commit (or set of commits, if pushed in bulk) has its own job.
+Each commit (or set of commits, if pushed in bulk) has its own build.
