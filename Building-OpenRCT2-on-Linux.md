@@ -76,7 +76,29 @@ sudo dnf install gcc gcc-c++ jansson-devel jansson-devel.i686 SDL2_ttf-devel \
     libpng-devel libpng-devel.i686
 ```
 
-### Other required files
+## Gentoo
+
+This install requires either plain `x86` system or `amd64` with multilib enabled.
+
+With regular `x86` system, you just need to configure the sources with cmake (see below) and compile.
+
+On `amd64` you first need to enable multilib and then add `abi_x86_32` to at least following libraries:
+
+```
+# cat /etc/portage/package.use/abi_x86_32
+## Please note that this library list may be incomplete due to USE flag differences
+dev-libs/jansson        abi_x86_32
+media-libs/libsdl2      abi_x86_32
+media-libs/sdl2-mixer   abi_x86_32
+media-libs/sdl2-ttf     abi_x86_32
+media-libs/speex        abi_x86_32
+net-misc/curl           abi_x86_32
+```
+
+Then you need to `emerge` required libraries and in case portage gives shows some dependency issues, fix up the libraries with missing `abi_x86_32` flags by adding them to the list above.
+
+
+## Other required files
 
 As mentioned earlier, we also have a dockerfile. This is useful when you cannot easily install i386 packages alongside x86_64 ones. (Ubuntu can be an example, depending what you else have installed.)
 
@@ -89,7 +111,7 @@ Assets are expected to be in specific places, so to launch it, following needs t
 Keep in mind you can symlink stuff and that filesystems are case sensitive!
 You can copy more of required data to possibly improve your experience.
 
-### Compiling
+## Compiling
 
 The usual cmake-based build process:
 ```
@@ -110,7 +132,7 @@ You may also have to specify `PKG_CONFIG_PATH` explictily when invoking `cmake`:
 PKG_CONFIG_PATH=/usr/lib/i386-linux-gnu/pkgconfig/:$PKG_CONFIG_PATH cmake ../
 ```
 
-### Known problems
+## Known problems
 
 * Creating a release build with clang fails in runtime. GCC is capable of producing a working build, so this has low priority.
 
