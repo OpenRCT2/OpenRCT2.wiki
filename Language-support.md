@@ -24,13 +24,13 @@ The languages that are available in OpenRCT2:
 **Fully Translated**
 * English (UK)
 * English (US)
+* Czech
 * Dutch
 * German
 * Traditional Chinese
 * Korean 
 
 **Work In Progress**
-* Czech
 * Finnish
 * French
 * Hungarian
