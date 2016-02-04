@@ -12,11 +12,11 @@ To build natively on Linux, you will need a set of libraries set up. Since most 
 * `SDL2_ttf`
 * `speexdsp`
 * `fontconfig`
+* `jansson`
 
 Optional are:
 * `curl`
 * `openssl`
-* `jansson`
 
 ## Apt-Get (Debian, Ubuntu)
 
