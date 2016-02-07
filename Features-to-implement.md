@@ -10,7 +10,7 @@ The following is a list of features which can be implemented without any additio
 * A new first-time start up screen (or if install path is incorrect). Displays the status of the game, whether it can find install files, and a directory browser selection, see [#1648](https://github.com/OpenRCT2/OpenRCT2/issues/1648). Various changes may be required to allow the game to run without g1.dat and other RCT2 files (TTF fonts can be used).
 
 ## Cheats
-* Modify the weather cheat to use a drop down box to select weather.
+* ~~Modify the weather cheat to use a drop down box to select weather.~~
 * ~~Water all plants. (See peep_update_watering for help)~~
 * ~~Clear litter from all paths and empty all bins. (See peep_update_emptying_bin and peep_update_sweeping for help)~~
 * ~~Fix all broken scenery~~.
