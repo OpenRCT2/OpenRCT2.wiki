@@ -116,7 +116,7 @@ The vehicle types table starts at 19887C and its entries are allocated as follow
 |13|Steam Train|NRL||
 |14|Mouse Cars|WMOUSE||
 |15|Bumper Boats|BBOAT||
-|16|Wooden Roller Coaster Train (backwards)|PTCT1||
+|16|Wooden Roller Coaster Train (backwards)|(PTCT1)||
 |17|'Rocket' Cars|(RCKC)|Not the same coaster type, but otherwise equivalent|
 |18|Horses|STEEP1||
 |19|Sportscars|SPCAR||
