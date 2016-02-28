@@ -44,6 +44,11 @@ You will have to launch Steam with console enabled:
 ```
 steam -console
 ```
+If you're using OS X, this command is a little different. Assuming you have Steam installed in the default location, run:
+```
+/Applications/Steam.app/Contents/MacOS/steam_osx -console
+```
+
 You should now see additional "tab" in the top menu called `CONSOLE`. If you have `steam://` links installed, you can also try using [steam://open/console](steam://open/console)
 
 Once in console, execute this command:
