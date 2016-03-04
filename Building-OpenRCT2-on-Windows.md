@@ -5,13 +5,11 @@ Visual Studio 2015;
 An Active Internet Connection (For the first Build);  
 
 #Building  
+1. Check out the repository. This can be done using [GitHub Windows](https://windows.github.com/) or [other tools](https://help.github.com/articles/which-remote-url-should-i-use).
+2. Open a new PowerShell window and navigate to the repository.
+3. Run the setenv.ps1 script in the repository to setup your PowerShell environment for OpenRCT2 development. This will warn you of any missing applications required to build OpenRCT2.
+4. Run ```install``` to download the required dependencies to build OpenRCT2.
+5. Run ```build all``` to build all the required components for OpenRCT2.
+6. Run ```run``` to run OpenRCT2.
 
-First, Open Visual Studio, then select "Open Project from Source Control".  
-
-The tab on the right hand side of the window will change to "Team Explorer" and about half way down it should a section "Local Git Repositories".
-
-Select "Clone", and put this URL in: https://github.com/OpenRCT2/OpenRCT2.git and press "Clone"
-
-The Project (OpenRCT2) should now be listed - Double Click it, and open the project.
-
-Congratulations, you are now done! To compile, press the green play button at the top of the Window.
+These PowerShell scripts are stored in ```.\scripts\ps``` and have parameters. Once you have use the build script once, further development can be done within Visual Studio by opening ```openrct2.sln```. The build scripts have several commands allowing you to rebuild certain components such g2.dat or language files.
