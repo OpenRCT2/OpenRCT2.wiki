@@ -41,7 +41,7 @@ sudo dpkg -i libjansson4_2.7-1ubuntu1_i386.deb
 sudo dpkg -i libjansson-dev_2.7-1ubuntu1_i386.deb
 ```
 
-libpng
+###libpng###
 First, install libpng-dev. Now, OpenRCT2 needs libpng16-dev as well, but these are conflicting packages. To solve this, you will have to download and build them yourself. I've tested this with https://sourceforge.net/projects/libpng/files/libpng16/1.6.21/ but you can use the newest version at https://sourceforge.net/projects/libpng/files/libpng16/ if you so wish. 
 First, cd into /tmp (this will clear on reboot, so either compile it entirely without rebooting or put it somewhere else), and run:
 ```
