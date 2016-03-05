@@ -7,7 +7,7 @@
 |`autosave`|`0` (every minute), `1` (every 5 minutes), `2` (every 15 minutes), `3` (every 30 minutes), `4` (every hour),  `5` (never)|`1`|How often OpenRCT2 automatically saves. Will be saved as `autosave_YYYY_MM_DD_hh_mm_ss.sv6`|
 |`confirmation_prompt`|`true`, `false`|`false`|Show confirmation prompts, regardless of changes to scenario (typically, RCT2 only prompts if there have been changes). Also adds a prompt before closing the game.|
 |`construction_marker_colour`|`0` (white), `1` (translucent)|`0`|Changes the color of the construction marker.|
-|`currency_format`|`GBP`, `USD`, `FRF`, `DEM`, `JPY`, `ESP`, `ITL`, `NLG`, `SEK`, `EUR`, `KRW`, `RUB`, `CZK`|`GBP`|Changes what currency format is used. Purely visual, there is no exchange rate implementation.|
+|`currency_format`|`GBP`, `USD`, `FRF`, `DEM`, `JPY`, `ESP`, `ITL`, `NLG`, `SEK`, `EUR`, `KRW`, `RUB`, `CZK`, `HKD`, `TWD`, `CNY`|`GBP`|Changes what currency format is used. Purely visual, there is no exchange rate implementation.|
 |`edge_scrolling`|`true`, `false`|`true`|Whether or not the screen scrolls when the mouse is at the edge of the window|
 |`fullscreen_mode`|`0` (windowed), `1` (fullscreen, uses `fullscreen_height` and `fullscreen_width`), `2` (fullscreen, uses desktop resolution)|`0`|Whether or not the game is windowed or fullscreen, and which fullscreen mode to use|
 |`fullscreen_height`|any positive integer in pixels|native desktop resolution height (e.g. `1080` for 1920x1080)|Controls vertical size of game in fullscreen mode|
@@ -32,12 +32,14 @@
 |`date_format`|`DD/MM/YY`, `MM/DD/YY`, `YY/MM/DD`, `YY/DD/MM`|`DD/MM/YY`|Changes what date format is used|
 |`auto_staff`|`true`, `false`|`false`|Whether or not to automatically place newly hired staff members|
 |`handymen_mow_default`|`true`, `false`|`false`|Whether or not to make newly hired handymen mow grass by default|
+|`default_inspection_interval`|`0` (every 10 minutes), `1` (every 20 minutes), `2` (every 30 minutes), `3` (every 45 minutes), `4` (every hour), `5` (every 2 hours), `6` (never)|`2`|Sets the default inspection interval|
 |`last_run_version`|the last OpenRCT2 version|any string, in double quotes|Stores the last known version of OpenRCT2|
 |`invert_viewport_drag`|`false`, `true`|`false`|Whether or not to invert mouse dragging of the viewport|
 |`load_save_sort`|`0` (name, ascending), `1` (name, descending), `2` (date, ascending), `3` (date, descending)|`0`|The sorting order to use in the native load/save dialogs|
 |`minimize_fullscreen_focus_loss`|`true`, `false`|`true`|Whether or not to minimize the game if focus is lost while in fullscreen mode|
 |`day_night_cycle`|`true`, `false`|`false`|Whether or not to cycle between day and night. Doesn't seem to do anything yet.|
 |`upper_case_banners`|`true`, `false`|`false`|Whether or not to display banners in uppercase, like in RCT1|
+|`disable_lightning_effect`|`true`, `false`|`false`|Disables the lightning effect during a thunderstorm|
 |`allow_loading_with_incorrect_checksum`|`true`, `false`|`false`|Whether or not to allow OpenRCT2 to load files that have incorrect checksum values. Required for opening files from RCT2 Mini Game|
 |`steam_overlay_pause`|`true`, `false`|`true`|Whether or not to pause the game if OpenRCT2 detects Steam's overlay open|
 |`window_scale`|any positive number, in 0.25 increments|`1.00`|The amount to scale the game by. Most useful when playing in extreme resolutions.|
@@ -64,12 +66,13 @@
 ## [sound]
 |option|legal values|default|description|
 |------|------------|-------|-----------|
-|`title_music`|`0` (disabled), `1` (RCT1 theme), `2` (RCT2 theme), `3` (random)|`2`|What music to use on the main menu. `1` and `3` require that you copy `data\css17.dat` from your RCT1 installation to `data\css50.dat` in your RCT2 installation.|
-|`sound`|`true`, `false`|`true`|Whether or not to play game sounds and music|
-|`ride_music`|`true`, `false`|`true`|Whether or not to play ride music|
-|`audio_focus`|`true`, `false`|`false`|Whether or not to mute the game if the window loses focus|
 |`master_volume`|any integer between 0 and 100|`100`|Controls the master volume of the game|
-|`music_volume`|any integer between 0 and 100|`100`|Controls the volume of music in-game|
+|`title_music`|`0` (disabled), `1` (RCT1 theme), `2` (RCT2 theme), `3` (random)|`2`|What music to use on the main menu. `1` and `3` require that you copy `data\css17.dat` from your RCT1 installation to `data\css50.dat` in your RCT2 installation.|
+|`sound`|`true`, `false`|`true`|Whether or not to play game sounds|
+|`sound_volume`|any integer between 0 and 100|`100`|Controls the sound volume of the game|
+|`ride_music`|`true`, `false`|`true`|Whether or not to play ride music|
+|`ride_music_volume`|any integer between 0 and 100|`100`|Controls the ride music volume of the game|
+|`audio_focus`|`true`, `false`|`false`|Whether or not to mute the game if the window loses focus|
 |`audio_device`|`""`, the name of a audio device on your computer, in quotes|`""` (Default sound device)|The name of the audio device on your computer that OpenRCT2 will use|
 
 ##[twitch]
