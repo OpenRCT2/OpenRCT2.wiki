@@ -20,9 +20,11 @@ The cheats menu is where one can find many of the newly implemented features in 
 | Bathroom | Gives guests either the minimum or maximum need for the bathroom. |
 | Preferred Intensity | Sets each guest's preferred intensity to either less than 15 or more than 1 |
 | Give All Guests | Give every guest +1K money, a park map, a balloon, an umbrella or any combination of the four. |
+| Guests ignore intensitets | Guests ride every attraction even if the intensity is extremely high. |
+| Disable vandalism | Disables the ability for guests to vandalize the parks benches, litter bins and lamps. |
 | Large Tram | Sends 250 guests towards the park. |
 | Remove Guests | Removes all the guests from your park and closes all attractions.
-| EXPLODE!!! | Some of the guests in your park start exploding. Pressing the button repeatedly increases the number of guests that explode. |
+| EXPLODE!!! | Some of the guests in your park start exploding. Pressing the button repeatedly increases the number of guests that explode (Spamming the button might cause the game to crash!) |
 
 ### Park Cheats
 | Cheat | Usage |
@@ -30,14 +32,13 @@ The cheats menu is where one can find many of the newly implemented features in 
 | Close Park / Open Park | Forces the park to close or open. |
 | Park Parameters... | Opens the park parameters options from the scenario editor. |
 | Sandbox Mode | See [Sandbox Mode](https://github.com/OpenRCT2/OpenRCT2/wiki/Sandbox-Mode). _**WARNING:** Many features associated with this cheat are still buggy, use at your own risk._|
-| Zero Clearance | Activates the Zero Clearance tool. Click on a tile to zero clearance for objects on that tile. **WARNING:** Very buggy. And soon to be replaced. |
+| Disable Clearance checks | Allows you to build stuff on top of each other as it disables the "X in the way" message. |
 | Unlock All Prices | Toggles RCT1-style pricing (e.g. both ride price and entrance price) |
 | Force Park Rating | If the box is checked, keeps the park rating at the specified value. |
 | Win scenario | Win the scenario regardless of if the objective has been completed. |
 | Goal: Have fun! | Set the scenario goal to _Have fun!_ |
-| Freeze Climate | Disables weather changes. |
-| Force Sun | Makes the weather sunny. |
-| Force Thunder | Makes the weather stormy. |
+| Freeze Climate | Disables weather changes and freezes the selected weather. |
+| Force Weather | Forces the specific weather to be used. |
 | Clear Grass | Makes the grass look like a finely groomed golf green. |
 | Mowed Grass | Makes the grass look like it has been mowed by handymen (shows the stripes). |
 | Water Plants | Waters all flowers and plants in the park. |
@@ -50,8 +51,11 @@ The cheats menu is where one can find many of the newly implemented features in 
 | ------| ----- |
 | Renew Rides | Sets the reliability of all rides to 100% and resets their built date to "this year". |
 | Fix All Rides | Fixes all broken down rides. |
-| All Destructable | Allows all pre-existing rides in the park to be edited. |
-| Reset Crash Status | Reset the crash status of a ride so that it doesn't "look unsafe" to peeps. |
+| All Destructible | Some scenarios disable editing of some of the rides already in the park. This cheat lifts the restriction. |
+| Reset Crash Status | Resets the crash history of a ride, so guests will not complain that its unsafe. |
+| 10 min. inspections | Set all rides in the parks inspection interval to 10 minutes. |
+| Show vehicles from other track types | Makes it possible to change vehicles on a ride to all the available in the game (buggy, use with caution!) |
+| Show all operating modes | Makes it possible to change your rides operation modes to all the available in the game (buggy, use with caution!) |
 | Allow Building in Pause Mode | Allows most building actions in pause mode. _**NOTE:** Due to some original functions not being decompiled yet, not all actions are allowed in pause mode. This is a known limitation that will be fixed when the game is 100% decompiled._ |
 | Disable Brakes Failures | Disables ride breakdowns and crashes due to brake failure. |
 | Disable All Breakdowns | Prevents rides from breaking down. |
