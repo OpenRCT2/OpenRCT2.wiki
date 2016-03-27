@@ -39,6 +39,7 @@ Ensure that you do not work on something that someone else is already working on
 * [[Building OpenRCT2 on Linux]]
 * [[Building OpenRCT2 on Gentoo Linux]]
 * [ArchLinux AUR Package](https://aur.archlinux.org/packages/openrct2-git/)
+* [PPA for Ubuntu/Debian](https://launchpad.net/~openrct2/+archive/ubuntu/nightly)
 
 ### Decompiling
 * [[Decompiling Tips IDA]]
