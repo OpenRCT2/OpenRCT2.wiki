@@ -81,14 +81,12 @@ cp -R "$INSTALLDIR/Data/" "$EXTRACTDIR/Minimum/Data"
 mv "$EXTRACTDIR/Minimum" "$EXTRACTDIR/RCT2"
 ```
 
-# Putting assets in proper places
+# Letting openrct2 know the game path
 
-As of 2015-10-07, the game still need the `openrct2.exe` provided with the project, it has to be available in your current directory.
+On first launch of openrct2 it will launch a dialog box asking you to provide a path of your assets. On Linux it will use either `zenity` or `kdialog`, it will fail if these are not available.
 
-Regardless of how have you installed the game in the first place, in your current directory you also need to have following paths (they can be symlinked) available:
-* `data` -> `OpenRCT2/data`
-* `Data` -> `RCT2/Data`
-* `ObjData` -> `RCT2/ObjData`
-* `Scenarios` -> `RCT2/Scenarios`
-* `Tracks` -> `RCT2/Tracks`
-* `Landscapes` -> `RCT2/Landscapes`
+If it fails for you for some reason or you would like to change the path used, you can use `set-rct2` command of openrct2:
+
+```
+openrct2 set-rct2 /your/path/to/data
+```
