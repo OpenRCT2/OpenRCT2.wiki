@@ -56,7 +56,7 @@ The cheats menu is where one can find many of the newly implemented features in 
 | 10 min. inspections | Set all rides in the parks inspection interval to 10 minutes. |
 | Show vehicles from other track types | Makes it possible to change vehicles on a ride to all the available in the game (buggy, use with caution!) |
 | Show all operating modes | Makes it possible to change your rides operation modes to all the available in the game (buggy, use with caution!) |
-| Allow Building in Pause Mode | Allows most building actions in pause mode. _**NOTE:** Due to some original functions not being decompiled yet, not all actions are allowed in pause mode. This is a known limitation that will be fixed when the game is 100% decompiled._ |
+| Allow Building in Pause Mode | Allows building actions in pause mode |
 | Disable Brakes Failures | Disables ride breakdowns and crashes due to brake failure. |
 | Disable All Breakdowns | Prevents rides from breaking down. |
 | Allow Lift Hills and Launch Speeds up to 255mph/410km/h | Allows faster lift and launch speeds than the game will normally allow. |
