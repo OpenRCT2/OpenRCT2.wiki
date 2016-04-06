@@ -59,4 +59,4 @@ The cheats menu is where one can find many of the newly implemented features in 
 | Allow Building in Pause Mode | Allows building actions in pause mode |
 | Disable Brakes Failures | Disables ride breakdowns and crashes due to brake failure. |
 | Disable All Breakdowns | Prevents rides from breaking down. |
-| Allow Lift Hills and Launch Speeds up to 255mph/410km/h | Allows faster lift and launch speeds than the game will normally allow. |
+| Unlock operating limits | Allows faster lift and launch speeds up to 255mph/410km/h than the game will normally not allow. |
