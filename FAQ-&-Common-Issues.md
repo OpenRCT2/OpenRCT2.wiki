@@ -17,3 +17,6 @@ To close the console, one may do any of the following:
 * press the key between the _tab_ and _escape_ keys<sup>1</sup>
 
 <sup>1</sup>_(On US keyboards, this key is labelled with the ` (grave) and ~ (tilde) symbols. Other layouts will most likely have different symbols printed on them, or might require pressing twice or together with the Alt Gr function key.)_
+
+### Why doesn't OpenRCT2 use UDP for multiplayer?
+With UDP, packets can easily arrive in the wrong order or not at all. The advantage is lower overhead. TCP solves the mentioned problems at protocol level. And since OpenRCT2 does not send that much updates (it doesn't send peep positions for example, those are calculated by the clients) the higher overhead of TCP is not a problem.
