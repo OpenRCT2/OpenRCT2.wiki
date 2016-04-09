@@ -67,9 +67,13 @@ There are a lot of small files and it can take a while to download them all, eve
 
 ## Retail
 
-Use `wine` to execute Windows installer if there is any or copy the files if they are available like that.
+Use `wine` to execute Windows installer if there is any, use `unshield` on the installer or copy the files if they are available like that.
 
-If the retail copy uses a Windows InstallShield installer, then it is possible to extract the necessary data without wine using a program called [unshield](https://github.com/twogood/unshield). For the instructions below, I'm going to assume that `$INSTALLDIR` is the directory where the disc is mounted and `$EXTRACTDIR` is the directory you want the extracted data to go. You can set these as a bash variable (ex. `INSTALLDIR=/path/to/installer`) or just replace them before running.
+If the retail copy uses a Windows InstallShield installer, then it is possible to extract the necessary data without wine using a program called [unshield](https://github.com/twogood/unshield). It should be available as a package for your system, consult with you package manager.
+
+Alternatively, you can follow instructions below on obtaining `unshield` manually.
+
+For the instructions below, I'm going to assume that `$INSTALLDIR` is the directory where the disc is mounted and `$EXTRACTDIR` is the directory you want the extracted data to go. You can set these as a bash variable (ex. `INSTALLDIR=/path/to/installer`) or just replace them before running.
 
 First download [unshield](https://github.com/twogood/unshield) and `cd` into it. Then run the following commands:
 
