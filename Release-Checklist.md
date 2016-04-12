@@ -2,28 +2,28 @@
 
 - [ ] branch `develop` into `pre-release`
 - [ ] on `pre-release` cherry-pick/merge only bug fixes or translations
-  - [ ] change https://github.com/OpenRCT2/OpenRCT2/blob/develop/src/version.h
-  - [ ] change https://github.com/OpenRCT2/OpenRCT2/blob/**pre-release**/distribution/readme.txt#L2
-  - [ ] change https://github.com/OpenRCT2/OpenRCT2/blob/**pre-release**/distribution/changelog.txt#L1
-  - [ ] update https://github.com/OpenRCT2/OpenRCT2/blob/**pre-release**/distribution/known_issues.txt
+  - [ ] change [pre-release/src/version.h](https://github.com/OpenRCT2/OpenRCT2/blob/pre-release/src/version.h)
+  - [ ] change [pre-release/distribution/readme.txt](https://github.com/OpenRCT2/OpenRCT2/blob/pre-release/distribution/readme.txt#L2)
+  - [ ] change [pre-release/distribution/changelog.txt](https://github.com/OpenRCT2/OpenRCT2/blob/pre-release/distribution/changelog.txt#L1)
+  - [ ] update [pre-release/distribution/known_issues.txt](https://github.com/OpenRCT2/OpenRCT2/blob/pre-release/distribution/known_issues.txt)
 - [ ] tag `pre-release` with `v{version}-rc1`
 - [ ] release first release candidate
 - [ ] commit major bugs fixes to `pre-release`
 - [ ] tag `pre-release` with `v{version}-rc2`
 - [ ] release second release candidate
 - [ ] merge `pre-release` to `master`
-  - [ ] update the table in https://github.com/OpenRCT2/OpenRCT2/blob/**master**/readme.md with link to new appveyor
+  - [ ] update the table in [master/readme.md](https://github.com/OpenRCT2/OpenRCT2/blob/master/readme.md) with link to new appveyor (as part of merge)
 - [ ] tag `master` with `v{version}`
 - [ ] merge `master` back to `develop`
 - on `develop`:
-  - [ ] change https://github.com/OpenRCT2/OpenRCT2/blob/develop/src/version.h
-  - [ ] change https://github.com/OpenRCT2/OpenRCT2/blob/develop/debian/changelog#L1
-  - [ ] change https://github.com/OpenRCT2/OpenRCT2/blob/develop/distribution/readme.txt#2L
-  - [ ] change https://github.com/OpenRCT2/OpenRCT2/blob/develop/distribution/changelog.txt#L1
-  - [ ] change https://github.com/OpenRCT2/OpenRCT2/blob/develop/scripts/ps/appveyor_run.ps1#L24
-  - [ ] change https://github.com/OpenRCT2/OpenRCT2/blob/develop/.travis.yml#L11
-  - [ ] change https://github.com/OpenRCT2/OpenRCT2/blob/develop/CMakeLists.txt#L249
-  - [ ] change https://github.com/OpenRCT2/OpenRCT2/blob/develop/appveyor.yml#L1 and make sure appveyor respects it
+  - [ ] change [develop/src/version.h](https://github.com/OpenRCT2/OpenRCT2/blob/develop/src/version.h)
+  - [ ] change [develop/debian/changelog](https://github.com/OpenRCT2/OpenRCT2/blob/develop/debian/changelog#L1)
+  - [ ] change [develop/distribution/readme.txt](https://github.com/OpenRCT2/OpenRCT2/blob/develop/distribution/readme.txt#2L)
+  - [ ] change [develop/distribution/changelog.txt](https://github.com/OpenRCT2/OpenRCT2/blob/develop/distribution/changelog.txt#L1)
+  - [ ] change [develop/scripts/ps/appveyor_run.ps1](https://github.com/OpenRCT2/OpenRCT2/blob/develop/scripts/ps/appveyor_run.ps1#L24)
+  - [ ] change [develop/.travis.yml](https://github.com/OpenRCT2/OpenRCT2/blob/develop/.travis.yml#L11)
+  - [ ] change [develop/CMakeLists.txt](https://github.com/OpenRCT2/OpenRCT2/blob/develop/CMakeLists.txt#L249)
+  - [ ] change [develop/appveyor.yml](https://github.com/OpenRCT2/OpenRCT2/blob/develop/appveyor.yml#L1) and make sure appveyor respects it
 - post release:
   - [ ] update stickied thread on reddit https://www.reddit.com/r/openrct2/
   - [ ] podcast
