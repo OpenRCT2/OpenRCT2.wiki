@@ -17,7 +17,7 @@
 - [ ] merge `master` back to `develop`
 - on `develop`:
   - [ ] change [develop/src/version.h](https://github.com/OpenRCT2/OpenRCT2/blob/develop/src/version.h)
-  - [ ] change [develop/debian/changelog](https://github.com/OpenRCT2/OpenRCT2/blob/develop/debian/changelog#L1)
+  - [ ] change [develop/debian/changelog](https://github.com/OpenRCT2/OpenRCT2/blob/develop/debian/changelog#L1) (including branch name)
   - [ ] change [develop/distribution/readme.txt](https://github.com/OpenRCT2/OpenRCT2/blob/develop/distribution/readme.txt#2L)
   - [ ] change [develop/distribution/changelog.txt](https://github.com/OpenRCT2/OpenRCT2/blob/develop/distribution/changelog.txt#L1)
   - [ ] change [develop/scripts/ps/appveyor_run.ps1](https://github.com/OpenRCT2/OpenRCT2/blob/develop/scripts/ps/appveyor_run.ps1#L24)
