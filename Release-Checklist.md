@@ -15,7 +15,7 @@
 - [ ] merge `pre-release` to `master`
   - [ ] update the table in [master/readme.md](https://github.com/OpenRCT2/OpenRCT2/blob/master/readme.md) with link to new appveyor (as part of merge)
 - [ ] tag `master` with `v{version}`
-- [ ] merge `master` back to `develop`
+- [ ] merge `master` back to `develop`. Note: Ensure we don't overwrite the changes made in the following files.
 - on `develop`:
   - [ ] change [develop/src/version.h](https://github.com/OpenRCT2/OpenRCT2/blob/develop/src/version.h)
   - [ ] change [develop/debian/changelog](https://github.com/OpenRCT2/OpenRCT2/blob/develop/debian/changelog#L1) (including branch name)
