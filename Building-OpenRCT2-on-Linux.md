@@ -41,37 +41,6 @@ sudo dpkg -i libjansson4_2.7-1ubuntu1_i386.deb
 sudo dpkg -i libjansson-dev_2.7-1ubuntu1_i386.deb
 ```
 
-###libpng###
-
-You can probably get working libpng from here: https://github.com/dimensio/libpng16-deb or from our PPA: https://launchpad.net/~openrct2/+archive/ubuntu/nightly which I (janisozaur) maintain.
-
-If this does not work for you, try manual installation.
-
-####Manual installation####
-First, install libpng-dev. Now, OpenRCT2 needs libpng16-dev as well, but these are conflicting packages. To solve this, you will have to download and build them yourself. I've tested this with https://sourceforge.net/projects/libpng/files/libpng16/1.6.21/ but you can use the newest version at https://sourceforge.net/projects/libpng/files/libpng16/ if you so wish. 
-First, cd into /tmp (this will clear on reboot, so either compile it entirely without rebooting or put it somewhere else), and run:
-```
-wget https://sourceforge.net/projects/libpng/files/libpng16/1.6.21/libpng-1.6.21.tar.xz/download
-```
-Figure out what it saved that as, and tar -xvf it. Here's an example
-```
-tar -xvf libpng-1.6.21.tar.xz\?r\=https%3A%2%2Fsourceforge.net%2Fprojects%2Flibpng%2Ffiles%2Flibpng16%2F1.6.21%2F
-```
-Now, continue on
-```
-cd libpng-1.6.21
-./configure
-```
-Find out what libraries this will error because you havn't installed and install them. For me, debian jessie gave no issues, but a peppermint VM it needed the zlib1g-dev package (saying it needed zlib)
-```
-make check
-sudo make install
-```
-Now you should have these libraries.  
-[verifcation: - please try verifying this
-varified built libpng & RCT2 & ran on Debian Jessie 32-bit
-varified built libpng but RCT2 nor libpng/rct2 run on Peppermint virtualboxed 64-bit]
-
 ## pacman/yaourt (Arch)
 
 This solution is tested continuously with our own dockerfile and then travis.
