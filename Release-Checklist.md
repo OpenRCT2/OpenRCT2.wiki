@@ -29,3 +29,4 @@
   - [ ] update stickied thread on reddit https://www.reddit.com/r/openrct2/
   - [ ] podcast
   - [ ] announce on /r/rct
+  - [ ] update https://github.com/OpenRCT2/openrct2.github.io
