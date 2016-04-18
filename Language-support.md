@@ -29,19 +29,20 @@ The languages that are available in OpenRCT2:
 * German
 * Traditional Chinese
 * Korean 
+* Swedish
+* French
+* Spanish
+* (Brazilian) Portuguese
 
 **Work In Progress**
 * Finnish
-* French
 * Hungarian
 * Italian
 * Japanese
 * Russian
-* Spanish
 * Simplified Chinese
-* Swedish
 * Polish
-* (Brazilian) Portuguese
+
 
 As OpenRCT2 supports UTF-8 now, translations in any language should work. However, specific support for non-Latin languages will have to be added per language, as it needs a specific font and outlining.
 
