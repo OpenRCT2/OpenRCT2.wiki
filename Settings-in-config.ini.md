@@ -37,7 +37,7 @@
 |`invert_viewport_drag`|`false`, `true`|`false`|Whether or not to invert mouse dragging of the viewport|
 |`load_save_sort`|`0` (name, ascending), `1` (name, descending), `2` (date, ascending), `3` (date, descending)|`0`|The sorting order to use in the native load/save dialogs|
 |`minimize_fullscreen_focus_loss`|`true`, `false`|`true`|Whether or not to minimize the game if focus is lost while in fullscreen mode|
-|`day_night_cycle`|`true`, `false`|`false`|Whether or not to cycle between day and night. Doesn't seem to do anything yet.|
+|`day_night_cycle`|`true`, `false`|`false`|Whether or not to cycle between day and night.|
 |`upper_case_banners`|`true`, `false`|`false`|Whether or not to display banners in uppercase, like in RCT1|
 |`disable_lightning_effect`|`true`, `false`|`false`|Disables the lightning effect during a thunderstorm|
 |`allow_loading_with_incorrect_checksum`|`true`, `false`|`false`|Whether or not to allow OpenRCT2 to load files that have incorrect checksum values. Required for opening files from RCT2 Mini Game|
