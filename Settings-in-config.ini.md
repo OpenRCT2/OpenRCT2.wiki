@@ -3,12 +3,12 @@
 ## [general]
 |option|legal values|default|description|
 |------|------------|-------|-----------|
-|`always_show_gridlines`|`true`, `false`|`false`|Whether or not to show the gridlines for each tile|
+|`always_show_gridlines`|`true`, `false`|`false`|Show the gridlines for each tile|
 |`autosave`|`0` (every minute), `1` (every 5 minutes), `2` (every 15 minutes), `3` (every 30 minutes), `4` (every hour),  `5` (never)|`1`|How often OpenRCT2 automatically saves. Will be saved as `autosave_YYYY_MM_DD_hh_mm_ss.sv6`|
 |`confirmation_prompt`|`true`, `false`|`false`|Show confirmation prompts, regardless of changes to scenario (typically, RCT2 only prompts if there have been changes). Also adds a prompt before closing the game.|
 |`construction_marker_colour`|`0` (white), `1` (translucent)|`0`|Changes the color of the construction marker.|
 |`currency_format`|`GBP`, `USD`, `FRF`, `DEM`, `JPY`, `ESP`, `ITL`, `NLG`, `SEK`, `EUR`, `KRW`, `RUB`, `CZK`, `HKD`, `TWD`, `CNY`|`GBP`|Changes what currency format is used. Purely visual, there is no exchange rate implementation.|
-|`edge_scrolling`|`true`, `false`|`true`|Whether or not the screen scrolls when the mouse is at the edge of the window|
+|`edge_scrolling`|`true`, `false`|`true`|Scrolls the screen when the mouse cursor is at the edge of the window|
 |`fullscreen_mode`|`0` (windowed), `1` (fullscreen, uses `fullscreen_height` and `fullscreen_width`), `2` (fullscreen, uses desktop resolution)|`0`|Whether or not the game is windowed or fullscreen, and which fullscreen mode to use|
 |`fullscreen_height`|any positive integer in pixels|native desktop resolution height (e.g. `1080` for 1920x1080)|Controls vertical size of game in fullscreen mode|
 |`fullscreen_width`|any positive integer in pixels|native desktop resolution width (e.g. `1920` for 1920x1080)|Controls horizontal size of game in fullscreen mode|
@@ -16,49 +16,49 @@
 |`landscape_smoothing`|`true`, `false`|`true`|Whether or not the transitions between two different land types should be "smoothed"|
 |`language`|`en-GB`, `en-US`, `de-DE`, `nl-NL`, `fr-FR`, `hu-HU`, `pl-PL`, `es-ES`, `sv-SE`, `it-IT`, `pt-BR`, `zh-Hant`, `zh-Hans`, `fi-FI`, `ko`, `ru-RU`, `cz-CZ`, `jp-JP`|`en-GB`|Changes what language is used|
 |`measurement_format`|`IMPERIAL`, `METRIC`, `SI`|`METRIC`|Changes what measurement format is used for distances, speed, etc.|
-|`play_intro`|`true`, `false`|`false`|Whether or not to play the intro movie|
-|`save_plugin_data`|`true`, `false`|`false`|Whether or not to save custom object data in scenarios and save games. If a player opens a scenario with custom object data that they do not have, and that object is embedded in the scenario file, the game will automatically install it for them.|
-|`debugging_tools`|`true`, `false`|`false`|Whether or not to enable debugging tools|
-|`screenshot_format`|`PNG`, `BMP`|`PNG`|What format to save screenshots in. You should typically not need to change this.|
-|`show_height_as_units`|`true`, `false`|`false`|Whether or not to show height as either generic units or in whatever format is specified by `measurement_format`|
+|`play_intro`|`true`, `false`|`false`|Plays the intro movie on startup|
+|`save_plugin_data`|`true`, `false`|`false`|Save custom object data in scenarios and save games. If a player opens a scenario with custom object data that they do not have, and that object is embedded in the scenario file, the game will automatically install it for them.|
+|`debugging_tools`|`true`, `false`|`false`|Enable debugging tools|
+|`screenshot_format`|`PNG`, `BMP`|`PNG`|Set format to save screenshots in. You should typically not need to change this.|
+|`show_height_as_units`|`true`, `false`|`false`|Show height as generic units instead of format specified by `measurement_format`|
 |`temperature_format`|`CELSIUS`, `FAHRENHEIT`|`CELSIUS`|Changes what format the temperature is displayed in|
 |`window_height`|any positive integer in pixels|`480`|Controls vertical size of game in windowed mode|
 |`window_snap_proximity`|`0` (disabled), any positive integer in pixels|`5`|Determines if in-game windows snap to each other, and if so at what distance|
 |`window_width`|any positive integer in pixels|`640`|Controls horizontal size of game in windowed mode|
-|`hardware_display`|`true`, `false`|`false`|Whether or not to use the GPU for graphics instead of the CPU|
-|`uncap_fps`|`true`, `false`|`false`|Whether or not to limit the FPS|
-|`test_unfinished_tracks`|`true`, `false`|`false`|Whether or not to allow testing of incomplete circuits. Does not work when the coaster is in block section mode.|
-|`no_test_crashes`|`true`, `false`|`false`|Whether or not trains will crash while the coaster is in test mode|
+|`hardware_display`|`true`, `false`|`false`|Use the GPU for graphics instead of the CPU|
+|`uncap_fps`|`true`, `false`|`false`|Disables FPS limit|
+|`test_unfinished_tracks`|`true`, `false`|`false`|Allow testing of incomplete circuits. Does not work when the coaster is in block section mode.|
+|`no_test_crashes`|`true`, `false`|`false`|Disables train crashes while a coaster is in test mode|
 |`date_format`|`DD/MM/YY`, `MM/DD/YY`, `YY/MM/DD`, `YY/DD/MM`|`DD/MM/YY`|Changes what date format is used|
-|`auto_staff`|`true`, `false`|`false`|Whether or not to automatically place newly hired staff members|
-|`handymen_mow_default`|`true`, `false`|`false`|Whether or not to make newly hired handymen mow grass by default|
+|`auto_staff`|`true`, `false`|`false`|Automatically place newly hired staff members|
+|`handymen_mow_default`|`true`, `false`|`false`|Newly hired handymen mow grass by default (RCT1 behavior)|
 |`default_inspection_interval`|`0` (every 10 minutes), `1` (every 20 minutes), `2` (every 30 minutes), `3` (every 45 minutes), `4` (every hour), `5` (every 2 hours), `6` (never)|`2`|Sets the default inspection interval|
 |`last_run_version`|the last OpenRCT2 version|any string, in double quotes|Stores the last known version of OpenRCT2|
-|`invert_viewport_drag`|`false`, `true`|`false`|Whether or not to invert mouse dragging of the viewport|
+|`invert_viewport_drag`|`false`, `true`|`false`|Invert mouse dragging of the viewport|
 |`load_save_sort`|`0` (name, ascending), `1` (name, descending), `2` (date, ascending), `3` (date, descending)|`0`|The sorting order to use in the native load/save dialogs|
-|`minimize_fullscreen_focus_loss`|`true`, `false`|`true`|Whether or not to minimize the game if focus is lost while in fullscreen mode|
-|`day_night_cycle`|`true`, `false`|`false`|Whether or not to cycle between day and night.|
-|`upper_case_banners`|`true`, `false`|`false`|Whether or not to display banners in uppercase, like in RCT1|
-|`disable_lightning_effect`|`true`, `false`|`false`|Disables the lightning effect during a thunderstorm|
-|`allow_loading_with_incorrect_checksum`|`true`, `false`|`false`|Whether or not to allow OpenRCT2 to load files that have incorrect checksum values. Required for opening files from RCT2 Mini Game|
-|`steam_overlay_pause`|`true`, `false`|`true`|Whether or not to pause the game if OpenRCT2 detects Steam's overlay open|
+|`minimize_fullscreen_focus_loss`|`true`, `false`|`true`|Minimize the game if focus is lost while in fullscreen mode|
+|`day_night_cycle`|`true`, `false`|`false`|Cycle between day and night.|
+|`upper_case_banners`|`true`, `false`|`false`|Display banners in uppercase (RCT1 behavior)|
+|`disable_lightning_effect`|`true`, `false`|`false`|Disables lightning effect during a thunderstorm|
+|`allow_loading_with_incorrect_checksum`|`true`, `false`|`false`|Allow OpenRCT2 to load files that have incorrect checksum values. Required for opening files from RCT2 Mini Game|
+|`steam_overlay_pause`|`true`, `false`|`true`|Pause the game if OpenRCT2 detects Steam's overlay open|
 |`window_scale`|any positive number, in 0.25 increments|`1.00`|The amount to scale the game by. Most useful when playing in extreme resolutions.|
-|`show_fps`|`true`, `false`|`false`|Whether or not the show the FPS in-game|
-|`trap_cursor`|`true`, `false`|`false`|Whether or not to keep the cursor in the window|
-|`auto_open_shops`|`true`, `false`|`false`|Whether or not to automatically open shops and stalls|
+|`show_fps`|`true`, `false`|`false`|Show the FPS in-game|
+|`trap_cursor`|`true`, `false`|`false`|Keep the cursor in the window|
+|`auto_open_shops`|`true`, `false`|`false`|Automatically open shops and stalls when placed|
 |`scenario_select_mode`|`0` (difficulty level), `1` (source game)|`1`|Determines whether to sort scenarios into tabs by their difficulty (RCT2 behavior) or their source game (RCT1 behavior)|
-|`scenario_unlocking_enabled`|`true`, `false`|`true`|Whether or not to enable scenario unlocking (RCT1 behavior)|
-|`scenario_hide_mega_park`|`true`, `false`|`true`|Whether or not to hide Mega Park|
+|`scenario_unlocking_enabled`|`true`, `false`|`true`|Enable scenario unlocking (RCT1 behavior)|
+|`scenario_hide_mega_park`|`true`, `false`|`true`|Hide Mega Park from scenario list|
 
 ## [interface]
 |option|legal values|default|description|
 |------|------------|-------|-----------|
-|`toolbar_show_finances`|`true`, `false`|`false`|Whether or not to show a separate button for the finance window in the toolbar|
-|`toolbar_show_research`|`true`, `false`|`true`|Whether or not to show a separate button for the research and development window in the toolbar|
-|`toolbar_show_cheats`|`true`, `false`|`false`|Whether or not to show a separate button for the cheat window in the toolbar|
-|`toolbar_show_news`|`true`, `false`|`false`|Whether or not to show a separate button for the recent news window in the toolbar|
-|`select_by_track_type`|`true`, `false`|`false`|Whether or not to allow switching train type on roller coasters that share the same track type (like in RCT1)|
-|`console_small_font`|`true`, `false`|`false`|If enabled, the in-game console will use a different font in place of the standard RCT font|
+|`toolbar_show_finances`|`true`, `false`|`false`|Show a separate button for the finance window in the toolbar|
+|`toolbar_show_research`|`true`, `false`|`true`|Show a separate button for the research and development window in the toolbar|
+|`toolbar_show_cheats`|`true`, `false`|`false`|Show a separate button for the cheat window in the toolbar|
+|`toolbar_show_news`|`true`, `false`|`false`|Show a separate button for the recent news window in the toolbar|
+|`select_by_track_type`|`true`, `false`|`false`|Allow switching train type on roller coasters that share the same track type (RCT1 behavior)|
+|`console_small_font`|`true`, `false`|`false`|Use different font for in-game console in place of the standard RCT font|
 |`current_theme`|`"*RCT2"`, `"*RCT1"`, the name of a custom theme, in quotes|`"*RCT2"`|Controls what color scheme is used for the GUI|
 |`current_title_sequence`|`"*OPENRCT2"`, `"*RCT2"`, `*RCT1`, `*RCT1AA`, `*RCT1AALL`,  the name of a custom sequence, in quotes|`"*OPENRCT2"`|The park sequence to use on the title screen|
 |`object_selection_filter_flags`|varies|`2031`|Stores the flags for the filters in the object selection window|
@@ -68,22 +68,22 @@
 |------|------------|-------|-----------|
 |`master_volume`|any integer between 0 and 100|`100`|Controls the master volume of the game|
 |`title_music`|`0` (disabled), `1` (RCT1 theme), `2` (RCT2 theme), `3` (random)|`2`|What music to use on the main menu. `1` and `3` require that you copy `data\css17.dat` from your RCT1 installation to `data\css50.dat` in your RCT2 installation.|
-|`sound`|`true`, `false`|`true`|Whether or not to play game sounds|
+|`sound`|`true`, `false`|`true`|Play game sounds|
 |`sound_volume`|any integer between 0 and 100|`100`|Controls the sound volume of the game|
-|`ride_music`|`true`, `false`|`true`|Whether or not to play ride music|
+|`ride_music`|`true`, `false`|`true`|Play ride music|
 |`ride_music_volume`|any integer between 0 and 100|`100`|Controls the ride music volume of the game|
-|`audio_focus`|`true`, `false`|`false`|Whether or not to mute the game if the window loses focus|
+|`audio_focus`|`true`, `false`|`false`|Mute the game if the window loses focus|
 |`audio_device`|`""`, the name of a audio device on your computer, in quotes|`""` (Default sound device)|The name of the audio device on your computer that OpenRCT2 will use|
 
 ##[twitch]
 |option|legal values|default|description|
 |------|------------|-------|-----------|
 |`channel`|any valid TwitchTV channel name, in quotes|`""` (empty string)|The name of the TwitchTV channel that will be used for Twitch integration|
-|`follower_peep_names`|`true`, `false`|`true`|Whether or not to name peeps after channel followers|
-|`follower_peep_tracking`|`true`, `false`|`false`|Whether or not to automatically track peeps that are channel followers|
-|`chat_peep_names`|`true`, `false`|`true`|Whether or not to name peeps after users in channel chat|
-|`chat_peep_tracking`|`true`, `false`|`true`|Whether or not to automatically track peeps that are in channel chat|
-|`news`|`true`, `false`|`false`|Whether or not to display in-game news items from channel chat that start with "!news"|
+|`follower_peep_names`|`true`, `false`|`true`|Name to name peeps after channel followers|
+|`follower_peep_tracking`|`true`, `false`|`false`|Automatically track peeps that are channel followers|
+|`chat_peep_names`|`true`, `false`|`true`|Name peeps after users in channel chat|
+|`chat_peep_tracking`|`true`, `false`|`true`|Automatically track peeps that are in channel chat|
+|`news`|`true`, `false`|`false`|Display in-game news items from channel chat that start with "!news"|
 
 ##[network]
 |option|legal values|default|description|
@@ -92,7 +92,7 @@
 |`default_port`|any integer between 1 and 65535|`11753`|The port to use for multiplayer servers|
 |`default_password`|any string, in quotes|`""`|The password to use for multiplayer servers|
 |`stay_connected`|`true`, `false`|`true`|Whether or not to stay connected to a multiplayer server, even if an error/desync occurs|
-|`advertise`|`true`, `false`|`false`|Whether or not to broadcast the server status on the local network (?)|
+|`advertise`|`true`, `false`|`false`|Broadcast the server status on the local network (?)|
 |`maxplayers`|any positive integer greater than or equal to 1|`16`|The maximum number of clients that can connect|
 |`server_name`|any string, in double quotes|`"Server"`|The name of the server|
 |`server_description`|any string, in double quotes|`""`|The description of the server|
@@ -104,20 +104,20 @@
 ##[notifications]
 |option|legal values|default|description|
 |------|------------|-------|-----------|
-|`park_award`|`true`, `false`|`true`|Whether or not to show notifications for park awards|
-|`park_marketing_campaign_finished`|`true`, `false`|`true`|Whether or not to show notifications for finished park campaign|
-|`park_warnings`|`true`, `false`|`true`|Whether or not to show notifications for warnings about the park|
-|`park_rating_warnings`|`true`, `false`|`true`|Whether or not to show notifications for warnings about the park rating|
-|`ride_broken_down`|`true`, `false`|`true`|Whether or not to show notifications for ride breakdowns|
-|`ride_crashed`|`true`, `false`|`true`|Whether or not to show notifications for ride crashes|
-|`ride_warnings`|`true`, `false`|`true`|Whether or not to show notifications for warnings about rides|
-|`ride_researched`|`true`, `false`|`true`|Whether or not to show notifications for researched rides and attractions|
-|`guest_warnings`|`true`, `false`|`true`|Whether or not to show notifications for warnings about guests|
-|`guest_lost`|`true`, `false`|`false`|Whether or not to show notifications for lost or stuck guests (RCT1 behavior)|
-|`guest_entered_left_park`|`true`, `false`|`true`|Whether or not to show notifications for watched guests entering or leaving the park|
-|`guest_queuing_for_ride`|`true`, `false`|`true`|Whether or not to show notifications for watched guests entering a ride's queue|
-|`guest_on_ride`|`true`, `false`|`true`|Whether or not to show notifications for watched guests getting on a ride|
-|`guest_left_ride`|`true`, `false`|`true`|Whether or not to show notifications for watched guests leaving a ride|
-|`guest_bought_item`|`true`, `false`|`true`|Whether or not to show notifications for watched guests buying an item|
-|`guest_used_facility`|`true`, `false`|`true`|Whether or not to show notifications for watched guests using facilities|
-|`guest_died`|`true`, `false`|`true`|Whether or not to show notifications for dead guests|
+|`park_award`|`true`, `false`|`true`|Show notifications for park awards|
+|`park_marketing_campaign_finished`|`true`, `false`|`true`|Show notifications for finished park campaign|
+|`park_warnings`|`true`, `false`|`true`|Show notifications for warnings about the park|
+|`park_rating_warnings`|`true`, `false`|`true`|Show notifications for warnings about the park rating|
+|`ride_broken_down`|`true`, `false`|`true`|Show notifications for ride breakdowns|
+|`ride_crashed`|`true`, `false`|`true`|Show notifications for ride crashes|
+|`ride_warnings`|`true`, `false`|`true`|Show notifications for warnings about rides|
+|`ride_researched`|`true`, `false`|`true`|Show notifications for researched rides and attractions|
+|`guest_warnings`|`true`, `false`|`true`|Show notifications for warnings about guests|
+|`guest_lost`|`true`, `false`|`false`|Show notifications for lost or stuck guests (RCT1 behavior)|
+|`guest_entered_left_park`|`true`, `false`|`true`|Show notifications for watched guests entering or leaving the park|
+|`guest_queuing_for_ride`|`true`, `false`|`true`|Show notifications for watched guests entering a ride's queue|
+|`guest_on_ride`|`true`, `false`|`true`|Show notifications for watched guests getting on a ride|
+|`guest_left_ride`|`true`, `false`|`true`|Show notifications for watched guests leaving a ride|
+|`guest_bought_item`|`true`, `false`|`true`|Show notifications for watched guests buying an item|
+|`guest_used_facility`|`true`, `false`|`true`|Show notifications for watched guests using facilities|
+|`guest_died`|`true`, `false`|`true`|Show notifications for dead guests|
