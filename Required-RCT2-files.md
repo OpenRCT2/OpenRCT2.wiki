@@ -28,8 +28,8 @@ If you place those files in the OpenRCT2 folder, it should automatically detect 
 ## How to retrieve
 The method to retrieve the files varies, as it depends on your operating system (Windows, OS X and various Linux distributions are supported) and your RCT2 media.
 * Disk version
-* GOG version
-* Steam version
+* [GOG version](https://www.gog.com/game/rollercoaster_tycoon_2)
+* [Steam version](http://store.steampowered.com/app/285330/)
 * Existing install
 * Mini game (follow these instructions if you don't own RCT2)
 
