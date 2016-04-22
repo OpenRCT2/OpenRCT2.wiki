@@ -44,6 +44,7 @@
 |`steam_overlay_pause`|`true`, `false`|`true`|Pause the game if OpenRCT2 detects Steam's overlay open|
 |`window_scale`|any positive number, in 0.25 increments|`1.00`|The amount to scale the game by. Most useful when playing in extreme resolutions.|
 |`scale_quality`|`0` (Nearest neighbour), `1` (Linear), `2` (Anisotropic)|?|Sets UI scaling type|
+|`use_nn_at_integer_scales`|`true`, `false`|?|?|
 |`show_fps`|`true`, `false`|`false`|Show the FPS in-game|
 |`trap_cursor`|`true`, `false`|`false`|Keep the cursor in the window|
 |`auto_open_shops`|`true`, `false`|`false`|Automatically open shops and stalls when placed|
