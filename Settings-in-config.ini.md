@@ -46,7 +46,7 @@
 |`scale_quality`|`0` (Nearest neighbour), `1` (Linear), `2` (Anisotropic)|?|Sets UI scaling type|
 |`use_nn_at_integer_scales`|`true`, `false`|?|?|
 |`show_fps`|`true`, `false`|`false`|Show the FPS in-game|
-|`trap_cursor`|`true`, `false`|`false`|Keep the cursor in the window|
+|`trap_cursor`|`true`, `false`|`false`|Keep the mouse cursor in the window|
 |`auto_open_shops`|`true`, `false`|`false`|Automatically open shops and stalls when placed|
 |`scenario_select_mode`|`0` (difficulty level), `1` (source game)|`1`|Determines whether to sort scenarios into tabs by their difficulty (RCT2 behavior) or their source game (RCT1 behavior)|
 |`scenario_unlocking_enabled`|`true`, `false`|`true`|Enable scenario unlocking (RCT1 behavior)|
