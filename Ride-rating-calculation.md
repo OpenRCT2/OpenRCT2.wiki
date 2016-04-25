@@ -21,7 +21,7 @@ Therefore, there is a large penalty for excessive lateral Gs, while there is no 
 
 Again, the effect of drops on the ride is calculated in the same way for each ride, and then the results are multiplied by a set of ride-specific coefficients. Here is the ride-independent part of the calculation:
 
-    excitement=0.11*min(9,num_drops)+0.0049**highest_drop
+    excitement=0.11*min(9,num_drops)+0.0049*highest_drop
     intensity=0.14*num_drops+0.0098*highest_drop
     nausea=0.1*num_drops+0.0016*highest_drop
 
