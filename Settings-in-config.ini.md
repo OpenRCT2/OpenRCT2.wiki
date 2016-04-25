@@ -31,14 +31,14 @@
 |`no_test_crashes`|`true`, `false`|`false`|Disables train crashes while a coaster is in test mode|
 |`date_format`|`DD/MM/YY`, `MM/DD/YY`, `YY/MM/DD`, `YY/DD/MM`|`DD/MM/YY`|Changes what date format is used|
 |`auto_staff`|`true`, `false`|`false`|Automatically place newly hired staff members|
-|`handymen_mow_default`|`true`, `false`|`false`|Newly hired handymen mow grass by default (RCT1 behavior)|
+|`handymen_mow_default`|`true`, `false`|`false`|Newly hired handymen mow grass by default (RCT1 behaviour)|
 |`default_inspection_interval`|`0` (every 10 minutes), `1` (every 20 minutes), `2` (every 30 minutes), `3` (every 45 minutes), `4` (every hour), `5` (every 2 hours), `6` (never)|`2`|Sets the default inspection interval|
 |`last_run_version`|the last OpenRCT2 version|any string, in double quotes|Stores the last known version of OpenRCT2|
 |`invert_viewport_drag`|`false`, `true`|`false`|Invert right mouse dragging of the viewport|
 |`load_save_sort`|`0` (name, ascending), `1` (name, descending), `2` (date, ascending), `3` (date, descending)|`0`|The sorting order to use in the native load/save dialogs|
 |`minimize_fullscreen_focus_loss`|`true`, `false`|`true`|Minimize the game if focus is lost while in fullscreen mode|
 |`day_night_cycle`|`true`, `false`|`false`|Cycle between day and night.|
-|`upper_case_banners`|`true`, `false`|`false`|Display banners in uppercase (RCT1 behavior)|
+|`upper_case_banners`|`true`, `false`|`false`|Display banners in uppercase (RCT1 behaviour)|
 |`disable_lightning_effect`|`true`, `false`|`false`|Disables lightning effect during a thunderstorm|
 |`allow_loading_with_incorrect_checksum`|`true`, `false`|`false`|Allow OpenRCT2 to load files that have incorrect checksum values. Required for opening files from RCT2 Mini Game|
 |`steam_overlay_pause`|`true`, `false`|`true`|Pause the game if OpenRCT2 detects Steam's overlay open|
@@ -48,8 +48,8 @@
 |`show_fps`|`true`, `false`|`false`|Show the FPS in-game|
 |`trap_cursor`|`true`, `false`|`false`|Keep the mouse cursor in the window|
 |`auto_open_shops`|`true`, `false`|`false`|Automatically open shops and stalls when placed|
-|`scenario_select_mode`|`0` (difficulty level), `1` (source game)|`1`|Determines whether to sort scenarios into tabs by their difficulty (RCT2 behavior) or their source game (RCT1 behavior)|
-|`scenario_unlocking_enabled`|`true`, `false`|`true`|Enable scenario unlocking (RCT1 behavior)|
+|`scenario_select_mode`|`0` (difficulty level), `1` (source game)|`1`|Determines whether to sort scenarios into tabs by their difficulty (RCT2 behaviour) or their source game (RCT1 behaviour)|
+|`scenario_unlocking_enabled`|`true`, `false`|`true`|Enable scenario unlocking (RCT1 behaviour)|
 |`scenario_hide_mega_park`|`true`, `false`|`true`|Hide Mega Park from scenario list|
 
 ## [interface]
@@ -59,7 +59,7 @@
 |`toolbar_show_research`|`true`, `false`|`true`|Show a separate button for the research and development window in the toolbar|
 |`toolbar_show_cheats`|`true`, `false`|`false`|Show a separate button for the cheat window in the toolbar|
 |`toolbar_show_news`|`true`, `false`|`false`|Show a separate button for the recent news window in the toolbar|
-|`select_by_track_type`|`true`, `false`|`false`|Allow switching train type on roller coasters that share the same track type (RCT1 behavior)|
+|`select_by_track_type`|`true`, `false`|`false`|Allow switching train type on roller coasters that share the same track type (RCT1 behaviour)|
 |`console_small_font`|`true`, `false`|`false`|Use different font for in-game console in place of the standard RCT font|
 |`current_theme`|`"*RCT2"`, `"*RCT1"`, the name of a custom theme, in quotes|`"*RCT2"`|Controls what color scheme is used for the GUI|
 |`current_title_sequence`|`"*OPENRCT2"`, `"*RCT2"`, `*RCT1`, `*RCT1AA`, `*RCT1AALL`,  the name of a custom sequence, in quotes|`"*OPENRCT2"`|The park sequence to use on the title screen|
@@ -115,7 +115,7 @@
 |`ride_warnings`|`true`, `false`|`true`|Show notifications for warnings about rides|
 |`ride_researched`|`true`, `false`|`true`|Show notifications for researched rides and attractions|
 |`guest_warnings`|`true`, `false`|`true`|Show notifications for warnings about guests|
-|`guest_lost`|`true`, `false`|`false`|Show notifications for lost or stuck guests (RCT1 behavior)|
+|`guest_lost`|`true`, `false`|`false`|Show notifications for lost or stuck guests (RCT1 behaviour)|
 |`guest_entered_left_park`|`true`, `false`|`true`|Show notifications for watched guests entering or leaving the park|
 |`guest_queuing_for_ride`|`true`, `false`|`true`|Show notifications for watched guests entering a ride's queue|
 |`guest_on_ride`|`true`, `false`|`true`|Show notifications for watched guests getting on a ride|
