@@ -70,8 +70,8 @@
 |------|------------|-------|-----------|
 |`master_volume`|any integer between 0 and 100|`100`|Controls the master volume of the game|
 |`title_music`|`0` (disabled), `1` (RCT1 theme), `2` (RCT2 theme), `3` (random)|`2`|What music to use on the main menu. `1` and `3` require that you copy `data\css17.dat` from your RCT1 installation to `data\css50.dat` in your RCT2 installation.|
-|`sound`|`true`, `false`|`true`|Play game sounds|
-|`sound_volume`|any integer between 0 and 100|`100`|Controls the sound volume of the game|
+|`sound`|`true`, `false`|`true`|Play game sound effects|
+|`sound_volume`|any integer between 0 and 100|`100`|Controls the sound effect volume of the game|
 |`ride_music`|`true`, `false`|`true`|Play ride music|
 |`ride_music_volume`|any integer between 0 and 100|`100`|Controls the ride music volume of the game|
 |`audio_focus`|`true`, `false`|`false`|Mute the game if the window loses focus|
