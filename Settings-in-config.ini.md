@@ -34,7 +34,7 @@
 |`handymen_mow_default`|`true`, `false`|`false`|Newly hired handymen mow grass by default (RCT1 behavior)|
 |`default_inspection_interval`|`0` (every 10 minutes), `1` (every 20 minutes), `2` (every 30 minutes), `3` (every 45 minutes), `4` (every hour), `5` (every 2 hours), `6` (never)|`2`|Sets the default inspection interval|
 |`last_run_version`|the last OpenRCT2 version|any string, in double quotes|Stores the last known version of OpenRCT2|
-|`invert_viewport_drag`|`false`, `true`|`false`|Invert mouse dragging of the viewport|
+|`invert_viewport_drag`|`false`, `true`|`false`|Invert right mouse dragging of the viewport|
 |`load_save_sort`|`0` (name, ascending), `1` (name, descending), `2` (date, ascending), `3` (date, descending)|`0`|The sorting order to use in the native load/save dialogs|
 |`minimize_fullscreen_focus_loss`|`true`, `false`|`true`|Minimize the game if focus is lost while in fullscreen mode|
 |`day_night_cycle`|`true`, `false`|`false`|Cycle between day and night.|
