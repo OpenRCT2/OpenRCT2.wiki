@@ -6,7 +6,7 @@
 |`always_show_gridlines`|`true`, `false`|`false`|Show the gridlines for each tile|
 |`autosave`|`0` (every minute), `1` (every 5 minutes), `2` (every 15 minutes), `3` (every 30 minutes), `4` (every hour),  `5` (never)|`1`|How often OpenRCT2 automatically saves. Will be saved as `autosave_YYYY_MM_DD_hh_mm_ss.sv6`|
 |`confirmation_prompt`|`true`, `false`|`false`|Show confirmation prompts, regardless of changes to scenario (typically, RCT2 only prompts if there have been changes). Also adds a prompt before closing the game.|
-|`construction_marker_colour`|`0` (white), `1` (translucent)|`0`|Changes the color of the construction marker.|
+|`construction_marker_colour`|`0` (white), `1` (translucent)|`0`|Changes the colour of the construction marker.|
 |`currency_format`|`GBP`, `USD`, `FRF`, `DEM`, `JPY`, `ESP`, `ITL`, `NLG`, `SEK`, `EUR`, `KRW`, `RUB`, `CZK`, `HKD`, `TWD`, `CNY`|`GBP`|Changes what currency format is used. Purely visual, there is no exchange rate implementation.|
 |`edge_scrolling`|`true`, `false`|`true`|Scrolls the screen when the mouse cursor is at the edge of the window|
 |`fullscreen_mode`|`0` (windowed), `1` (fullscreen, uses `fullscreen_height` and `fullscreen_width`), `2` (fullscreen, uses desktop resolution)|`0`|Whether or not the game is windowed or fullscreen, and which fullscreen mode to use|
