@@ -94,7 +94,7 @@
 |`default_port`|any integer between 1 and 65535|`11753`|The port to use for multiplayer servers|
 |`default_password`|any string, in quotes|`""`|The password to use for multiplayer servers|
 |`stay_connected`|`true`, `false`|`true`|Whether or not to stay connected to a multiplayer server, even if an error/desync occurs|
-|`advertise`|`true`, `false`|`false`|Broadcast the server status on the local network (?)|
+|`advertise`|`true`, `false`|`false`|Display your server on the public server list so everyone can find it|
 |`maxplayers`|any positive integer greater than or equal to 1|`16`|The maximum number of clients that can connect|
 |`server_name`|any string, in double quotes|`"Server"`|The name of the server|
 |`server_description`|any string, in double quotes|`""`|The description of the server|
