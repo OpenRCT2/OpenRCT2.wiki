@@ -22,6 +22,7 @@ The cheats menu is where one can find many of the newly implemented features in 
 | Give All Guests | Give every guest +1K money, a park map, a balloon, an umbrella or any combination of the four. |
 | Guests ignore intensitets | Guests ride every attraction even if the intensity is extremely high. |
 | Disable vandalism | Disables the ability for guests to vandalize the parks benches, litter bins and lamps. |
+| Disable littering | Stops the guests from littering and vomiting in your park |
 | Large Tram | Sends 250 guests towards the park. |
 | Remove Guests | Removes all the guests from your park and closes all attractions.
 | EXPLODE!!! | Some of the guests in your park start exploding. Pressing the button repeatedly increases the number of guests that explode (Spamming the button might cause the game to crash!) |
