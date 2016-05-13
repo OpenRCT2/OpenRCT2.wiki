@@ -1,4 +1,4 @@
-The following is a list of features which can be implemented without any additional original game functions being written.
+The following is a list of features which are planned by the project team. Do not add features to this list yourself: discuss them on Gitter or open a feature request (under 'Issues').
 
 * ~~INI configuration file, stored in _(user's documents)/OpenRCT2_ or _(user's home directory)/.OpenRCT2_ if on UNIX. -I'll start work in this -[jvlomax](https://github.com/jvlomax)~~
 * ~~Save screenshot as 8bpp PNG, possibly using LodePNG.~~
@@ -9,6 +9,7 @@ The following is a list of features which can be implemented without any additio
 * A mature window that opens when loading a park failed due to missing objects. Display the missing objects, and ignore / replace checkboxes (placeholder for now). Suggested in [#1748](https://github.com/OpenRCT2/OpenRCT2/issues/1748) as a better alternative to the console.
 * A new credits window that displays all the contributors for OpenRCT2, the original authors of RCT2 and information about the default music tracks. OpenTTD used a scrolling textbox (if inspiration is needed).
 * A new first-time start up screen (or if install path is incorrect). Displays the status of the game, whether it can find install files, and a directory browser selection, see [#1648](https://github.com/OpenRCT2/OpenRCT2/issues/1648). Various changes may be required to allow the game to run without g1.dat and other RCT2 files (TTF fonts can be used).
+* A window for hacks (currently still put under Cheats)
 
 ## Cheats
 * ~~Modify the weather cheat to use a drop down box to select weather.~~
@@ -36,3 +37,4 @@ The following is a list of features which can be implemented without any additio
 * ~~Add checkboxes to clear scenery for (include paths, fences / walls, small scenery, large scenery)~~
 * Drag a line of path (like track in OpenTTD)
 * Drag a line or rectangle of wall or roof for very quick scenery construction.
+* Cutting, copying, pasting and saving areas of scenery (a bit like saving track designs with scenery, but without the need for the track).
