@@ -14,12 +14,11 @@
 |`fullscreen_width`|any positive integer in pixels|native desktop resolution width (e.g. `1920` for 1920x1080)|Controls horizontal size of game in fullscreen mode|
 |`game_path`|full path to the RCT2 installation|varies|The full path to where the original `rct2.exe` is located. This should never be changed unless you know what you're doing.|
 |`landscape_smoothing`|`true`, `false`|`true`|Whether or not the transitions between two different land types should be "smoothed"|
-|`language`|`en-GB`, `en-US`, `de-DE`, `nl-NL`, `fr-FR`, `hu-HU`, `pl-PL`, `es-ES`, `sv-SE`, `it-IT`, `pt-BR`, `zh-Hant`, `zh-Hans`, `fi-FI`, `ko`, `ru-RU`, `cz-CZ`, `jp-JP`|`en-GB`|Changes what language is used|
+|`language`|`en-GB`, `en-US`, `de-DE`, `nl-NL`, `fr-FR`, `hu-HU`, `pl-PL`, `es-ES`, `sv-SE`, `it-IT`, `pt-BR`, `zh-TW`, `zh-CN`, `fi-FI`, `ko-KR`, `ru-RU`, `cs-CZ`, `ja-JP`|`en-GB`|Changes what language is used|
 |`measurement_format`|`IMPERIAL`, `METRIC`, `SI`|`METRIC`|Changes what measurement format is used for distances, speed, etc.|
 |`play_intro`|`true`, `false`|`false`|Plays the intro movie on startup|
 |`save_plugin_data`|`true`, `false`|`false`|Save custom object data in scenarios and save games. If a player opens a scenario with custom object data that they do not have, and that object is embedded in the scenario file, the game will automatically install it for them.|
 |`debugging_tools`|`true`, `false`|`false`|Enable debugging tools|
-|`screenshot_format`|`PNG`, `BMP`|`PNG`|Set format to save screenshots in. You should typically not need to change this.|
 |`show_height_as_units`|`true`, `false`|`false`|Show height as generic units instead of format specified by `measurement_format`|
 |`temperature_format`|`CELSIUS`, `FAHRENHEIT`|`CELSIUS`|Changes what format the temperature is displayed in|
 |`window_height`|any positive integer in pixels|`480`|Controls vertical size of game in windowed mode|
