@@ -26,12 +26,13 @@
 * Allow both types of powered launch (with and without passing the station) for every roller coaster that supported one type in RCT2.
 * Finances and recent messages accessible by toolbar (if enabled in options).
 * Ability to group scenario list by origin, including unlocking of scenarios (optional).
+* Ability to open SC4 and SV4 files with rides, paths and scenery intact.
+  * Support for importing vehicles, guests and other aspects is planned.
 
 ##New features
 * Game configuration, cache, scores and screenshots now saved in user documents directory under OpenRCT2.
 * [Cheats Window](https://github.com/OpenRCT2/OpenRCT2/wiki/Cheats-Window) (Ctrl-Alt-C for Windows and Linux, Cmd-Ctrl-C for OS X).
 * Screenshot format is now PNG
- * BMP still possible, but has to be configured in config.ini
 * Ability to take screenshots of the entire map
 * Change game speed via toolbar.
 * Random [[map generation]] available in scenario editor. (Accessible via the view menu)
