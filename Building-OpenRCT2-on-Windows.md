@@ -1,7 +1,7 @@
 #Requirements  
 
 Windows Vista or Newer;  
-Visual Studio 2015;  
+Visual Studio 2015 Update 2;  
 An Active Internet Connection (For the first Build);  
 
 #Building  
