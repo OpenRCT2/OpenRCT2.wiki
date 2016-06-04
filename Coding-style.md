@@ -1,4 +1,4 @@
-**Note:** Currently the code base does not conform to this style and is not a priority. When the game is fully implemented, the code convention can be applied during refactoring stage.
+**Note:** Currently the code base does not completely conform to this style and is not a priority. All new C++ files and existing ones should **not** adopt this style.
 
 Coding style can be based on the following example source code. `///` comments are just for the purpose of this coding style page.
 
