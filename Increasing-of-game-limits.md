@@ -22,5 +22,5 @@ When rct2.exe is no longer a dependency, these limits will be raised.
 * 250 banners
 * 256x256 map size
 * 4 stations per ride
-* 31 cars / trains per ride
+* ~~31 cars / trains per ride~~ Done
 * and more...
