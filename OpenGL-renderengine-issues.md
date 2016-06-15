@@ -19,6 +19,7 @@ This page is made to describe all issues with the recent implemented **OpenGL** 
 - [ ] At the people map, only the people get rendered and not the surroundings.
 - [ ] At the view options dropdown menu all these options cause graphical corruption or instead of ghosts (like when you see through scenery) gets not rendered and you just see nothing of the invisible things anymore. Height marks and invisible people and supports are not affected.
 - [ ] Opening the viewport of an attraction that uses supports causes severe graphical corruption inside and near the viewport window.
+- [ ] All abstract theming (including abraction theming scenery and entrance theme) are not transparent any more and have a much darker colour.
 
 
 
