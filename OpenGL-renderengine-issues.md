@@ -1,5 +1,7 @@
 This page is made to describe all issues with the recent implemented **OpenGL** renderengine into OpenRCT2. _If any of these bugs gets fixed by commiting a fix to the development branch, the commiter has to mark that bug as fixed. If you made a pull request with a fix for a problem, also make a note of the pull request number behind the noted issue here._ Feel free to add more bugs you see in-game with the OpenGL renderengine to this list.
 
+The general problems are that colors or shape of many object get changed by switching to the OpenGL engine. 
+
 # List of bugs (with standard RCT2 theme enabled)
 
 - [ ] **MAJOR bug as it prevents testing certain things!** Whenever you build an attraction an assertion error pops up and the game crashes. The shops and stalls are not effected by this problem. [assertion](http://i.imgur.com/ttOLqLB.png?1)
@@ -7,14 +9,9 @@ This page is made to describe all issues with the recent implemented **OpenGL** 
 - [ ] Many issues of changing color of balloons, rides, scenery, supports etc. when switching to the OpenGL renderer while playing the game. (some of them you see below) Also happens the other way around.
 - [ ] Use the balloons cheat from every renderer > make sure you're after this using a renderengine that is not OpenGL > Use the OpenGL engine now >>> the balloons rapidly change colors. Could be related to the issue above. Same for umbrellas.
 - [ ] The shirt of the person of the customor information tab icon of a ride changes color when you focus on the customor information tab. Same for the Guests window and then the Show list of individual guests in park tab icon.
-
-### There seems to be a general problem with the rendering of the vehicle details and options tab icon
-
 - [ ] The vehicle details and options tab icon doesn't get renderd for 3D cinemas.
 - [ ] The vehicle details and options tab icon gets renderd incorrectly for the monorail as the moves/is jumpy during the rotation of the icon.
 - [ ] The vehicle details and options tab icon doesn't get renderd properly for the Enterprise.
-
-
 - [ ] The balloons of the balloon stall at the new shops/stalls menu are rendered black (only at the preview image at the menu, not the ones the guest are carrying).
 - [ ] Red or green text, which should normally appear when you place or demolish a shop or ride with the amount of money it cost/you get, does not appear/get renderd.
 - [ ] Some shops or stalls stay rendered as a ghost after placement and some don't turn into ghost before you place them (so, when you're choosing a location), but are always just rendered as a fully places shop/stall. 
