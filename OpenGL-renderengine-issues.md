@@ -2,8 +2,8 @@ This page is made to describe all issues with the recent implemented **OpenGL** 
 
 # List of bugs
 
-[] Whenever you build an attraction an assertion error pops up and the game crashes https://drive.google.com/file/d/0Bwc5O5IR0pMpN0dxUThCZXZIMVU/view?usp=sharing
-[[https://drive.google.com/file/d/0Bwc5O5IR0pMpN0dxUThCZXZIMVU/view?usp=sharing|alt=assertion]]
+[] Whenever you build an attraction an assertion error pops up and the game crashes 
+[[http://i.imgur.com/ttOLqLB.png?1|alt=assertion]]
 [] UI buttons at the intro screen have a different color and are much more transparent then normal.
 [] Tooltips have a different color and are much more transparent then normal.
 [] The dropdown menus from the toolbar have much darker colour.
