@@ -7,6 +7,7 @@ This page is made to describe all issues with the recent implemented **OpenGL** 
 - [ ] Many issues of changing color of rides, scenery and supports when switching to the OpenGL renderer while playing the game. (some of them you see below)
 - [ ] The balloons of the balloon stall at the new shops/stalls menu are rendered black (only at the preview image at the menu, not the ones the guest are carrying).
 - [ ] Red or green text, which should normally appear when you place or demolish a shop or ride with the amount of money it cost/you get, does not appear/get renderd.
+- [ ] Some shops or stalls stay rendered after placement as a ghost and some don't turn into ghost before you place them (so, when you're choosing a location), but always are just rendered as a fully places shop/stall. 
 - [ ] UI buttons at the intro screen have a different color and are much more transparent then normal.
 - [ ] Tooltips have a different color and are much more transparent then normal.
 - [ ] The dropdown menus from the toolbar have much darker colour.
