@@ -57,6 +57,7 @@
 * Clear scenery now has toggles for paths, small and large scenery.
 * Day / night cycle (enable in options).
 * Support for Linux and OS X.
+* OpenGL renderengine added.
 
 ##Localisation
 * UTF-8 support (+ TTF fonts for CJK + other character sets)
