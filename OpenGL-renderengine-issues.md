@@ -2,15 +2,15 @@ This page is made to describe all issues with the recent implemented **OpenGL** 
 
 # List of bugs
 
-[] Whenever you build an attraction an assertion error pops up and the game crashes 
+- [] Whenever you build an attraction an assertion error pops up and the game crashes 
 [[http://i.imgur.com/ttOLqLB.png?1|alt=assertion]]
-[] UI buttons at the intro screen have a different color and are much more transparent then normal.
-[] Tooltips have a different color and are much more transparent then normal.
-[] The dropdown menus from the toolbar have much darker colour.
-[] When it starts raining, everything except the UI gets gray. This changes back to normal after the rain ends.
-[] The water in the lakes is much darker and has no animation.
-[] The water at water attractions like the log flume has no animation. 
-[] When saving track design with scenery you see severe graphical corruption. Especially notable if you move over the map.
+- [] UI buttons at the intro screen have a different color and are much more transparent then normal.
+- [] Tooltips have a different color and are much more transparent then normal.
+- [] The dropdown menus from the toolbar have much darker colour.
+- [] When it starts raining, everything except the UI gets gray. This changes back to normal after the rain ends.
+- [] The water in the lakes is much darker and has no animation.
+- [] The water at water attractions like the log flume has no animation. 
+- [] When saving track design with scenery you see severe graphical corruption. Especially notable if you move over the map.
 
 
 
