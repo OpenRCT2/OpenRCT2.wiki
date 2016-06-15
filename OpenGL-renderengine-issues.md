@@ -1,6 +1,6 @@
 This page is made to describe all issues with the recent implemented **OpenGL** renderengine into OpenRCT2. _If any of these bugs gets fixed by commiting a fix to the development branch, the commiter has to mark that bug as fixed. If you made a pull request with a fix for a problem, also make a note of the pull request number behind the noted issue here._ Feel free to add more bugs you see in-game with the OpenGL renderengine to this list.
 
-The general problems are that colors or shape of many object get changed by switching to the OpenGL engine. 
+The general problem is that colors or shape of many object get changed by switching to the OpenGL engine. 
 
 # List of bugs (with standard RCT2 theme enabled)
 
