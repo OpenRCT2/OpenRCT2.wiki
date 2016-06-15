@@ -26,7 +26,7 @@ This page is made to describe all issues with the recent implemented **OpenGL** 
 - [ ] The tiny resize icon at the right bottom of each window has a different color: green/gray
 - [ ] Tab icons at all windows sometimes have a different background color.
 - [ ] Pause the game when Steam overlay is open doesn't work.
-- [ ] Change game speed-, cheat- and the debug tools-buttons have a gray background instead of blue. Introduced in 19cd56b9c2096acac75935fb3d6163f4e20ffa4b
+- [ ] Change game speed-, cheat- and the debug tools-buttons have a gray background instead of blue. Introduced in 19cd56b
 
 
 
