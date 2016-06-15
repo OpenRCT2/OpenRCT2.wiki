@@ -2,9 +2,12 @@ This page is made to describe all issues with the recent implemented **OpenGL** 
 
 # List of bugs (with standard RCT2 theme enabled)
 
-- [ ] **MAJOR bug as it prevents me from testing certain things!** Whenever you build an attraction an assertion error pops up and the game crashes 
+- [ ] **MAJOR bug as it prevents me from testing certain things!** Whenever you build an attraction an assertion error pops up and the game crashes. The shops and stalls are not effected by this problem.  
 [assertion](http://i.imgur.com/ttOLqLB.png?1)
 - [ ] Severe graphical glitches when zooming out.
+- [ ] Many issues of changing color of rides, scenery and supports when switching to the OpenGL renderer while playing the game. (some of them you see below)
+- [ ] The balloons of the balloon stall at the new shops/stalls menu are rendered black (only at the preview image at the menu, not the ones the guest are carrying).
+- [ ] Red or green text, which should normally appear when you place or demolish a shop or ride with the amount of money it cost/you get, does not appear/get renderd.
 - [ ] UI buttons at the intro screen have a different color and are much more transparent then normal.
 - [ ] Tooltips have a different color and are much more transparent then normal.
 - [ ] The dropdown menus from the toolbar have much darker colour.
