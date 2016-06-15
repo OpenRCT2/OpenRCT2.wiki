@@ -2,7 +2,7 @@ This page is made to describe all issues with the recent implemented **OpenGL** 
 
 # List of bugs (with standard RCT2 theme enabled)
 
-- [ ] **MAJOR bug as it prevents me from testing certain things!** Whenever you build an attraction an assertion error pops up and the game crashes. The shops and stalls are not effected by this problem. [assertion](http://i.imgur.com/ttOLqLB.png?1)
+- [ ] **MAJOR bug as it prevents testing certain things!** Whenever you build an attraction an assertion error pops up and the game crashes. The shops and stalls are not effected by this problem. [assertion](http://i.imgur.com/ttOLqLB.png?1)
 - [ ] Severe graphical glitches when zooming out.
 - [ ] Many issues of changing color of balloons, rides, scenery, supports etc. when switching to the OpenGL renderer while playing the game. (some of them you see below) Also happens the other way around.
 - [ ] Use the balloons cheat from every renderer > make sure you're after this using a renderengine that is not OpenGL > Use the OpenGL engine now >>> the balloons rapidly change colors. Could be related to the issue above. Same for umbrellas.
