@@ -2,8 +2,9 @@ This page is made to describe all issues with the recent implemented **OpenGL** 
 
 # List of bugs (with standard RCT2 theme enabled)
 
-- [ ] Whenever you build an attraction an assertion error pops up and the game crashes 
+- [ ] **MAJOR as it prevents me from testing things!** Whenever you build an attraction an assertion error pops up and the game crashes 
 [assertion](http://i.imgur.com/ttOLqLB.png?1)
+- [ ] Severe graphical glitches when zooming out.
 - [ ] UI buttons at the intro screen have a different color and are much more transparent then normal.
 - [ ] Tooltips have a different color and are much more transparent then normal.
 - [ ] The dropdown menus from the toolbar have much darker colour.
