@@ -21,7 +21,7 @@ This page is made to describe all issues with the recent implemented **OpenGL** 
 - [ ] Opening the viewport of an attraction that uses supports causes severe graphical corruption inside and near the viewport window.
 - [ ] All abstract theming (including abraction theming scenery and entrance theme) are not transparent any more and have a much darker colour.
 - [ ] Scaling doesn't seem to be affected by scaling quality options.
-- [ ] FPS changes too much and is unstable, see #3881.
+- [ ] FPS changes too much and is unstable, see issue #3881.
 
 
 
