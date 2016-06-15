@@ -25,6 +25,7 @@ This page is made to describe all issues with the recent implemented **OpenGL** 
 - [ ] FPS changes too much and is unstable, see #3881
 - [ ] The tiny resize icon at the right bottom of each window has a different color: green/gray
 - [ ] Tab icons at all windows sometimes have a different background color.
+- [ ] Pause the game when Steam overlay is open doesn't work.
 
 
 
