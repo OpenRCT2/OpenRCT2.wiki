@@ -9,7 +9,7 @@ This page is made to describe all issues with the recent implemented **OpenGL** 
 - [ ] The dropdown menus from the toolbar have much darker colour.
 - [ ] When it starts raining, everything, except the UI, turns gray. This changes back to normal after the rain ends.
 - [ ] The water in the lakes is much darker and has no animation.
-- [ ] The water at water attractions like the log flume has no animation. (not always reproducable)
+- [ ] The water at water attractions like the log flume has no animation. (not always reproducable) It seems like it's fixed with #3875, need confirmation.
 - [ ] When saving track design with scenery you see severe graphical corruption. Especially notable if you move over the map.
 - [ ] The selection brackground color is gray instead of darker red when you hover you mouse over a scenario name at the scenario selection menu.
 - [ ] The background of the Window title at every Window (of the UI, like the options window) gets a gray tint.
