@@ -11,6 +11,14 @@ This page is made to describe all issues with the recent implemented **OpenGL** 
 - [ ] The water in the lakes is much darker and has no animation.
 - [ ] The water at water attractions like the log flume has no animation. 
 - [ ] When saving track design with scenery you see severe graphical corruption. Especially notable if you move over the map.
+- [ ] The selection brackground color is gray instead of darker red when you hover you mouse over a scenario name at the scenario selection menu.
+- [ ] The background of the Window title at every Window (of the UI, like the options window) gets a gray tint.
+- [ ] Day and night cycle only affects (certain parts of) the UI or only a part of the gameplay screen gets affected, this changes and so it is not a bug with the exact same symptoms every time.
+- [ ] Only the vehicles of the rides (red stripes) get rendered at the map of rides and stalls.
+- [ ] When you resize the map window an make it larger, the extra, non-used space of the map/park itself gets the same brown color as the surrounding UI instead of the normal black.
+- [ ] At the people map, only the people get rendered and not the surroundings.
+- [ ] At the view options dropdown menu all these options cause graphical corruption or instead of ghosts (like when you see through scenery) gets not rendered and you just see nothing of the invisible things anymore. Height marks and invisible people and supports are not affected.
+- [ ] Opening the viewport of an attraction that uses supports causes severe graphical corruption inside and near the viewport window.
 
 
 
