@@ -33,6 +33,7 @@ The general problem is that colors or shape of many object get changed by switch
 - [ ] The vehicle details and options tab icon doesn't get renderd for 3D cinemas.
 - [ ] The vehicle details and options tab icon gets renderd incorrectly for the monorail as the moves/is jumpy during the rotation of the icon.
 - [ ] The vehicle details and options tab icon doesn't get renderd properly for the Enterprise.
+And many more rides like the launched freefall etc.
 
 ## Changed colors and transparency issues
 
