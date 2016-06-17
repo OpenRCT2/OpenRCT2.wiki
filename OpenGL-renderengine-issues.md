@@ -28,7 +28,7 @@ The general problem is that colors or shape of many object get changed by switch
 - [ ] At the people map, only the people get rendered and not the surroundings.
 - [ ] At the view options dropdown menu all these options cause graphical corruption or instead of ghosts (like when you see through scenery) nothing gets rendered and you just see nothing of the invisible/transparent things anymore. Height marks and invisible people and supports are not affected.
 
-## Vehicle details and options tab icon (this icon seems to have trouble with several rides, maybe one general bug?)
+## Vehicle details and options tab icon (maybe one general bug?)
 
 - [ ] The vehicle details and options tab icon doesn't get renderd for 3D cinemas.
 - [ ] The vehicle details and options tab icon gets renderd incorrectly for the monorail as the moves/is jumpy during the rotation of the icon.
