@@ -22,7 +22,7 @@ The general problem is that colors or shape of many object get changed by switch
 - [ ] TTF font is not loaded at all when using OpenGL, see #3868
 - [ ] Severe graphical glitches when zooming out.
 - [ ] When saving track design with scenery you see severe graphical corruption. Especially notable if you move over the map.
-- [ ] Day and night cycle only affects (certain parts of) the UI or only a part of the gameplay screen gets affected, this changes and so it is not a bug with the exact same symptoms every time.
+- [x] Day and night cycle only affects (certain parts of) the UI or only a part of the gameplay screen gets affected, this changes and so it is not a bug with the exact same symptoms every time. (Seems like it got fixed, need confirmation and further testing)
 - [ ] Only the vehicles of the rides (red stripes) get rendered at the map of rides and stalls.
 - [ ] When you resize the map window an make it larger, the extra, non-used space of the map/park itself gets the same brown color as the surrounding UI instead of the normal black.
 - [ ] At the people map, only the people get rendered and not the surroundings.
