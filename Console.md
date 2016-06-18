@@ -34,3 +34,4 @@ This list is incomplete!
 | `twitch` | Related to the Twitch.tv API. Does nothing. |
 | `fix_banner_count` | Fixes corrupted banner count, #667 |
 | `scenario_initial_cash <amount of cash>` | Sets scenario initial cash, so you can it do more precise at the scenario editor |
+| `paint_segments ` | Paints segment heights |
