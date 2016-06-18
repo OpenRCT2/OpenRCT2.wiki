@@ -16,6 +16,8 @@ There is also a keyboard shortcut: it's the key that's between the Tab and Escap
 
 ### Available Commands
 
+This list is incomplete!
+
 | Command | Usage |
 | --------| ----- |
 | `clear` | Clears the terminal.|
@@ -30,3 +32,4 @@ There is also a keyboard shortcut: it's the key that's between the Tab and Escap
 | `load_object <x>` | Loads an object `<x>` into the game by file name. `<x>` should be the filename of the object you want to load, without the ".dat" at the end. This should be used instead of `open object_selection`. |
 | `object_count` | Returns the total number of objects in each category. |
 | `twitch` | Related to the Twitch.tv API. Does nothing. |
+| fix_banner_count | Fixes corrupted banner count, #667 |
