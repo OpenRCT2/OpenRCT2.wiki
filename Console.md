@@ -33,5 +33,4 @@ This list is incomplete!
 | `object_count` | Returns the total number of objects in each category. |
 | `twitch` | Related to the Twitch.tv API. Does nothing. |
 | `fix_banner_count` | Fixes corrupted banner count, #667 |
-scenario_initial_cash
 | `scenario_initial_cash <amount of cash>` | Sets scenario initial cash, so you can it do more precise at the scenario editor |
