@@ -1,12 +1,12 @@
-This page is made to describe all issues with the recent implemented **OpenGL** renderengine into OpenRCT2. _If any of these bugs gets fixed by commiting a fix to the development branch, the commiter has to mark that bug as fixed. If you made a pull request with a fix for a problem, also make a note of the pull request number behind the noted issue here._ Feel free to add more bugs you see in-game with the OpenGL renderengine to this list.
+This page is made to describe all issues within the recently implemented **OpenGL** renderengine into OpenRCT2. _If any of these bugs gets fixed by committing a fix to the development branch, the committer has to mark that bug as fixed. If you made a pull request with a fix for a problem, also make a note of the pull request number behind the noted issue here._ Feel free to add more bugs you see in-game with the OpenGL renderengine to this list.
 
-The general problem is that colors or shape of many object get changed by switching to the OpenGL engine. 
+The general problem is that the color or shape of many objects get changed by switching to the OpenGL engine. 
 
 # List of bugs (with standard RCT2 theme enabled)
 
 ## Crashes
 
-- [ ] **MAJOR bug as it prevents testing certain things!** Whenever you build an attraction an assertion error pops up and the game crashes. The shops and stalls are not effected by this problem. [assertion](http://i.imgur.com/ttOLqLB.png?1)
+- [ ] **MAJOR bug as it prevents testing certain things!** Whenever you build an attraction an assertion error pops up and the game crashes. The shops and stalls are not affected by this problem. [assertion](http://i.imgur.com/ttOLqLB.png?1)
 
 ## Misc.
 
@@ -17,7 +17,7 @@ The general problem is that colors or shape of many object get changed by switch
 - [ ] Scaling doesn't seem to be affected by scaling quality options.
 - [ ] Pause the game when Steam overlay is open doesn't work.
 
-## General glitches and not rendering issues.
+## General glitches and non-rendering issues.
 
 - [ ] TTF font is not loaded at all when using OpenGL, see #3868
 - [ ] Severe graphical glitches when zooming out. **Partially fixed by 42029c0 but still needs improvements!!!**
@@ -36,7 +36,7 @@ The general problem is that colors or shape of many object get changed by switch
 - [ ] The vehicle details and options tab icon gets renderd incorrectly for the monorail as the moves/is jumpy during the rotation of the icon.
 - [ ] The vehicle details and options tab icon doesn't get renderd properly for the Enterprise.
 
-And many more rides like the launched freefall etc.
+And many more rides like the Launched Freefall etc.
 
 ## Changed colors and transparency issues
 
@@ -45,17 +45,17 @@ And many more rides like the launched freefall etc.
 - [ ] The shirt of the person of the customor information tab icon of a ride changes color when you focus on the customor information tab. Same for the Guests window and then the Show list of individual guests in park tab icon.
 - [ ] The balloons of the balloon stall at the new shops/stalls menu are rendered black (only at the preview image at the menu, not the ones the guest are carrying).
 - [ ] Red or green text, which should normally appear when you place or demolish a shop or ride with the amount of money it cost/you get, does not appear/get renderd.
-- [ ] Some shops or stalls stay rendered as a ghost after placement and some don't turn into ghost before you place them (so, when you're choosing a location), but are always just rendered as a fully places shop/stall. 
+- [ ] Some shops or stalls stay rendered as a ghost after placement and some don't turn into a ghost before you place them (so, when you're choosing a location), but are always rendered as a fully placed shop/stall. 
 - [ ] UI buttons at the intro screen have a different color and are much more transparent then normal.
-- [ ] Tooltips have a different color and are much more transparent then normal.
-- [ ] The dropdown menus from the toolbar have much darker colour.
+- [ ] Tooltips have a different color and are much more transparent than normal.
+- [ ] The dropdown menus from the toolbar have much darker colours.
 - [ ] When it starts raining (rain, heavy rain or thunderstorm), everything, except the UI, turns gray. This changes back to normal after the rain ends.
 - [ ] The water in the lakes is much darker and is not transparent. (It does however animate now, seems like that part got fixed)
-- [x] The water at water attractions like the log flume has no animation. (not always reproducable) It seems like it's fixed with #3875, need confirmation.
-- [ ] The selection brackground color is gray instead of darker red when you hover you mouse over a scenario name at the scenario selection menu.
+- [x] The water in water attractions like the Log Flume have no animation. (not always reproducible) It seems like it's fixed with #3875, need confirmation.
+- [ ] The selection background color is gray instead of darker red when you hover you mouse over a scenario name at the scenario selection menu.
 - [ ] The background of the Window title at every Window (of the UI, like the options window) gets a gray tint.
 - [ ] Opening the viewport of a ride that uses supports causes severe graphical corruption inside and near the viewport window.
-- [ ] All abstract theming (including abraction theming scenery and entrance theme) are not transparent any more and have a much darker colour.
+- [ ] All abstract theming (including abraction theming scenery and entrance theme) are not transparent and have a much darker colour.
 - [ ] The tiny resize icon at the right bottom of each window has a different color: green/gray
 - [ ] Tab icons at all windows sometimes have a different background color.
 - [ ] Change game speed-, cheat- and the debug tools-buttons have a gray background instead of blue. Introduced in 19cd56b / #3875
