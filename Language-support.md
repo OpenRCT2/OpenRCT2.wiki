@@ -22,26 +22,27 @@ Starting from 0.0.3, OpenRCT2 supports UTF-8. In addition, languages that RCT2 s
 The languages that are available in OpenRCT2:
 
 **Fully Translated**
-* English (UK)
-* English (US)
-* Czech
-* Dutch
-* German
-* Traditional Chinese
-* Korean 
-* Swedish
-* French
-* Spanish
-* (Brazilian) Portuguese
+* [English (UK)](https://github.com/OpenRCT2/OpenRCT2/blob/develop/data/language/en-GB.txt)
+* [English (US)](https://github.com/OpenRCT2/Localisation/blob/master/data/language/en-US.txt)
+* [Czech](https://github.com/OpenRCT2/Localisation/blob/master/data/language/cs-CZ.txt)
+* [Dutch](https://github.com/OpenRCT2/Localisation/blob/master/data/language/nl-NL.txt)
+* [French](https://github.com/OpenRCT2/Localisation/blob/master/data/language/fr-FR.txt)
+* [German](https://github.com/OpenRCT2/Localisation/blob/master/data/language/de-DE.txt)
+* [Italian](https://github.com/OpenRCT2/Localisation/blob/master/data/language/it-IT.txt)
+* [Korean](https://github.com/OpenRCT2/Localisation/blob/master/data/language/ko-KR.txt)
+* [(Brazilian) Portuguese](https://github.com/OpenRCT2/Localisation/blob/master/data/language/pt-BR.txt)
+* [Spanish](https://github.com/OpenRCT2/Localisation/blob/master/data/language/es-ES.txt)
+* [Swedish](https://github.com/OpenRCT2/Localisation/blob/master/data/language/sv-SE.txt)
+* [Traditional Chinese](https://github.com/OpenRCT2/Localisation/blob/master/data/language/zh-TW.txt)
 
 **Work In Progress**
-* Finnish
-* Hungarian
-* Italian
-* Japanese
-* Russian
-* Simplified Chinese
-* Polish
+* [Finnish](https://github.com/OpenRCT2/Localisation/blob/master/data/language/fi-FI.txt)
+* [Hungarian](https://github.com/OpenRCT2/Localisation/blob/master/data/language/hu-HU.txt)
+* [Japanese](https://github.com/OpenRCT2/Localisation/blob/master/data/language/ja-JP.txt)
+* [Norwegian](https://github.com/OpenRCT2/Localisation/blob/master/data/language/nb-NO.txt)
+* [Polish](https://github.com/OpenRCT2/Localisation/blob/master/data/language/pl-PL.txt)
+* [Russian](https://github.com/OpenRCT2/Localisation/blob/master/data/language/ru-RU.txt)
+* [Simplified Chinese](https://github.com/OpenRCT2/Localisation/blob/master/data/language/zh-CN.txt)
 
 
 As OpenRCT2 supports UTF-8 now, translations in any language should work. However, specific support for non-Latin languages will have to be added per language, as it needs a specific font and outlining.
