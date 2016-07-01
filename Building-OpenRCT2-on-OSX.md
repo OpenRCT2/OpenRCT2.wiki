@@ -7,11 +7,18 @@ To build natively on OS X, you will need a set of libraries set up. This guide a
 
 ## Installing libraries
 
-We'll install dependent libraries through a package manager using the Terminal. For Homebrew, run the following command:
+We'll install dependent libraries through a package manager using the Terminal. We will be using Homebrew in the examples below, but the equivalent commands for MacPorts and Fink should look pretty similar.
+
+Start by installing the first set of dependencies:
 ```
-$ brew install cmake sdl2 sdl2_ttf speex openssl jansson libpng
+$ brew install cmake jansson libpng
 ```
-MacPorts (`port`) and Fink (`apt-get`) are analogue.
+Next, we will install some dependencies which need to be built for both i386 and x86_64 architectures. In the case of Homebrew we use the `--universal` flag for this:
+```
+$ brew install openssl speex sdl2 sdl2_ttf --universal
+```
+If any of these last libraries were already installed, then you should check if they were already built for both the i386 and x86_64 architectures.
+If this is not the case, or you're not sure how to check this then run `brew reinstall NAME_OF_THE_DEPENDENCY --universal` for each of those dependencies.
 
 ## Building OpenRCT2
 
@@ -27,7 +34,8 @@ $ cd build
 $ cmake ..
 ```
 
-If any libraries are missing, you will see an error message. Adjust as needed, then build:
+If any libraries are missing, you will see an error message. Adjust as needed or check out the `Troubleshooting` section below.
+Once all errors have been fixed we can start building:
 ```
 $ make
 ```
@@ -46,6 +54,65 @@ game_path = "/absolute/path/to/RCT2"
 ```
 
 Don't forget to `make g2` again.
+
+### Troubleshooting
+
+#### Problem 1: When running cmake, I get the error `--   No package 'openssl' found`
+Try out both solutions in problem 2
+
+#### Problem 2: When running cmake or make, I get some other weird error involving openssl
+##### Solution 1
+First check if you actually built openssl for both the i386 and x86_64 architectures by running the following command, replacing the openssl version with the version you installed:
+```
+$ file /usr/local/Cellar/openssl/1.0.2h_1/lib/libcrypto.1.0.0.dyl
+```
+This should output
+```
+/usr/local/Cellar/openssl/1.0.2h_1/lib/libcrypto.1.0.0.dylib: Mach-O universal binary with 2 architectures
+/usr/local/Cellar/openssl/1.0.2h_1/lib/libcrypto.1.0.0.dylib (for architecture x86_64):	Mach-O 64-bit dynamically linked shared library x86_64
+/usr/local/Cellar/openssl/1.0.2h_1/lib/libcrypto.1.0.0.dylib (for architecture i386):	Mach-O dynamically linked shared library i386
+```
+If only i386 or x86_64 are listed, then you will need to run `brew reinstall openssl --universal`.
+
+##### Solution 2
+If you are sure the library is built for both architectures, it is possible that the build script is using OS X's version of openssl instead of the one installed by brew.
+To fix this run:
+```
+$ brew link --force openssl
+```
+
+Anything that needs to build against openssl will use brew's version now.
+If you want to undo this in the future, you can always run `brew unlink openssl`.
+
+#### Problem 3: When running cmake, I get the error `--   No package 'gl' found`
+##### Solution
+The reason this is happening is because pkg-config (run by cmake) is not finding a `gl.pc` file.
+To solve this we will create our own gl.pc file and tell pkg-config where to find it.
+
+First create a pkgconfig folder in the directory where you cloned OpenRCT:
+```
+$ cd ..
+$ mkdir pkgconfig
+$ cd pkgconfig
+```
+
+Using your favourite editor, create a file called `gl.pc` with the following content:
+```
+PACKAGE=GL
+
+Name: OpenGL
+Description: OpenGL
+Version: 11.1.1
+Cflags: -framework OpenGL -framework AGL
+Libs: -Wl,-framework,OpenGL,-framework,AGL
+```
+
+Now tell pkg-config where to find this file and go back to the build directory:
+```
+$ export PKG_CONFIG_PATH=$(pwd):$PKG_CONFIG_PATH
+$ cd ../build
+```
+You should find that cmake will now find the gl package.
 
 ### Using Xcode
 
