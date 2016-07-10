@@ -5,7 +5,9 @@
 - [Powershell 4.0](http://social.technet.microsoft.com/wiki/contents/articles/21016.how-to-install-windows-powershell-4-0.aspx)
 - An active internet connection (for the first build)
 
-#Building  
+#Building 
+0. Before you begin, open a Powershell prompt as Administrator, and type in `Set-ExecutionPolicy UnRestricted` - This will allow powershell scripts to run (see step 3.)
+
 1. Check out the repository. This can be done using [GitHub Windows](https://windows.github.com/) or [other tools](https://help.github.com/articles/which-remote-url-should-i-use).
 2. Open a new Developer Command Prompt for VS2015, run PowerShell and then navigate to the repository.
 3. Run the ```setenv.ps1``` script in the repository to setup your PowerShell environment for OpenRCT2 development. This will warn you of any missing applications required to build OpenRCT2.
