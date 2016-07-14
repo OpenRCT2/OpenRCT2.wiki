@@ -21,6 +21,7 @@ This page tracks features that existed in RCT1 and its expansions, but are not p
 | Disable sound | Sound and music can be disabled in options | |
 | Separate window for research & development | Opt-out from options | |
 | Finance button on toolbar | Opt-in from options | |
+| "Ride Improvements" in Research | |
 |------|----------|-------|
 | RCT1 classic vehicles | | |
 | Wooden RC | | Extract from RCT1 data to vehicle object |
