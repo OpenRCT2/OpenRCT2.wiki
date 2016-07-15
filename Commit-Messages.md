@@ -1,7 +1,7 @@
 ## Commit Messages
 Please follow this guide to write commit messages consistently and correctly.
 
-**Model message:**
+**Model message format:**
 ```text
 Capitalized, short (50 chars or less) summary
 
@@ -39,6 +39,7 @@ before it. Queue time changed to only be drawn for rides.
 ```
 
 **Notes**
+* A commit message should say what the change **includes** and **why**.
 * The summary should start with a verb in the present tense (e.g. Add, change, fix etc.).
 * If the first line of commit message is over 72 characters, GitHub's UI will fold it.
 * There has to be one line of space between the topic (first line) and body of commitmsg
