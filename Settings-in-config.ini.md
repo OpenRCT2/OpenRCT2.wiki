@@ -7,14 +7,17 @@
 |`autosave`|`0` (every minute), `1` (every 5 minutes), `2` (every 15 minutes), `3` (every 30 minutes), `4` (every hour),  `5` (never)|`1`|How often OpenRCT2 automatically saves. Will be saved as `autosave_YYYY_MM_DD_hh_mm_ss.sv6`|
 |`confirmation_prompt`|`true`, `false`|`false`|Show confirmation prompts, regardless of changes to scenario (typically, RCT2 only prompts if there have been changes). Also adds a prompt before closing the game.|
 |`construction_marker_colour`|`0` (white), `1` (translucent)|`0`|Changes the colour of the construction marker.|
-|`currency_format`|`GBP`, `USD`, `FRF`, `DEM`, `JPY`, `ESP`, `ITL`, `NLG`, `SEK`, `EUR`, `KRW`, `RUB`, `CZK`, `HKD`, `TWD`, `CNY`|`GBP`|Changes what currency format is used. Purely visual, there is no exchange rate implementation.|
+|`currency_format`|`GBP`, `USD`, `FRF`, `DEM`, `JPY`, `ESP`, `ITL`, `NLG`, `SEK`, `EUR`, `KRW`, `RUB`, `CZK`, `HKD`, `TWD`, `CNY`, `16`(custom currency)|`GBP`|Changes what currency format is used. Purely visual, there is no exchange rate implementation.|
+|`custom_currency_rate`|any integer between `-9999999` and `99999999`|`10`|Changes the exchange rate of the custom currency.|
+|`custom_currency_affix`|`SUFFIX`, `PREFIX`|`SUFFIX`|Defines if the custom currency symbol is used as suffix or prefix.|
+|`custom_currency_symbol`|any string, in quotes|`"Ctm"`|Custom currency symbol.|
 |`edge_scrolling`|`true`, `false`|`true`|Scrolls the screen when the mouse cursor is at the edge of the window|
 |`fullscreen_mode`|`0` (windowed), `1` (fullscreen, uses `fullscreen_height` and `fullscreen_width`), `2` (fullscreen, uses desktop resolution)|`0`|Whether or not the game is windowed or fullscreen, and which fullscreen mode to use|
 |`fullscreen_height`|any positive integer in pixels|native desktop resolution height (e.g. `1080` for 1920x1080)|Controls vertical size of game in fullscreen mode|
 |`fullscreen_width`|any positive integer in pixels|native desktop resolution width (e.g. `1920` for 1920x1080)|Controls horizontal size of game in fullscreen mode|
 |`game_path`|full path to the RCT2 installation|varies|The full path to where the original `rct2.exe` is located. This should never be changed unless you know what you're doing.|
 |`landscape_smoothing`|`true`, `false`|`true`|Whether or not the transitions between two different land types should be "smoothed"|
-|`language`|`en-GB`, `en-US`, `de-DE`, `nl-NL`, `fr-FR`, `hu-HU`, `pl-PL`, `es-ES`, `sv-SE`, `it-IT`, `pt-BR`, `zh-TW`, `zh-CN`, `fi-FI`, `ko-KR`, `ru-RU`, `cs-CZ`, `ja-JP`|`en-GB`|Changes what language is used|
+|`language`|`en-GB`, `en-US`, `de-DE`, `nl-NL`, `fr-FR`, `hu-HU`, `pl-PL`, `es-ES`, `sv-SE`, `it-IT`, `pt-BR`, `zh-TW`, `zh-CN`, `fi-FI`, `ko-KR`, `ru-RU`, `cs-CZ`, `ja-JP`, `nb-NO`|`en-GB`|Changes what language is used|
 |`measurement_format`|`IMPERIAL`, `METRIC`, `SI`|`METRIC`|Changes what measurement format is used for distances, speed, etc.|
 |`play_intro`|`true`, `false`|`false`|Plays the intro movie on startup|
 |`save_plugin_data`|`true`, `false`|`false`|Save custom object data in scenarios and save games. If a player opens a scenario with custom object data that they do not have, and that object is embedded in the scenario file, the game will automatically install it for them.|
@@ -24,7 +27,7 @@
 |`window_height`|any positive integer in pixels|`480`|Controls vertical size of game in windowed mode|
 |`window_snap_proximity`|`0` (disabled), any positive integer in pixels|`5`|Determines if in-game windows snap to each other, and if so at what distance|
 |`window_width`|any positive integer in pixels|`640`|Controls horizontal size of game in windowed mode|
-|`hardware_display`|`true`, `false`|`false`|Use the GPU for graphics instead of the CPU|
+|`drawing_engine`|`SOFTWARE`, `SOFTWARE_HWD`, `OPENGL`|`SOFTWARE`|Changes what drawing engine is used.|
 |`uncap_fps`|`true`, `false`|`false`|Disables FPS limit (Default limit is 40 FPS)|
 |`test_unfinished_tracks`|`true`, `false`|`false`|Allow testing of incomplete circuits. Does not work when the coaster is in block section mode.|
 |`no_test_crashes`|`true`, `false`|`false`|Disables train crashes while a coaster is in test mode|
@@ -42,14 +45,19 @@
 |`allow_loading_with_incorrect_checksum`|`true`, `false`|`false`|Allow OpenRCT2 to load files that have incorrect checksum values. Required for opening files from RCT2 Mini Game|
 |`steam_overlay_pause`|`true`, `false`|`true`|Pause the game if OpenRCT2 detects Steam's overlay open|
 |`window_scale`|any positive number, in 0.25 increments|`1.00`|The amount to scale the game by. Most useful when playing in extreme resolutions.|
-|`scale_quality`|`0` (Nearest neighbour), `1` (Linear), `2` (Anisotropic)|?|Sets UI scaling type|
-|`use_nn_at_integer_scales`|`true`, `false`|?|?|
+|`scale_quality`|`0` (Nearest neighbour), `1` (Linear), `2` (Anisotropic)|`1`|Sets UI scaling type|
+|`use_nn_at_integer_scales`|`true`, `false`|`true`|?|
 |`show_fps`|`true`, `false`|`false`|Show the FPS in-game|
 |`trap_cursor`|`true`, `false`|`false`|Keep the mouse cursor in the window|
 |`auto_open_shops`|`true`, `false`|`false`|Automatically open shops and stalls when placed|
 |`scenario_select_mode`|`0` (difficulty level), `1` (source game)|`1`|Determines whether to sort scenarios into tabs by their difficulty (RCT2 behaviour) or their source game (RCT1 behaviour)|
 |`scenario_unlocking_enabled`|`true`, `false`|`true`|Enable scenario unlocking (RCT1 behaviour)|
 |`scenario_hide_mega_park`|`true`, `false`|`true`|Hide Mega Park from scenario list|
+|`last_game_directory`|full path to the last used savegame directory|varies|Full path to the last used savegame directory.|
+|`last_landscape_directory`|full path to the last used landscape directory|varies|Full path to the last used landscape directory.|
+|`last_scenario_directory`|full path to the last used scenario directory|varies|Full path to the last used scenario directory.|
+|`last_track_directory`|full path to the last used track directory|varies|Full path to the last used track directory.|
+|`window_limit`|any integer between `8` and `64`|`64`|Sets how many windows can be opened simultaneously.|
 
 ## [interface]
 |option|legal values|default|description|
@@ -101,6 +109,8 @@
 |`provider_name`|any string, in double quotes|`""`|The name of the server operator (?)|
 |`provider_email`|any string, in double quotes|`""`|The email of the server operator (?)|
 |`provider_website`|any string, in double quotes|`""`|The website address of the server operator (?)|
+|`known_keys_only`|`true`, `false`|`false`|Whether or not unknown players should be blocked|
+|`log_chat`|`true`, `false`|`false`|Whether or not chat history should be logged|
 
 ##[notifications]
 |option|legal values|default|description|
@@ -122,3 +132,19 @@
 |`guest_bought_item`|`true`, `false`|`true`|Show notifications for watched guests buying an item|
 |`guest_used_facility`|`true`, `false`|`true`|Show notifications for watched guests using facilities|
 |`guest_died`|`true`, `false`|`true`|Show notifications for dead guests|
+
+##[fonts]
+|option|legal values|default|description|
+|------|------------|-------|-----------|
+|`file_name`|any string, in double quotes|`""`|The file name of the font|
+|`font_name`|any string, in double quotes|`""`|The font name|
+|`x_offset`||`0`|x_offset|
+|`y_offset`||`-1`|y_offset|
+|`size_tiny`||`8`|The size of the tiny font|
+|`size_small`||`10`|The size of the small font|
+|`size_medium`||`11`|The size of the medium font|
+|`size_big`||`12`|The size of the big font|
+|`height_tiny`||`6`|The height of the tiny font|
+|`height_small`||`12`|The height of the small font|
+|`height_medium`||`12`|The height of the medium font|
+|`height_big`||`20`|The height of the big font|
