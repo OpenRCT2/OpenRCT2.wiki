@@ -11,7 +11,7 @@ The general problem is that the color or shape of many objects get changed by sw
 
 ## Misc.
 
-- [ ] FPS changes too much and is unstable, see [#3881](https://github.com/OpenRCT2/OpenRCT2/issues/3881)
+- [x] FPS changes too much and is unstable, see [#3881](https://github.com/OpenRCT2/OpenRCT2/issues/3881), fixed by [#4147](https://github.com/OpenRCT2/OpenRCT2/pull/4147)
 
 ## Broken features
 
