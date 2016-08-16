@@ -11,7 +11,7 @@ This page tracks features that existed in RCT1 and its expansions, but are not p
 | Finish building 5 coasters | |
 | Have fun objective | Available in scenario editor | |
 | Locked and hidden scenarios | | Opt-out option and revamped scenario select window |
-| Junior RC, steep tracks | | Supported, but not constructable by conventional means |
+| Junior RC, steep tracks | Most steep track available, except for those going directly from 0 to 60 degrees. Only constructible in 'Select by track type' mode. | Supported, but not constructable by conventional means |
 | Vehicles always changable | Opt-in from options | |
 | Ice Cream stalls could be coloured | | TBD |
 | Water (transparent / opaque) | | TBD |
@@ -21,7 +21,7 @@ This page tracks features that existed in RCT1 and its expansions, but are not p
 | Disable sound | Sound and music can be disabled in options | |
 | Separate window for research & development | Opt-out from options | |
 | Finance button on toolbar | Opt-in from options | |
-| "Ride Improvements" in Research | |
+| "Ride Improvements" in Research | | None.
 |------|----------|-------|
 | RCT1 classic vehicles | | |
 | Wooden RC | | Extract from RCT1 data to vehicle object |
