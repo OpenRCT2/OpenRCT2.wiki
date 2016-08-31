@@ -11,11 +11,11 @@ We'll install dependent libraries through a package manager using the Terminal. 
 
 Start by installing the first set of dependencies:
 ```
-$ brew install cmake jansson libpng
+$ brew install cmake libpng
 ```
 Next, we will install some dependencies which need to be built for both i386 and x86_64 architectures. In the case of Homebrew we use the `--universal` flag for this:
 ```
-$ brew install openssl speex sdl2 sdl2_ttf --universal
+$ brew install jansson openssl speex sdl2 sdl2_ttf --universal
 ```
 If any of these last libraries were already installed, then you should check if they were already built for both the i386 and x86_64 architectures.
 If this is not the case, or you're not sure how to check this then run `brew reinstall NAME_OF_THE_DEPENDENCY --universal` for each of those dependencies.
