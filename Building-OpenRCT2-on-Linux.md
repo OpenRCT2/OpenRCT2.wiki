@@ -76,6 +76,10 @@ sudo dnf install gcc gcc-c++ jansson-devel jansson-devel.i686 SDL2_ttf-devel \
     glibc-devel glibc-devel.i686 cmake fontconfig-devel.i686 freetype-devel.i686 \
     libpng-devel libpng-devel.i686
 ```
+You may also need to do the following:
+```
+sudo dnf openssl-devel openssl-devel.i686 jansson-devel SDL2_ttf-devel speexdsp-devel freetype freetype-devel --best
+```
 
 ## Gentoo
 
