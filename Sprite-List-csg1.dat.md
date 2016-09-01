@@ -10,10 +10,10 @@ Originally analysed from csg1.dat (RCT1). Order may be similar for g1.dat (RCT2)
 68967-69562=steel mini
 68911-68966=square section vertical loop/half loop artwork
 68401-68910=inverted
-67851-68400=suspended looping, mabie also flying?
+67851-68400=suspended looping, maybe also flying?
 67585-67850=suspended
 67477-67584=suspended monorail
-67329-67477=some pieces of corckscrew/flying type track, not sure what coasters use it
+67329-67477=some pieces of corkscrew/flying type track, not sure what coasters use it
 67317-67328=on ride photo artwork (for corkscrew type coasters I guess)
 67959-67316=more corkscrew/flying type track
 64788-67958=unknown, has bits of several wood coaster types & stuff
@@ -60,10 +60,10 @@ Originally analysed from csg1.dat (RCT1). Order may be similar for g1.dat (RCT2)
 58655-58858=spiral slide art including people
 58607-58654=chairlift track
 58163-58606=mine train
-57831-58162=water slite
+57831-58162=water slide
 57087-57830=square section track for steel twister, perhaps vertical?
 56857-57086=some coaster, suspended wild mouse?
-56817-56856=that ride with the helicoptor cars
+56817-56856=that ride with the helicopter cars
 56767-56816=that coaster with the bikes or whatever, its not under the coaster list
 56203-56766=steel corkscrew
 55673-56203=regular steel
@@ -83,7 +83,7 @@ Originally analysed from csg1.dat (RCT1). Order may be similar for g1.dat (RCT2)
 43211-44835=paths & related items including railings & path objects
 41862-43210=large land tiles and etc
 40418-41861=land edge graphics
-2058-40417=didnt look through all of this large area, appears to be coaster cars etc (which we dont care about)
-0-1011=small ground tiles
+2058-40417=appears to be coaster cars etc
 1012-2057=medium ground tiles
+0-1011=small ground tiles
 ```
