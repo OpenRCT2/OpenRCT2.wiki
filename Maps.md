@@ -33,7 +33,7 @@ Index | Description
 0 - 3 | Collision Detection. Each bit represents a quarter of the tile 1 == top right, 8 == top left. If set vehicles that are off rails will collide.
 4 | Ghost (Tile drawn white to indicate where construction will go)
 5 | Broken (Used to indicate benches, bins, etc. are broken)
-6 |
+6 | For tracks this indicates they cannot be removed.
 7 | Last Tile at coordinate
 
 ## Surface Elements
@@ -41,7 +41,7 @@ Index | Description
 | Byte | Offset Name | Notes
 |-----|-------------|------
 | 0 | Type | `0bE?YY_YY?T` where E is vertical edge style (extra bit), T is terrain style (extra bit)
-| 4 | Slope | `0bEEES_SSSS` where E is the vertical edge style, S is slope
+| 4 | Slope | `0bEEES_SSSS` where E is the vertical edge style, S is slope. The 4 least significant bits represent one corner each, and the most significant bit tells when a slope is very steep. For steep slopes, three of the least significant bits need to be set.
 | 5 | Terrain | `0bTTTW_WWWW` where T is terrain style, W is water height.
 | 6 | Grass Length | 0 to 6 (0 = Mowed, 1 = Clear, 4 = Clumped, 6 = Heavily clumped)
 | 7 | Ownership | `0bOOOO_FFFF` where O is ownership flags and F are park fence direction flags.
