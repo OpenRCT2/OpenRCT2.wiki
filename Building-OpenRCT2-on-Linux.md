@@ -49,7 +49,7 @@ As with other distros, you'll need gcc capable of producing 32-bit binaries. The
 
 1. First install [yaourt](https://wiki.archlinux.org/index.php/Yaourt#Installation).
 
-2. [Enable 32-bit libraries](https://wiki.archlinux.org/index.php/Multilib#Enabling).
+2. [Enable 32-bit libraries](https://wiki.archlinux.org/index.php/Multilib#Enabling). Note: This is not enabled by default.
 
 At this point, you have two options, you can continue following this guide (for development purposes), or you can simply run `yaourt -S openrct2-git`.
 
