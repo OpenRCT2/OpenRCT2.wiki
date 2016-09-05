@@ -51,6 +51,8 @@ As with other distros, you'll need gcc capable of producing 32-bit binaries. The
 
 2. [Enable 32-bit libraries](https://wiki.archlinux.org/index.php/Multilib#Enabling).
 
+At this point, you have two options, you can continue following this guide (for development purposes), or you can simply run `yaourt -S openrct2-git`.
+
 3. Run the following commands (Replaces gcc with gcc-multilib, and installs cmake):
     ```
     sudo pacman -Rdd gcc gcc-libs
