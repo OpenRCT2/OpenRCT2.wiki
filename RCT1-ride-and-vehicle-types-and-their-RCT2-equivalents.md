@@ -1,5 +1,7 @@
 RCT1 has a table of ride types and vehicle types. If a ride types has multiple types of vehicles, the used vehicle can be looked up in the vehicle type table. Many ride types cannot have vehicles, like shops.
 
+## Rides
+
 Rides start from address 19885C and are allocated as follows (see also http://tid.rctspace.com/Sv4/Menutables.html#Ridesmenu )
 
 The DAT name is given when the ride type has no vehicles, and also when it technically has vehicles, but only one type (in which case the DAT name is put between brackets).
@@ -94,6 +96,8 @@ The DAT name is given when the ride type has no vehicles, and also when it techn
 |85|unused
 |86|unused
 |87|unused
+
+## Vehicles
 
 The vehicle types table starts at 19887C and its entries are allocated as follows:
 (DAT names between brackets denote no direct equivalents, in which case the closest match is specified.)
