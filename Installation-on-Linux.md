@@ -65,6 +65,10 @@ Depot download complete : /home/<username>/.local/share/Steam/ubuntu12_32\steama
 ```
 There are a lot of small files and it can take a while to download them all, even on good link and with ssd. Remember, the game will not show up in your `installed` games list.
 
+### steamcmd
+
+TBD…
+
 ## Retail
 
 Use `wine` to execute Windows installer if there is any, use `unshield` on the installer or copy the files if they are available like that.
