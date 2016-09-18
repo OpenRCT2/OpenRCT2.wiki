@@ -41,12 +41,12 @@ And many more rides like the Launched Freefall etc.
 
 ## Changed colors and transparency issues
 
-- [ ] Many issues of changing color of balloons, rides, scenery, supports etc. when switching to the OpenGL renderer while playing the game. (some of them you see below) Also happens the other way around.
-- [ ] Use the balloons cheat from every renderer > make sure you're after this using a renderengine that is not OpenGL > Use the OpenGL engine now >>> the balloons rapidly change colors. Could be related to the issue above. Same for umbrellas.
-- [ ] The shirt of the person of the customor information tab icon of a ride changes color when you focus on the customor information tab. Same for the Guests window and then the Show list of individual guests in park tab icon.
-- [ ] The balloons of the balloon stall at the new shops/stalls menu are rendered black (only at the preview image at the menu, not the ones the guest are carrying).
+- [x] Many issues of changing color of balloons, rides, scenery, supports etc. when switching to the OpenGL renderer while playing the game. (some of them you see below) Also happens the other way around. Fixed in #4449.
+- [x] Use the balloons cheat from every renderer > make sure you're after this using a renderengine that is not OpenGL > Use the OpenGL engine now >>> the balloons rapidly change colors. Could be related to the issue above. Same for umbrellas.
+- [x] The shirt of the person of the customor information tab icon of a ride changes color when you focus on the customor information tab. Same for the Guests window and then the Show list of individual guests in park tab icon.
+- [x] The balloons of the balloon stall at the new shops/stalls menu are rendered black (only at the preview image at the menu, not the ones the guest are carrying).
 - [ ] Red or green text, which should normally appear when you place or demolish a shop or ride with the amount of money it costs/refunds does not appear/get rendered.
-- [ ] Some shops or stalls stay rendered as a ghost after placement and some don't turn into a ghost before you place them (so, when you're choosing a location), but are always rendered as a fully placed shop/stall. 
+- [x] Some shops or stalls stay rendered as a ghost after placement and some don't turn into a ghost before you place them (so, when you're choosing a location), but are always rendered as a fully placed shop/stall. 
 - [ ] UI buttons at the intro screen have a different color and are much more transparent then normal.
 - [ ] Tooltips have a different color and are much more transparent than normal.
 - [ ] The dropdown menus from the toolbar have much darker colours.
@@ -56,10 +56,10 @@ And many more rides like the Launched Freefall etc.
 - [ ] The selection background color is gray instead of darker red when you hover you mouse over a scenario name at the scenario selection menu.
 - [ ] The background of the Window title at every Window (of the UI, like the options window) gets a gray tint.
 - [ ] Opening the viewport of a ride that uses supports causes severe graphical corruption inside and near the viewport window.
-- [ ] All Abstract Theme objects are not transparent and have a dark colour.
+- [x] All Abstract Theme objects are not transparent and have a dark colour.
 - [ ] The tiny resize icon at the right bottom of each window has a different color: green/gray
-- [ ] Tab icons at all windows sometimes have a different background color.
-- [ ] Change game speed-, cheat- and the debug tool-buttons have a gray background instead of blue. Introduced in [19cd56b](https://github.com/OpenRCT2/OpenRCT2/commit/19cd56b9c2096acac75935fb3d6163f4e20ffa4b) / [#3875](https://github.com/OpenRCT2/OpenRCT2/issues/3875)
+- [x] Tab icons at all windows sometimes have a different background color.
+- [x] Change game speed-, cheat- and the debug tool-buttons have a gray background instead of blue. Introduced in [19cd56b](https://github.com/OpenRCT2/OpenRCT2/commit/19cd56b9c2096acac75935fb3d6163f4e20ffa4b) / [#3875](https://github.com/OpenRCT2/OpenRCT2/issues/3875)
 
 
 
