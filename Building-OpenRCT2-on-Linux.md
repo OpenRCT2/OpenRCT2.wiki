@@ -4,6 +4,8 @@ This was done in relation to new targets becoming available, mostly Linux.
 
 As you can now build OpenRCT2 for native system (well, an x86-compatible system is required), this has become a default setting. You can still build using mingw quite easily.
 
+Since https://github.com/OpenRCT2/OpenRCT2/pull/4451 it is also possible to build an architecture-independent (but little-endian only) version, it should have all the logic and some drawing (see https://github.com/OpenRCT2/OpenRCT2/issues/3365 for status). You can pass an option to CMake to enable such configuration: `-DDISABLE_RCT2=on`
+
 This page tells you how to build the project. For instructions on how to get assets and run it check https://github.com/OpenRCT2/OpenRCT2/wiki/Installation-on-Linux.
 
 ## Required Packages (General)
