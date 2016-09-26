@@ -122,26 +122,18 @@ You can copy more of required data to possibly improve your experience.
 
 ## Compiling
 
-You can use provided scripts (after installing required packages), executing them from the root OpenRCT2 folder:
 ```
-scripts/linux/install.sh
-scripts/linux/build.sh
-```
-This will build the main `openrct2` executable and `g2.dat` file, unless you do `export DISABLE_G2_BUILD=1` before executing them.
-
-These scripts has been tested in Lubuntu 16.04 i386 and amd64
-
-By the way, you can always follow the usual cmake-based build process:
-```
-rm -R CMakeFiles CMakeCache.txt cmake_install.cmake # only if you want to rebuild from scratch
+mkdir build && cd build
 cmake ../
 make
 ```
+
 If this is the first time you are building it, or you have added/removed an image resource, you also need to run:
 ```
 make g2
 ```
 
+This will build `g2.dat`, which needs to be accessible from `data/` directory, you can copy or symlink it there.
 
 If your distribution does not find required libraries make sure you have them available for x86 arch (32 bit).
 
