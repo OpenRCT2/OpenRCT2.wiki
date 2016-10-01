@@ -96,6 +96,7 @@ The track element structure has two different forms depending on if its a maze o
 
 | Byte | Offset Name | Notes
 |-----|-------------|------
+| 0 | Type | `0bXXYY_YYRR` Where XX stores the slope (0 = flat, 1 and 2 are sloped)
 | 2 | Flags | `0bL?BG_SS??` S is top 2 bits of secondary colour.
 | 4 | Type | Type of fence, used to index into the loaded .DAT files. See [[Fence Object]]
 | 5 | Tertiary Colour | Tertiary Colour
