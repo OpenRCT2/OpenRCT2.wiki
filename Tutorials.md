@@ -1,6 +1,6 @@
 ## Video Tutorials
 
-* [Installing / hosting](https://www.youtube.com/watch?v=H5dQdXbXxSs)
+* [Installing / hosting on Windows](https://www.youtube.com/watch?v=H5dQdXbXxSs)
   * Downloading the launcher
   * Installing
   * Port forwarding
