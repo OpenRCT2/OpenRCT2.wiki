@@ -1,8 +1,4 @@
-The first image has no palette. The second image is using the RCT2 palette with no dithering. The third image is using the RCT2 palette with dithering.
-
-<a href="http://i.imgur.com/8tZHV3C.png"><img src="http://i.imgur.com/8tZHV3C.png"></img></a>
-<a href="http://i.imgur.com/j2HTtdw.png"><img src="http://i.imgur.com/j2HTtdw.png"></img></a>
-<a href="http://i.imgur.com/mwKKokM.png"><img src="http://i.imgur.com/mwKKokM.png"></img></a>
+This guide will show how to dither images using Photoshop. For more information about dithering in general, see [Dithering Images](https://github.com/OpenRCT2/OpenRCT2/wiki/Dithering-Images).
 
 ### Requirements:
 * Photoshop (the previewed version is CS6)
