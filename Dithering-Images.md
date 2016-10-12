@@ -1,8 +1,14 @@
-# Dithering Images using Photoshop
-
 When making realistic looking sprites or large images for use with OpenRCT2, dithering is the best solution.
 
 **Wikipedia:** *Dither is an intentionally applied form of noise used to randomize quantization error, preventing large-scale patterns such as color banding in images.*
+
+To dither images for OpenRCT2, two general approaches can be taken.
+
+# Dithering Images automatically
+
+The sprite compiler that converts images to be used in game has options to automatically dither the images. For more information see the [sprite compiler documentation](https://github.com/OpenRCT2/OpenRCT2/wiki/Sprite-compiler).
+
+# Dithering Images using Photoshop
 
 The first image has no palette. The second image is using the RCT2 palette with no dithering. The third image is using the RCT2 palette with dithering.
 
