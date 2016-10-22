@@ -28,8 +28,8 @@ The general problem is that the color or shape of many objects get changed by sw
 - [ ] Only the vehicles of the rides (red stripes) get rendered at the map of rides and stalls.
 - [ ] When you resize the map window an make it larger, the extra, non-used space of the map/park itself gets the same brown color as the surrounding UI instead of the normal black.
 - [ ] At the people map, only the people get rendered and not the surroundings.
-- [ ] At the view options dropdown menu all these options cause graphical corruption or instead of ghosts (like when you see through scenery) nothing gets rendered and you just see nothing of the invisible/transparent things anymore. Height marks and invisible people and supports are not affected.
-- [ ] Blue patrol area for specific staff person is not rendered on flat ground and is gray instead of the light blue. (The gray patrol area for all staff is correctly rendered) _It only gets correctly (blue) rendered at slopes/uneven areas._
+- [ ] At the view options dropdown menu all these ghost options create brown colours. The hide vertical faces does not work and causes graphical glitches.
+- [x] Blue patrol area for specific staff person is not rendered on flat ground and is gray instead of the light blue. (The gray patrol area for all staff is correctly rendered) _It only gets correctly (blue) rendered at slopes/uneven areas._
 
 ## Vehicle details and options tab icon (maybe one general bug?)
 
