@@ -1,6 +1,6 @@
-**Something to note: multiplayer is a new feature, and still contains a good deal of bugs. You're very likely to encounter them. If that happens, please report it if it hasn't been reported already, and please say if the bug only occurs on multiplayer games.**
+**Something to note: multiplayer is relatively new feature, and still contains a good deal of bugs. You're very likely to encounter them. If that happens, please report it if it hasn't been reported already, and please say if the bug only occurs on multiplayer games.**
 
-OpenRCT2 now has initial support for co-op multiplayer. You can use or test it by clicking the "Multiplayer" button in the Main Title. ~~Using it requires use of the command line. You should open a command line window and navigate to the directory where OpenRCT2.exe is located. Alternatively, you could modify your shortcut (provided it's not a shortcut to the OpenRCT.net launcher).~~
+OpenRCT2 now has initial support for co-op multiplayer. You can use or test it by clicking the "Multiplayer" button in the Main Title.
 
 ## Starting the server
 To start the built-in server, click "Multiplayer" from the Main Title of OpenRCT2, and then select "Start Server". Specify the save that you want to host in the "Load Save" window to finish the start. The default port for OpenRCT2 is 11753 (TCP), this can be changed by manually editing the config file in your OpenRCT2 user directory.
@@ -27,6 +27,9 @@ To connect to a server by command line with the IP address 192.168.1.102 and lis
 ```
 openrct2 join 192.168.1.102 --port 22050
 ```
+
+## Permissions
+See https://github.com/OpenRCT2/OpenRCT2/wiki/Permissions-in-multiplayer
 
 ## De-synchronisation
 In order for network games to be reliable, they must stay synchronised. This works by each client always running the game slightly later than the server and never overtake its number of game ticks. When a player sends a game action (e.g. placing a path or opening a ride) - the action is sent to the server. The server then sends the action to all the clients - the clients then all run the action on precisely the same game tick as the server. So long as the game logic is deterministic, the games remain synchronised down to every peep position.
