@@ -61,6 +61,6 @@ The cheats menu is where one can find many of the newly implemented features in 
 | Allow building in pause mode | Allows building actions in pause mode. |
 | Disable brakes failures | Disables ride breakdowns and crashes due to brake failure. |
 | Disable all breakdowns | Prevents rides from breaking down. |
-| Unlock operating limits | Allows faster lift and launch speeds up to 255mph/410km/h than the game will normally not allow. |
-| Disable train length limit | Allows you to have up to 255 cars per train on roller coasters. |
+| Unlock operating limits | Allows faster lift and launch speeds up to 255mph/410km/h which the game will normally not allow. |
+| Disable vehicle limits | Allows you to have up to 255 cars per train on roller coasters and up to 31 trains on any ride. |
 | Allow chain lifts on all track pieces | Allows any piece of track to be made into a chain lift. |
