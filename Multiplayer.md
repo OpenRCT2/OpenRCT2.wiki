@@ -26,7 +26,7 @@ Argument | Variable | Description
 | --headless | N/A | Runs OpenRCT without graphical interface
 | --port | Port number | Changes the server port number
 |--user-data-path | Path to config.ini folder | Changes the server configuration data path
-|--verbose | N/A | Output additional information to the command line
+|--verbose | N/A | Output additional information to the console
 
 ## Starting the client
 To connect to a server, click "Multiplayer" from the Main Title of OpenRCT2, and then select the server. If the server is not on the list, click "New Server", and enter the IP/hostname of the server. After that, click on the entry to connect the server. If the server is not running on the default port, you can specify that after the IP address, e.g. ```127.0.0.1:22050```.
