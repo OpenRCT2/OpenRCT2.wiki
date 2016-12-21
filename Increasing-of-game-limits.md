@@ -1,10 +1,12 @@
 # Can OpenRCT2 increase the number of ...
-Not yet... while the game still requires the original rct2.exe executable to run these hard coded limits can not be changed. This is because:
+Not yet... OpenRCT2 is committed to maintaining compatibility with vanilla game at least until all of existing features get implemented.
+
+The technical restrictions exist because:
 * Some of the game structures only allow usually one or two bytes for indexing.
 * The space allocated for these structures is fixed in the original game memory.
 * Saved games and scenarios would no longer be compatible with rct2.
 
-When rct2.exe is no longer a dependency, these limits will be raised.
+When all of the features we can implement without breaking compatibility with vanilla game and we move on to our own format, these limits will be raised.
 
 # Limits
 * 128 ride types
