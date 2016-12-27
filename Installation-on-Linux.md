@@ -85,6 +85,12 @@ Mac OS X
 ```
 curl -sqL 'https://steamcdn-a.akamaihd.net/client/installer/steamcmd_osx.tar.gz' | tar zxvf -
 ```
+Windows
+
+```
+Download and Extract this: https://steamcdn-a.akamaihd.net/client/installer/steamcmd.zip
+```
+
 then, simply run: 
 ```
 steamcmd +login <username> <password> +force_install_dir ./RCT2 +app_update 285330 285331 +quit
