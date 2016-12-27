@@ -67,7 +67,28 @@ There are a lot of small files and it can take a while to download them all, eve
 
 ### steamcmd
 
-TBD…
+Install SteamCMD from your Package Manager, or download the package manually
+
+Ubuntu/Debian
+```
+sudo apt-get install steamcmd
+```
+RedHat/CentOS
+```
+yum install steamcmd
+```
+Arch Linux
+```
+pacman -S steamcmd
+```
+Mac OS X
+```
+curl -sqL 'https://steamcdn-a.akamaihd.net/client/installer/steamcmd_osx.tar.gz' | tar zxvf -
+```
+then, simply run: 
+```
+steamcmd +login <username> <password> +force_install_dir ./RCT2 +app_update 285330 285331 +quit
+```
 
 ## Retail
 
