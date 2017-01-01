@@ -93,7 +93,7 @@ Download and Extract this: https://steamcdn-a.akamaihd.net/client/installer/stea
 
 then, simply run: 
 ```
-steamcmd +login <username> <password> +force_install_dir ./RCT2 +app_update 285334 +quit
+steamcmd +@sSteamCmdForcePlatformType windows +login <username> <password> +force_install_dir ./RCT2 +app_update 285330 +quit
 ```
 
 ## Retail
