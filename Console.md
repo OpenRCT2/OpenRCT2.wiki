@@ -16,8 +16,6 @@ There is also a keyboard shortcut: it's the key that's between the Tab and Escap
 
 ### Available Commands
 
-This list is incomplete!
-
 | Command | Usage |
 | --------| ----- |
 | `clear` | Clears the terminal.|
@@ -35,3 +33,58 @@ This list is incomplete!
 | `fix_banner_count` | Fixes corrupted banner count, #667 |
 | `scenario_initial_cash <amount of cash>` | Sets scenario initial cash, so you can it do more precise at the scenario editor |
 | `paint_segments ` | Paints segment heights |
+| `reset_user_strings` | Resets all user-defined strings, to fix incorrectly occurring 'Chosen name in use already' errors |
+
+| `rides list` | List all rides |
+| `rides set type <ride ID> <type> | Set ride type (track style). Use 47 for crooked house |
+| `rides set friction <ride ID> <friction> | Set friction for all vehicles. This will be reset if the vehicles are removed from the track |
+| staff list | List staff members |
+| staff set energy <staff ID> <energy> | Set the energy level of a staff member. A value of 0 will freeze them in place. |
+| staff set costume <staff ID> <costume ID>| Set entertainer costume | 
+
+### Variables
+
+These may be modified with the `set` and `get` commands:
+
+| Variable | Accepted values |
+| --------| ----- |
+| `park_rating` | Integers between 0 and 999 |
+| `money` | Integers |
+| `scenario_initial_cash` | Integers |
+| `current_loan` | Integers |
+| `max_loan` | Integers |
+| `guest_initial_cash` | Integers |
+| `guest_initial_happiness` | Integers |
+| `guest_initial_hunger	` | Integers |
+| `guest_initial_thirst` | Integers |	
+| `guest_prefer_less_intense_rides` | 0 or 1 |	
+| `guest_prefer_more_intense_rides` | 0 or 1 |	
+| `forbid_marketing_campagns` | 0 or 1 |	
+| `forbid_landscape_changes` | 0 or 1 |	
+| `forbid_tree_removal` | 0 or 1 |	
+| `forbid_high_construction` | 0 or 1 |	
+| `pay_for_rides` | 0 or 1 |	
+| `no_money` | 0 or 1 |	
+| `difficult_park_rating` | 0 or 1 |
+| `difficult_guest_generation` | 0 or 1 |
+| `park_open` | 0 or 1 |
+| `land_rights_cost` | Integers |	
+| `construction_rights_cost` | Integers |
+| `climate` | One of "cool_and_wet", "warm", "hot_and_dry", or "cold" |
+| `game_speed` | Integer between 1 and 8 |
+| `console_small_font` | 0 or 1 |
+| `test_unfinished_tracks` | 0 or 1 |
+| `no_test_crashes` | 0 or 1 |
+| `location` | Two integers between 1 and 254 |
+| `window_scale` | Integers |
+| `window_limit` | Integers |
+| `render_weather_effects` | 0 or 1 |
+| `render_weather_gloom` | 0 or 1 |{
+| `cheat_sandbox_mode` | 0 or 1 |
+| `cheat_disable_clearance_checks` | 0 or 1 |
+| `cheat_disable_support_limits` | 0 or 1 |
+		
+
+
+
+
