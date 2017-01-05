@@ -131,7 +131,7 @@ void ShowAnimation(sint32 columns,
                    sint32 isResizable)
 {
     /// Function calls with many arguments can be broken up like the following.
-    /// The closing parenthesis should line up with the name of the function.
+    /// The closing parenthesis should appear at the end of the last argument.
     CreateWindow(
         gDefaultWindowX,
         gDefaultWindowY,
