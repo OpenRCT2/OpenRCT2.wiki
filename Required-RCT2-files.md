@@ -33,9 +33,14 @@ The method to retrieve the files varies, as it depends on your operating system 
 * Existing install
 * Mini game (follow these instructions if you don't own RCT2)
 
+## Disk version
+On Windows, the easiest way is to install RollerCoaster Tycoon 2 and simply point OpenRCT2 to the install directory. On Linux (and possibly macOS?), copy the file `data2.cab` from the CD to a place where you want to extract the files. Then you can use a tool called `unshield` like this:
+
+```unshield -d extracted/ x data2.cab```
+
+This will create a directory "extracted", in which you'll find another directory called "Default_File_Group". That directory contains all the required files.
+
 ### Existing install
-
-
 ### Mini Game 
 RollerCoaster Tycoon 2: Mini Game (RCT2:MG) is a demo released by Infogrames in 2002. It can be used to play OpenRCT2 if you don't own RCT2. However, there are some caveats:
 * It does not contain all ObjData. This will prevent many scenarios and saved games from opening.
