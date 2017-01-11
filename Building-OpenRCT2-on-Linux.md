@@ -12,7 +12,7 @@ To build natively on Linux, you will need a set of libraries set up. Since most 
 * `libpng (>= 1.2)`
 * `speexdsp`
 * `curl (only if building with http support)`
-* `jansson (>= 2.3)`
+* `jansson (>= 2.5)`
 * `openssl (>= 1.0; only if building with multiplayer support)`
 * `iconv (part of glibc on Linux)`
 * `zlib`
