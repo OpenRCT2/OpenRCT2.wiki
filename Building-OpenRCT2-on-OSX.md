@@ -7,18 +7,11 @@ To build natively on OS X, you will need a set of libraries set up. This guide a
 
 ## Installing libraries
 
-We'll install dependent libraries through a package manager using the Terminal. We will be using Homebrew in the examples below, but the equivalent commands for MacPorts and Fink should look pretty similar.
+We'll install the libraries OpenRCT2 depends on through a package manager using the Terminal. We will be using Homebrew in the example below, but the equivalent command for MacPorts and Fink should look pretty similar.
 
-Start by installing the first set of dependencies:
 ```
-$ brew install cmake libpng
+$ brew install cmake openssl jansson libpng sdl2 sdl2_ttf speex libzip
 ```
-Next, we will install some dependencies which need to be built for both i386 and x86_64 architectures. In the case of Homebrew we use the `--universal` flag for this:
-```
-$ brew install jansson openssl speex sdl2 sdl2_ttf --universal
-```
-If any of these last libraries were already installed, then you should check if they were already built for both the i386 and x86_64 architectures.
-If this is not the case, or you're not sure how to check this then run `brew reinstall NAME_OF_THE_DEPENDENCY --universal` for each of those dependencies.
 
 ## Building OpenRCT2
 
