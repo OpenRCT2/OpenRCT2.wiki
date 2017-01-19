@@ -31,7 +31,34 @@ Originally analysed from csg1.dat (RCT1). Order may be similar for g1.dat (RCT2)
 |28050|28229|Virginia Reel|
 |28230|28778|No idea, possibly Intamin half pipe?|
 |40418|41861|Land edge graphics|
+|40506|?|Land edge: brick|
+|40590|?|Land edge: rusty iron|
+|40926|?|Land edge: red stucco|
+|41030|?|Land edge: yellow stucco|
+|41134|?|Land edge: white stucco|
+|41238|?|Land edge: purple stucco|
+|41342|?|Land edge: green stucco|
+|41446|?|Land edge: brown sandstone|
+|41550|?|Land edge: grey sandstone|
+|41654|?|Land edge: skyscraper A|
+|41758|?|Land edge: skyscraper B|
 |41862|43210|Large land tiles and etc|
+|41862|41918|Large land tile: Grass
+|41919|41975|Large land tile: Sand
+|41976|42032|Large land tile: Ice
+|42033|42089|Large land tile: Clumps
+|42090|42146|Large land tile: Red brick roof
+|42147|42203|Large land tile: Grey brick roof
+|42204|42260|Large land tile: Grid (all types, it seems RCT1 drew the colour behind it)
+|42261|42317|Large land tile: Wooden roof
+|42318|42374|Large land tile: Wooden roof, rotated
+|42375|42431|Large land tile: Rust
+|42432|42488|Large land tile: Rust, rotated
+|42489|42545|Large land tile: Martian
+|42546|42602|Large land tile: Checkerboard
+|42603|42659|Large land tile: Checkerboard, rotated
+|42660|42716|Large land tile: Dirt
+|42717|42773|Large land tile: Rock
 |43211|44835|Paths & related items including railings & path objects|
 |44836|44916|Interface stuff, cursors etc|
 |44917|45652|Supports for rides (all of them I think)|
