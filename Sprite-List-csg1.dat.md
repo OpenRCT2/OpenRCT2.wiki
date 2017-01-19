@@ -1,115 +1,114 @@
-Originally analysed from csg1.dat (RCT1). Order may be similar for g1.dat (RCT2).
+Originally analysed from csg1.dat (RCT1). Order may be similar for g1.dat (RCT2).|
 
-```
-69855-69916=ghost train
-69825-69854=car ride
-69749-69824=single rail
-69651-69748=wooden wild mouse
-69639-69650=boat ride (and/or jetskis)
-69563-69638=suspended single rail
-68967-69562=steel mini
-68911-68966=square section vertical loop/half loop artwork
-68401-68910=inverted
-67851-68400=suspended looping, maybe also flying?
-67585-67850=suspended
-67477-67584=suspended monorail
-67329-67477=some pieces of corkscrew/flying type track, not sure what coasters use it
-67317-67328=on ride photo artwork (for corkscrew type coasters I guess)
-67959-67316=more corkscrew/flying type track
-64788-67958=unknown, has bits of several wood coaster types & stuff
-64756-64787=looks like a vertical loop for the suspended coaster...
-64644-64755=train ride
-64534-64643=monorail
-64496-64533=some interface and title graphics
-64280-64495=sprites, duck, litter etc
-64195-64279=preview pictures for rides etc
-64115-64194=more sprites, explosions, smoke etc
-63353-64114=large scenery pieces
-63029-63352=fences, walls etc
-63017-63028=park entrance
-63011-63016=park bountry fence
-62995-63010=haloween theme slime
-62787-62994=entrance artwork (all types)
-62701-62786=more sprites, bits of metal, baloon popping etc
-62487-62700=station artwork (all types)
-62475-62486=shops
-62279-62475=gravitron/top spin supports
-62143-62278=that "air powered" coaster
-62079-62142=the LIM powered coaster that goes up from straight to vertical then falls back down
-62003-62078=the haunted house ride, including the animations
-61999-62002=the crazy house ride
-61995-61998=the circus tent
-61992-61994=the 3d cinema
-61843-61991=the motion simulator
-61295-61842=the ferris wheel, including people sprites
-61281-61294=more shops
-61265-61280=ride base for something
-60681-61264=various flat rides, vechicles, people sprites, supports etc
-60625-60680=more shops
-60101-60624=more flat rides
-60045-60100=hedge maze graphics
-60027-60045=more flat rides, UFO, bumper cars
-59713-60026=wooden side friction
-59611-59712=wooden reverser
-59565-59610=virginia reel
-59401-59564=heartline twister
-59239-59400=river rapids
-59103-59238=log flume
-58927-59102=track for the rides that are like log flumes but wider
-58859-58926=go cart track
-58655-58858=spiral slide art including people
-58607-58654=chairlift track
-58163-58606=mine train
-57831-58162=water slide
-57087-57830=square section track for steel twister, perhaps vertical?
-56857-57086=some coaster, suspended wild mouse?
-56817-56856=that ride with the helicopter cars
-56767-56816=that coaster with the bikes or whatever, its not under the coaster list
-56203-56766=steel corkscrew
-55673-56203=regular steel
-55629-55672=observation car ride
-55227-55628=bobsled coaster
-55043-55226=flat rides
-54914-55043=mini golf (no there are no hidden holes :)
-54744-54913=parts of coasters used in the coaster info window for paint selection
-48822-54744=staff & park guests, other stuff like hats & t-shirts etc
-47430-48821=small scenery pieces
-46797-47429=interface stuff
-46787-46796=water
-46707-46786=color palette stuff I think
-45653-46706=lettering
-44917-45652=supports for rides (all of them I think)
-44836-44916=interface stuff, cursors etc
-43211-44835=paths & related items including railings & path objects
-41862-43210=large land tiles and etc
-40418-41861=land edge graphics
-2058-40417=More ride sprites, to be identified
-28230-28778=No idea, possibly Intamin half pipe?
-28050-28229=Virginia Reel
-27658-28049=Junior Coaster (Log Cars)
-27266-27657=Junior Coaster (Ladybird Cars)
-26922-27265=Mini Suspended Coaster
-24702-26921=Suspended Swinging Coaster (Aeroplane Cars)
-22482-24701=Suspended Swinging Coaster
-21282-22481=Some type of invert, possibly inverted boomerang?
-20082-21281=Inverted Coaster
-19830-20081=Inverted Hairpin Coaster
-19030-19829=Some sort of inverted coaster, possibly Giovanola?
-18766-19029=Side Friction Coaster
-18550-18765=Wild Mouse
-17478-18549=Articulated Coaster
-16710-17477=Wooden Coaster
-15702-16709=Stand Up Coaster
-13542-15701=Corkscrew Coaster
-13106-13541=Zero car  for B&M trains
-11762-13105=Twister Coaster
-10418-11762=Stand Up Twister Coaster
-9614-10417=Hyper Twister Coaster
-7106-9613=Lay Down Coaster
-6746-7105=Heartline Twister Coaster
-5402-6745=Floorless Coaster
-3738-5401=Hypercoaster
-2058-3737=Looping Coaster
-1012-2057=medium ground tiles
-0-1011=small ground tiles
-```
+| Start | End | Description |
+| ----- | ---- | -------- |
+|0|1011|Small ground tiles|
+|1012|2057|Medium ground tiles|
+|2058|3737|Looping Coaster|
+|3738|5401|Hypercoaster|
+|5402|6745|Floorless Coaster|
+|6746|7105|Heartline Twister Coaster|
+|7106|9613|Lay Down Coaster|
+|9614|10417|Hyper Twister Coaster|
+|10418|11762|Stand Up Twister Coaster|
+|11762|13105|Twister Coaster|
+|13106|13541|Zero car for B&M trains|
+|13542|15701|Corkscrew Coaster|
+|15702|16709|Stand Up Coaster|
+|16710|17477|Wooden Coaster|
+|17478|18549|Articulated Coaster|
+|18550|18765|Wild Mouse|
+|18766|19029|Side Friction Coaster|
+|19030|19829|Some sort of inverted coaster, possibly Giovanola?|
+|19830|20081|Inverted Hairpin Coaster|
+|20082|21281|Inverted Coaster|
+|21282|22481|Some type of invert, possibly inverted boomerang?|
+|22482|24701|Suspended Swinging Coaster|
+|24702|26921|Suspended Swinging Coaster (Aeroplane Cars)|
+|26922|27265|Mini Suspended Coaster|
+|27266|27657|Junior Coaster (Ladybird Cars)|
+|27658|28049|Junior Coaster (Log Cars)|
+|28050|28229|Virginia Reel|
+|28230|28778|No idea, possibly Intamin half pipe?|
+|40418|41861|Land edge graphics|
+|41862|43210|Large land tiles and etc|
+|43211|44835|Paths & related items including railings & path objects|
+|44836|44916|Interface stuff, cursors etc|
+|44917|45652|Supports for rides (all of them I think)|
+|45653|46706|Lettering|
+|46707|46786|Colour palette stuff I think|
+|46787|46796|Water|
+|46797|47429|Interface stuff|
+|47430|48821|Small scenery pieces|
+|48822|54744|Staff & park guests, other stuff like hats & t|
+|54744|54913|Parts of coasters used in the coaster info window for paint selection|
+|54914|55043|Mini golf|
+|55043|55226|Flat rides|
+|55227|55628|Bobsleigh Coaster|
+|55629|55672|observation car ride|
+|55673|56203|Regular steel|
+|56203|56766|Steel corkscrew|
+|56767|56816|Bicycle railway|
+|56817|56856|Helicopter cycles|
+|56857|57086|Some coaster, suspended wild mouse?|
+|57087|57830|Square section track for steel twister, perhaps vertical?|
+|57831|58162|Water slide|
+|58163|58606|Mine train|
+|58607|58654|Chairlift track|
+|58655|58858|Spiral slide art including people|
+|58859|58926|Go kart track|
+|58927|59102|Track for river ride/river rafts|
+|59103|59238|Log flume|
+|59239|59400|River rapids|
+|59401|59564|Heartline twister|
+|59565|59610|Virginia reel|
+|59611|59712|Wooden reverser|
+|59713|60026|Wooden side friction|
+|60027|60045|More flat rides, UFO, bumper cars|
+|60045|60100|Hedge maze graphics|
+|60101|60624|More flat rides|
+|60625|60680|More shops|
+|60681|61264|Various flat rides, vechicles, people sprites, supports etc|
+|61265|61280|Ride base for something|
+|61281|61294|More shops|
+|61295|61842|The ferris wheel, including people sprites|
+|61843|61991|Motion simulator|
+|61992|61994|3d cinema|
+|61995|61998|Circus tent|
+|61999|62002|Crooked House|
+|62003|62078|Haunted House (including the animations)|
+|62079|62142|Reverse freefall coaster|
+|62143|62278|Air Powered Coaster|
+|62279|62475|Top spin supports|
+|62475|62486|Shops|
+|62487|62700|Station artwork (all types)|
+|62701|62786|More sprites, bits of metal, baloon popping etc|
+|62787|62994|Entrance artwork (all types)|
+|62995|63010|Halloween theme slime|
+|63011|63016|Park boundary fence|
+|63017|63028|Park entrance|
+|63029|63352|Fences, walls etc|
+|63353|64114|Large scenery pieces|
+|64115|64194|More sprites, explosions, smoke etc|
+|64195|64279|Preview pictures for rides etc|
+|64280|64495|Sprites, duck, litter etc|
+|64496|64533|Some interface and title graphics|
+|64534|64643|Monorail|
+|64644|64755|Train ride|
+|64756|64787|Looks like a vertical loop for the suspended coaster...|
+|64788|67958|Unknown, has bits of several wood coaster types & stuff|
+|67317|67328|On-ride photo artwork (for corkscrew type coasters I guess)|
+|67329|67477|Some pieces of corkscrew/flying type track, not sure what coasters use it|
+|67477|67584|Suspended monorail|
+|67585|67850|Suspended|
+|67851|68400|Suspended looping, maybe also flying?|
+|67959|67316|More corkscrew/flying type track|
+|68401|68910|Inverted|
+|68911|68966|Square section vertical loop/half loop artwork|
+|68967|69562|Steel mini RC (Junior RC)|
+|69563|69638|Suspended single rail|
+|69639|69650|Boat ride (and/or jetskis)|
+|69651|69748|Wooden wild mouse|
+|69749|69824|Single-rail (Steeplechase)|
+|69825|69854|Car ride|
+|69855|69916|Ghost train|
