@@ -2,7 +2,8 @@ The following is a list of features that the project team would like to have in 
 
 * ~~INI configuration file, stored in _(user's documents)/OpenRCT2_ or _(user's home directory)/.OpenRCT2_ if on UNIX. -I'll start work in this -[jvlomax](https://github.com/jvlomax)~~
 * ~~Save screenshot as 8bpp PNG, possibly using LodePNG.~~
-* Allowing direct import of RCT1 scenarios and saves, including readding missing land types, coasters, etc. -[IntelOrca](https://github.com/IntelOrca) and [Gymnasiast](https://github.com/Gymnasiast)
+* ~~Allowing direct import of RCT1 scenarios and saves.~~-[IntelOrca](https://github.com/IntelOrca) and [Gymnasiast](https://github.com/Gymnasiast)
+ * Readding missing RCT1 land types, coasters, etc. 
 * ~~Storing custom objects in the user data directory like how tracks and scenarios now do.~~
 
 ## Windows
@@ -29,7 +30,7 @@ The following is a list of features that the project team would like to have in 
 * ~~Allow building while paused.~~
 
 ## Hacks (don't count as cheats, separate window and more for sandboxing)
-* ~~Edit park perimeter and entrance / exit~~ and peep generators.
+* ~~Edit park perimeter and entrance / exit and peep generators.~~
 * ~~Ignore clearance rules. (No checks for if something already exists where you are building)~~
 * ~~Ignore height limit rules. (Allow building to any height)~~
 * Post custom news item
