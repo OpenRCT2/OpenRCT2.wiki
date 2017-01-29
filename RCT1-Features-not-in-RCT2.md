@@ -8,14 +8,14 @@ This page tracks features that existed in RCT1 and its expansions, but are not p
 | Many more ground types | | TBD |
 | RCT1 Theme Song | Opt-in from options | |
 | Powered launch modes | Both types now enabled for various RCs | |
-| Finish building 5 coasters | |
+| Finish building 5 coasters | Somewhat implemented, but buggy | Fix the bugs
 | Have fun objective | Available in scenario editor | |
-| Locked and hidden scenarios | | Opt-out option and revamped scenario select window |
-| Junior RC, steep tracks | Most steep track available, except for those going directly from 0 to 60 degrees. Only constructible in 'Select by track type' mode. | Supported, but not constructable by conventional means |
+| Locked and hidden scenarios | Opt-out option and revamped scenario select window |  |
+| Junior RC, steep tracks | Implemented (requires compatible vehicles) | |
 | Vehicles always changable | Opt-in from options | |
-| Ice Cream stalls could be coloured | | TBD |
+| Ice Cream stalls could be coloured | | Introduce new object format that allows using RCT1 version easily |
 | Water (transparent / opaque) | | TBD |
-| Pay for rides AND park entrance | | Use two park flags to indicate free / pay for rides and park |
+| Pay for rides AND park entrance | Cheat | Use two park flags to indicate free / pay for rides and park |
 | Handymen default to mow grass | Opt-in option | |
 | Mountain tool available in game | Always available | |
 | Disable sound | Sound and music can be disabled in options | |
