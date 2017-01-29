@@ -22,7 +22,7 @@ The DAT name is given when the ride type has no vehicles, and also when it techn
 |11|Car ride| |
 |12|Launched freefall|(SSC1)|
 |13|Bobsled coaster|(BOB1)|
-|14|Observation tower|*OBS1)|
+|14|Observation tower|(OBS1)|
 |15|Steel coaster (Looping RC)| |
 |16|Water slide (dinghy slide)|DING1|
 |17|Mine train coaster|AMT1|
