@@ -109,7 +109,10 @@ make g2
 
 This will build `g2.dat`, which needs to be accessible from `data/` directory, you can copy or symlink it there.
 
-Keep in mind this will produce unoptimised build, unless you specify proper `CMAKE_BUILD_TYPE`
+Keep in mind this will produce unoptimised build, unless you specify proper `CMAKE_BUILD_TYPE`, e.g.
+```
+cmake -DCMAKE_BUILD_TYPE=RELWITHDEBINFO ..
+```
 
 ### Clang
 Building with clang works the same way as building with GCC, you just need to change the CC and CXX environment variables. Keep in mind, that you need to have an empty build directory as cmake will not switch compilers after it has already generated a Makefile.
