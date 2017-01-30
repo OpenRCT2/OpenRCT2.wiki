@@ -30,6 +30,40 @@ Argument | Variable | Description
 |`--verbose`| N/A | Output additional information to the console
 |`--help`| N/A | Prints out help for CLI
 
+## Running as a service on Linux with systemd
+To have an always-on server, OpenRCT2 needs to be run as a service. Create the file ```/etc/systemd/system/openrct2.service``` and change it where needed:
+```
+[Unit]
+Description=OpenRCT2 server instance
+After=network.target
+
+[Service]
+ExecStart=<path_to_openrtc2> host "<path_to_saved_game>" --headless
+
+Type=simple
+User=<username>
+Group=<groupname>
+
+[Install]
+WantedBy=multi-user.target
+```
+
+Reload the systemd daemon:
+```
+systemctl daemon-reload
+```
+
+Enable the service:
+```
+systemctl enable openrct2.service
+```
+
+Start the service:
+```
+systemctl start openrct2.service
+```
+
+
 ## Starting the client
 To connect to a server, click "Multiplayer" from the Main Title of OpenRCT2, and then select the server. If the server is not on the list, click "New Server", and enter the IP/hostname of the server. After that, click on the entry to connect the server. If the server is not running on the default port, you can specify that after the IP address, e.g. ```127.0.0.1:22050```.
 
