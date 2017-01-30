@@ -38,7 +38,7 @@ Description=OpenRCT2 server instance
 After=network.target
 
 [Service]
-ExecStart=<path_to_openrtc2> host "<path_to_saved_game>" --headless
+ExecStart=<path_to_openrct2> host "<path_to_saved_game>" --headless
 
 Type=simple
 User=<username>
