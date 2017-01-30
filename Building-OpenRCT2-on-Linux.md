@@ -109,6 +109,8 @@ make g2
 
 This will build `g2.dat`, which needs to be accessible from `data/` directory, you can copy or symlink it there.
 
+Keep in mind this will produce unoptimised build, unless you specify proper `CMAKE_BUILD_TYPE`
+
 ### Clang
 Building with clang works the same way as building with GCC, you just need to change the CC and CXX environment variables. Keep in mind, that you need to have an empty build directory as cmake will not switch compilers after it has already generated a Makefile.
 
@@ -119,6 +121,8 @@ export CXX=$(which clang++)
 cmake ..
 make
 ```
+
+See the optimisation note above.
 
 ## Docker
 Docker is a nice way of doing things when you have problems installing all the dependencies or just want to test on clean system. Docker containers are ephemeral snapshots of a specified system (described via `Dockerfile`), where you can run your commands.
