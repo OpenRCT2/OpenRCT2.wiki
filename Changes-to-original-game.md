@@ -26,8 +26,7 @@
 * Allow both types of powered launch (with and without passing the station) for every roller coaster that supported one type in RCT2.
 * Finances and recent messages accessible by toolbar (if enabled in options).
 * Ability to group scenario list by origin, including unlocking of scenarios (optional).
-* Ability to open SC4 and SV4 files with rides, paths and scenery intact.
-  * Support for importing vehicles, guests and other aspects is planned.
+* Ability to open SC4 and SV4 files with rides, paths, scenery, vehicles, guests and other aspects intact.
 
 ##New features
 * Game configuration, cache, scores and screenshots now saved in user documents directory under OpenRCT2.
