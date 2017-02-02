@@ -6,7 +6,23 @@
  3100-3110  Palettes
  3111-3122  Ground markers
  3123-3369  Supports
- 3370-3860  ?
+ 3370-3389  Metal support crossbeams
+ 3390-3394  Wooden path support structures
+ 3395-3404  Wooden path support underlays
+ 3405-3405  Empty pixel?
+ 3406-3424  Underlay for the support type used by Crazy paving and brown tarmac
+ 3425-3425  Empty pixel?
+ 3426-3444  Underlay for the support type used by red tarmac ('space path')
+ 3445-3445  Empty pixel?
+ 3446-3464  Underlay for the support type used by dirt footpath
+ 3465-3500  Wooden ride support structures
+ 3501-3512  Wooden ride support underlays
+ 3513-3657  Wooden ride support structures for uneven terrain.
+ 3658-3704  Some mine train supports
+ 3705-3708  Misc wooden supports
+ 3709-3713  Empty pixels?
+ 3714-3716  ?
+ 3717-3860  Other mine train supports, including those for uneven terrain
  3861-4084  Font (regular)
  4085-4308  Font (bold)
  4309-4532  Font (small)
