@@ -13,6 +13,11 @@ We'll install the libraries OpenRCT2 depends on through a package manager using 
 $ brew install cmake openssl jansson libpng sdl2 sdl2_ttf speex libzip
 ```
 
+You may also have to install `pkg-config`:
+```
+$ brew install pkg-config
+```
+
 ## Building OpenRCT2
 
 Here, you have a choice. You can use Xcode to build the project, or use `cmake` to build it through the Terminal.
