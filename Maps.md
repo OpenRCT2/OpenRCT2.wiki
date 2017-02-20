@@ -21,7 +21,7 @@ Index | Type
 2 | Track
 3 | Scenery Small (Single Tile)
 4 | Entrance
-5 | Fence
+5 | Wall
 6 | Scenery Large (Multiple Tile)
 7 | Banner
 8-15 | Not Used. Can cause odd issues if used
@@ -92,15 +92,15 @@ The track element structure has two different forms depending on if its a maze o
 | 6 | Path Type | The type of path that is used in the park entrance.
 | 7 | Ride Index | The ride index for the entrance/exit.
 
-## Fence Elements
+## Wall Elements
 
 | Byte | Offset Name | Notes
 |-----|-------------|------
 | 0 | Type | `0bXXYY_YYRR` Where XX stores the slope (0 = flat, 1 and 2 are sloped)
 | 2 | Flags | `0bL?BG_SS??` S is top 2 bits of secondary colour.
-| 4 | Type | Type of fence, used to index into the loaded .DAT files. See [[Fence Object]]
+| 4 | Type | Type of wall, used to index into the loaded .DAT files. See [[Wall Object]]
 | 5 | Tertiary Colour | Tertiary Colour
-| 5 | Banner Index | If the fence has a banner.
+| 5 | Banner Index | If the wall has a banner.
 | 6 | Primary Colour | `0bSSSP_PPPP` where P is primary colour and S is secondary colour (Note top 2 bits are in flags).
 | 7 | Animation?? | `0bLHHH_HLLL` where L is ?? and H is ??.
 
