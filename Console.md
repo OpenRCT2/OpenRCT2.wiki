@@ -37,6 +37,9 @@ There is also a keyboard shortcut: it's the key that's between the Tab and Escap
 | `rides list` | List all rides |
 | `rides set type <ride ID> <type>` | Set ride type (track style). Use 47 for crooked house. |
 | `rides set friction <ride ID> <friction>` | Set friction for all vehicles. This will be reset if the vehicles are removed from the track |
+| `rides set excitement <ride ID> <excitement>` | Set excitement for the ride. This will be reset if the rating is recalculated |
+| `rides set nausea <ride ID> <nausea>` | Set nausea for the ride. This will be reset if the rating is recalculated |
+| `rides set intensity <ride ID> <intensity>` | Set intensity for the ride. This will be reset if the rating is recalculated |
 | `staff list` | List staff members |
 | `staff set energy <staff ID> <energy>` | Set the energy level of a staff member. A value of 0 will freeze them in place. |
 | `staff set costume <staff ID> <costume ID>` | Set entertainer costume | 
