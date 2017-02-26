@@ -79,6 +79,13 @@ net-misc/curl           abi_x86_32
 
 Then you need to `emerge` required libraries and in case portage gives shows some dependency issues, fix up the libraries with missing `abi_x86_32` flags by adding them to the list above.
 
+### openSUSE (zypper)
+
+Install dependencies:
+
+```
+sudo zypper in SDL2-devel SDL2_ttf-devel fontconfig libzip libpng speexdsp-devel curl libjansson-devel openssl glibc zlib cmake
+```
 
 ## Other required files
 
