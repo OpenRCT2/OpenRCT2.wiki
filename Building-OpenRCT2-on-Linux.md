@@ -79,13 +79,16 @@ net-misc/curl           abi_x86_32
 
 Then you need to `emerge` required libraries and in case portage gives shows some dependency issues, fix up the libraries with missing `abi_x86_32` flags by adding them to the list above.
 
-### openSUSE (zypper)
+### openSUSE
 
 Install dependencies:
 
 ```
-sudo zypper in SDL2-devel SDL2_ttf-devel fontconfig libzip-devel libpng speexdsp-devel curl libjansson-devel openssl glibc zlib cmake gcc gcc5
+sudo zypper in SDL2-devel SDL2_ttf-devel fontconfig libzip-devel libpng speexdsp-devel curl libjansson-devel openssl glibc zlib cmake gcc gcc5 gcc5-c++
 ```
+
+#### Notes for Leap
+Leap uses gcc4 by default, OpenRCT2 needs gcc5. You'll need to fix the symlinks for g++ and c++ to point to g++-5. Tumbleweed is using gcc5 by default now.
 
 ## Other required files
 
