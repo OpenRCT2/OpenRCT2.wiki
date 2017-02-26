@@ -84,7 +84,7 @@ Then you need to `emerge` required libraries and in case portage gives shows som
 Install dependencies:
 
 ```
-sudo zypper in SDL2-devel SDL2_ttf-devel fontconfig libzip-devel libpng speexdsp-devel curl libjansson-devel openssl glibc zlib cmake gcc gcc5 gcc5-c++
+sudo zypper in SDL2-devel SDL2_ttf-devel fontconfig libzip5 libzip-devel libpng speexdsp-devel curl libjansson-devel openssl glibc zlib cmake gcc gcc5 gcc5-c++
 ```
 
 #### Notes for Leap
