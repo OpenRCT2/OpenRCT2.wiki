@@ -24,12 +24,12 @@ The DAT name is given when the ride type has no vehicles, and also when it techn
 |13|Bobsled coaster|(BOB1)|
 |14|Observation tower|(OBS1)|
 |15|Steel coaster (Looping RC)| |
-|16|Water slide (dinghy slide)|DING1|
-|17|Mine train coaster|AMT1|
+|16|Water slide (dinghy slide)|(DING1)|
+|17|Mine train coaster|(AMT1)|
 |18|Chairlift| |
 |19|Steel corkscrew| |
 |20|Hedge maze|HMAZE|
-|21|Spiral slide|HSKELT|
+|21|Spiral slide|(HSKELT)|
 |22|Go karts|(KART1)|
 |23|Log flume|(LFB1)|
 |24|River rapids|(RAPBOAT)|
@@ -41,15 +41,15 @@ The DAT name is given when the ride type has no vehicles, and also when it techn
 |30|Drinks stall|DRNKS|
 |31|Candyfloss stall|CNDYF|
 |32|Burger bar|BURGB|
-|33|Merry-go-round|MGR1|
+|33|Merry-go-round|(MGR1)|
 |34|Balloon stall|BALLN|
 |35|Information kiosk|INFOK|
 |36|Toilets|TLT1|
-|37|Ferris wheel|FWH1|
+|37|Ferris wheel|(FWH1)|
 |38|Motion simulator|(SIMPOD)|
 |39|3D cinema|(C3D)|
-|40|Top spin|TOPSP1|
-|41|Space rings|SRINGS|
+|40|Top spin|(TOPSP1)|
+|41|Space rings|(SRINGS)|
 |42|Reverse Freefall Coaster|(REVF1)|
 |43|Souvenir stall|SOUVS|
 |44|Vertical coaster|(BMVD)
@@ -69,8 +69,8 @@ The DAT name is given when the ride type has no vehicles, and also when it techn
 |58|Toffee apple stall|TOFFS|
 |59|Virginia reel|(VREEL)|
 |60|Splash boats|(SPBOAT)|
-|61|Monorail bicycles|MONBK|
-|62|Flying coaster|(VEKST)|Confusingly, this is called Lay-down RC in RCT2. It has no relation to the RCT2 Flying RC
+|61|Monorail bicycles|(MONBK)|
+|62|Flying coaster|(VEKST)|Confusingly, this is called Lay-down RC in RCT2. It has no relation to the RCT2 Flying RC.
 |63|Suspended monorail|(SMONO)
 |64|unused| |
 |65|Wooden reverser RC|(REVCAR)|
@@ -84,7 +84,7 @@ The DAT name is given when the ride type has no vehicles, and also when it techn
 |73|Suspended looping (Compact Inverted RC)||
 |74|Water coaster|(CSTBOAT)|
 |75|Air powered vertical|(THCAR)|
-|76|Inverted wild mouse (Inverted hairpin?)|IVMC1|
+|76|Inverted wild mouse (Inverted hairpin?)|(IVMC1)|
 |77|Jet skis|(JSKI)|
 |78|T-shirt stall|TSHRT|
 |79|River rafts|(RFTBOAT)|
