@@ -74,7 +74,7 @@ openrct2 join 192.168.1.102 --port 22050
 ```
 
 ## Permissions
-See https://github.com/OpenRCT2/OpenRCT2/wiki/Permissions-in-multiplayer
+See https://github.com/OpenRCT2/OpenRCT2/wiki/Multiplayer-permissions
 
 ## Desynchronisation
 _For a list of causes, see here_: https://github.com/OpenRCT2/OpenRCT2/wiki/Multiplayer-issues
