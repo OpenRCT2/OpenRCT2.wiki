@@ -3,15 +3,15 @@ Object selection: https://github.com/OpenRCT2/OpenRCT2/issues/2294 & https://git
 
 Park parameters/scenario_options (from Cheats menu or console)
 
-Set console command (money, etc)
+Using the set console command on any variable except "money" will desync the client. If done server-side then players will have to rejoin.
 
 Invention list (opened from console)
 
-Force a breakdown debugging tool isn't hidden: https://github.com/OpenRCT2/OpenRCT2/issues/5199
+Force a breakdown debugging tool isn't hidden/synced: https://github.com/OpenRCT2/OpenRCT2/issues/5199
 
 Setting map size while sandbox mode is on
 
-Path of park entrance and peep spawns (sandbox mode): https://github.com/OpenRCT2/OpenRCT2/issues/5216
+Peep spawns and path of park entrance (sandbox mode): https://github.com/OpenRCT2/OpenRCT2/issues/5216
 
 Guests watch ghost rides/pieces: https://github.com/OpenRCT2/OpenRCT2/issues/5058
 
