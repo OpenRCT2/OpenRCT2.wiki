@@ -46,15 +46,15 @@ This has not been verified, but should work.
 
 Basically run this command:
 ```
-sudo dnf install gcc gcc-c++ jansson-devel SDL2_ttf-devel \
-    SDL2_ttf-devel speex-devel speex-devel \
+sudo dnf install gcc gcc-c++ jansson-devel \
+    SDL2_ttf-devel openssl-devel \
     speexdsp-devel libcurl-devel \
-    glibc-devel cmake fontconfig-devel freetype-devel \
-    libpng-devel libpng-devel libzip-devel
+    cmake fontconfig-devel freetype-devel \
+    libpng-devel libzip-devel
 ```
 You may also need to do the following:
 ```
-sudo dnf install openssl-devel openssl-devel.i686 jansson-devel SDL2_ttf-devel speexdsp-devel freetype freetype-devel --best
+sudo dnf install mesa-libGL-devel
 ```
 
 ### Gentoo
