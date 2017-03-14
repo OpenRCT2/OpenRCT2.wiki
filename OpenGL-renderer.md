@@ -40,3 +40,7 @@ Conclusion
 When viewing most of the intro parks at a resolution of 2560x1440, up to 30,000 sprites are rendered per frame. The optimised OpenGL renderer can draw all of these with a single call to `glDrawArraysInstanced`. It was impossible to achieve a stable frame rate by drawing each of these individually, except maybe with an API like Vulkan where draw calls have much lower overhead.
 
 Are there more optimization opportunities left? Definitely. The sprites are currently drawn by instancing over just 6 vertices (a quad), which is not something that drivers and GPUs are very fond of. It may be possible to achieve even higher frame rates by generating all of the vertices and not using instancing, but initial attempts to do this actually yielded worse performance. It is probably wise to explore more obvious opportunities first, like changing the OpenGL renderer to do dirt-only drawing. Initial tests have shown that this can lead to very significantly improved frame rates.
+
+Issues
+----------
+See https://github.com/OpenRCT2/OpenRCT2/wiki/OpenGL-renderengine-issues
