@@ -84,7 +84,7 @@
 |`audio_focus`|`true`, `false`|`false`|Mute the game if the window loses focus|
 |`audio_device`|`""`, the name of a audio device on your computer, in quotes|`""` (Default sound device)|The name of the audio device on your computer that OpenRCT2 will use|
 
-##[twitch]
+## [twitch]
 |option|legal values|default|description|
 |------|------------|-------|-----------|
 |`channel`|any valid TwitchTV channel name, in quotes|`""` (empty string)|The name of the TwitchTV channel that will be used for Twitch integration|
@@ -94,7 +94,7 @@
 |`chat_peep_tracking`|`true`, `false`|`true`|Automatically track peeps that are in channel chat|
 |`news`|`true`, `false`|`false`|Display in-game news items from channel chat that start with "!news"|
 
-##[network]
+## [network]
 |option|legal values|default|description|
 |------|------------|-------|-----------|
 |`player_name`|any string, in quotes|`"Player"`|The name of the player for multiplayer|
@@ -112,7 +112,7 @@
 |`known_keys_only`|`true`, `false`|`false`|Whether or not unknown players should be blocked|
 |`log_chat`|`true`, `false`|`false`|Whether or not chat history should be logged|
 
-##[notifications]
+## [notifications]
 |option|legal values|default|description|
 |------|------------|-------|-----------|
 |`park_award`|`true`, `false`|`true`|Show notifications for park awards|
@@ -133,7 +133,7 @@
 |`guest_used_facility`|`true`, `false`|`true`|Show notifications for watched guests using facilities|
 |`guest_died`|`true`, `false`|`true`|Show notifications for dead guests|
 
-##[fonts]
+## [fonts]
 |option|legal values|default|description|
 |------|------------|-------|-----------|
 |`file_name`|any string, in double quotes|`""`|The file name of the font|
