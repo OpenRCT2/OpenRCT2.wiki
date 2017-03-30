@@ -17,3 +17,7 @@ Guests watch ghost rides/pieces: https://github.com/OpenRCT2/OpenRCT2/issues/505
 
 ## Other:
 No saved track designs: https://github.com/OpenRCT2/OpenRCT2/issues/5097
+
+RCON/Headless server console:
+https://github.com/OpenRCT2/OpenRCT2/issues/3430
+https://github.com/OpenRCT2/OpenRCT2/issues/3774
