@@ -21,3 +21,7 @@ No saved track designs: https://github.com/OpenRCT2/OpenRCT2/issues/5097
 RCON/Headless server console:
 https://github.com/OpenRCT2/OpenRCT2/issues/3430
 https://github.com/OpenRCT2/OpenRCT2/issues/3774
+
+Headless server counts as player: https://github.com/OpenRCT2/OpenRCT2/issues/5141
+
+Master server doesn't support IPv6: https://github.com/OpenRCT2/OpenRCT2/issues/4953
