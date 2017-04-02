@@ -7,7 +7,7 @@ Using the set console command on any variable except "money" will desync the cli
 
 Invention list (opened from console)
 
-Force a breakdown debugging tool isn't hidden/synced: https://github.com/OpenRCT2/OpenRCT2/issues/5199
+~~Force a breakdown debugging tool isn't hidden/synced: https://github.com/OpenRCT2/OpenRCT2/issues/5199~~ https://github.com/OpenRCT2/OpenRCT2/commit/9efbf9c60e57a7be734ddf1909d6e39271254e63
 
 Setting map size while sandbox mode is on
 
