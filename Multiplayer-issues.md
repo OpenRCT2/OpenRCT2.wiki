@@ -1,7 +1,7 @@
 ## Desynchronisation:
 Object selection: https://github.com/OpenRCT2/OpenRCT2/issues/2294 & https://github.com/OpenRCT2/OpenRCT2/issues/3245 (can still be opened with console)
 
-Park parameters/scenario_options (from Cheats menu or console) https://github.com/OpenRCT2/OpenRCT2/pull/5254
+~~Park parameters/scenario_options (from Cheats menu or console)~~ https://github.com/OpenRCT2/OpenRCT2/pull/5254
 
 Using the set console command on any variable except "money" will desync the client. If done server-side then players will have to rejoin.
 
