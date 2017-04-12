@@ -122,10 +122,14 @@ Originally analysed from csg1.dat (RCT1). Order may be similar for g1.dat (RCT2)
 |64496|64533|Some interface and title graphics|
 |64534|64643|Monorail|
 |64644|64755|Train ride|
-|64756|64787|Looks like a vertical loop for the suspended coaster...|
-|64788|67958|Unknown, has bits of several wood coaster types & stuff|
-|67317|67328|On-ride photo artwork (for corkscrew type coasters I guess)|
-|67329|67477|Some pieces of corkscrew/flying type track, not sure what coasters use it|
+|64756|64787|Vertical loop for the Wooden roller coaster|
+|64788|66201|Wooden RC and Wooden Twister RC|
+|66202|66524|"Handrail" overlay for the Wooden Twister (which has a different colour than the rest of the track, unlike the Wooden RC|
+|66525|66564|Curved lift hill for the Wooden RC (unused)|
+|66565|66684|More handrail overlays for Wooden RC|
+|66685|66700|More curved lift hill pieces for Wooden RC|
+|66701|66958|More handrail overlays for Wooden RC|
+|66959|67476|Steel Stand-Up|
 |67477|67584|Suspended monorail|
 |67585|67850|Suspended|
 |67851|68400|Suspended looping, maybe also lay-down?|
