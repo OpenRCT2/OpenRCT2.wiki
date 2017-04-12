@@ -44,6 +44,7 @@ Ensure that you do not work on something that someone else is already working on
 * [[Widget colours]]
 * [[G1 Elements Layout]]
 * [OpenRCT2 Palette Spreadsheet](https://docs.google.com/spreadsheets/d/1OtTAytgtecqW7bbN8K6lb6dw4LYUMiXXBb7ZLGyk__U)
+* [[Easter Eggs]]
 
 ## Blogs
 * [Mostly Prog](http://mostlyprog.wordpress.com) a blog by @duncanspumpkin.
