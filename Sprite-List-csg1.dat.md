@@ -16,7 +16,7 @@ Originally analysed from csg1.dat (RCT1). Order may be similar for g1.dat (RCT2)
 |13542|15701|Corkscrew Coaster|
 |15702|16709|Stand Up Coaster|
 |16710|17477|Wooden Coaster|
-|17478|18549|Articulated Coaster|
+|17478|18549|Articulated Coaster Train (Wooden Twister)|
 |18550|18765|Wild Mouse|
 |18766|19029|Side Friction Coaster|
 |19030|19829|Some sort of inverted coaster, possibly Giovanola?|
@@ -95,7 +95,7 @@ Originally analysed from csg1.dat (RCT1). Order may be similar for g1.dat (RCT2)
 |60045|60100|Hedge maze graphics|
 |60101|60624|More flat rides|
 |60625|60680|More shops|
-|60681|61264|Various flat rides, vechicles, people sprites, supports etc|
+|60681|61264|Various flat rides, vehicles, people sprites, supports etc|
 |61265|61280|Ride base for something|
 |61281|61294|More shops|
 |61295|61842|The ferris wheel, including people sprites|
@@ -128,7 +128,7 @@ Originally analysed from csg1.dat (RCT1). Order may be similar for g1.dat (RCT2)
 |67329|67477|Some pieces of corkscrew/flying type track, not sure what coasters use it|
 |67477|67584|Suspended monorail|
 |67585|67850|Suspended|
-|67851|68400|Suspended looping, maybe also flying?|
+|67851|68400|Suspended looping, maybe also lay-down?|
 |67959|67316|More corkscrew/flying type track|
 |68401|68910|Inverted|
 |68911|68966|Square section vertical loop/half loop artwork|
