@@ -1,5 +1,3 @@
-###RCT1 Features not in RCT2
-
 This page tracks features that existed in RCT1 and its expansions, but are not present in a normal installation of RCT2 and its expansions. Do not track features that were added in RCT2 that are not in RCT1.
 
 | RCT1 | OpenRCT2 | Plans |
