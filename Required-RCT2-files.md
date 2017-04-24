@@ -40,7 +40,7 @@ On Windows, the easiest way is to install RollerCoaster Tycoon 2 and simply poin
 
 If unshield throws a `Failed to open data2.cab as an InstallShield Cabinet File`, try 
 
-```unshield -d extracted/ x data1.hdr` 
+```unshield -d extracted/ x data1.hdr``` 
 
 instead.
 
