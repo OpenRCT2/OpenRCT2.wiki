@@ -1,11 +1,11 @@
-##Graphical user interface (GUI) improvements
+## Graphical user interface (GUI) improvements
 * Game runs in a resizeable window.
  * Fullscreen toggle supported.
 * The land and water tools now allow modifying areas up to 64x64 tiles.
 * The land ownership tool in the scenario editor now also allows modifying areas up to 64x64 tiles.
 * Park window viewport is resizeable.
 * Text input is no longer done through a MS Windows input box.
-* File selection is no longer done through a MS Windows Dialog Box.
+* File selection is no longer done through a MS Windows dialog Box.
 * Place scenery random cluster tool available in game.
 * Options window now uses a tab interface, as seen in Chris Sawyer's Locomotion.
   * Options window now available from the title screen.
@@ -15,53 +15,59 @@
 * Added save as... and exit game commands to file menu.
 * Windows snap to each other and the screen.
 
-##Reintroduction of RCT1 features
+## Reintroduction of RCT1 features
 * Mountain tool available in game.
-* Research and development and research funding can now be accessed in a standalone window as seen in RollerCoaster Tycoon 1.
+* Restored stand-alone Research and Development window.
 * SC4 files can now also be opened as well as SV4 files in the scenario editor.
   * Command line interface available: ```openrct2 edit ./forest_frontiers.sc4```
 * OpenRCT2 allows switching to every vehicle that uses the same track (e.g. switching from Cheshire Cats to Vintage Cars is now possible again).
-* The "have fun" objective can now be selected in the scenario editor.
+* The "Have fun" objective can now be selected in the scenario editor.
 * Enable traffic light UI via themes.
 * Allow both types of powered launch (with and without passing the station) for every roller coaster that supported one type in RCT2.
-* Finances and recent messages accessible by toolbar (if enabled in options).
+* Finances, recent messages and mute accessible by toolbar (if enabled in options).
 * Ability to group scenario list by origin, including unlocking of scenarios (optional).
 * Ability to open SC4 and SV4 files with rides, paths, scenery, vehicles, guests and other aspects intact.
+* Restored reverse-incline launched mode, maximum height and steep inclines for the Junior Roller Coaster.
+* Rocket Cars support up to 3 cars per train again.
+* Boosters on the Looping and Corkscrew roller coasters.
+* Ability to use sprites from RCT1, for example the booster sprites.
 
-##New features
+## New features
 * Game configuration, cache, scores and screenshots now saved in user documents directory under OpenRCT2.
 * [Cheats Window](https://github.com/OpenRCT2/OpenRCT2/wiki/Cheats-Window) (Ctrl-Alt-C for Windows and Linux, Cmd-Ctrl-C for OS X).
-* Screenshot format is now PNG
-* Ability to take screenshots of the entire map
+* Screenshot format is now PNG and file names now contain the park name.
+* Ability to take screenshots of the entire map.
 * Change game speed via toolbar.
-* Random [[map generation]] available in scenario editor. (Accessible via the view menu)
-* Auto-saving. (Frequency adjustable)
+* Random [[map generation]] available in scenario editor (accessible via the view menu). 
+* Auto-saving (frequency adjustable). 
 * Ability to open extra viewports.
-* Built-in Twitch integration (chat driven interactions)
+* Built-in Twitch integration (chat driven interactions).
 * In-game [[Console]], for advanced features like:
- * Changing object selection while playing
- * Changing research settings while playing
-* Queue line paths can now build along with ordinary paths ([details](http://www.reddit.com/r/rct/comments/3do3m0/openrct2_i_just_added_a_feature_into_openrct2/) here)
-* Co-operative multiplayer or spectating
- * Multiple clients
- * Dedicated server support (headless mode)
-* Sandbox mode (edit park boundary)
-* Toggle support limits (build at any height)
-* Toggle disable clearance checks (place things in the same location as other things a.k.a zero clearance)
-* Custom title sequences (+ editor window)
-* Uncapped frame rate (extra draw frames between game ticks will be used to interpolate sprite movement for smoother look)
-* Hardware display (graphics routed through GPU to enable steam overlay and more compatible video capture)
-* Allow testing of incomplete tracks (non-blocked modes only)
-* Increased limits for maximum of circuits per roller coaster to 20 and people on mazes to 64
+ * Changing object selection while playing.
+ * Changing research settings while playing.
+* Queue line paths can now build along with ordinary paths ([details](http://www.reddit.com/r/rct/comments/3do3m0/openrct2_i_just_added_a_feature_into_openrct2/) here).
+* Co-operative multiplayer or spectating.
+ * Multiple clients.
+ * Dedicated server support (headless mode).
+* Sandbox mode (edit park boundary).
+* Toggle support limits (build at any height).
+* Toggle disable clearance checks (place things in the same location as other things a.k.a zero clearance).
+* Custom title sequences (+ editor window).
+* Uncapped frame rate (extra draw frames between game ticks will be used to interpolate sprite movement for smoother look).
+* Hardware display (graphics routed through GPU to enable steam overlay and more compatible video capture).
+* Allow testing of incomplete tracks (non-blocked modes only).
+* Increased limits for maximum of circuits per roller coaster to 20 and people on mazes to 64.
 * Clear scenery now has toggles for paths, small and large scenery.
 * Day / night cycle (enable in options).
-* Support for Linux and OS X.
-* OpenGL renderengine added.
-* Scaling options added.
+* Support for macOS, Linux, FreeBSD and Android.
+* OpenGL rendering (experimental).
+* Display scaling.
+* Scenery picker, which allows one to click a scenery items and selects it in the scenery window, including its colours.
+* Booster support for the Looping and Corkscrew roller coaster (RCT1), Steel Twister, Giga and Junior roller coaster (RCT Classic) and Vertical Drop Roller Coaster.
 
-##Localisation
-* UTF-8 support (+ TTF fonts for CJK + other character sets)
-* OpenRCT2 currently supports nearly every language that RCT2 supported
+## Localisation
+* UTF-8 support
+* TTF font support, for CJK, Cyrillic and other non-Latin scripts
 * Improvements to original translations (including those stored in objects and scenarios)
 * Ability to change language via the options window.
 * Languages stored as txt files in `./data/languages`
