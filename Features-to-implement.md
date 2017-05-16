@@ -1,4 +1,4 @@
-The following is a list of features that the project team would like to have in the game at some point. Do not add features to this list yourself: discuss them on Gitter, open a feature request (under 'Issues') or add to [[Features-Requests]].
+The following is a list of features that the project team would like to have in the game at some point. Do not add features to this list yourself: discuss them on Gitter, open a feature request (under 'Issues') or add to [[Feature-Requests]].
 
 * Readding missing RCT1 land types, coasters, etc. 
 
