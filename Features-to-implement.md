@@ -1,4 +1,4 @@
-The following is a list of features that the project team would like to have in the game at some point. Do not add features to this list yourself: discuss them on Gitter or open a feature request (under 'Issues').
+The following is a list of features that the project team would like to have in the game at some point. Do not add features to this list yourself: discuss them on Gitter, open a feature request (under 'Issues') or add to [[Features-Requests]].
 
 * Readding missing RCT1 land types, coasters, etc. 
 
@@ -21,9 +21,3 @@ The following is a list of features that the project team would like to have in 
 
 ## Game mechanics
 * Make handymen capable of repairing vandalism
-
-## Peeps
-* Add ability change individual staff colour
-
-## Stalls
-* Add a tick box so that you can use same colour items throughout park
