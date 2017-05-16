@@ -22,6 +22,7 @@ Ensure that you do not work on something that someone else is already working on
 * [[Coding Style]]
 * [[Overall program structure]] (WIP)
 * [[Features to Implement]], for a list of features that are ready to be implemented right now without any more game functions being re-written.
+* [[Feature Requests]], for a list of features requests from the community.
 * [[Dithering Images]], for creating large images or realistic sprites that use the RCT2 palette.
 * Improve the wiki pages.
 * Improve [[Language support]] by helping to translate.
