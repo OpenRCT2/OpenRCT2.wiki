@@ -9,19 +9,19 @@ You can either do a full install of RCT2 and point OpenRCT2 to its files, or onl
 _Note: this represents the needed files as of 10 January 2016._
 
 * Data:
- * Required: g1.dat
- * Optional: CSS1.DAT and CSS2.DAT (sound effects)
- * Optional: CSS3.DAT - CSS9.DAT, CSS11.DAT - CSS15.DAT and CSS18.DAT - CSS46.DAT (music styles)
- * Optional: CSS17.DAT (title screen music)
- * Optional: CSS17.DAT from RCT1, renamed to CSS50.DAT, which enables you to have the RCT1 title screen music.
+  * Required: g1.dat
+  * Optional: CSS1.DAT and CSS2.DAT (sound effects)
+  * Optional: CSS3.DAT - CSS9.DAT, CSS11.DAT - CSS15.DAT and CSS18.DAT - CSS46.DAT (music styles)
+  * Optional: CSS17.DAT (title screen music)
+  * Optional: CSS17.DAT from RCT1, renamed to CSS50.DAT, which enables you to have the RCT1 title screen music.
 * ObjData:
- * Required: The 772 default RCT2 objects. Easy to identify by sorting on date, since all 772 have a similar timestamp (usually from 2002 or 2003).
- * Optional: The ObjData from Wacky Worlds, Time Twister and any custom content you like.
+  * Required: The 772 default RCT2 objects. Easy to identify by sorting on date, since all 772 have a similar timestamp (usually from 2002 or 2003).
+  * Optional: The ObjData from Wacky Worlds, Time Twister and any custom content you like.
 * Scenarios:
- * Required: If you use the OpenRCT2 title sequence, no scenarios are needed. Six Flags Magic Mountain.SC6 is needed for the RCT2 title sequence.
- * Optional: The standard scenarios from RCT2, and any custom scenarios you like. If you want the RCT1 scenarios, you can use the excellent conversions found here: http://www.mediafire.com/download/3cw47sd2wt3hues/ExactRCT1Recreations.zip
+  * Required: If you use the OpenRCT2 title sequence, no scenarios are needed. Six Flags Magic Mountain.SC6 is needed for the RCT2 title sequence.
+  * Optional: The standard scenarios from RCT2, and any custom scenarios you like. If you want the RCT1 scenarios, you can use the excellent conversions found here: http://www.mediafire.com/download/3cw47sd2wt3hues/ExactRCT1Recreations.zip
 * Tracks:
- * Required: None.
+  * Required: None.
 
 If you place those files in the OpenRCT2 folder, it should automatically detect them.
 
