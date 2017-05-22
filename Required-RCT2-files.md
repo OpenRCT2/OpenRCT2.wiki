@@ -20,6 +20,7 @@ _Note: this represents the needed files as of 10 January 2016._
 * Scenarios:
   * Required: If you use the OpenRCT2 title sequence, no scenarios are needed. Six Flags Magic Mountain.SC6 is needed for the RCT2 title sequence.
   * Optional: The standard scenarios from RCT2, and any custom scenarios you like. If you want the RCT1 scenarios, you can use the excellent conversions found here: http://www.mediafire.com/download/3cw47sd2wt3hues/ExactRCT1Recreations.zip
+Or the original scenarios from RCT1.
 * Tracks:
   * Required: None.
 
