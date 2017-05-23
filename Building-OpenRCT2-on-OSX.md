@@ -118,7 +118,6 @@ You should find that cmake will now find the gl package.
 It is possible that `brew` was unable to create the relevant symlinks for SDL2 due to permissions problems. To fix this, do the following.
 
 ```
-brew install sdl2
 sudo chown root:wheel /usr/local/bin/brew
 sudo brew link sdl2
 ```
