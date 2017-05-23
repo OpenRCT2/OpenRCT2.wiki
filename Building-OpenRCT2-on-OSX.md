@@ -112,6 +112,21 @@ $ cd ../build
 ```
 You should find that cmake will now find the gl package.
 
+#### Problem 4: When running cmake, I get the error `ld: library not found for -lSDL2`
+##### Solution
+
+It is possible that `brew` was unable to create the relevant symlinks for SDL2 due to permissions problems. To fix this, do the following.
+
+```
+brew install sdl2
+sudo chown root:wheel /usr/local/bin/brew
+sudo brew link sdl2
+```
+
+If this doesn't work, chances are `/usr/local/lib` isn't in your `LIBRARY_PATH`. To fix this, add the following line to your `~/.bash_profile` and then *restart the Terminal*.
+
+`export LIBRARY_PATH="$LIBRARY_PATH:/usr/local/lib"`
+
 ### Using Xcode
 
 ...
