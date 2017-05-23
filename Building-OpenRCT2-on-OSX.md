@@ -10,7 +10,7 @@ To build natively on OS X, you will need a set of libraries set up. This guide a
 We'll install the libraries OpenRCT2 depends on through a package manager using the Terminal. We will be using Homebrew in the example below, but the equivalent command for MacPorts and Fink should look pretty similar.
 
 ```
-$ brew install cmake openssl jansson libpng sdl2 sdl2_ttf speex libzip
+$ brew install cmake openssl jansson libpng sdl2 sdl2_ttf speex speexdsp libzip
 ```
 
 You may also have to install `pkg-config`:
