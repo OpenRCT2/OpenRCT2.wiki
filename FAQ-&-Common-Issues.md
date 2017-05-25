@@ -20,3 +20,6 @@ To close the console, one may do any of the following:
 
 ### Why does OpenRCT2 use TCP instead of UDP for multiplayer?
 With UDP, packets can easily arrive in the wrong order or not at all. The advantage is lower overhead. TCP solves the mentioned problems at protocol level. Because OpenRCT2 does not send a large amount of updates (it doesn't send peep positions for example, those are calculated by the clients) the higher overhead of TCP is not a problem, while the extra accuracy helps to prevent desyncs.
+
+### I've set my RCT1 path and disabled scenario unlocking, but where's Mega Park?
+Mega Park is usually unlocked and shown upon successful completion of all RCT1 (not CF/AA & LL) scenarios, but can be unlocked by setting `scenario_hide_mega_park` in the config file to `false` and reloading OpenRCT2.
