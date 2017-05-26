@@ -1,4 +1,4 @@
-To build natively on OS X, you will need a set of libraries set up. This guide assumes you already have the following installed:
+To build natively on macOS, without using Xcode, you will need a set of libraries set up. This guide assumes you already have the following installed:
 
 - a copy of the game files, downloaded onto your machine.
 - OS X Developer Tools
@@ -10,14 +10,10 @@ To build natively on OS X, you will need a set of libraries set up. This guide a
 We'll install the libraries OpenRCT2 depends on through a package manager using the Terminal. We will be using Homebrew in the example below, but the equivalent command for MacPorts and Fink should look pretty similar.
 
 ```
-$ brew install cmake openssl jansson libpng sdl2 sdl2_ttf speex speexdsp libzip pkg-config
+$ brew install cmake openssl jansson libpng sdl2 sdl2_ttf speexdsp libzip pkg-config
 ```
 
 ## Building OpenRCT2
-
-Here, you have a choice. You can use Xcode to build the project, or use `cmake` to build it through the Terminal.
-
-### Using cmake
 
 Navigate to the directory OpenRCT2 is in (`cd`), then make a build directory and invoke `cmake`:
 ```
