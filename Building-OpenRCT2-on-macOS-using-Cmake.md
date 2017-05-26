@@ -117,10 +117,6 @@ If this doesn't work, chances are `/usr/local/lib` isn't in your `LIBRARY_PATH`.
 
 `export LIBRARY_PATH="$LIBRARY_PATH:/usr/local/lib"`
 
-### Using Xcode
-
-...
-
 
 ## Running OpenRCT2
 
