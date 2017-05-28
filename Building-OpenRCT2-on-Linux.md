@@ -41,20 +41,14 @@ Install dependencies:
 sudo pacman -S sdl2 sdl2_ttf curl jansson speexdsp fontconfig libpng openssl libzip gcc gcc-libs
 ```
 
-### DNF (Fedora, Tested on 24 rawhide):
-This has not been verified, but should work.
-
-Basically run this command:
+### DNF (Fedora):
+Run the following for depdencies, then proceed with Linux build instructions.
 ```
 sudo dnf install gcc gcc-c++ jansson-devel \
     SDL2_ttf-devel openssl-devel \
     speexdsp-devel libcurl-devel \
     cmake fontconfig-devel freetype-devel \
-    libpng-devel libzip-devel
-```
-You may also need to do the following:
-```
-sudo dnf install mesa-libGL-devel
+    libpng-devel libzip-devel mesa-libGL-devel
 ```
 
 ### Gentoo
