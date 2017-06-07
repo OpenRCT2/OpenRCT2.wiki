@@ -52,7 +52,7 @@ rct_peep *example_create_guest(int spawnIndex);
 rct_peep *example_get_last_guest()
 {
     /// if statements with only one line underneath the if and the
-	/// else (if present) can have braces omitted.
+    /// else (if present) can have braces omitted.
     if (gNumGuests == 0)
         return NULL;
 
