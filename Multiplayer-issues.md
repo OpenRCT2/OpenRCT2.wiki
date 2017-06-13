@@ -15,6 +15,8 @@ Peep spawns and path of park entrance (sandbox mode): https://github.com/OpenRCT
 
 Guests watch ghost rides/pieces: https://github.com/OpenRCT2/OpenRCT2/issues/5058
 
+"Large tram" cheat.
+
 ## Other:
 No saved track designs: https://github.com/OpenRCT2/OpenRCT2/issues/5097
 
