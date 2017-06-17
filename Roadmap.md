@@ -1,0 +1,17 @@
+The following roadmap outlines the significant changes or additions in each major release.
+
+#### 0.1
+* SDL2 no longer required for headless servers.
+
+#### 0.2
+* EcmaScript 5 (JavaScript) integration for community mods and extended server functionality.
+
+#### 0.3
+* RCT2 no longer required for headless servers.
+
+#### 0.4
+* Exporting to SV6 removed, replaced with exporting to new save format.
+* Some limits removed.
+
+### 1.0
+* RCT2 not required (open graphics available)
