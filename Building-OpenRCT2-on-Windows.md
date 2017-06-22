@@ -12,7 +12,7 @@
 
 Once you have ran msbuild once, further development can be done within Visual Studio by opening `openrct2.sln`.
 
-Note: If you're using Visual Studios, open openrct2.sln and be sure to right click on openrct2 in 'Solution Explorer' and choose 'Set as StartUp Project'. Then de-bug it in x64 mode
+Note: If you're using Visual Studios, open openrct2.sln and be sure to right click on `openrct2-win` in 'Solution Explorer' and choose 'Set as StartUp Project'. Then de-bug it in x64 mode
 
 Other examples:
 ```
