@@ -6,7 +6,6 @@ This page tells you how to build the project. For instructions on how to get ass
 To build natively on Linux, you will need a set of libraries set up. Since most distributions come with a package manager, we expect you to use that. Required libraries include:
 
 * `sdl2`
-* `sdl2-ttf (can be disabled)`
 * `fontconfig (can be disabled)`
 * `libzip (>= 1.0)`
 * `libpng (>= 1.2)`
@@ -25,7 +24,7 @@ This solution is tested continuously by Travis.
 
 The exact package names will differ from distribution to distribution, but here's a short list of the common ones:
 ```
-sudo apt-get install --no-install-recommends -y cmake libsdl2-dev libsdl2-ttf-dev \
+sudo apt-get install --no-install-recommends -y cmake libsdl2-dev \
     gcc pkg-config libjansson-dev libspeex-dev libspeexdsp-dev libcurl4-openssl-dev \
     libcrypto++-dev libfontconfig1-dev libfreetype6-dev libpng-dev libssl-dev libzip-dev
 ```
@@ -38,14 +37,14 @@ This solution is tested continuously with our own dockerfile and then travis.
 Install dependencies:
 
 ```
-sudo pacman -S sdl2 sdl2_ttf curl jansson speexdsp fontconfig libpng openssl libzip gcc gcc-libs
+sudo pacman -S sdl2 curl jansson speexdsp fontconfig libpng openssl libzip gcc gcc-libs
 ```
 
 ### DNF (Fedora):
 Run the following for depdencies, then proceed with Linux build instructions.
 ```
 sudo dnf install gcc gcc-c++ jansson-devel \
-    SDL2_ttf-devel openssl-devel \
+    openssl-devel \
     speexdsp-devel libcurl-devel \
     cmake fontconfig-devel freetype-devel \
     libpng-devel libzip-devel mesa-libGL-devel
@@ -66,7 +65,6 @@ On `amd64` you first need to enable multilib and then add `abi_x86_32` to at lea
 dev-libs/jansson        abi_x86_32
 media-libs/libsdl2      abi_x86_32
 media-libs/sdl2-mixer   abi_x86_32
-media-libs/sdl2-ttf     abi_x86_32
 media-libs/speex        abi_x86_32
 net-misc/curl           abi_x86_32
 ```
@@ -78,7 +76,7 @@ Then you need to `emerge` required libraries and in case portage gives shows som
 Install dependencies:
 
 ```
-sudo zypper in SDL2-devel SDL2_ttf-devel fontconfig libzip5 libzip-devel libpng speexdsp-devel curl libjansson-devel openssl glibc zlib cmake gcc gcc5 gcc5-c++
+sudo zypper in SDL2-devel fontconfig libzip5 libzip-devel libpng speexdsp-devel curl libjansson-devel openssl glibc zlib cmake gcc gcc5 gcc5-c++
 ```
 
 #### Notes for Leap
@@ -87,7 +85,7 @@ Leap uses gcc4 by default, OpenRCT2 needs gcc5. You'll need to fix the symlinks 
 ### Alpine Linux
 Install dependancies:
 ```
-apk add git gcc g++ jansson-dev libzip-dev curl-dev libressl-dev sdl2-dev fontconfig-dev sdl2_ttf-dev fts-dev
+apk add git gcc g++ jansson-dev libzip-dev curl-dev libressl-dev sdl2-dev fontconfig-dev fts-dev
 ```
 (Dependency fts may not be required in the future, see [#5520](https://github.com/OpenRCT2/OpenRCT2/issues/5520))  
 (You may wish to install Zenity or KDialog, see [#5521](https://github.com/OpenRCT2/OpenRCT2/issues/5521))
