@@ -1,4 +1,4 @@
-**Note:** All new C++ files and existing ones should adopt this style.
+**Note:** All new C and C++ files and existing ones should adopt this style.
 
 Coding style can be based on the following example source code. `///` comments are just for the purpose of this coding style page.
 
