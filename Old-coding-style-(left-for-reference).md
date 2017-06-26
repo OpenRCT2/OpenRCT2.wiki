@@ -1,4 +1,4 @@
-**Note:** Currently the code base does not completely conform to this style and is not a priority. All new C++ files and existing ones should adopt [this style](https://github.com/OpenRCT2/OpenRCT2/wiki/Coding-Style-(C-plus-plus)) instead.
+**Note:** All new files and should adopt [this style](https://github.com/OpenRCT2/OpenRCT2/wiki/Coding-Style) instead of this.
 
 Coding style can be based on the following example source code. `///` comments are just for the purpose of this coding style page.
 
