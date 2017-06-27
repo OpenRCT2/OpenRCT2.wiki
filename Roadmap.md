@@ -7,6 +7,7 @@ The following roadmap outlines the significant changes or additions in each majo
 * EcmaScript 5 (JavaScript) integration for community mods and extended server functionality.
 
 #### 0.3
+* New object json / zip format.
 * RCT2 no longer required for headless servers.
 
 #### 0.4
