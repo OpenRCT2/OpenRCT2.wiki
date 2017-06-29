@@ -12,7 +12,7 @@ You can launch it via your device's launcher, or with `am`, to pass in additiona
 ```
 > adb shell am start \
     -a android.intent.action.MAIN \
-    -n org.openrct2.debug/org.openrct2.android.MainActivity \
+    -n website.openrct2.debug/website.openrct2.MainActivity \
     --esa commandLineArgs --verbose,--rct2-data-path="/sdcard/rct2"
 ```
 
