@@ -23,6 +23,7 @@
   - [ ] change [develop/distribution/changelog.txt](https://github.com/OpenRCT2/OpenRCT2/blob/develop/distribution/changelog.txt#L1)
   - [ ] change [develop/scripts/ps/appveyor_run.ps1](https://github.com/OpenRCT2/OpenRCT2/blob/develop/scripts/ps/appveyor_run.ps1#L24)
   - [ ] change [develop/distribution/macos/Info.plist](https://github.com/OpenRCT2/OpenRCT2/blob/develop/distribution/macos/Info.plist#L16)
+  - [ ] change [develop/src/openrct2-android/app/build.gradle](https://github.com/OpenRCT2/OpenRCT2/blob/develop/src/openrct2-android/app/build.gradle#L13)
   - [ ] change [develop/.travis.yml](https://github.com/OpenRCT2/OpenRCT2/blob/develop/.travis.yml#L11)
   - [ ] change [develop/CMakeLists.txt](https://github.com/OpenRCT2/OpenRCT2/blob/develop/CMakeLists.txt#L249)
   - [ ] change [develop/appveyor.yml](https://github.com/OpenRCT2/OpenRCT2/blob/develop/appveyor.yml#L1) and make sure appveyor respects it
