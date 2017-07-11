@@ -52,6 +52,7 @@ static rct_peep * CreateGuest(sint32 spawnIndex);
 static rct_peep * GetLastGuest()
 {
     /// all braces must be on their own lines.
+    /// Always place braces on if/else statements.
     if (gNumGuests == 0)
     {
         return nullptr;
