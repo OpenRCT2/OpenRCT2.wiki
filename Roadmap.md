@@ -1,6 +1,6 @@
 The following roadmap outlines the significant changes or additions in each major release.
 
-#### 0.1
+#### 0.1 (released 13 July 2017)
 * SDL2 no longer required for headless servers.
 
 #### 0.2
