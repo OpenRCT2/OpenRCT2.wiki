@@ -1,0 +1,1 @@
+There are defines for many values. Some are prefixed with `RCT1_`, `RCT2_` or `RCT12_`. The difference is that the RCT-prefixed defines should be used for things directly related to S4, S6, TD4 and TD6, while the non-prefixed versions should be used everywhere else. This is an important step in preparing the code base for the lifting of SV6 limits.
