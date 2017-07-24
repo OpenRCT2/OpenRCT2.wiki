@@ -1,12 +1,9 @@
-Rollercoaster tycoon 2 support two custom music tracks that could be used by rides. 
-OpenRCT2 also support this feature for rides.
-This feature became available to the game after patch 2.01, if the game is older than this patch, it doesn't work.
+RollerCoaster Tycoon 2 supports two custom music tracks that could be used by rides. 
+OpenRCT2 also supports this feature.
 
-In the games directory, you can find a file called 'CUSTOM.TXT' which lay inside  Rollercoaster Tycoon 2\Data.
-Inside that file are the instructions on how to correctly create two custom songs
+In RCT2's `Data` directory, you can find a file called `CUSTOM.TXT`. Inside that file are instructions on how to correctly create the two custom songs.
 
-
-Quotes from the file 'CUSTOM.TXT' in 'Rollercoaster Tycoon 2\Data'
+Quotes from that file:
 ```
  Custom ride music
  -----------------
@@ -20,5 +17,4 @@ Quotes from the file 'CUSTOM.TXT' in 'Rollercoaster Tycoon 2\Data'
     or "Custom Music 2".
 ```
 
-There are also 3rd party software that can help you out making it easier
-A recommended program to use is [Music Manager](https://trigger-death.github.io/RCT2Tools/MusicManager/) made by the author Robert Jordan also knows as [Trigger-death](https://github.com/trigger-death)
+Third-party software to make this process easier is available. An example is [Music Manager](https://trigger-death.github.io/RCT2Tools/MusicManager/) by Robert Jordan (also known as [Trigger-death](https://github.com/trigger-death)).
