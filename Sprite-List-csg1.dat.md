@@ -1,47 +1,47 @@
-Originally analysed from csg1.dat (RCT1). Order may be similar for g1.dat (RCT2).|
+CSG1.DAT is the sprites file of RollerCoaster Tycoon 1. It contains every sprite, as RCT1 did not use object files.
 
 | Start | End | Description |
 | ----- | ---- | -------- |
 |0|1011|Small ground tiles|
 |1012|2057|Medium ground tiles|
-|2058|3737|Looping Coaster|
-|3738|5401|Hypercoaster|
-|5402|6745|Floorless Coaster|
-|6746|7105|Heartline Twister Coaster|
-|7106|9613|Lay Down Coaster|
-|9614|10417|Hyper Twister Coaster|
-|10418|11762|Stand Up Twister Coaster|
-|11762|13105|Twister Coaster|
+|2058|3737|Steel RollerCoaster train (Looping RC)|
+|3738|5401|Hypercoaster train|
+|5402|6745|Floorless Coaster train|
+|6746|7105|Heartline Twister Coaster train|
+|7106|9613|Lay-Down Coaster train|
+|9614|10417|Hyper Twister Coaster train|
+|10418|11762|Stand Up Twister Coaster train|
+|11762|13105|Twister Coaster train|
 |13106|13541|Zero car for B&M trains|
-|13542|15701|Corkscrew Coaster|
-|15702|16709|Stand Up Coaster|
-|16710|17477|Wooden Coaster|
+|13542|15701|Corkscrew Coaster train|
+|15702|16709|Stand Up Coaster train|
+|16710|17477|Wooden Coaster train|
 |17478|18549|Articulated Coaster Train (Wooden Twister)|
-|18550|18765|Wild Mouse|
-|18766|19029|Side Friction Coaster|
+|18550|18765|Wild Mouse cars|
+|18766|19029|Side Friction Coaster train|
 |19030|19829|Some sort of inverted coaster, possibly Giovanola?|
-|19830|20081|Inverted Hairpin Coaster|
-|20082|21281|Inverted Coaster|
+|19830|20081|Inverted Hairpin Coaster car|
+|20082|21281|Inverted Coaster (4 across?)|
 |21282|22481|Some type of invert, possibly inverted boomerang?|
-|22482|24701|Suspended Swinging Coaster|
+|22482|24701|Suspended Swinging Coaster train|
 |24702|26921|Suspended Swinging Coaster (Aeroplane Cars)|
-|26922|27265|Mini Suspended Coaster|
-|27266|27657|Junior Coaster (Ladybird Cars)|
-|27658|28049|Junior Coaster (Log Cars)|
+|26922|27265|Mini Suspended Coaster train|
+|27266|27657|Steel Mini/Junior Coaster (Ladybird Cars)|
+|27658|28049|Steel Mini/Junior Coaster (Log Cars)|
 |28050|28229|Virginia Reel|
 |28230|28778|No idea, possibly Intamin half pipe?|
 |40418|41861|Land edge graphics|
-|40506|?|Land edge: brick|
-|40590|?|Land edge: rusty iron|
-|40926|?|Land edge: red stucco|
-|41030|?|Land edge: yellow stucco|
-|41134|?|Land edge: white stucco|
-|41238|?|Land edge: purple stucco|
-|41342|?|Land edge: green stucco|
-|41446|?|Land edge: brown sandstone|
-|41550|?|Land edge: grey sandstone|
-|41654|?|Land edge: skyscraper A|
-|41758|?|Land edge: skyscraper B|
+|40506|40589|Land edge: brick|
+|40590|40925|Land edge: rusty iron|
+|40926|41029|Land edge: red stucco|
+|41030|41133|Land edge: yellow stucco|
+|41134|41237|Land edge: white stucco|
+|41238|41341|Land edge: purple stucco|
+|41342|41445|Land edge: green stucco|
+|41446|41549|Land edge: brown sandstone|
+|41550|41653|Land edge: grey sandstone|
+|41654|41757|Land edge: skyscraper A|
+|41758|41861|Land edge: skyscraper B|
 |41862|43210|Large land tiles and etc|
 |41862|41918|Large land tile: Grass
 |41919|41975|Large land tile: Sand
