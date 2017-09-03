@@ -24,5 +24,5 @@ When all of the features we can implement without breaking compatibility with va
 * 250 banners
 * 256x256 map size
 * 4 stations per ride
-* ~~31 cars / trains per ride~~ Done
+* 31 cars / trains per ride
 * and more...
