@@ -97,7 +97,8 @@
 25229-25852 Stand-up RC
 25853-25960 Suspended monorail
 25961-26226 Suspended swinging coaster
-26227-27128 Multi-Dimension Roller Coaster
+26227-26554 Multi-Dimension Roller Coaster
+26555-27128 Compact Inverted RC/Inverted Shuttle RC/Inverted Vertical RC
 27129-27806 Inverted RC/Flying RC
 27807-28382 Junior RC/Water Coaster
 28383-28522 Mini Suspended Coaster
