@@ -63,7 +63,10 @@
 * OpenGL rendering (experimental).
 * Display scaling.
 * Scenery picker, which allows one to click a scenery items and selects it in the scenery window, including its colours.
-* Booster support for the Looping and Corkscrew roller coaster (RCT1), Steel Twister, Giga and Junior roller coaster (RCT Classic) and Vertical Drop Roller Coaster.
+* New track elements:
+ * Booster support for the Looping and Corkscrew roller coaster (RCT1), Steel Twister, Giga and Junior roller coaster (RCT Classic) and Vertical Drop Roller Coaster.
+ * On-ride photo support for the Mini Roller Coaster and Bobsleigh Roller Coaster.
+ * Inverted helix support on the Lay-down Roller Coaster.
 
 ## Localisation
 * UTF-8 support
