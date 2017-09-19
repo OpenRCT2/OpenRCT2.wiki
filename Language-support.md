@@ -12,9 +12,36 @@ RCT2 was released in the following languages:
 * Korean
 * Traditional Chinese
 * Simplified Chinese
-* And possibly Japanese, although only Chris Sawyer's own site suggests this, with no other evidence available. Most likely a copy-paste error from RCT1, which did support it.
+
+Chris Sawyer's website suggests there was also a Japanese version. We have not been able to find one. However, some files in the TTP version of RCT2 do contain Japanese translations. Whether these were actually used or just put in in anticipation of an actual release is not known.
+
+# Strings in .DAT files
+RCT2's DAT files contain translations. Each of them is preceded by a code. Strings are terminated with a 00 character.
+
+|Code|Language|Used in original|Used in expansions|Comments|
+|----|--------|----------------|------------------|--------|
+| 0|British English|Yes|Yes||
+| 1|American English|Yes|No|Falls back to British English|
+| 2|French|Yes|Yes||
+| 3|German|Yes|Yes||
+| 4|Spanish|Yes|Yes||
+| 5|Italian|Yes|Yes||
+| 6|Dutch|Yes|Yes||
+| 7|Swedish|Yes|Yes||
+| 8|Japanese|No|No|Found in the base game files, but not present on the disk version.|
+| 9|Korean|Yes|?||
+|10|Simplified Chinese|Yes|?||
+|11|Traditional Chinese|Yes|?||
+|12|Unknown|No|No||
+|13|Brazilian Portuguese|Yes|?||
 
 RCT2 used its own encoding, which is based on [Windows-1252](https://en.wikipedia.org/wiki/Windows-1252). It has support for characters used in the above languages, but not much more.
+
+For the non-Latin languages, the following code pages are used:
+- Japanese: 932
+- Korean: 949
+- Simplified Chinese: 936
+- Traditional Chinese: 950
 
 # OpenRCT2
 Starting from 0.0.3, OpenRCT2 supports UTF-8. In addition, languages that RCT2 supported will also use the translations in the .DAT files in OpenRCT2, extra languages will use British English.
