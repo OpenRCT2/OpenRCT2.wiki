@@ -40,7 +40,7 @@ RCT2's DAT files contain translations. Each of them is preceded by a code. Strin
 | 5|Italian|Yes|Yes||
 | 6|Dutch|Yes|Yes||
 | 7|Swedish|Yes|Yes||
-| 8|Japanese|No|No|Found in the base game files, but not present on the disk version.|
+| 8|Japanese|No|No|Found in a TTP demo, not present in the disk and GOG versions. Only the base game is translated.|
 | 9|Korean|Yes|?||
 |10|Simplified Chinese|Yes|?||
 |11|Traditional Chinese|Yes|?||
