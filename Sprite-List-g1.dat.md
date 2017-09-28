@@ -78,14 +78,14 @@
 |22134|22149|Generic floors||||
 |22150|22153|Ferris Wheel||||
 |22154|22361|3D simulator||||
-|22362|22432|Station elements||||
-|22433|22576|Themed station overlays||||
-|22577|22663|Particle effects (shards, smoke, etc)||||
-|22664|22871|Ride entrances||||
-|22872|22877|Boundary fences||||
-|22878|22954|Particle effects (explosions)||||
-|22955|22956|Signs||||
-|22957|23188|Particle effects (water)||||
+|22362|22432|Station elements|22401|22471||
+|22433|22576|Themed station overlays|22472|22615||
+|22577|22663|Particle effects (shards, smoke, etc)|22616|22702||
+|22664|22871|Ride entrances|22703|22915||
+|22872|22877|Boundary fences|22911|22916||
+|22878|22954|Particle effects (explosions)|22917|22993||
+|22955|22956|Ownership signs|22994|22995||
+|22957|23188|Particle effects (water)|22996|||
 |23189|23196|Weather icons|23238|23235||
 |23197|23198|Park rating|23236|23237||
 |23199|23199|Checkmark|23238|23238||
