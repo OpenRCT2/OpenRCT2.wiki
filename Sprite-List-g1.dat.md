@@ -27,9 +27,9 @@
 | 3861|4084|Font (regular)|3893|4116||
 | 4085|4308|Font (bold)||||
 | 4309|4532|Font (small)||||
-| 4533|4756|Serif Font||||
-| 4757|4913|Katakana font||||
-| 4914|5047|Palette stuff?||||
+| 4533|4756|Serif Font|4565|4788||
+| 4757|4913|Katakana font|4789|4945||
+| 4914|5047|Palette stuff?|4946|5082||
 | 5048|5057|Water tiles||||
 | 5058|5640|Icons||||
 | 5641|6408|Height markers||||
