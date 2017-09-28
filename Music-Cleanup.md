@@ -15,55 +15,54 @@ All three of these have very similar compression ratios.
 
 All tracks have names: both "_____ style" and an even more official name (check the [sound credits](http://i.imgur.com/X9ke6OF.png)). We have heard from the composer for the RCT2 soundtrack that our [track listing](http://i.imgur.com/s9VngTD.png) is correct. This listing is consistent with the [MusicBrainz](http://musicbrainz.org/) tagging style.
 
-## Files
+|Filename|Style name|Official name|
+|--------|----------|-------------|
+|css3.dat|Dodgems beat style|Dodgems beat|
+|css4.dat|Fairground organ style (1)|Children of the regiment (Die Regimentskinder; Julius Fučík)|
+|css5.dat|Fairground organ style (2)|Serenade, op. 21 (Jonny Heykens)|
+|css6.dat|Fairground organ style (3)|In Continental Mood (anonymous)|
+|css7.dat|Fairground organ style (4)|Wedding Journey (Traumfahrt; traditional)|
+|css8.dat|Fairground organ style (5)|Tales from the Vienna Woods (Johann Strauss jr.)|
+|css9.dat|Fairground organ style (6)|Slavonic Dance (traditional)|
+|css11.dat|Fairground organ style (7)|Das Alpenhorn (traditional)|
+|css12.dat|Fairground organ style (8)|Bella Bella Bimba (tradtional)|
+|css13.dat|Fairground organ style (9)|The Blond Sailor (traditional)|
+|css14.dat|Fairground organ style (10)|Poet & Peasant Overture (Franz von Suppé)|
+|css15.dat|Fairground organ style (11)|Waltz Medley (medley of waltzes from Johann Strauss jr.)|
+|css17.dat|(none)|(Title music)|
+|css18.dat|Roman fanfare style|Caesar's March|
+|css19.dat|Oriental style|Ninja's Noodles|
+|css20.dat|Martian style|Invaders|
+|css21.dat|Jungle drums style|Jungle juice|
+|css22.dat|Egyptian style|Pharaoh's Tomb|
+|css23.dat|Toyland style|Eternal Toybox|
+|css24.dat|(none)|(Circus show)|
+|css25.dat|Space style|Voyage to Andromeda|
+|css26.dat|Horror Style|Vampire's Lair|
+|css27.dat|Techno Style|Brimble's Beat|
+|css28.dat|Gentle Style|Drifting to Heaven|
+|css29.dat|Summer Style|Mid Summer's Heat|
+|css30.dat|Water Style|Atlantis|
+|css31.dat|Wild West Style|Wild West Kid|
+|css32.dat|Jurassic Style|Blockbuster|
+|css33.dat|Rock Style|Airtime Rock|
+|css34.dat|Ragtime Style|Searchlight Rag (written by Scott Joplin)|
+|css35.dat|Fantasy Style|Flight of Fantasy|
+|css36.dat|Rock Style 2|Big Rock|
+|css37.dat|Ice Style|Hypothermia|
+|css38.dat|Snow Style|Last Sleigh Ride|
+|css39.dat|Medieval Style|Pipes of Glencairn|
+|css40.dat|Urban Style|Traffic Jam|
+|css41.dat|Organ Style|Toccata (written by Charles-Marie Widor)|
+|css42.dat|Mechanical Style|Manic Mechanic|
+|css43.dat|Modern Style|Techno Torture|
+|css44.dat|Pirates Style|What shall we do with the Drunken Sailor (traditional)|
+|css45.dat|Rock Style 3|Space Rock|
+|css46.dat|Candy Style|Sweat Dreams (sic!)|
+
+## Other files
 
 * css1 is a [special WAV for sound effects](http://freerct.github.io/RCTTechDepot-Archive/css1dat.html).
+* css2 contains the long "crowd" sound effect.
 * css10 and css16 are nearly empty, and are probably unused. The rest are seemingly just WAV files named as DATs. Check the header: `RIFF %. WAVEfmt`.
 * css35 is titled "MPEG-1 layer III audio" and though its bitrate is high (488 kbps as FLAC), it's possible that it was transcoded from MP3.
-
-```
-css1.dat
-css2.dat
-css3.dat
-css4.dat
-css5.dat
-css6.dat
-css7.dat
-css8.dat
-css9.dat
-css11.dat
-css12.dat
-css13.dat
-css14.dat
-css15.dat
-css17.dat
-css18.dat
-css19.dat
-css20.dat
-css21.dat
-css22.dat
-css23.dat
-css24.dat
-css25.dat
-css26.dat
-css27.dat
-css28.dat
-css29.dat
-css30.dat
-css31.dat
-css32.dat
-css33.dat
-css34.dat
-css35.dat
-css36.dat
-css37.dat
-css38.dat
-css39.dat
-css40.dat
-css41.dat
-css42.dat
-css43.dat
-css44.dat
-css45.dat
-css46.dat
-```
