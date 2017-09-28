@@ -6,13 +6,13 @@
 | 1915|3099|Ground tiles|1947|3131||
 | 3100|3110|Palettes|3132|3142||
 | 3111|3122|Ground markers|3143|3154||
-| 3123|3369|Supports||||
-| 3370|3389|Metal support crossbeams||||
-| 3390|3394|Wooden path support structures||||
-| 3395|3404|Wooden path support underlays||||
-| 3405|3405|Empty pixel?||||
-| 3406|3424|Underlay for the support type used by Crazy paving and brown tarmac||||
-| 3425|3425|Empty pixel?||||
+| 3123|3369|Supports|3155|3401||
+| 3370|3389|Metal support crossbeams|3402|3421||
+| 3390|3394|Wooden path support structures|3422|3426||
+| 3395|3404|Wooden path support underlays|3427|3436||
+| 3405|3405|Empty pixel?|3437|3437||
+| 3406|3424|Underlay for the support type used by Crazy paving and brown tarmac|3438|3456||
+| 3425|3425|Empty pixel?|3457|3457||
 | 3426|3444|Underlay for the support type used by red tarmac ('space path')||||
 | 3445|3445|Empty pixel?||||
 | 3446|3464|Underlay for the support type used by dirt footpath||||
