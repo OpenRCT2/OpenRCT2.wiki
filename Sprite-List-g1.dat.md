@@ -64,20 +64,20 @@
 |20548|20751|Spiral Slide||||
 |20752|20819|Go Karts||||
 |20820|20995|River Rafts||||
-|20996|21131|Log Flume||||
-|21132|21293|River rapids||||
-|21294|21457|Heartline Twister Coaster||||
-|21458|21504|Virginia Reel||||
-|21505|21919|Reverser RC||||
-|21920|21924|Flying Saucers||||
-|21925|21937|Dodgems||||
-|21938|21993|Maze||||
-|21994|21997|Pirate Ship||||
-|21998|22001|Swinging Inverter Ship||||
-|22002|22133|Magic Carpet||||
-|22134|22149|Generic floors||||
-|22150|22153|Ferris Wheel||||
-|22154|22361|3D simulator||||
+|20996|21131|Log Flume|21035|21170||
+|21132|21293|River rapids|21171|21332||
+|21294|21457|Heartline Twister Coaster|21333|21496||
+|21458|21504|Virginia Reel|21497|21542||
+|21505|21919|Reverser RC|21543|21958||
+|21920|21924|Flying Saucers|21959|21963||
+|21925|21937|Dodgems|21964|21976||
+|21938|21993|Maze|21977|22032||
+|21994|21997|Pirate Ship|22033|22036||
+|21998|22001|Swinging Inverter Ship|22037|22040||
+|22002|22133|Magic Carpet|22041|22172||
+|22134|22149|Generic floors|22173|22188||
+|22150|22153|Ferris Wheel|22189|22192||
+|22154|22361|Motion simulator|22193|22200||
 |22362|22432|Station elements|22401|22471||
 |22433|22576|Themed station overlays|22472|22615||
 |22577|22663|Particle effects (shards, smoke, etc)|22616|22702||
