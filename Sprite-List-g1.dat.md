@@ -4,7 +4,7 @@
 |  766|1531|S Ground tiles|766|1531||
 | 1575|1914|Tile edges|1607|1946||
 | 1915|3099|Ground tiles|1947|3131||
-| 3100|3110|Palettes||||
+| 3100|3110|Palettes|3132|3142||
 | 3111|3122|Ground markers||||
 | 3123|3369|Supports||||
 | 3370|3389|Metal support crossbeams||||
