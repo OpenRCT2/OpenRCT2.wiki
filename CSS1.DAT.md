@@ -1,3 +1,84 @@
+## RCTC file equivalents
+
+The files for RCTC unpacked the sounds in CSS1.DAT into individual OGG Vorbis files. Below is a table of how the sounds in CSS1.DAT map to the sound files for RCTC.
+
+|CSS1.DAT index|RCTC file name|Notes|
+|---|---|---|
+|0|CLIMB4||
+|1|TRACKS1||
+|2|TRACKS3||
+|3|COASTER4||
+|4|BCLICK2||
+|5|BRELESE1||
+|6|BUILDLAN||
+|7|COASTER2||
+|8|COASTER3||
+|9|COASTER5||
+|10|COASTER7||
+|11|COASTER8||
+|12|TRACKS2||
+|13|BUY1||
+|14|EXPLOS1||
+|15|SPLOSH1|This is the closest match. See new sounds section for details.|
+|16|BSPLASH2||
+|17|SSPLASH1||
+|18|STEAMWH6||
+|19|train+steamwhistle||
+|20|coaster_splash1||
+|21|kart4||
+|22|Rocket_launch1||
+|23|Rocket_launch2||
+|24|Vomit1||
+|25|Vomit2||
+|26|Vomit3||
+|27|Vomit4||
+|28|Rain4_stereo||
+|29|Thunder1||
+|30|Thunder2||
+|31|Train_tracks||
+|32|Water_river||
+|33|Balloonpop2||
+|34|Metal_Hammer3||
+|35|Screams1||
+|36|toilet3||
+|37|BCLICK3||
+|38|duck2||
+|39|warning1||
+|40|window1||
+|41|Laugh6||
+|42|Laugh8||
+|43|Laugh17||
+|44|Applause||
+|45|Horror_effect3||
+|46|Scream_3||
+|47|Scream_2||
+|48|airbrakes4||
+|49|airbrakes3||
+|50|error_1||
+|51|airbrakes2a||
+|52|Dragon_Fyre_lift_hill_(Arrow_steel)||
+|53|Comet_lift_hill_(woodie)_2||
+|54|Zachs_Zoomer_running_(woodie)_2||
+|55|Arrow_wild_mouse_lift_hill_2||
+|56|Raging_Bull_lift_hill_(B&M_steel)_2||
+|57|Chang_running_roar_2||
+|58|Scream_1a||
+|59|bell5_streetcar_double_2||
+|60|doorcreak6||
+|61|doorcreak6r||
+|62|portcullis1||
+
+### New sounds in RCTC
+
+There are 4 sounds in RCTC's game file that are not found in RCT2's CSS1.DAT file.
+
+|Sound Name|Description|
+|---|---|
+|SPLOSH1|Appears to be a variant of sound 15. It sounds lower in pitch than the original, and is a bit longer in length, but it is a different recording.|
+|BUILDLANREV|An edited version of BUILDLAN (index 6 in CSS1.DAT), where the sound is reversed, and sped up by about 1.25 times.|
+|Camera_Shutter|The sound of a camera shutter. Likely played when taking a screenshot.|
+|tutorial_hint|A strange, synthetic sound. Based on the name, it might used like the window1 sound, but for a tutorial popup.|
+
 ## Extraction script
 
 ```
