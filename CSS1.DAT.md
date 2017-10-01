@@ -77,7 +77,7 @@ There are 4 sounds in RCTC's game file that are not found in RCT2's CSS1.DAT fil
 |SPLOSH1|Appears to be a variant of sound 15. It sounds lower in pitch than the original, and is a bit longer in length, but it is a different recording.|
 |BUILDLANREV|An edited version of BUILDLAN (index 6 in CSS1.DAT), where the sound is reversed, and sped up by about 1.25 times.|
 |Camera_Shutter|The sound of a camera shutter. This plays when you take a screenshot.|
-|tutorial_hint|A strange, synthetic sound. Based on the name, it might used like the window1 sound, but for a tutorial popup.|
+|tutorial_hint|A strange, synthetic sound. Plays when the game opens a hint window.|
 
 ## Extraction script
 
