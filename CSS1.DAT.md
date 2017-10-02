@@ -61,7 +61,7 @@ The files for RCTC unpacked the sounds in CSS1.DAT into individual OGG Vorbis fi
 |54|Zachs_Zoomer_running_(woodie)_2||
 |55|Arrow_wild_mouse_lift_hill_2||
 |56|Raging_Bull_lift_hill_(B&M_steel)_2||
-|57|Chang_running_roar_2||
+|57|Chang_running_roar_2|An uncompressed copy is included in the Steam release of RCTC, as well as the OGG Vorbis copy version.|
 |58|Scream_1a||
 |59|bell5_streetcar_double_2||
 |60|doorcreak6||
