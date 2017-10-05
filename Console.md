@@ -45,6 +45,7 @@ There is also a keyboard shortcut: it's the key that's between the Tab and Escap
 | `staff set energy <staff ID> <energy>` | Set the energy level of a staff member. A value of 0 will freeze them in place. |
 | `staff set costume <staff ID> <costume ID>` | Set entertainer costume | 
 | `remove_unused_objects` | Removes all unused objects from the object selection | 
+| `show_limits ` | Shows the map data counts and limits | 
 
 ### Variables
 
