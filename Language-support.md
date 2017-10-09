@@ -32,9 +32,13 @@ While RCT1 was released in Polish, RCT2 was not. [CD Projekt has created their o
 
 |Hex code|Dec code|Windows-1250|Windows-1252|RCT2-Polish|
 |--------|--------|------------|------------|-----------|
+|9F|159||Ÿ|Ą|
 |A2|162||¢|Ć|
+|A6|166||¦|Ę|
 |A7|167|§|§|Ł|
+|C6|198||Æ|Ń|
 |D0|208|Đ|Ð|Ś|
+|D7|215||×|Ź|
 |D8|216|Ř|Ø|Ż|
 |DD|221|Ý|Ý|ą|
 |DE|222|Ţ|Þ|ć|
