@@ -15,6 +15,8 @@ RCT2 was originally released in the following languages:
 
 There are three languages in which RCT2 was released later on. These are Japanese, Russian and Polish.
 
+For the Latin languages, RCT2 uses its own code page, which is based on Windows-1252. 
+
 ## Japanese
 Chris Sawyer's website mentions there was also a Japanese version. This is supported by some screenshots and videos provided in chat and on the issue tracker. However, this version is very hard to find, at least when attempting to find it in English.
 
@@ -28,26 +30,7 @@ The .DAT files have been translated, using the ID for American English (1) for t
 The texts from both the game itself and the .DAT files have been extracted and are now used in OpenRCT2. It is recommended for Russian players to use the files from the regular (English) RCT2 version and not those from this less compatible Russian version.
 
 ## Polish
-While RCT1 was released in Polish, RCT2 was not. [CD Projekt has created their own translation](http://hms.pl/p/102/51035/rollercoaster-tycoon-2-pc-tak-pc-gry-gry.html), by replacing the English translations with Polish (in other words, in the same way GOG did the Russian translation). Curiously, they do not seem to have used a standard code page (Windows-1250 would have been appropriate) or indeed any known code page, but rather their own. Fortunately, it seems that only characters unique to Polish differ from Windows-1250 / Windows-1252 - this included characters like `ó`.
-
-|Hex code|Dec code|Windows-1250|Windows-1252|RCT2-Polish|
-|--------|--------|------------|------------|-----------|
-|9F|159||Ÿ|Ą|
-|A2|162||¢|Ć|
-|A6|166||¦|Ę|
-|A7|167|§|§|Ł|
-|C6|198||Æ|Ń|
-|D0|208|Đ|Ð|Ś|
-|D7|215||×|Ź|
-|D8|216|Ř|Ø|Ż|
-|DD|221|Ý|Ý|ą|
-|DE|222|Ţ|Þ|ć|
-|E6|230|ć|æ|ę|
-|F0|240|đ|ð|ń|
-|F7|247|÷|÷|ł|
-|F8|248|ř|ø|ś|
-|FD|253|ý|ý|ż|
-|FE|254||þ|ź|
+While RCT1 was released in Polish, RCT2 was not. [CD Projekt has created their own translation](http://hms.pl/p/102/51035/rollercoaster-tycoon-2-pc-tak-pc-gry-gry.html), by replacing the English translations with Polish (in other words, in the same way GOG did the Russian translation). Polish is encoded using RCT2's own encoding scheme (see Encoding), which does support Polish characters. This is probably because RCT1 supported it. Presumably, RCT1 and RCT2 use the same encoding scheme.
 
 # Strings in .DAT files
 RCT2's DAT files contain translations. Each of them is preceded by a code. Strings are terminated with a 00 character. An asterisk means that the translation is present, but not used.
@@ -69,7 +52,31 @@ RCT2's DAT files contain translations. Each of them is preceded by a code. Strin
 |12|Unknown|No|No|No|
 |13|Brazilian Portuguese|Yes|No|Yes*|Expansions not officially released in this language|
 
-RCT2 used its own encoding, which is based on [Windows-1252](https://en.wikipedia.org/wiki/Windows-1252). It has support for characters used in the above languages, but not much more.
+# Encoding
+
+For Latin languages, RCT2 used its own encoding, which is based on [Windows-1252](https://en.wikipedia.org/wiki/Windows-1252). It replaces some characters that RCT2 does not use with formatting codes and Polish characters. This does have the side effect that there is no support for Danish, Norwegian and Icelandic, as the æ, ø and ð are missing, even though there _is_ support for Swedish. Support for Finnish is not complete either, but only š and ž are missing, which (according to Wikipedia) are only used in loanwords.
+
+The Polish characters have been encoded as follows:
+
+|Hex code|Dec code|Windows-1250|Windows-1252|RCT2-Polish|
+|--------|--------|------------|------------|-----------|
+|9F|159||Ÿ|Ą|
+|A2|162||¢|Ć|
+|A6|166||¦|Ę|
+|A7|167|§|§|Ł|
+|C6|198||Æ|Ń|
+|D0|208|Đ|Ð|Ś|
+|D7|215||×|Ź|
+|D8|216|Ř|Ø|Ż|
+|DD|221|Ý|Ý|ą|
+|DE|222|Ţ|Þ|ć|
+|E6|230|ć|æ|ę|
+|F0|240|đ|ð|ń|
+|F7|247|÷|÷|ł|
+|F8|248|ř|ø|ś|
+|FD|253|ý|ý|ż|
+|FE|254||þ|ź|
+
 
 For the non-Latin languages, the following code pages are used:
 - Japanese: 932
