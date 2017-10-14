@@ -3,7 +3,7 @@ Please follow this guide to write commit messages consistently and correctly.
 
 **Model message format:**
 ```text
-Capitalized, short (50 chars or less) summary
+Capitalised, short (50 chars or less) summary
 
 More detailed explanatory text, if necessary.  Wrap it to about 72
 characters or so.  In some contexts, the first line is treated as the
