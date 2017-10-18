@@ -118,6 +118,24 @@ make g2
 ```
 
 This will build `g2.dat`, which needs to be accessible from `data/` directory, you can copy or symlink it there.
+```
+# to link
+ln -rs g2.dat ../data/g2.dat
+```
+
+Keep in mind that the `openrct2` binary must be in the same directory as the `data/` directory.
+
+You can specify the data directory like this 
+```
+./openrct2 --openrct-data-path=../data
+```
+
+OR
+
+Just symlink the `data` directory in the current `build` directory
+```
+ln -s ../data data
+```
 
 Keep in mind this will produce unoptimised build, unless you specify proper `CMAKE_BUILD_TYPE`, e.g.
 ```
