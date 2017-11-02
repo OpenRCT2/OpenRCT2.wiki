@@ -1,7 +1,7 @@
-Every tile on the current map is made up of rct_map_elements. There can be multiple rct_map_elements at each tile coordinate. The elements at each tile are in height order. The last element at a coordinate has the last_tile flag set. See also [[Map Generation]].
+Every tile on the current map is made up of rct_tile_elements. There can be multiple rct_tile_elements at each tile coordinate. The elements at each tile are in height order. The last element at a coordinate has the last_tile flag set. See also [[Map Generation]].
 
-# rct_map_element Structure
-Each rct_map_element is made up of 8 bytes. There are 8 different types of map element and they all have the same structure for the first 4 bytes:
+# rct_tile_element Structure
+Each rct_tile_element is made up of 8 bytes. There are 8 different types of tile element and they all have the same structure for the first 4 bytes:
 
 | Byte | Offset Name | Notes
 |-----|-------------|------
