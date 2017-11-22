@@ -29,14 +29,14 @@ There are 11 different types of object:
   * [ ] Don't allow on slope
   * [ ] Is banner
   * [ ] Is door
-  * [ ] WALL_SCENERY_FLAG6
+  * [ ] Is long door animation
   * [ ] Has secondary colour
   * [ ] Has ternary colour
 * [ ] Flags 2
   * [ ] WALL_SCENERY_2_NO_SELECT_PRIMARY_COLOUR
   * [ ] Door sound (mask = 0x06)
-  * [ ] WALL_SCENERY_2_FLAG4
-  * [ ] WALL_SCENERY_2_FLAG5
+  * [ ] Is opaque
+  * [ ] Is animated
 
 ## Banner
 * [ ] Name
