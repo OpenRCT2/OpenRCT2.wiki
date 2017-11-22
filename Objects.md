@@ -33,7 +33,7 @@ There are 11 different types of object:
   * [ ] Has secondary colour
   * [ ] Has ternary colour
 * [ ] Flags 2
-  * [ ] WALL_SCENERY_2_NO_SELECT_PRIMARY_COLOUR
+  * [ ] Disable primary colour
   * [ ] Door sound (mask = 0x06)
   * [ ] Is opaque
   * [ ] Is animated
