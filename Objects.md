@@ -46,3 +46,16 @@ There are 11 different types of object:
   * [ ] Don't allow in queue
   * [ ] Don't allow on slope
   * [ ] Is queue screen
+
+## Scenery Group
+* [ ] Name
+* [ ] Tab image
+* [ ] Tab priority (tabs are sorted by this number)
+* [ ] Entertainer costumes
+* [ ] Scenery items
+
+## Park Entrance
+* [ ] Name
+* [ ] Images
+* [ ] Scroll type
+* [ ] Scroll height
