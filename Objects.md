@@ -23,7 +23,7 @@ There are 11 different types of object:
 * [ ] Scenery tab
 * [ ] Scroll type
 * [ ] Flags
-  * [ ] Has colour (primary and secondary)
+  * [ ] Has primary colour
 
 ## Footpath
 * [ ] Name
