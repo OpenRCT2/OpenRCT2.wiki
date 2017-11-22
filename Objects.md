@@ -16,6 +16,15 @@ There are 11 different types of object:
 
 # objexport checklist
 
+## Banner
+* [ ] Name
+* [ ] Images
+* [ ] Price
+* [ ] Scenery tab
+* [ ] Scroll type
+* [ ] Flags
+  * [ ] Has colour (primary and secondary)
+
 ## Footpath
 * [ ] Name
 * [ ] Images (ground)
