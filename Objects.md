@@ -13,3 +13,18 @@ There are 11 different types of object:
 | 8 | Park Entrances |
 | 9 | Water |
 | 10 | Scenario Text |
+
+# objexport checklist
+
+## Footpath
+* [ ] Name
+* [ ] Images (ground)
+* [ ] Images (bridge)
+* [ ] Queue banner scroll type
+* [ ] Support type
+ * Pole
+ * Box
+* [ ] Flags
+  * [ ] HAS_SUPPORT_BASE_SPRITE
+  * [ ] HAS_PATH_BASE_SPRITE
+  * [ ] Editor only
