@@ -16,6 +16,32 @@ There are 11 different types of object:
 
 # objexport checklist
 
+## Large Scenery
+* [ ] Name
+* [ ] Images
+* [ ] Price
+* [ ] Removal price
+* [ ] Scenery tab
+* [ ] Tool icon
+* [ ] Scroll type (used as is banner flag)
+* [ ] 3D font
+  * [ ] offset[2]
+  * [ ] Max width
+  * [ ] var_d
+  * [ ] Flags
+    * [ ] Is vertical
+    * [ ] Is two lines
+  * [ ] Glyphs[]
+    * { image, width, height, var_3 }
+* [ ] Tiles[]
+  * { x, y, z, z-clearance, flags }
+* [ ] Flags
+  * [ ] Has primary colour
+  * [ ] Has secondary colour
+  * [ ] Is 3D banner
+  * [ ] Is animated
+  * [ ] Is photogenic
+
 ## Wall
 * [ ] Name
 * [ ] Images
@@ -83,7 +109,7 @@ There are 11 different types of object:
 * [ ] Tab image
 * [ ] Tab priority (tabs are sorted by this number)
 * [ ] Entertainer costumes
-* [ ] Scenery items
+* [ ] Scenery items[]
 
 ## Park Entrance
 * [ ] Name
