@@ -22,9 +22,27 @@ There are 11 different types of object:
 * [ ] Images (bridge)
 * [ ] Queue banner scroll type
 * [ ] Support type
- * Pole
- * Box
+ * Pole | Box
 * [ ] Flags
   * [ ] HAS_SUPPORT_BASE_SPRITE
   * [ ] HAS_PATH_BASE_SPRITE
   * [ ] Editor only
+
+## Footpath Item
+* [ ] Name
+* [ ] Images
+* [ ] Price
+* [ ] Scenery tab
+* [ ] Tool icon
+* [ ] Draw type
+  * Lights | Bins | Benches | Jumping Fountains
+* [ ] Flags
+  * [ ] Is bin
+  * [ ] Is bench
+  * [ ] Is breakable
+  * [ ] Is lamp
+  * [ ] Is jumping fountain (water)
+  * [ ] Is jumping fountain (snow)
+  * [ ] Don't allow in queue
+  * [ ] Don't allow on slope
+  * [ ] Is queue screen
