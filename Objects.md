@@ -59,3 +59,9 @@ There are 11 different types of object:
 * [ ] Images
 * [ ] Scroll type
 * [ ] Scroll height
+
+## Water
+* [ ] Name
+* [ ] Palette
+* [ ] Flags
+  * [ ] Allow ducks
