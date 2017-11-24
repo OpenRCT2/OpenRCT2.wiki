@@ -34,3 +34,5 @@ The current list of candidates:
 |TTRFGL01|ToonTowner|Glass roofs (Abstract Theming)||
 |TTRFGL02|ToonTowner|Glass roofs (Abstract Theming)||
 |TTRFGL03|ToonTowner|Glass roofs (Abstract Theming)||
+|ACWW33|Unknown|Wooden jungle fences|Fence with "window"|
+|ACWWF32|Unknown|Wooden jungle fences|Full-height fence|
