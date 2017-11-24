@@ -31,3 +31,6 @@ The current list of candidates:
 |TTRFWD06|ToonTowner|Mine roofs||
 |TTRFWD07|ToonTowner|Mine roofs||
 |TTRFWD08|ToonTowner|Mine roofs||
+|TTRFGL01|ToonTowner|Glass roofs (Abstract Theming)||
+|TTRFGL02|ToonTowner|Glass roofs (Abstract Theming)||
+|TTRFGL03|ToonTowner|Glass roofs (Abstract Theming)||
