@@ -1,0 +1,32 @@
+_Do not add anything to this list if you are not a team member. Instead, ask Gymnasiast to include it. Do make sure your suggestion satisfies all the criteria._
+
+In the 15 years that RCT2 has existed a lot of scenery has been created. This also includes some scenery that very neatly complements the existing set - corner roof pieces, for example.
+
+In order to qualify, an item must:
+- Complement existing scenery - a corner roof piece to go with the existing regular and top roof pieces, for example.
+- Exactly match Simon Foster's style - this means that sadly, Amazing Earl's scenery won't qualify.
+
+The current list of candidates:
+
+|DAT name|Creator|Extends|Description|
+|--------|-------|-------|-----------|
+|XXBBBR01|ToonTowner|Brick walls/roofs|Base block|
+|TTRFTL02|ToonTowner|Red tile roof with stucco sides||
+|TTRFTL03|ToonTowner|Red tile roof with stucco sides||
+|TTRFTL04|ToonTowner|Red tile roof with stucco sides||
+|TTRFTL07|ToonTowner|Red tile roof with stucco sides||
+|TTRFTL08|ToonTowner|Red tile roof with stucco sides||
+|TTPIRF02|ToonTowner|Pirate roofs||
+|TTPIRF03|ToonTowner|Pirate roofs||
+|TTPIRF04|ToonTowner|Pirate roofs||
+|TTPIRF05|ToonTowner|Pirate roofs||
+|TTPIRF07|ToonTowner|Pirate roofs||
+|TTPIRF08|ToonTowner|Pirate roofs||
+|TTRFWD01|ToonTowner|Mine roofs||
+|TTRFWD02|ToonTowner|Mine roofs||
+|TTRFWD03|ToonTowner|Mine roofs||
+|TTRFWD04|ToonTowner|Mine roofs||
+|TTRFWD05|ToonTowner|Mine roofs||
+|TTRFWD06|ToonTowner|Mine roofs||
+|TTRFWD07|ToonTowner|Mine roofs||
+|TTRFWD08|ToonTowner|Mine roofs||
