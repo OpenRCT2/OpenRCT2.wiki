@@ -16,6 +16,41 @@ There are 11 different types of object:
 
 # objexport checklist
 
+## Ride
+* [ ] Name
+* [ ] Description
+* [ ] Capacity
+* [ ] Vehicle name (new)
+* [ ] Images
+* [ ] Excitement multiplier
+* [ ] Intensity multiplier
+* [ ] Nausea multiplier
+* [ ] Max height
+* [ ] Enabled track pieces
+* [ ] Ride types[] (e.g. maze, slide, food shop)
+* [ ] Ride categories[] (e.g. transport, thrill, water)
+* [ ] Shop items[]
+* [ ] Min cars in train
+* [ ] Max cars in train
+* [ ] Cars per flat ride
+* [ ] Number of non-passenger cars
+* [ ] Tab vehicle index
+* [ ] Default vehicle index
+* [ ] Front vehicle index
+* [ ] Second vehicle index
+* [ ] Third vehicle index
+* [ ] Back vehicle index
+* [ ] Vehicle colour presets[]
+  *  { Main, Additional 1, Additional 2 }
+* [ ] Vehicles[]
+  * [ ] Rotation frame mask
+  * ...
+* [ ] Flags
+  * [ ] Has track colour (main)
+  * [ ] Has track colour (additional)
+  * [ ] Has track colour (supports)
+  * ...
+
 ## Small Scenery
 * [ ] Name
 * [ ] Images
