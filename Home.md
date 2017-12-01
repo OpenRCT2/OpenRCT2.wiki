@@ -53,4 +53,4 @@ Ensure that you do not work on something that someone else is already working on
 * [Kevin Burke](https://kev.inburke.com/) a blog by @kevinburke.
 
 #### Check out the wiki locally
-You may find it more convenient to edit the wiki in a text editor on your own machine; if so, run `git clone git@github.com:OpenRCT2/OpenRCT2.wiki.git`, edit, commit, and push as you see fit.
+You may find it more convenient to edit the wiki in a text editor on your own machine; if so, run `git clone git@github.com:OpenRCT2/OpenRCT2.wiki.git`, edit, commit, and push as you see fit. :alien: 
