@@ -52,8 +52,8 @@ There are 11 different types of object:
   * ...
 
 ## Small Scenery
-* [ ] Name
-* [ ] Images
+* [x] Name
+* [x] Images
 * [ ] Price
 * [ ] Removal price
 * [ ] Scenery tab
@@ -94,8 +94,8 @@ There are 11 different types of object:
     * [ ] SMALL_SCENERY_FLAG27
 
 ## Large Scenery
-* [ ] Name
-* [ ] Images
+* [x] Name
+* [x] Images
 * [ ] Price
 * [ ] Removal price
 * [ ] Scenery tab
@@ -120,11 +120,12 @@ There are 11 different types of object:
   * [ ] Is photogenic
 
 ## Wall
-* [ ] Name
-* [ ] Images
-* [ ] Price
+* [x] Name
+* [x] Images
+* [x] Price
+* [x] Height
 * [ ] Scenery tab
-* [ ] Tool icon
+* [x] Tool icon
 * [ ] Scroll type (only applicable if "Is banner")
 * [ ] Flags
   * [ ] Has primary colour
@@ -142,8 +143,8 @@ There are 11 different types of object:
   * [ ] Is animated
 
 ## Banner
-* [ ] Name
-* [ ] Images
+* [x] Name
+* [x] Images
 * [ ] Price
 * [ ] Scenery tab
 * [ ] Scroll type
@@ -151,11 +152,11 @@ There are 11 different types of object:
   * [ ] Has primary colour
 
 ## Footpath
-* [ ] Name
-* [ ] Images (ground)
+* [x] Name
+* [ ] Images (ground) (currently listed, but not separate)
 * [ ] Images (bridge)
 * [ ] Queue banner scroll type
-* [ ] Support type
+* [x] Support type
  * Pole | Box
 * [ ] Flags
   * [ ] HAS_SUPPORT_BASE_SPRITE
@@ -163,39 +164,39 @@ There are 11 different types of object:
   * [ ] Editor only
 
 ## Footpath Item
-* [ ] Name
-* [ ] Images
-* [ ] Price
+* [x] Name
+* [x] Images
+* [x] Price
 * [ ] Scenery tab
-* [ ] Tool icon
-* [ ] Draw type
+* [x] Tool icon
+* [x] Draw type
   * Lights | Bins | Benches | Jumping Fountains
-* [ ] Flags
-  * [ ] Is bin
-  * [ ] Is bench
-  * [ ] Is breakable
-  * [ ] Is lamp
-  * [ ] Is jumping fountain (water)
-  * [ ] Is jumping fountain (snow)
-  * [ ] Don't allow in queue
-  * [ ] Don't allow on slope
-  * [ ] Is queue screen
+* [x] Flags
+  * [x] Is bin
+  * [x] Is bench
+  * [x] Is breakable
+  * [x] Is lamp
+  * [x] Is jumping fountain (water)
+  * [x] Is jumping fountain (snow)
+  * [x] Don't allow in queue
+  * [x] Don't allow on slope
+  * [x] Is queue screen
 
 ## Scenery Group
-* [ ] Name
-* [ ] Tab image
-* [ ] Tab priority (tabs are sorted by this number)
+* [x] Name
+* [ ] Tab image ((MS: only images in general, does this count?))
+* [x] Tab priority (tabs are sorted by this number)
 * [ ] Entertainer costumes
-* [ ] Scenery items[]
+* [x] Scenery items[]
 
 ## Park Entrance
-* [ ] Name
-* [ ] Images
-* [ ] Scroll type
-* [ ] Scroll height
+* [x] Name
+* [x] Images
+* [x] Scroll type
+* [x] Scroll height
 
 ## Water
-* [ ] Name
-* [ ] Palette
-* [ ] Flags
-  * [ ] Allow ducks
+* [x] Name
+* [x] Palette ((MS: If "images" are palette, then yes))
+* [x] Flags
+  * [x] Allow ducks
