@@ -1,54 +1,73 @@
-`config.ini` is the main configuration file for OpenRCT2. It is divided into sections. Most options can be changed in-game, however some must be changed directly. Any plain text editor will work (Notepad, Notepad++, vim, ect.). Values are case-sensitive. Illegal values will be reset to default on next launch.
+`[config.ini](https://github.com/OpenRCT2/OpenRCT2/tree/develop/src/openrct2/config)` is the main configuration file for OpenRCT2. It is divided into sections. Most options can be changed in-game, however some must be changed directly. Any plain text editor will work (Notepad, Notepad++, vim, ect.). Values are case-sensitive. Illegal values will be reset to default on next launch.
 
-## [general]
+## [General]
+### [Display]
 |option|legal values|default|description|
 |------|------------|-------|-----------|
+|`default_display`|*TBD*|`0`|Sets the display to the default values|
+|`drawing_engine`|`SOFTWARE`, `SOFTWARE_HWD`, `OPENGL`|`SOFTWARE`|Changes what drawing engine is used.|
+|`fullscreen_mode`|`0` (windowed), `1` (fullscreen, uses `fullscreen_height` and `fullscreen_width`), `2` (fullscreen, uses desktop resolution)|`0`|Whether or not the game is windowed or fullscreen, and which fullscreen mode to use|
+|`fullscreen_height`|any positive integer in pixels|native desktop resolution height (e.g. `1080` for 1920x1080)|Controls vertical size of game in fullscreen mode|
+|`fullscreen_width`|any positive integer in pixels|native desktop resolution width (e.g. `1920` for 1920x1080)|Controls horizontal size of game in fullscreen mode|
+|`minimize_fullscreen_focus_loss`|`true`, `false`|`true`|Minimize the game if focus is lost while in fullscreen mode|
+|`scale_quality`|`0` (Nearest neighbour), `1` (Linear), `2` (Anisotropic)|`1`|Sets UI scaling type|
+|`show_fps`|`true`, `false`|`false`|Show the FPS in-game|
+|`uncap_fps`|`true`, `false`|`false`|Disables FPS limit (Default limit is 40 FPS)|
+|`use_nn_at_integer_scales`|`true`, `false`|`true`|?|
+|`window_height`|any positive integer in pixels|`480`|Controls vertical size of game in windowed mode|
+|`window_width`|any positive integer in pixels|`640`|Controls horizontal size of game in windowed mode|
+|`window_scale`|any positive number, in 0.25 increments|`1.00`|The amount to scale the game by. Most useful when playing in extreme resolutions.|
+|`window_snap_proximity`|`0` (disabled), any positive integer in pixels|`5`|Determines if in-game windows snap to each other, and if so at what distance|
+### [Map Rendering]
+|option|legal values|default|description|
+|------|------------|-------|-----------|
+|`landscape_smoothing`|`true`, `false`|`true`|Whether or not the transitions between two different land types should be "smoothed"|
 |`always_show_gridlines`|`true`, `false`|`false`|Show the gridlines for each tile|
-|`autosave`|`0` (every minute), `1` (every 5 minutes), `2` (every 15 minutes), `3` (every 30 minutes), `4` (every hour),  `5` (never)|`1`|How often OpenRCT2 automatically saves. Will be saved as `autosave_YYYY_MM_DD_hh_mm_ss.sv6`|
-|`confirmation_prompt`|`true`, `false`|`false`|Show confirmation prompts, regardless of changes to scenario (typically, RCT2 only prompts if there have been changes). Also adds a prompt before closing the game.|
 |`construction_marker_colour`|`0` (white), `1` (translucent)|`0`|Changes the colour of the construction marker.|
+|`day_night_cycle`|`true`, `false`|`false`|Cycle between day and night.|
+|`enable_light_fx`|`true`, `false`|`false`|*More detailed description to come*|
+|`upper_case_banners`|`true`, `false`|`false`|Display banners in uppercase (RCT1 behaviour)|
+|`render_weather_effects`|`true`, `false`|`true`|Enable or disable weather effects in-game|
+|`render_weather_gloom`|`true`, `false`|`true`|Enable or disable weather gloom in-game|
+|`disable_lightning_effect`|`true`, `false`|`false`|Disables lightning effect during a thunderstorm|
+|`show_guest_purchases`|`true`, `false`|`false`|Show purchases that park guests have made during there time in the park|
+### [Localisation]
+|option|legal values|default|description|
+|------|------------|-------|-----------|
+|`language`|`en-GB`, `en-US`, `de-DE`, `nl-NL`, `fr-FR`, `hu-HU`, `pl-PL`, `es-ES`, `sv-SE`, `it-IT`, `pt-BR`, `zh-TW`, `zh-CN`, `fi-FI`, `ko-KR`, `ru-RU`, `cs-CZ`, `ja-JP`, `nb-NO`|`en-GB`|Changes what language is used|
+|`measurement_format`|`IMPERIAL`, `METRIC`, `SI`|`METRIC`|Changes what measurement format is used for distances, speed, etc.|
+|`temperature_format`|`CELSIUS`, `FAHRENHEIT`|`CELSIUS`|Changes what format the temperature is displayed in|
+|`show_height_as_units`|`true`, `false`|`false`|Show height as generic units instead of format specified by `measurement_format`|
+|`date_format`|`DD/MM/YY`, `MM/DD/YY`, `YY/MM/DD`, `YY/DD/MM`|`DD/MM/YY`|Changes what date format is used|
 |`currency_format`|`GBP`, `USD`, `FRF`, `DEM`, `JPY`, `ESP`, `ITL`, `NLG`, `SEK`, `EUR`, `KRW`, `RUB`, `CZK`, `HKD`, `TWD`, `CNY`, `16`(custom currency)|`GBP`|Changes what currency format is used. Purely visual, there is no exchange rate implementation.|
 |`custom_currency_rate`|any integer between `-9999999` and `99999999`|`10`|Changes the exchange rate of the custom currency.|
 |`custom_currency_affix`|`SUFFIX`, `PREFIX`|`SUFFIX`|Defines if the custom currency symbol is used as suffix or prefix.|
 |`custom_currency_symbol`|any string, in quotes|`"Ctm"`|Custom currency symbol.|
+### [Controls]
+|option|legal values|default|description|
+|------|------------|-------|-----------|
 |`edge_scrolling`|`true`, `false`|`true`|Scrolls the screen when the mouse cursor is at the edge of the window|
-|`fullscreen_mode`|`0` (windowed), `1` (fullscreen, uses `fullscreen_height` and `fullscreen_width`), `2` (fullscreen, uses desktop resolution)|`0`|Whether or not the game is windowed or fullscreen, and which fullscreen mode to use|
-|`fullscreen_height`|any positive integer in pixels|native desktop resolution height (e.g. `1080` for 1920x1080)|Controls vertical size of game in fullscreen mode|
-|`fullscreen_width`|any positive integer in pixels|native desktop resolution width (e.g. `1920` for 1920x1080)|Controls horizontal size of game in fullscreen mode|
+|`trap_cursor`|`true`, `false`|`false`|Keep the mouse cursor in the window|
+|`invert_viewport_drag`|`false`, `true`|`false`|Invert right mouse dragging of the viewport|
+|`zoom_to_cursor`|`false`, `true`|`true`|*More detailed description to come*|
+### [Miscellaneous]
+|option|legal values|default|description|
+|------|------------|-------|-----------|
+|`autosave`|`0` (every minute), `1` (every 5 minutes), `2` (every 15 minutes), `3` (every 30 minutes), `4` (every hour),  `5` (never)|`1`|How often OpenRCT2 automatically saves. Will be saved as `autosave_YYYY_MM_DD_hh_mm_ss.sv6`|
+|`confirmation_prompt`|`true`, `false`|`false`|Show confirmation prompts, regardless of changes to scenario (typically, RCT2 only prompts if there have been changes). Also adds a prompt before closing the game.|
 |`game_path`|full path to the RCT2 installation|varies|The full path to where the original `rct2.exe` is located. This should never be changed unless you know what you're doing.|
-|`landscape_smoothing`|`true`, `false`|`true`|Whether or not the transitions between two different land types should be "smoothed"|
-|`language`|`en-GB`, `en-US`, `de-DE`, `nl-NL`, `fr-FR`, `hu-HU`, `pl-PL`, `es-ES`, `sv-SE`, `it-IT`, `pt-BR`, `zh-TW`, `zh-CN`, `fi-FI`, `ko-KR`, `ru-RU`, `cs-CZ`, `ja-JP`, `nb-NO`|`en-GB`|Changes what language is used|
-|`measurement_format`|`IMPERIAL`, `METRIC`, `SI`|`METRIC`|Changes what measurement format is used for distances, speed, etc.|
 |`play_intro`|`true`, `false`|`false`|Plays the intro movie on startup|
 |`save_plugin_data`|`true`, `false`|`false`|Save custom object data in scenarios and save games. If a player opens a scenario with custom object data that they do not have, and that object is embedded in the scenario file, the game will automatically install it for them.|
 |`debugging_tools`|`true`, `false`|`false`|Enable debugging tools|
-|`show_height_as_units`|`true`, `false`|`false`|Show height as generic units instead of format specified by `measurement_format`|
-|`temperature_format`|`CELSIUS`, `FAHRENHEIT`|`CELSIUS`|Changes what format the temperature is displayed in|
-|`window_height`|any positive integer in pixels|`480`|Controls vertical size of game in windowed mode|
-|`window_snap_proximity`|`0` (disabled), any positive integer in pixels|`5`|Determines if in-game windows snap to each other, and if so at what distance|
-|`window_width`|any positive integer in pixels|`640`|Controls horizontal size of game in windowed mode|
-|`drawing_engine`|`SOFTWARE`, `SOFTWARE_HWD`, `OPENGL`|`SOFTWARE`|Changes what drawing engine is used.|
-|`uncap_fps`|`true`, `false`|`false`|Disables FPS limit (Default limit is 40 FPS)|
 |`test_unfinished_tracks`|`true`, `false`|`false`|Allow testing of incomplete circuits. Does not work when the coaster is in block section mode.|
 |`no_test_crashes`|`true`, `false`|`false`|Disables train crashes while a coaster is in test mode|
-|`date_format`|`DD/MM/YY`, `MM/DD/YY`, `YY/MM/DD`, `YY/DD/MM`|`DD/MM/YY`|Changes what date format is used|
 |`auto_staff`|`true`, `false`|`false`|Automatically place newly hired staff members|
 |`handymen_mow_default`|`true`, `false`|`false`|Newly hired handymen mow grass by default (RCT1 behaviour)|
 |`default_inspection_interval`|`0` (every 10 minutes), `1` (every 20 minutes), `2` (every 30 minutes), `3` (every 45 minutes), `4` (every hour), `5` (every 2 hours), `6` (never)|`2`|Sets the default inspection interval|
 |`last_run_version`|the last OpenRCT2 version|any string, in double quotes|Stores the last known version of OpenRCT2|
-|`invert_viewport_drag`|`false`, `true`|`false`|Invert right mouse dragging of the viewport|
 |`load_save_sort`|`0` (name, ascending), `1` (name, descending), `2` (date, ascending), `3` (date, descending)|`0`|The sorting order to use in the native load/save dialogs|
-|`minimize_fullscreen_focus_loss`|`true`, `false`|`true`|Minimize the game if focus is lost while in fullscreen mode|
-|`day_night_cycle`|`true`, `false`|`false`|Cycle between day and night.|
-|`upper_case_banners`|`true`, `false`|`false`|Display banners in uppercase (RCT1 behaviour)|
-|`disable_lightning_effect`|`true`, `false`|`false`|Disables lightning effect during a thunderstorm|
 |`allow_loading_with_incorrect_checksum`|`true`, `false`|`false`|Allow OpenRCT2 to load files that have incorrect checksum values. Required for opening files from RCT2 Mini Game|
 |`steam_overlay_pause`|`true`, `false`|`true`|Pause the game if OpenRCT2 detects Steam's overlay open|
-|`window_scale`|any positive number, in 0.25 increments|`1.00`|The amount to scale the game by. Most useful when playing in extreme resolutions.|
-|`scale_quality`|`0` (Nearest neighbour), `1` (Linear), `2` (Anisotropic)|`1`|Sets UI scaling type|
-|`use_nn_at_integer_scales`|`true`, `false`|`true`|?|
-|`show_fps`|`true`, `false`|`false`|Show the FPS in-game|
-|`trap_cursor`|`true`, `false`|`false`|Keep the mouse cursor in the window|
 |`auto_open_shops`|`true`, `false`|`false`|Automatically open shops and stalls when placed|
 |`scenario_select_mode`|`0` (difficulty level), `1` (source game)|`1`|Determines whether to sort scenarios into tabs by their difficulty (RCT2 behaviour) or their source game (RCT1 behaviour)|
 |`scenario_unlocking_enabled`|`true`, `false`|`true`|Enable scenario unlocking (RCT1 behaviour)|
@@ -58,6 +77,7 @@
 |`last_scenario_directory`|full path to the last used scenario directory|varies|Full path to the last used scenario directory.|
 |`last_track_directory`|full path to the last used track directory|varies|Full path to the last used track directory.|
 |`window_limit`|any integer between `8` and `64`|`64`|Sets how many windows can be opened simultaneously.|
+|`show_real_names_of_guests`|`true`, `false`|`true`|*More detailed description to come*|
 
 ## [interface]
 |option|legal values|default|description|
