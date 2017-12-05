@@ -1,4 +1,4 @@
-`[config.ini](https://github.com/OpenRCT2/OpenRCT2/tree/develop/src/openrct2/config)` is the main configuration file for OpenRCT2. It is divided into sections. Most options can be changed in-game, however some must be changed directly. Any plain text editor will work (Notepad, Notepad++, vim, ect.). Values are case-sensitive. Illegal values will be reset to default on next launch.
+[config.ini](https://github.com/OpenRCT2/OpenRCT2/tree/develop/src/openrct2/config) is the main configuration file for OpenRCT2. It is divided into sections. Most options can be changed in-game, however some must be changed directly. Any plain text editor will work (Notepad, Notepad++, vim, ect.). Values are case-sensitive. Illegal values will be reset to default on next launch.
 
 ## [General]
 ### [Display]
