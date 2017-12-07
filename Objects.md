@@ -54,15 +54,15 @@ There are 11 different types of object:
 ## Small Scenery
 * [x] Name
 * [x] Images
-* [ ] Price
-* [ ] Removal price
+* [x] Price
+* [x] Removal price
 * [ ] Scenery tab
-* [ ] Tool icon
-* [ ] Height
+* [x] Tool icon
+* [x] Height
 * [ ] Animation delay
 * [ ] Animation mask
 * [ ] Animation frame count
-* [ ] Animation frame offsets[]
+* [x] Animation frame offsets[]
 * [ ] Flags
     * [ ] Is full tile
     * [ ] SMALL_SCENERY_FLAG_VOFFSET_CENTRE
@@ -96,10 +96,10 @@ There are 11 different types of object:
 ## Large Scenery
 * [x] Name
 * [x] Images
-* [ ] Price
-* [ ] Removal price
+* [x] Price
+* [x] Removal price
 * [ ] Scenery tab
-* [ ] Tool icon
+* [x] Tool icon
 * [ ] Scroll type (used as is banner flag)
 * [ ] 3D font
   * [ ] offset[2]
