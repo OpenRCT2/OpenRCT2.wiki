@@ -126,7 +126,7 @@ There are 11 different types of object:
 * [x] Height
 * [ ] Scenery tab
 * [x] Tool icon
-* [ ] Scroll type (only applicable if "Is banner")
+* [x] Scroll type (only applicable if "Is banner")
 * [ ] Flags
   * [ ] Has primary colour
   * [ ] Has glass
@@ -155,13 +155,13 @@ There are 11 different types of object:
 * [x] Name
 * [ ] Images (ground) (currently listed, but not separate)
 * [ ] Images (bridge)
-* [ ] Queue banner scroll type
+* [x] Queue banner scroll type (always set to '0', not to be confused with 255)
 * [x] Support type
  * Pole | Box
 * [ ] Flags
   * [ ] HAS_SUPPORT_BASE_SPRITE
   * [ ] HAS_PATH_BASE_SPRITE
-  * [ ] Editor only
+  * [x] Editor only
 
 ## Footpath Item
 * [x] Name
