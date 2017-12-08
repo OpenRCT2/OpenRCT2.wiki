@@ -153,14 +153,14 @@ There are 11 different types of object:
 
 ## Footpath
 * [x] Name
-* [ ] Images (ground) (currently listed, but not separate)
-* [ ] Images (bridge)
+* [x] Images (ground) (currently listed, but not separate)
+* [x] Images (bridge) (game always assumes +109 from ground)
 * [x] Queue banner scroll type (always set to '0', not to be confused with 255)
 * [x] Support type
  * Pole | Box
-* [ ] Flags
-  * [ ] HAS_SUPPORT_BASE_SPRITE
-  * [ ] HAS_PATH_BASE_SPRITE
+* [x] Flags
+  * [x] HAS_SUPPORT_BASE_SPRITE
+  * [x] HAS_PATH_BASE_SPRITE
   * [x] Editor only
 
 ## Footpath Item
