@@ -60,6 +60,17 @@ CSG1.DAT is the sprites file of RollerCoaster Tycoon 1. It contains every sprite
 |42660|42716|Large land tile: Dirt
 |42717|42773|Large land tile: Rock
 |43211|44835|Paths & related items including railings & path objects|
+|43211|43230|Blue queue
+|43231|43250|Blue queue (underground view)
+|43251|43270|Red queue
+|43271|43290|Red queue (underground view)
+|43291|43310|Yellow queue
+|43311|43330|Yellow queue (underground view)
+|43331|43350|Green queue
+|43351|43370|Green queue (underground view)
+|43371|43420|Grey tarmac
+|43473|43522|Red tarmac
+|43575|43624|Brown tarmac
 |44836|44916|Interface stuff, cursors etc|
 |44917|45652|Supports for rides (all of them I think)|
 |45653|46706|Lettering|
