@@ -18,6 +18,8 @@ To build natively on Linux, you will need a set of libraries set up. Since most 
 * `gl (commonly provided by Mesa or GPU vendors; can be disabled)`
 * `cmake`
 
+Additionally, you can add support for Discord's Rich Presence API by cloning https://github.com/discordapp/discord-rpc into the root clone directory.
+
 ### APT (Debian, Ubuntu)
 
 This solution is tested continuously by Travis.
