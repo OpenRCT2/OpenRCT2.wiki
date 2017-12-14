@@ -145,11 +145,11 @@ There are 11 different types of object:
 ## Banner
 * [x] Name
 * [x] Images
-* [ ] Price
-* [ ] Scenery tab
-* [ ] Scroll type
-* [ ] Flags
-  * [ ] Has primary colour
+* [x] Price
+* [x] Scenery tab
+* [x] Scroll type
+* [x] Flags
+  * [x] Has primary colour
 
 ## Footpath
 * [x] Name
@@ -167,7 +167,7 @@ There are 11 different types of object:
 * [x] Name
 * [x] Images
 * [x] Price
-* [ ] Scenery tab
+* [x] Scenery tab
 * [x] Tool icon
 * [x] Draw type
   * Lights | Bins | Benches | Jumping Fountains
@@ -184,9 +184,9 @@ There are 11 different types of object:
 
 ## Scenery Group
 * [x] Name
-* [ ] Tab image ((MS: only images in general, does this count?))
+* [x] Tab image ((MS: only images in general, does this count?))
 * [x] Tab priority (tabs are sorted by this number)
-* [ ] Entertainer costumes
+* [x] Entertainer costumes
 * [x] Scenery items[]
 
 ## Park Entrance
