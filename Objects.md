@@ -124,23 +124,23 @@ There are 11 different types of object:
 * [x] Images
 * [x] Price
 * [x] Height
-* [ ] Scenery tab
+* [x] Scenery tab
 * [x] Tool icon
 * [x] Scroll type (only applicable if "Is banner")
-* [ ] Flags
-  * [ ] Has primary colour
-  * [ ] Has glass
-  * [ ] Don't allow on slope
-  * [ ] Is banner
-  * [ ] Is door
-  * [ ] Is long door animation
-  * [ ] Has secondary colour
-  * [ ] Has ternary colour
-* [ ] Flags 2
-  * [ ] Disable primary colour
-  * [ ] Door sound (mask = 0x06)
-  * [ ] Is opaque
-  * [ ] Is animated
+* [x] Flags
+  * [x] Has primary colour
+  * [x] Has glass
+  * [x] Don't allow on slope
+  * [x] Is banner
+  * [x] Is door
+  * [x] Is long door animation
+  * [x] Has secondary colour
+  * [x] Has ternary colour
+* [x] Flags 2
+  * [x] Disable primary colour
+  * [x] Door sound (mask = 0x06)
+  * [x] Is opaque
+  * [x] Is animated
 
 ## Banner
 * [x] Name
