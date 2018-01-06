@@ -1,9 +1,9 @@
 Other than development and localisation, another important aspect of this project is testing. It helps us track down bugs, either original ones or the ones introduced by the project.
 
-##Getting started
+## Getting started
 To get started with testing, download a pre-built version of the game or build from source. Once you have the game running, just play it as you would normally play RCT2. If you spot an issue note it down, remember how you made it happen, try to recreate and then get ready to report it.
 
-##Reporting issues/bugs
+## Reporting issues/bugs
 OpenRCT2 uses the GitHub issues tracker to allow the community to let us know if there is something wrong. You can find the issue tracker at https://github.com/OpenRCT2/OpenRCT2/issues
 
 Steps to reporting the issue are as follows:
