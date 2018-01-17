@@ -15,7 +15,7 @@ The general problem is that the color or shape of many objects get changed by sw
 
 ## Broken features
 
-- [ ] Scaling doesn't seem to be affected by scaling quality options.
+- [x] Scaling doesn't seem to be affected by scaling quality options.
 - [ ] Pause the game when Steam overlay is open doesn't work.
 
 ## General glitches and non-rendering issues.
@@ -28,7 +28,7 @@ The general problem is that the color or shape of many objects get changed by sw
 - [ ] Only the vehicles of the rides (red stripes) get rendered at the map of rides and stalls.
 - [ ] When you resize the map window an make it larger, the extra, non-used space of the map/park itself gets the same brown color as the surrounding UI instead of the normal black.
 - [ ] At the people map, only the people get rendered and not the surroundings.
-- [ ] At the view options dropdown menu all these ghost options create brown colours. The hide vertical faces does not work and causes graphical glitches.
+- [x] At the view options dropdown menu all these ghost options create brown colours. The hide vertical faces does not work and causes graphical glitches.
 - [x] Blue patrol area for specific staff person is not rendered on flat ground and is gray instead of the light blue. (The gray patrol area for all staff is correctly rendered) _It only gets correctly (blue) rendered at slopes/uneven areas._
 
 ## Vehicle details and options tab icon (maybe one general bug?)
@@ -48,13 +48,13 @@ And many more rides like the Launched Freefall etc.
 - [ ] Red or green text, which should normally appear when you place or demolish a shop or ride with the amount of money it costs/refunds does not appear/get rendered.
 - [x] Some shops or stalls stay rendered as a ghost after placement and some don't turn into a ghost before you place them (so, when you're choosing a location), but are always rendered as a fully placed shop/stall. 
 - [ ] UI buttons at the intro screen have a different color and are much more transparent then normal.
-- [ ] Tooltips have a different color and are much more transparent than normal.
-- [ ] The dropdown menus from the toolbar have much darker colours.
+- [x] Tooltips have a different color and are much more transparent than normal.
+- [x] The dropdown menus from the toolbar have much darker colours.
 - [ ] When it starts raining (rain, heavy rain or thunderstorm), everything, except the UI, turns gray. This changes back to normal after the rain ends.
-- [ ] The water in the lakes is much darker and is not transparent. (It does however animate now, seems like that part got fixed)
+- [x] The water in the lakes is much darker and is not transparent. (It does however animate now, seems like that part got fixed)
 - [x] The water in water attractions like the Log Flume have no animation. (not always reproducible) It seems like it's fixed with [#3875](https://github.com/OpenRCT2/OpenRCT2/issues/3875), need confirmation.
-- [ ] The selection background color is gray instead of darker red when you hover you mouse over a scenario name at the scenario selection menu.
-- [ ] The background of the Window title at every Window (of the UI, like the options window) gets a gray tint.
+- [x] The selection background color is gray instead of darker red when you hover you mouse over a scenario name at the scenario selection menu.
+- [x] The background of the Window title at every Window (of the UI, like the options window) gets a gray tint.
 - [ ] Opening the viewport of a ride that uses supports causes severe graphical corruption inside and near the viewport window.
 - [x] All Abstract Theme objects are not transparent and have a dark colour.
 - [ ] The tiny resize icon at the right bottom of each window has a different color: green/gray
