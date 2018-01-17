@@ -6,7 +6,7 @@ The general problem is that the color or shape of many objects get changed by sw
 
 ## Crashes
 
-- [ ] **MAJOR bug as it prevents testing certain things!** Whenever you build an attraction an assertion error pops up and the game crashes. The shops and stalls are not affected by this problem. [assertion](http://i.imgur.com/ttOLqLB.png?1). Caused by the track previewer (It uses a hack to draw onto a dummy dpi)
+- [x] **MAJOR bug as it prevents testing certain things!** Whenever you build an attraction an assertion error pops up and the game crashes. The shops and stalls are not affected by this problem. [assertion](http://i.imgur.com/ttOLqLB.png?1). Caused by the track previewer (It uses a hack to draw onto a dummy dpi)
 - [x] When switching to the OpenGL rederengine using Intel integrated graphics HD chip which doesn't support OpenGL 3.2 or higher, like the HD3000 on Windows, the game could crash instead of falling back to the software render mode. See [#4047](https://github.com/OpenRCT2/OpenRCT2/issues/4047), fixed by [664c460](https://github.com/OpenRCT2/OpenRCT2/commit/664c460aa0c8750e2edc235b2c143535793f667b).   
 
 ## Misc.
@@ -33,9 +33,9 @@ The general problem is that the color or shape of many objects get changed by sw
 
 ## Vehicle details and options tab icon (maybe one general bug?)
 
-- [ ] The vehicle details and options tab icon doesn't get rendered for 3D cinemas.
-- [ ] The vehicle details and options tab icon gets rendered incorrectly for the monorail as the moves/is jumpy during the rotation of the icon.
-- [ ] The vehicle details and options tab icon doesn't get rendered properly for the Enterprise.
+- [x] The vehicle details and options tab icon doesn't get rendered for 3D cinemas.
+- [x] The vehicle details and options tab icon gets rendered incorrectly for the monorail as the moves/is jumpy during the rotation of the icon.
+- [x] The vehicle details and options tab icon doesn't get rendered properly for the Enterprise.
 
 And many more rides like the Launched Freefall etc.
 
@@ -47,7 +47,7 @@ And many more rides like the Launched Freefall etc.
 - [x] The balloons of the balloon stall at the new shops/stalls menu are rendered black (only at the preview image at the menu, not the ones the guest are carrying).
 - [ ] Red or green text, which should normally appear when you place or demolish a shop or ride with the amount of money it costs/refunds does not appear/get rendered.
 - [x] Some shops or stalls stay rendered as a ghost after placement and some don't turn into a ghost before you place them (so, when you're choosing a location), but are always rendered as a fully placed shop/stall. 
-- [ ] UI buttons at the intro screen have a different color and are much more transparent then normal.
+- [x] UI buttons at the intro screen have a different color and are much more transparent then normal.
 - [x] Tooltips have a different color and are much more transparent than normal.
 - [x] The dropdown menus from the toolbar have much darker colours.
 - [ ] When it starts raining (rain, heavy rain or thunderstorm), everything, except the UI, turns gray. This changes back to normal after the rain ends.
@@ -55,9 +55,9 @@ And many more rides like the Launched Freefall etc.
 - [x] The water in water attractions like the Log Flume have no animation. (not always reproducible) It seems like it's fixed with [#3875](https://github.com/OpenRCT2/OpenRCT2/issues/3875), need confirmation.
 - [x] The selection background color is gray instead of darker red when you hover you mouse over a scenario name at the scenario selection menu.
 - [x] The background of the Window title at every Window (of the UI, like the options window) gets a gray tint.
-- [ ] Opening the viewport of a ride that uses supports causes severe graphical corruption inside and near the viewport window.
+- [x] Opening the viewport of a ride that uses supports causes severe graphical corruption inside and near the viewport window.
 - [x] All Abstract Theme objects are not transparent and have a dark colour.
-- [ ] The tiny resize icon at the right bottom of each window has a different color: green/gray
+- [x] The tiny resize icon at the right bottom of each window has a different color: green/gray
 - [x] Tab icons at all windows sometimes have a different background color.
 - [x] Change game speed-, cheat- and the debug tool-buttons have a gray background instead of blue. Introduced in [19cd56b](https://github.com/OpenRCT2/OpenRCT2/commit/19cd56b9c2096acac75935fb3d6163f4e20ffa4b) / [#3875](https://github.com/OpenRCT2/OpenRCT2/issues/3875)
 
