@@ -9,7 +9,7 @@ Ensure that you do not work on something that someone else is already working on
 ## Pages
 ### General information
 * [[Changes to original game]], for a list of changes and features that have been made and implemented so far.
-* [[FAQ & Common Issues]]
+* [FAQ & Common Issues](https://github.com/OpenRCT2/OpenRCT2/wiki/FAQ-&-Common-Issues)
 * [[Required RCT2 Files]] for running the game.
 * [[Known Issues from the RCT2 Readme]]
 * [[Found bugs and limitations in RCT2]]
