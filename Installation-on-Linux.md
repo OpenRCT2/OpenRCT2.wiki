@@ -1,1 +1,1 @@
-WAAR DE FUCK STAAT DAN WAT IK ZOEKL!?
+Ik kan niet vinden wat ik hier moet zoeken?
