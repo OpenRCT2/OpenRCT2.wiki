@@ -36,3 +36,15 @@ The current list of candidates:
 |TTRFGL03|ToonTowner|Glass roofs (Abstract Theming)||
 |ACWW33|Unknown|Wooden jungle fences|Fence with "window"|
 |ACWWF32|Unknown|Wooden jungle fences|Full-height fence|
+
+## Official DLC for RCT2
+Chris Sawyer released a handful of objects. These are drawn by Simon Foster and are thus good enough to include in the set.
+
+|DAT name|Description|
+|--------|-----------|
+|SCGPANDA|Panda Theming|
+|BIGPANDA|Giant Panda (statue)
+|LITTERPA|Panda litter bin|
+|PANDAGR |Bamboo shoots|
+|ZPANDA  |Panda trains for Junior Coaster|
+|WTRPINK |Pink water|
