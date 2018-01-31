@@ -1,1 +1,1 @@
-Ik kan niet vinden wat ik hier moet zoeken?
+The contents of this page have moved to https://github.com/OpenRCT2/OpenRCT2/wiki/Installation-on-Linux-and-macOS
