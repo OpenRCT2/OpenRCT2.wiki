@@ -8,8 +8,8 @@ Work to be carried out:
 
 STEX translations were provided for all of the languages RCT2 was released in, as well as the three languages it was released in later. The following list lists all of those. A tick means that all scenario translations are present in the translation file in Localisation.
 
-- [ ] British English (possibly not needed)
-- [ ] American English (possibly not needed)
+- [x] British English
+- [x] American English
 - [ ] French
 - [ ] German
 - [ ] Spanish
