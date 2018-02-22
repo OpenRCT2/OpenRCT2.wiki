@@ -110,7 +110,7 @@ You can copy more of required data to possibly improve your experience.
 
 ```
 mkdir build && cd build
-cmake ..
+cmake .. # remember to set your build flags, e.g. -DCMAKE_BUILD_TYPE=RelWithDebInfo
 make
 ```
 
@@ -137,11 +137,6 @@ OR
 Just symlink the `data` directory in the current `build` directory
 ```
 ln -s ../data data
-```
-
-Keep in mind this will produce unoptimised build, unless you specify proper `CMAKE_BUILD_TYPE`, e.g.
-```
-cmake -DCMAKE_BUILD_TYPE=RELWITHDEBINFO ..
 ```
 
 ### Clang
