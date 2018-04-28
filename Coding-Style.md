@@ -42,7 +42,8 @@ static rct_peep * GetLastGuest();
 
 static rct_peep * CreateGuest(sint32 spawnIndex);
 {
-
+    /// Arguments and local variables use camelCase
+    rct_sprite * peepSprite = create_sprite(spawnIndex);
 }
 
 /**
