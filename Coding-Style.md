@@ -32,7 +32,7 @@ sint32 gNumGuests = 0;
 static sint32 _nextGuestIndex;
 
 /// Local function declarations
-static rct_peep * GetLastGuest();
+static rct_peep* GetLastGuest();
 
 /// All functions should be prefixed with the name of the source file followed
 /// by '_'. In this case 'example_'. The name of the function should be lower
@@ -40,17 +40,17 @@ static rct_peep * GetLastGuest();
 /// Only local functions need documentation (javadoc style)
 /// Global functions should have their documentation in the header file.
 
-static rct_peep * CreateGuest(sint32 spawnIndex);
+static rct_peep* CreateGuest(sint32 spawnIndex);
 {
     /// Arguments and local variables use camelCase
-    rct_sprite * peepSprite = create_sprite(spawnIndex);
+    rct_sprite* peepSprite = create_sprite(spawnIndex);
 }
 
 /**
  * Gets the last guest in the linked list of guests.
  * @return A reference to the last peep.
  */
-static rct_peep * GetLastGuest()
+static rct_peep* GetLastGuest()
 {
     /// all braces must be on their own lines.
     if (gNumGuests == 0)
@@ -77,7 +77,7 @@ static rct_peep * GetLastGuest()
         // until the last peep is found.
         /// Pointer asterisks are placed next to the variable name.
         /// E.g. sint32 a, *ptrA, *ptrB
-        rct_peep * peep = gSprites[_nextGuestIndex];
+        rct_peep* peep = gSprites[_nextGuestIndex];
         /// Always be explicit with NULL checks
         while (peep->next != nullptr)
         {
@@ -165,7 +165,7 @@ extern sint32 gNumGuests;
  * @param spawnIndex The index of the spawn spot to create the guest at.
  * @return A new peep. 
  */
-rct_peep * CreateGuest(sint32 spawnIndex);
+rct_peep* CreateGuest(sint32 spawnIndex);
 
 #endif
 ```
