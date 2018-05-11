@@ -25,4 +25,6 @@ When all of the features we can implement without breaking compatibility with va
 * 256x256 map size
 * 4 stations per ride
 * 31 cars / trains per ride
+* 2 peep spawns
+* 4 park entrances
 * and more...
