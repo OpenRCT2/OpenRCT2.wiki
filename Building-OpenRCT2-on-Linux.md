@@ -39,7 +39,7 @@ This solution is tested continuously with our own dockerfile and then travis.
 Install dependencies:
 
 ```
-sudo pacman -S sdl2 curl jansson speexdsp fontconfig libpng openssl libzip gcc gcc-libs
+sudo pacman -S sdl2 curl jansson speexdsp fontconfig libpng openssl libzip gcc gcc-libs icu
 ```
 
 ### DNF (Fedora):
@@ -114,12 +114,12 @@ cmake .. # remember to set your build flags, e.g. -DCMAKE_BUILD_TYPE=RelWithDebI
 make
 ```
 
-If this is the first time you are building it, or you have added/removed an image resource, you also need to run:
+If this is the first time you are building it, or you have added/removed an image resource, you may also need to run:
 ```
-make g2
+DESTDIR=/some/writeable/path/ make install
 ```
 
-This will build `g2.dat`, which needs to be accessible from `data/` directory, you can copy or symlink it there.
+This will build `g2.dat`, which needs to be accessible from `data/` directory, download title sequences and json objects. You can copy or symlink it there.
 ```
 # to link
 ln -rs g2.dat ../data/g2.dat
