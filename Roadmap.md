@@ -3,7 +3,7 @@ The following roadmap outlines the significant changes or additions in each majo
 #### 0.1 (released 12 July 2017)
 * SDL2 no longer required for headless servers.
 
-#### 0.2
+#### 0.2 (released 10 June 2018)
 * New object json / zip format.
 * RCT2 no longer required for headless servers.
 
