@@ -23,6 +23,7 @@ _Note: this represents the needed files as of 10 January 2016._
 Or the original scenarios from RCT1.
 * Tracks:
   * Required: None.
+  * Optional: The entire Tracks folder (with the *.TD6 files), which will enable you to select prebuilt rides if you don't want to create them all manually. Note though that these will **not** work in multiplayer. 
 
 If you place those files in the OpenRCT2 folder, it should automatically detect them.
 
