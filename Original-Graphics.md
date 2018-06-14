@@ -40,8 +40,10 @@ In order to achieve the dithering, Simon Foster originally used DeBabelizer Pro 
 # Cropping
 
 The last step to finishing the graphics is the cropping process. Simon Foster made a two-part tutorial on this process:
-[Part 1](https://www.youtube.com/watch?v=5UKKaTGwIqc)
-[Part 2](https://www.youtube.com/watch?v=p6Fci7NWYUo)
+
+* [Part 1](https://www.youtube.com/watch?v=5UKKaTGwIqc)
+* [Part 2](https://www.youtube.com/watch?v=p6Fci7NWYUo)
+
 Afterward, all excess unused space is cropped away from every sprite. This, however, requires that the center of the image is defined. This was likely an automated process that was performed on Chris Sawyer's end.
 
 # Post Editing
