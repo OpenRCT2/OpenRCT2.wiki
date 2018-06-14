@@ -10,34 +10,44 @@ This is a list of the software originally used. Most of these can, however, be r
 * Dithering RCT2: Paintshop Pro or Photoshop
 * Image Editing: Pro Motion
 
-# Camera
+# Setup and Process
+
+## Steps
+
+1. Model
+2. Render
+3. Remove background
+4. Dithering
+5. Cropping
+
+## Camera
 
 The camera is placed at a 45-degree angle on the Z-axis and looking down by 30 degrees. The projection method is set to orthographic, this will make the view isometric. For the orthographic scale, a cube the size of a single tile should be exactly 64 pixels in width when rendered.
 
-# Lighting
+## Lighting
 
 It is suggested to use the same lighting rig for all of your work. Set up a set of lights for your main light direction but also use filler lights to catch details in the shadows.
 
-# Rendering
+## Rendering
 
 The animation timeline was used to render all the required angles in a single export. Ride vehicles, for example, would have to have 16 angles at the very least,
 
-# Anti-Alias
+## Anti-Alias
 
 Anti-alias is used for a large portion of the objects in RCT2. The anti-aliasing algorithm used was cubic* with the size set to 1.4 pixels. In order to keep a crisp edge to an object, the anti-aliasing can either be disabled entirely or only for the background. The second option wasn't available in Lightwave during the development of RCT1.
 
 *Not 100% certain.
 
-# Background
+## Background
 
 The background color is set to rgb(57, 59, 57). Other colors would make the anti-aliasing with the background stand out too much. The color isn't a perfect grey (rgb(57, 57, 57)) in order to prevent lifting pure grey values when using the magic wand tool to take the background away.
 
-# Dithering
+## Dithering
 
 The RCT2 palette consists of 256 colors. Models are rendered in full color and dithered to this palette afterward.
 In order to achieve the dithering, Simon Foster originally used DeBabelizer Pro for RCT1, but both Paintshop Pro or Photoshop for RCT2.
 
-# Cropping
+## Cropping
 
 The last step to finishing the graphics is the cropping process. Simon Foster made a two-part tutorial on this process:
 
@@ -46,17 +56,9 @@ The last step to finishing the graphics is the cropping process. Simon Foster ma
 
 Afterward, all excess unused space is cropped away from every sprite. This, however, requires that the center of the image is defined. This was likely an automated process that was performed on Chris Sawyer's end.
 
-# Post Editing
+## Post Editing
 
 When needed additional adjustments were made to the 256 color sprites using Pro Motion.
-
-# Steps
-
-1. Model
-2. Render
-3. Remove background
-4. Dithering
-5. Cropping
 
 # Trees
 
