@@ -29,7 +29,7 @@ The camera is placed at a 45-degree angle on the vertical axis and looking down 
 
 ## Lighting
 
-Most objects were rendered with the same lighting rig. Set up a set of lights for your main light direction but also use filler lights to catch details in the shadows. 
+Most objects were rendered with the same lighting rig. One main light (directional light) is set up about 90 degrees anti-clockwise from the camera's angle. A dome of point lights ensures faces on the other side, and places in shadow aren't too dark and/or lose their detail. Additional filler lights are used to catch additional details that the main light fails to catch.
 
 The lights are placed relative to the camera. When rendering an object from multiple angles either the object itself is rotated, or the entire rig is (camera and all lights).
 
@@ -39,7 +39,7 @@ Filler lights are generally not placed at the exact opposite of the main light d
 
 ### Shadows
 
-The main light should cast a shadow while the additional filler lights should not. The filler lights are used to prevent the shadows that cast and unlit faces from being a solid black.
+The main light casts a shadow. All other lights should not.
 
 ## Rendering
 
