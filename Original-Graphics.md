@@ -1,32 +1,45 @@
-The original graphics for Rollercoaster Tycoon 1 and 2 were made by Simon Foster (Drippy Cat). This page is dedicated to explaining how the graphics for Rollercoaster Tycoon 2 were made using details provided by Simon Foster and general knowledge on graphics and its technicalities.
+The original graphics for Rollercoaster Tycoon 1 and 2 were made by Simon Foster (Drippy Cat). This page is dedicated to explaining how the graphics for Rollercoaster Tycoon 1 and 2 were made using details provided by Simon Foster and general knowledge on graphics and its technicalities.
 
 # Software
 
-This is a list of the software originally used. Most of these can, however, be replaced with modern software.
+This is a list of the software originally used. Most can, however, be replaced with modern software.
 * Modeling: Lightwave
 * Animation and rendering RCT1: Raydream Studio (now called Carrara)
-* Rendering RCT2: 3ds Max
-* Dithering RCT1: DeBabelizer Pro
-* Dithering RCT2: Paintshop Pro or Photoshop
+* Rendering - RCT2: 3ds Max
+* Dithering - RCT1: DeBabelizer Pro
+* Dithering - RCT2: Paintshop Pro or Photoshop
 * Image Editing: Pro Motion
 
 # Setup and Process
 
-## Steps
+The process that was used to create the graphics for RCT1 and RCT2 is a consistent one and can be broken down into the following steps.
 
-1. Model
+**Steps**
+
+1. Modeling
 2. Render
 3. Remove background
 4. Dithering
 5. Cropping
+6. Additional tweaks
 
 ## Camera
 
-The camera is placed at a 45-degree angle on the Z-axis and looking down by 30 degrees. The projection method is set to orthographic, this will make the view isometric. For the orthographic scale, a cube the size of a single tile should be exactly 64 pixels in width when rendered.
+The camera is placed at a 45-degree angle on the vertical axis and looking down by 30 degrees. The projection method is set to orthographic, this makes the view isometric. As for finding the correct orthographic scale, a cube the size of a single tile should be exactly 64 pixels in width when rendered.
 
 ## Lighting
 
-It is suggested to use the same lighting rig for all of your work. Set up a set of lights for your main light direction but also use filler lights to catch details in the shadows.
+Most objects were rendered with the same lighting rig. Set up a set of lights for your main light direction but also use filler lights to catch details in the shadows. 
+
+The lights are placed relative to the camera. When rendering an object from multiple angles either the object itself is rotated, or the entire rig is (camera and all lights).
+
+### Filler Lights
+
+Filler lights are generally not placed at the exact opposite of the main light direction. Filler lights tend to be placed lower than the main light and are about half as bright as the main light.
+
+### Shadows
+
+The main light should cast a shadow while the additional filler lights should not. The filler lights are used to prevent the shadows that cast and unlit faces from being a solid black.
 
 ## Rendering
 
@@ -34,13 +47,13 @@ The animation timeline was used to render all the required angles in a single ex
 
 ## Anti-Alias
 
-Anti-alias is used for a large portion of the objects in RCT2. The anti-aliasing algorithm used was cubic* with the size set to 1.4 pixels. In order to keep a crisp edge to an object, the anti-aliasing can either be disabled entirely or only for the background. The second option wasn't available in Lightwave during the development of RCT1.
+Anti-aliasing is used for a large portion of the objects in RCT2. The anti-aliasing algorithm used was cubic* with the size set to 1.4 pixels. In order to keep a crisp edge to an object, the anti-aliasing can either be disabled entirely or only disabled for the background. The second option wasn't available in Lightwave during the development of RCT1.
 
 *Not 100% certain.
 
 ## Background
 
-The background color is set to rgb(57, 59, 57). Other colors would make the anti-aliasing with the background stand out too much. The color isn't a perfect grey (rgb(57, 57, 57)) in order to prevent lifting pure grey values when using the magic wand tool to take the background away.
+The background color is set to rgb(57, 59, 57). More standard colors (Like neon green or magenta) would make the anti-aliasing with the background stand out too much. The color isn't a perfect grey (rgb(57, 57, 57)) in order to prevent lifting pure grey values when using the magic wand tool to take the background away.
 
 ## Dithering
 
@@ -73,3 +86,4 @@ The different scale trees were achieved by simply adjusting the scale of the tre
 * https://www.youtube.com/watch?v=5UKKaTGwIqc
 * https://www.youtube.com/watch?v=p6Fci7NWYUo
 * Email (Private)
+* http://www.3drender.com/light/3point.html
