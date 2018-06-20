@@ -8,7 +8,7 @@ The additional animations do not apply to the the optional lapbar animations whi
 
 | Test | Test 2 |
 | ---- | --- |
-|      | 2      |
+| | 2      |
 
 | Diagonal | Rotations | Y Angle | Banking | Rotation | Notes |
 | ------- | ----- | ----- | ----- | ----- |
