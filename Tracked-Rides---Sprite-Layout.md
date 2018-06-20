@@ -7,7 +7,7 @@ Cars with additional animations, like a swinging inverted coaster, or a spinning
 The additional animations do not apply to the the optional lapbar animations which can be found on some rides. This is due to the car always being stationary when loading/unloading.
 
 | Diagonal | Rotations | Y Angle | Banking | Rotation | Notes |
-| ------- | ----- | ----- | ----- | ----- | ----- |
+| :-------: | -----: | -----: | -----: | -----: | :----- |
 | | 32 | 0 |  |  | Flat |
 | | 4 | 15 |  |  | Inclines |
 | | 4 | -15 |  |  |  |
