@@ -95,3 +95,6 @@ The additional animations do not apply to the the optional lapbar animations whi
 | | 4 | 0 |  |  | Lapbar animation frame 0 (Up) |
 | | 4 | 0 |  |  | Lapbar animation frame 1 |
 | | 4 | 0 |  |  | Lapbar animation frame 2 (Down) |
+
+The research was done by looking at the individual sprites of a number of rides. Please check the spreadsheet with the raw data used to compose this page:
+https://docs.google.com/spreadsheets/d/1xerngIApgMCzmDk7077DANS2-MykLraknePsKN2tDwA/edit?usp=sharing
