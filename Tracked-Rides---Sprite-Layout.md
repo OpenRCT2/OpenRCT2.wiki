@@ -32,12 +32,12 @@ Diagonal? | Rotations | Y Angle | Banking | Rotation | Notes
  | 4 | 165 |  |  | 
  | 4 | -165 |  |  | 
  | 4 | 180 |  |  | 
-x | 4 | 13 |  |  | Diagonal inclines
-x | 4 | -13 |  |  | 
-x | 4 | 28 |  |  | 
-x | 4 | -28 |  |  | 
-x | 4 | 41 |  |  | Steep diagonal incline
-x | 4 | -41 |  |  | 
+ x | 4 | 13 |  |  | Diagonal inclines
+ x | 4 | -13 |  |  | 
+ x | 4 | 28 |  |  | 
+ x | 4 | -28 |  |  | 
+ x | 4 | 41 |  |  | Steep diagonal incline
+ x | 4 | -41 |  |  | 
  | 8 | 0 | -22,5 |  | Banking
  | 8 | 0 | 22,5 |  | 
  | 32 | 0 | -45 |  | 
@@ -56,10 +56,10 @@ x | 4 | -41 |  |  |
  | 32 | 15 | 22,5 |  | 
  | 32 | -15 | -22,5 |  | 
  | 32 | -15 | 22,5 |  | 
-x | 4 | 13 | -22,5 |  | Diag banked flat to hill
-x | 4 | 13 | 22,5 |  | 
-x | 4 | -13 | -22,5 |  | 
-x | 4 | -13 | 22,5 |  | 
+ x | 4 | 13 | -22,5 |  | Diag banked flat to hill
+ x | 4 | 13 | 22,5 |  | 
+ x | 4 | -13 | -22,5 |  | 
+ x | 4 | -13 | 22,5 |  | 
  | 4 | 30 | -22,5 |  | Banked flat to banked hill
  | 4 | 30 | 22,5 |  | 
  | 4 | -30 | -22,5 |  | 
