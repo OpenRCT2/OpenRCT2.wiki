@@ -6,9 +6,9 @@ After the car sprites the entire layout is repeated for the different combinatio
 Cars with additional animations, like a swinging inverted coaster, or a spinning coaster, simply have each frame of their movement for every new angle. Meaning that for example, a car with a 5 frame swinging animation will have the following layout: flat-unbanked viewing angle 0: frame 1, frame 2, frame 3, frame 4. flat-unbanked viewing angle 1: etc.
 The additional animations do not apply to the the optional lapbar animations which can be found on some rides. This is due to the car always being stationary when loading/unloading.
 
-| Test | Test 2 |
-| ---- | --- |
-| | 2      |
+| Test | Test 2 | Test 3 |
+| ---- | --- | - |
+| | 2      | |
 
 | Diagonal | Rotations | Y Angle | Banking | Rotation | Notes |
 | ------- | ----- | ----- | ----- | ----- |
