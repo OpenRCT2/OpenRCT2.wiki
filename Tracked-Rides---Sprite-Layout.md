@@ -1,6 +1,6 @@
-```TODO:
+TODO:
 - Add spiral lift hill (As seen on Spiral Roller Coaster), can exist as a replacement for the corkscrew section.
-- Add vehicle variables and what sections relate to them.```
+- Add vehicle variables and what sections relate to them.
 
 This page shows the order and angles in which the sprites for the various angles for tracked rides cars are laid out.
 Most rides don't use all the sections. A ride which doesn't support corkscrews for example do not include the corkscrew section.
