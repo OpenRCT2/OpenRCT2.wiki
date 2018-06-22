@@ -22,7 +22,6 @@ Additional arguments:
 
 Argument | Variable | Description
  --- | --- | ---
-|`--console`| N/A | Keeps the console window open (only on Windows)
 |`--headless`| N/A | Runs OpenRCT without graphical interface
 |`--port`| Port number | Changes the server port number
 |`--user-data-path`| Path to directory containing `config.ini` | Changes the server configuration data path
