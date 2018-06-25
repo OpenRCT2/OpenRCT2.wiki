@@ -93,6 +93,6 @@ Cars with additional animations, like a swinging inverted coaster, have their nu
 | FALSE | 4 | 0 | 0 | 0 | VEHICLE_SPRITE_FLAG_RESTRAINT_ANIMATION |
 | FALSE | 4 | 0 | 0 | 0 | VEHICLE_SPRITE_FLAG_RESTRAINT_ANIMATION |
 | FALSE | 4 | 0 | 0 | 0 | VEHICLE_SPRITE_FLAG_RESTRAINT_ANIMATION |
-| FALSE | 32 | 98.287 | 0 | 0 | VEHICLE_SPRITE_FLAG_CURVED_LIFT_HILL |
+| FALSE | 32 | 9.8287 | 0 | 0 | VEHICLE_SPRITE_FLAG_CURVED_LIFT_HILL |
 
 The angles were calculated with data from: https://github.com/OpenRCT2/OpenRCT2/wiki/Sizes-and-angles-in-the-game-world
