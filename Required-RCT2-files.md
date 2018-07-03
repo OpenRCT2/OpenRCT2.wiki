@@ -57,7 +57,7 @@ RollerCoaster Tycoon 2: Mini Game (RCT2:MG) is a demo released by Infogrames in 
 * It only has three of the scenarios.
 * Its scenarios use a different checksum algorithm, which means they will be detected as corrupt. To use them, you must enable the "Allow loading files with incorrect checksums" option.
 
-But since the Mini Game does contain all of the music, you can neatly complement your OpenRCT2 install with it if you have RCT Classic. If you have RCT2, it is not needed, and if you have neither, it is useless.
+But since the Mini Game does contain all of the music, you can neatly complement your OpenRCT2 install with it if you have RCT Classic. If you have RCT2, it is not needed, and if you have neither, it is useless. In that case, we recommend you obtain RCT2 TTP from GOG or Steam.
 
 #### Obtaining the Mini Game
 It can be obtained at no cost from some game sites or one of the following links:
