@@ -54,3 +54,13 @@ RollerCoaster Tycoon 2: Mini Game (RCT2:MG) is a demo released by Infogrames in 
 * It does not contain all ObjData. This will prevent many scenarios and saved games from opening.
 * It lacks most scenarios, including Six Flags Magic Mountain, so you can't use the original RCT2 title sequence - the OpenRCT2 will mostly work, however.
 * Its scenarios use a different checksum algorithm, which means they will be detected as corrupt. To use them, you must enable the "Allow loading files with incorrect checksums" option.
+
+#### Obtaining the Mini Game
+It can be obtained at no cost from some game sites or one of the following links:
+* [Archive.org mirror] (https://archive.org/download/RollerCoasterTycoon2Demos/RCT2_Demo.exe),
+* [OpenRCT2.org website](https://openrct2.org/download-demo),
+* [Mega.nz mirror](https://mega.nz/#!P8IgzJbB!wBIT90AXReO8VgrF53ulAHctrRWMsvmy0g1HPLv1T3M),
+* [Download Free Games mirror](http://www.download-free-games.com/dl/rollercoaster_tycoon2).
+
+#### Using its assets
+Install the Mini game. Then either point OpenRCT2 to its folder or copy the required files 
