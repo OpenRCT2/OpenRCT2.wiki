@@ -35,7 +35,7 @@ The method to retrieve the files varies, as it depends on your operating system 
 * Existing install
 * Mini game (follow these instructions if you don't own RCT2)
 
-### Disk version
+### Disc version
 On Windows, the easiest way is to install RollerCoaster Tycoon 2 and simply point OpenRCT2 to the install directory. On Linux (and possibly macOS?), copy the file `data2.cab` from the CD to a place where you want to extract the files. Then you can use a tool called `unshield` like this:
 
 ```unshield -d extracted/ x data2.cab```
@@ -49,18 +49,25 @@ instead.
 This will create a directory "extracted", in which you'll find another directory called "Default_File_Group". That directory contains all the required files.
 
 ### Existing install
-### Mini Game 
-RollerCoaster Tycoon 2: Mini Game (RCT2:MG) is a demo released by Infogrames in 2002. It can be used to play OpenRCT2 if you don't own RCT2. However, there are some caveats:
+### RCT Classic + RCT2: Mini Game
+RCT Classic contains all the ObjData from RCT2, as well as its other graphics and its tracks. However, the sound, music and scenarios, while present, are in a format that OpenRCT2 cannot read. Luckily, you can use a demo version of RCT2 for those.
+
+RollerCoaster Tycoon 2: Mini Game (RCT2:MG) is a demo released by Infogrames in 2002. It is very limited in what it can do:
 * It does not contain all ObjData. This will prevent many scenarios and saved games from opening.
-* It lacks most scenarios, including Six Flags Magic Mountain, so you can't use the original RCT2 title sequence - the OpenRCT2 will mostly work, however.
+* It only has three of the scenarios.
 * Its scenarios use a different checksum algorithm, which means they will be detected as corrupt. To use them, you must enable the "Allow loading files with incorrect checksums" option.
+
+But since the Mini Game does contain all of the music, you can neatly complement your OpenRCT2 install with it if you have RCT Classic. If you have RCT2, it is not needed, and if you have neither, it is useless.
 
 #### Obtaining the Mini Game
 It can be obtained at no cost from some game sites or one of the following links:
 * [Archive.org mirror] (https://archive.org/download/RollerCoasterTycoon2Demos/RCT2_Demo.exe),
-* [OpenRCT2.org website](https://openrct2.org/download-demo),
 * [Mega.nz mirror](https://mega.nz/#!P8IgzJbB!wBIT90AXReO8VgrF53ulAHctrRWMsvmy0g1HPLv1T3M),
 * [Download Free Games mirror](http://www.download-free-games.com/dl/rollercoaster_tycoon2).
 
 #### Using its assets
-Install the Mini game. Then either point OpenRCT2 to its folder or copy the required files 
+Install the Mini game. Then copy the following files over from RCT Classic:
+- All of the *.pob files to ObjData
+- All of the *.td6 files to Tracks
+
+Then point OpenRCT2 to the Mini Game folder.
