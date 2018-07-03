@@ -61,7 +61,7 @@ But since the Mini Game does contain all of the music, you can neatly complement
 
 #### Obtaining the Mini Game
 It can be obtained at no cost from some game sites or one of the following links:
-* [Archive.org mirror] (https://archive.org/download/RollerCoasterTycoon2Demos/RCT2_Demo.exe),
+* [Archive.org mirror](https://archive.org/download/RollerCoasterTycoon2Demos/RCT2_Demo.exe),
 * [Mega.nz mirror](https://mega.nz/#!P8IgzJbB!wBIT90AXReO8VgrF53ulAHctrRWMsvmy0g1HPLv1T3M),
 * [Download Free Games mirror](http://www.download-free-games.com/dl/rollercoaster_tycoon2).
 
