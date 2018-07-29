@@ -114,20 +114,42 @@ cmake .. # remember to set your build flags, e.g. -DCMAKE_BUILD_TYPE=RelWithDebI
 make
 ```
 
-If this is the first time you are building it, or you have added/removed an image resource, you may also need to run:
+This will generate a `openrct2` binary in the `build` directory. To run you have two options: `make install` or running it locally. 
+
 ```
-DESTDIR=/some/writeable/path/ make install
+make install
 ```
 
-This will build `g2.dat`, which needs to be accessible from `data/` directory, download title sequences and json objects. You can copy or symlink it there.
+`make install` will download required resources (json objects, title sequences) and installs openrct2 under `/usr/local` by default.
+
+Alternatively you can install the required resources manually so can launch openrct2 from the project directory.
+You need a functional `data` directory next to the current working directory when you start `openrct2`.
+ 
+First in the `build` directory do the following:
+
+```
+make g2
+```
+
+Then copy or symlink this file into the data directory:
+
 ```
 # to link
 ln -rs g2.dat ../data/g2.dat
 ```
 
-Keep in mind that the `openrct2` binary must be in the same directory as the `data/` directory.
+Now you need to download the objects from [objects repository](https://github.com/OpenRCT2/objects/releases) and unpack them into an `object` subdirectory of the `data` directory.
 
-You can specify the data directory like this 
+Optionally you can also download the [title sequences](https://github.com/OpenRCT2/title-sequences/releases) and 
+unpack them into the `title` subdirectory of the `data` directory.
+
+`openrtc2` looks for the `data` directory from the current working directory where you start it, so in the project directory you can type:
+
+```
+build/openrct2
+```
+
+Alternatively you can specify the data directory like this 
 ```
 ./openrct2 --openrct-data-path=../data
 ```
