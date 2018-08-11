@@ -98,7 +98,7 @@ stay_connected = true
 **Request:**
 ```
 GET HTTP/1.1
-Host: servers.openrct2.website
+Host: servers.openrct2.io
 Accept: application/json
 ```
 
