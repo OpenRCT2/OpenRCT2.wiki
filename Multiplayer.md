@@ -93,7 +93,7 @@ stay_connected = true
 ```
 
 ## Server List API
-**Available at https://servers.openrct2.website**
+**Available at https://servers.openrct2.io**
 
 **Request:**
 ```
