@@ -16,10 +16,10 @@ STEX translations were provided for all of the languages RCT2 was released in, a
 - [ ] Italian
 - [x] Dutch
 - [ ] Swedish
-- [ ] Japanese
-- [ ] Korean
+- [x] Japanese
+- [x] Korean
 - [x] Simplified Chinese
 - [ ] Traditional Chinese
-- [ ] Brazilian Portuguese
+- [x] Brazilian Portuguese
 - [x] Russian
 - [x] Polish
