@@ -59,9 +59,12 @@ Console should reply:
 ```
 Downloading 1109 MB
 ```
-When the download is complete, you should get following message:
+When the download is complete, you should get one of the following messages:
 ```
 Depot download complete : /home/<username>/.local/share/Steam/ubuntu12_32\steamapps\content\app_285330\depot_285331
+```
+```
+Depot download complete : /home/<username>/.steam/ubuntu12_32\steamapps\content\app_285330\depot_285331
 ```
 There are a lot of small files and it can take a while to download them all, even on good link and with ssd. Remember, the game will not show up in your `installed` games list.
 
