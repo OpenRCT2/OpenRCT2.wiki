@@ -35,7 +35,7 @@ $ ln -s ../data
 $ make g2
 ```
 
-This will likely fail the first time, as you will need to set the path to the original game's data files in `~/Library/Application Support/OpenRCT2/config.ini`. This file will be created when running OpenRCT2 for the first time, which `make g2` does.
+This will likely fail the first time, as you will need to set the path to the original game's data files in `~/Library/Application Support/OpenRCT2/config.ini`. This file will be created when running OpenRCT2 for the first time, which `make g2` does. Note that the `~/Library` folder is hidden by default.
 
 Open the config.ini file in your favourite editor and adjust the following line to match:
 ```
