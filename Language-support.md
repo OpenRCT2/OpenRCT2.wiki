@@ -49,7 +49,7 @@ RCT2's DAT files contain translations. Each of them is preceded by a code. Strin
 | 9|Korean|Yes|No|Yes*|Expansions not officially released in this language|
 |10|Simplified Chinese|Yes|Yes*|No|Expansions not officially released in this language|
 |11|Traditional Chinese|Yes|No|Yes*|Expansions not officially released in this language|
-|12|Unknown|No|No|No|Might have been reserved for Polish (RCT1 had a regular release in Polish|
+|12|Unknown|No|No|No|Might have been reserved for Polish (RCT1 had a regular release in Polish)|
 |13|Brazilian Portuguese|Yes|No|Yes*|Expansions not officially released in this language|
 
 # Encoding
@@ -108,9 +108,9 @@ OpenRCT2 has extended the sprite font with several letters and other glyphs:
 - Ğğ, İ, Şş and ı were added to display Turkish.
 - Ăă, ȘȘ and Țț were added to display Romanian.
 - The interpunct (·) was added to display Catalan.
-- Support for Czech characters is in development. Glyphs for Čč and Ýý are finished; Ďď, Ěě, Ňň, Řř, Šš, Ťť, Ůů and Žž
+- Support for Czech characters is in development. Glyphs for Čč and Ýý are finished; Ďď, Ěě, Ňň, Řř, Šš, Ťť, Ůů and Žž are not.
 - German opening quotation marks („), the ellipsis (…) and the guilder sign (ƒ) were added.
-- The Russian sprite font, as seen in the GOG version was also added. It was extended further by creating glyphs for the banner font and adding support for Ёё (yo).
+- The Russian sprite font, as seen in the GOG version, was also added (but in a compatible way). It was extended further by creating glyphs for the banner font and adding support for Ёё (yo).
 
 
 # Contributing
