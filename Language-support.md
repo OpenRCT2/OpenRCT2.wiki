@@ -49,7 +49,7 @@ RCT2's DAT files contain translations. Each of them is preceded by a code. Strin
 | 9|Korean|Yes|No|Yes*|Expansions not officially released in this language|
 |10|Simplified Chinese|Yes|Yes*|No|Expansions not officially released in this language|
 |11|Traditional Chinese|Yes|No|Yes*|Expansions not officially released in this language|
-|12|Unknown|No|No|No|
+|12|Unknown|No|No|No|Might have been reserved for Polish (RCT1 had a regular release in Polish|
 |13|Brazilian Portuguese|Yes|No|Yes*|Expansions not officially released in this language|
 
 # Encoding
@@ -92,11 +92,25 @@ The disk version contains full translations for Korean, Simplified Chinese and T
 The Russian GOG version has its translations in the American English fields for the base game, and in the British English fields for the expansions. This mirrors the actual American English translation.
 
 # OpenRCT2
-Starting from 0.0.3, OpenRCT2 supports UTF-8. In addition, languages that RCT2 supported will also use the translations in the .DAT files in OpenRCT2, extra languages will use British English.
+Starting from 0.0.3, OpenRCT2 supports UTF-8. In addition, languages that RCT2 supported will also use the translations in the .DAT files in OpenRCT2. Extra languages will use British English.
 
-The languages that are available in OpenRCT2 can be found [here](https://github.com/OpenRCT2/Localisation#language-status).
+Using UTF-8 makes adding new languages a lot easier. In theory, OpenRCT2 could be made to work with any language now, as long as Unicode supports it. The languages that are currently available in OpenRCT2 can be found [here](https://github.com/OpenRCT2/Localisation#language-status).
 
-As OpenRCT2 supports UTF-8 now, translations in any language should work. However, specific support for non-Latin languages will have to be added per language, as it needs a specific font and outlining.
+If a newly added language uses the Latin or Cyrillic alphabet, the sprite font is typically used (see the section below). If letters are missing, the sprite font will be extended to include them, or TTF will be used instead. 
+
+Non-Latin, non-Cyrillic languages use a TTF font. The used font and outlining differs per language, meaning that support needs to be added on a language-by-language basis.
+
+# Sprite font
+RCT2 uses its own bitmap font/sprite font. It has support for the characters in its own encoding, but no others.
+
+OpenRCT2 has extended the sprite font with several letters and other glyphs:
+- Ææ and Øø were added to display Norwegian and Danish.
+- Ğğ, İ, Şş and ı were added to display Turkish.
+- Ăă, ȘȘ and Țț were added to display Romanian.
+- The interpunct (·) was added to display Catalan.
+- Support for Czech characters is in development. Glyphs for Čč and Ýý are finished; Ďď, Ěě, Ňň, Řř, Šš, Ťť, Ůů and Žž
+- German opening quotation marks („), the ellipsis (…) and the guilder sign (ƒ) were added.
+- The Russian sprite font, as seen in the GOG version was also added. It was extended further by creating glyphs for the banner font and adding support for Ёё (yo).
 
 
 # Contributing
