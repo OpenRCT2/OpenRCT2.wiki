@@ -24,6 +24,8 @@ This page tracks features that existed in RCT1 and its expansions, but are not p
 | Wooden coaster different banking in turns | | |
 | Wooden coaster different paint scheme | | |
 | Stand-up coaster different banking in turns | | |
+| Banner texts always uppercase only | | |
+| Supports spawn under every track piece | | |
 |------|----------|-------|
 | RCT1 classic vehicles | | |
 | Wooden RC | | Extract from RCT1 data to vehicle object |
