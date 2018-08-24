@@ -20,10 +20,15 @@ This page tracks features that existed in RCT1 and its expansions, but are not p
 | Separate window for research & development | Opt-out from options | |
 | Finance button on toolbar | Opt-in from options | |
 | "Ride Improvements" in Research | | None.
+| Smaller height increments | | |
+| Wooden coaster different banking in turns | | |
+| Wooden coaster different paint scheme | | |
+| Stand-up coaster different banking in turns | | |
 |------|----------|-------|
 | RCT1 classic vehicles | | |
 | Wooden RC | | Extract from RCT1 data to vehicle object |
 | Steel RC | | Extract from RCT1 data to vehicle object |
+| Go-karts with peeps wearing helmets | |
 
 ---
 
