@@ -14,6 +14,10 @@
 * Always show the current day in the date (no need to invoke tooltip)
 * Added save as... and exit game commands to file menu.
 * Windows snap to each other and the screen.
+* The +/- buttons (used to e.g. increase prices) are bigger and easier to click.
+* A virtual floor, that shows where a scenery item will go.
+* Objects can be filtered by source game.
+* All rides that can be tested without guests accessible in the Track Designer.
 
 ## Reintroduction of RCT1 features
 * Mountain tool available in game.
@@ -64,14 +68,16 @@
 * Display scaling.
 * Scenery picker, which allows one to click a scenery items and selects it in the scenery window, including its colours.
 * New track elements:
- * Booster support for the Looping and Corkscrew roller coaster (RCT1), Steel Twister, Giga and Junior roller coaster (RCT Classic) and Vertical Drop Roller Coaster.
+ * Booster support for the Looping and Corkscrew roller coaster (RCT1), Steel Twister, Giga and Junior roller coaster (RCT Classic), the Classic Mini and Vertical Drop Roller Coaster.
  * On-ride photo support for the Mini Roller Coaster and Bobsleigh Roller Coaster.
  * Inverted helix support on the Lay-down Roller Coaster.
 
 ## Localisation
 * UTF-8 support
-* TTF font support, for CJK, Cyrillic and other non-Latin scripts
+* TTF font support, for CJK, Arabic and other non-Latin scripts
+* The RCT2 sprite font has been extended with characters for Norwegian, Danish, Catalan, Romanian, Turkish and Russian.
 * Improvements to original translations (including those stored in objects and scenarios)
+* Many additional translations
 * Ability to change language via the options window.
 * Languages stored as txt files in `./data/languages`
 * Ability to show day after month (US format) and to show the year first (Asian format)
