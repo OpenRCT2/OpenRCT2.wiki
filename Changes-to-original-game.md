@@ -18,6 +18,7 @@
 * A virtual floor, that shows where a scenery item will go.
 * Objects can be filtered by source game.
 * All rides that can be tested without guests accessible in the Track Designer.
+* Cut-away view
 
 ## Reintroduction of RCT1 features
 * Mountain tool available in game.
