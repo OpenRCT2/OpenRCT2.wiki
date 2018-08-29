@@ -35,6 +35,7 @@
 * Rocket Cars support up to 3 cars per train again.
 * Boosters on the Looping and Corkscrew roller coasters.
 * Ability to use sprites from RCT1, for example the booster sprites.
+* All land edges have been reintroduced (white, yellow, red, green and purple stucco, brown and grey sandstone, rust, brick and the two skyscrapers).
 
 ## New features
 * Game configuration, cache, scores and screenshots now saved in user documents directory under OpenRCT2.
