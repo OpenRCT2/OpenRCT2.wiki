@@ -72,6 +72,7 @@
  * Booster support for the Looping and Corkscrew roller coaster (RCT1), Steel Twister, Giga and Junior roller coaster (RCT Classic), the Classic Mini and Vertical Drop Roller Coaster.
  * On-ride photo support for the Mini Roller Coaster and Bobsleigh Roller Coaster.
  * Inverted helix support on the Lay-down Roller Coaster.
+* Ability to load and save heightmaps (as PNG).
 
 ## Localisation
 * UTF-8 support
