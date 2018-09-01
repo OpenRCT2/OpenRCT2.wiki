@@ -107,6 +107,7 @@ OpenRCT2 has extended the sprite font with several letters and other glyphs:
 - Ææ and Øø were added to display Norwegian and Danish.
 - Ğğ, İ, Şş and ı were added to display Turkish.
 - Ăă, ȘȘ and Țț were added to display Romanian.
+- Őő and Űű were added to display Hungarian.
 - The interpunct (·) was added to display Catalan.
 - Support for Czech characters is in development. Glyphs for Čč and Ýý are finished; Ďď, Ěě, Ňň, Řř, Šš, Ťť, Ůů and Žž are not.
 - German opening quotation marks („), the ellipsis (…) and the guilder sign (ƒ) were added.
