@@ -46,7 +46,7 @@ sudo pacman -S sdl2 curl jansson speexdsp fontconfig libpng openssl libzip gcc g
 Run the following for depdencies, then proceed with Linux build instructions.
 ```
 sudo dnf install gcc gcc-c++ jansson-devel \
-    openssl-devel SDL2-devel\
+    openssl-devel SDL2-devel libicu-devel \
     speexdsp-devel libcurl-devel \
     cmake fontconfig-devel freetype-devel \
     libpng-devel libzip-devel mesa-libGL-devel
