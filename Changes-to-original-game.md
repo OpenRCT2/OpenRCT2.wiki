@@ -74,6 +74,7 @@
  * On-ride photo support for the Mini Roller Coaster and Bobsleigh Roller Coaster.
  * Inverted helix support on the Lay-down Roller Coaster.
 * Ability to load and save heightmaps (as PNG).
+* Shops and stalls autorotate to face paths (optional).
 
 ## Localisation
 * UTF-8 support
