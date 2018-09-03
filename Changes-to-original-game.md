@@ -75,6 +75,7 @@
  * Inverted helix support on the Lay-down Roller Coaster.
 * Ability to load and save heightmaps (as PNG).
 * Shops and stalls autorotate to face paths (optional).
+* Option for early scenario completion.
 
 ## Localisation
 * UTF-8 support
