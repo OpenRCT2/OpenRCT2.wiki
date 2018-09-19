@@ -48,3 +48,7 @@ Chris Sawyer released a handful of objects. These are drawn by Simon Foster and 
 |PANDAGR |Bamboo shoots|
 |ZPANDA  |Panda trains for Junior Coaster|
 |WTRPINK |Pink water|
+
+## Under consideration
+
+- https://www.reddit.com/r/rct/comments/6jm1jt/2_ac_unitducts_custom_scenery_set/
