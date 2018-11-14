@@ -6,7 +6,7 @@ This page contains a list of all external projects that have in some way been in
 | [curl](https://github.com/curl/curl) | |
 | [discord-rpc](https://github.com/discordapp/discord-rpc) | vista support, MSVC+ARM support, dispose crash |
 | [gcc](https://gcc.gnu.org) |
-| [imagemagick](https://www.imagemagick.org/script/index.php) |
+| [imagemagick](https://www.imagemagick.org/script/index.php) | [control dither amount](https://github.com/ImageMagick/ImageMagick/issues/1175)
 | [libzip](https://github.com/nih-at/libzip) | vcpkg integration, MSVC+ARM support
 | [msvc](https://visualstudio.microsoft.com) | O2 generator bug
 | [sdl2](https://www.libsdl.org) | audio bug, MSVC+ARM support |
