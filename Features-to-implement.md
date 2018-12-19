@@ -8,9 +8,6 @@ The following is a list of features that the project team would like to have in 
 * A new first-time start up screen (or if install path is incorrect). Displays the status of the game, whether it can find install files, and a directory browser selection, see [#1648](https://github.com/OpenRCT2/OpenRCT2/issues/1648). Various changes may be required to allow the game to run without g1.dat and other RCT2 files (TTF fonts can be used).
 * A window for hacks (currently still put under Cheats)
 
-## Cheats
-* Set date.
-
 ## Hacks (don't count as cheats, separate window and more for sandboxing)
 * Post custom news item
 
