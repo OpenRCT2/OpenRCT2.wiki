@@ -2,7 +2,7 @@ This page tracks features that existed in RCT1 and its expansions, but are not p
 
 | RCT1 | OpenRCT2 | Plans |
 |------|----------|-------|
-| Mix & match paths | | TBD |
+| Mix & match paths | | Separate path objects into path styles and railing styles |
 | Many more ground types | | TBD |
 | RCT1 Theme Song | Opt-in from options | |
 | Powered launch modes | Both types now enabled for various RCs | |
@@ -20,18 +20,19 @@ This page tracks features that existed in RCT1 and its expansions, but are not p
 | Separate window for research & development | Opt-out from options | |
 | Finance button on toolbar | Opt-in from options | |
 | "Ride Improvements" in Research | | None.
-| Smaller height increments | | |
-| Wooden coaster different banking in turns | | |
-| Wooden coaster different paint scheme | | |
-| Stand-up coaster different banking in turns | | |
-| Banner texts always uppercase only | | |
-| Supports spawn under every track piece | | |
+| Smaller height increments | | TBD, new save format might include support |
+| Wooden coaster different banking in turns | | None |
+| Wooden coaster different paint scheme | | Extend "track style" (as seen on the Maze) |
+| Stand-up coaster different banking in turns | | None |
+| Banner texts always uppercase only | Can be set in the Options window | |
+| Supports spawn under every track piece | | TBD, perhaps a "RCT1 rendering mode" or a plug-in |
 |------|----------|-------|
 | RCT1 classic vehicles | | |
 | Wooden RC | | Extract from RCT1 data to vehicle object |
 | Steel RC | | Extract from RCT1 data to vehicle object |
-| Go-karts with peeps wearing helmets | |
-
+| Go-karts with peeps wearing helmets | | TBD |
+| Ladybird Trains | | In progress |
+| Log Trains | | Planned |
 ---
 
 * [Some paths are not in RCT2.](http://www.reddit.com/r/rct/comments/2cb121/rct_1_footpaths_in_rct_2/) Also, RCT1 allowed the player to [mix and match supports](http://i.imgur.com/HEZ0OXA.jpg) and paths. RCT2 pairs paths with supports and a queue line. Additional paths that recreate the potential paths possible in RCT1 could be made and inserted into RCT2 with the Visual Pathmaker. (http://forums.rctspace.com/index.php?showtopic=8278) 
