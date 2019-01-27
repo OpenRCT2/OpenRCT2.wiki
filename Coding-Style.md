@@ -169,3 +169,17 @@ rct_peep* CreateGuest(sint32 spawnIndex);
 
 #endif
 ```
+
+## `clang-format` and Git hooks
+
+The `.clang-format` file in this repository reflects the code style described above. The program `clang-format` can be used to reformat code style 'issues'. This is also what the CI pipeline does when building PR's. The repository also features a Python script `scripts/run-clang-format.py` that wraps `clang-format` and provides a patch instead of modifying the files. 
+
+To make life a little easier, a Git hook can be installed. This hook will execute _pre-commit_ and halt the commit when issues arise and supply a patch to fix the issues. Just use the following lines in the `.git/hooks/pre-commit` file.
+
+```bash
+#!/bin/bash
+src=`git diff-index --cached --name-only HEAD -- 'src/*.cpp' 'src/*.hpp' 'src/*h'`
+if [ ! -z $src ]; then
+    ./scripts/run-clang-format.py $src
+fi
+```
