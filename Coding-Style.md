@@ -178,8 +178,8 @@ To make life a little easier, a Git hook can be installed. This hook will execut
 
 ```bash
 #!/bin/bash
-src=`git diff-index --cached --name-only HEAD -- 'src/*.cpp' 'src/*.hpp' 'src/*h'`
-if [ ! -z $src ]; then
+src=`git diff-index --cached --name-only HEAD -- 'src/*.cpp' 'src/*.hpp' 'src/*.h'`
+if [ ! -z "$src" ]; then
     ./scripts/run-clang-format.py $src
 fi
 ```
