@@ -345,3 +345,88 @@ New code
 At this point the Query is now complete. Further refactoring could look at splitting it up into separate functions.
 
 ## Execute Function
+
+Within the execute function we do not need to check for validity of parameters. But we do need to do the parts that were guarded by GAME_COMMAND_FLAG_APPLY.
+
+The start of the function is pretty similar:
+```
+        auto res = MakeResult();
+        res->ExpenditureType = RCT_EXPENDITURE_TYPE_LANDSCAPING;
+
+        auto x0 = std::max(_range.GetLeft(), 32);
+        auto y0 = std::max(_range.GetTop(), 32);
+        auto x1 = std::min(_range.GetRight(), (int32_t)gMapSizeMaxXY);
+        auto y1 = std::min(_range.GetBottom(), (int32_t)gMapSizeMaxXY);
+
+        MapRange validRange{ x0, y0, x1, y1 };
+
+        auto xMid = (validRange.GetLeft() + validRange.GetRight()) / 2 + 16;
+        auto yMid = (validRange.GetTop() + validRange.GetBottom()) / 2 + 16;
+        auto heightMid = tile_element_height(xMid, yMid) & 0xFFFF;
+
+        res->Position.x = xMid;
+        res->Position.y = yMid;
+        res->Position.z = heightMid;
+```
+We can then go into the main for loop.
+```
+        money32 surfaceCost = 0;
+        money32 edgeCost = 0;
+        for (int32_t x = validRange.GetLeft(); x <= validRange.GetRight(); x += 32)
+        {
+            for (int32_t y = validRange.GetTop(); y <= validRange.GetBottom(); y += 32)
+            {
+                auto tileElement = map_get_surface_element_at({ x, y });
+                if (tileElement == nullptr) // Nullptr checks should always be kept 
+                {
+                    continue;
+                }
+
+                auto surfaceElement = tileElement->AsSurface();
+                if (_surfaceStyle != 0xFF)
+                {
+                    uint8_t curSurfaceStyle = surfaceElement->GetSurfaceStyle();
+
+                    if (_surfaceStyle != curSurfaceStyle)
+                    {
+                        auto& objManager = GetContext()->GetObjectManager();
+                        const auto surfaceObj = static_cast<TerrainSurfaceObject*>(
+                            objManager.GetLoadedObject(OBJECT_TYPE_TERRAIN_SURFACE, _surfaceStyle));
+                        if (surfaceObj != nullptr)
+                        {
+                            surfaceCost += surfaceObj->Price;
+
+                            surfaceElement->SetSurfaceStyle(_surfaceStyle);
+
+                            map_invalidate_tile_full(x, y);
+                            footpath_remove_litter(x, y, tile_element_height(x, y));
+                        }
+                    }
+                }
+
+                if (_edgeStyle != 0xFF)
+                {
+                    uint8_t curEdgeStyle = surfaceElement->GetEdgeStyle();
+
+                    if (_edgeStyle != curEdgeStyle)
+                    {
+                        edgeCost += 100;
+
+                        surfaceElement->SetEdgeStyle(_edgeStyle);
+                        map_invalidate_tile_full(x, y);
+                    }
+                }
+
+                if (surfaceElement->CanGrassGrow() && (surfaceElement->GetGrassLength() & 7) != GRASS_LENGTH_CLEAR_0)
+                {
+                    surfaceElement->SetGrassLength(GRASS_LENGTH_CLEAR_0);
+                    map_invalidate_tile_full(x, y);
+                }
+            }
+        }
+        res->Cost = surfaceCost + edgeCost;
+
+        return res;
+```
+
+The execute function has now been completed. There is a lot of overlap between the two functions and it may make more sense to combine the function into one again. We are now ready to start moving the three calls to the game command into three calls to the GameAction.
