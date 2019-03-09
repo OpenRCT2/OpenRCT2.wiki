@@ -195,4 +195,4 @@ The query section has iterated over every element to check to see if it could ch
 
 The final section of the function saves another location of where the function happened and then returns the cost of the action. Note how it returns zero if no money is on.
 
-The flags make these functions hard to follow and passing parameters in register names is not intuitive. The lack of types mean failure is being passed in the same parameter as cost. There are also lots of repetition. Why for example does every function need to have `NO_MONEY` checks. It should all be handled centrally so that it is not forgotten. For that reason we created the new GameAction framework.
+The flags make these functions hard to follow and passing parameters in register names is not intuitive. The lack of types mean failure is being passed in the same parameter as cost. There are also lots of repetition. Why for example does every function need to have `NO_MONEY` checks. It should all be handled centrally so that it is not forgotten. For that reason we created the new [[Game Actions]] framework.
