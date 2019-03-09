@@ -198,7 +198,7 @@ We can straight away delete the pause check that is handled differently in GameA
 ```
 
 ## The Rest of the Owl
-
+The rest of the function is hard to follow if broken up so consider it as a whole. In an ideal world this would be split up into multiple functions.
 ```
         money32 surfaceCost = 0;
         money32 edgeCost = 0;
