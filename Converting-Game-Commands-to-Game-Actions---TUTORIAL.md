@@ -467,3 +467,7 @@ New code
 
                 gCurrentToolId = TOOL_UP_DOWN_ARROW;
 ```
+Test the function by first locally using it. If that is successful try it with a networked local server. When I first wrote this tutorial I forgot to implement the serialise function. This prevented networked play. The console helpfully told me that I was trying to use an invalid surface style which straight away informed me the parameter was not being sent correctly. During the testing I found there was no need for a callback on the ToolId.
+
+# Delete Old Game Command
+Now the fun part of deleting all references to the old game command and its function. Remember to leave a note in Game.h that the GAME_COMMAND has been turned into a GameAction by leaving a "GA" comment.
