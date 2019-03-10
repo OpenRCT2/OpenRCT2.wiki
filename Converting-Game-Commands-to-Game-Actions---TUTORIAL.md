@@ -84,6 +84,17 @@ And create an appropriate constructor.
     {
     }
 ```
+
+## Add Serialiser
+Game Actions need a serialise function to send the parameters over the network. Every member variable must be accounted for. This same function is used for serialising and deserialising. All member variables must be accessed by reference so don't try use any intermediate variables in this function.
+```
+    void Serialise(DataSerialiser & stream) override
+    {
+        GameAction::Serialise(stream);
+
+        stream << DS_TAG(_range) << DS_TAG(_surfaceStyle) << DS_TAG(_edgeStyle);
+    }
+```
 # Query Function
 I like to create the query function by copying and pasting the game command directly into the game action and massaging until it fits.
 
