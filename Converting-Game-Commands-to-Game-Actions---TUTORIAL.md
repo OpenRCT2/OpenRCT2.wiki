@@ -111,6 +111,8 @@ I like to create the query function by copying and pasting the game command dire
 New code.
 ```
         auto res = MakeResult();
+        res->ErrorTitle = STR_CANT_CHANGE_LAND_TYPE; // Always set the ErrorTitle even in a non error.
+        // If you do not set the ErrorTitle then insufficient funds messages display (undefined string).
         res->ExpenditureType = RCT_EXPENDITURE_TYPE_LANDSCAPING;
 
         auto normRange = _range.Normalise();
@@ -352,6 +354,7 @@ Within the execute function we do not need to check for validity of parameters. 
 The start of the function is pretty similar:
 ```
         auto res = MakeResult();
+        res->ErrorTitle = STR_CANT_CHANGE_LAND_TYPE;
         res->ExpenditureType = RCT_EXPENDITURE_TYPE_LANDSCAPING;
 
         auto normRange = _range.Normalise();
@@ -432,3 +435,24 @@ We can then go into the main for loop.
 ```
 
 The execute function has now been completed. There is a lot of overlap between the two functions and it may make more sense to combine the function into one again. We are now ready to start moving the three calls to the game command into three calls to the GameAction.
+
+# Modify Callers
+
+Now that the game action is setup we can modify the callers to use the new class. Start with just one and test it before rolling it out to all of the others.
+```
+                gGameCommandErrorTitle = STR_CANT_CHANGE_LAND_TYPE; // This is no longer used.
+                game_do_command(
+                    gMapSelectPositionA.x, 1, gMapSelectPositionA.y, gLandToolTerrainSurface | (gLandToolTerrainEdge << 8),
+                    GAME_COMMAND_CHANGE_SURFACE_STYLE, gMapSelectPositionB.x, gMapSelectPositionB.y);
+                gCurrentToolId = TOOL_UP_DOWN_ARROW; // This should maybe be wrapped in a callback
+```
+New code
+```
+                auto surfaceSetStyleAction = SurfaceSetStyleAction(
+                    { gMapSelectPositionA.x, gMapSelectPositionA.y, gMapSelectPositionB.x, gMapSelectPositionB.y },
+                    gLandToolTerrainSurface, gLandToolTerrainEdge);
+
+                GameActions::Execute(&surfaceSetStyleAction);
+
+                gCurrentToolId = TOOL_UP_DOWN_ARROW;
+```
