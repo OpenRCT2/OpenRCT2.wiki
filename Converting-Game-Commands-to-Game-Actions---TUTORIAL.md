@@ -95,7 +95,7 @@ I like to create the query function by copying and pasting the game command dire
         y0 = std::max(y0, 32);
         x1 = std::min(x1, (int32_t)gMapSizeMaxXY);
         y1 = std::min(y1, (int32_t)gMapSizeMaxXY);
-
+        // There has been no check to confirm that these values are normalised! What would happen if x0 was > x1?
         int32_t xMid, yMid;
 
         xMid = (x0 + x1) / 2 + 16;
@@ -113,10 +113,11 @@ New code.
         auto res = MakeResult();
         res->ExpenditureType = RCT_EXPENDITURE_TYPE_LANDSCAPING;
 
-        auto x0 = std::max(_range.GetLeft(), 32);
-        auto y0 = std::max(_range.GetTop(), 32);
-        auto x1 = std::min(_range.GetRight(), (int32_t)gMapSizeMaxXY);
-        auto y1 = std::min(_range.GetBottom(), (int32_t)gMapSizeMaxXY);
+        auto normRange = _range.Normalise();
+        auto x0 = std::max(normRange.GetLeft(), 32);
+        auto y0 = std::max(normRange.GetTop(), 32);
+        auto x1 = std::min(normRange.GetRight(), (int32_t)gMapSizeMaxXY);
+        auto y1 = std::min(normRange.GetBottom(), (int32_t)gMapSizeMaxXY);
 
         MapRange validRange{ x0, y0, x1, y1 };
 
@@ -206,8 +207,8 @@ The rest of the function is hard to follow if broken up so consider it as a whol
         {
             for (int32_t y = y0; y <= y1; y += 32)
             {
-                if (x > 0x1FFF) // This should never happen as range is already verified but in theory you could pass 
-                    continue;   // a malformed range that makes this true.
+                if (x > 0x1FFF) // This should never happen as range is already verified and normalised 
+                    continue;
                 if (y > 0x1FFF)
                     continue;
 
@@ -297,11 +298,6 @@ New code
         {
             for (int32_t y = validRange.GetTop(); y <= validRange.GetBottom(); y += 32)
             {
-                if (x > 0x1FFF)
-                    continue;
-                if (y > 0x1FFF)
-                    continue;
-
                 if (!(gScreenFlags & SCREEN_FLAGS_SCENARIO_EDITOR) && !gCheatsSandboxMode)
                 {
                     if (!map_is_location_in_park({ x, y }))
@@ -358,10 +354,11 @@ The start of the function is pretty similar:
         auto res = MakeResult();
         res->ExpenditureType = RCT_EXPENDITURE_TYPE_LANDSCAPING;
 
-        auto x0 = std::max(_range.GetLeft(), 32);
-        auto y0 = std::max(_range.GetTop(), 32);
-        auto x1 = std::min(_range.GetRight(), (int32_t)gMapSizeMaxXY);
-        auto y1 = std::min(_range.GetBottom(), (int32_t)gMapSizeMaxXY);
+        auto normRange = _range.Normalise();
+        auto x0 = std::max(normRange.GetLeft(), 32);
+        auto y0 = std::max(normRange.GetTop(), 32);
+        auto x1 = std::min(normRange.GetRight(), (int32_t)gMapSizeMaxXY);
+        auto y1 = std::min(normRange.GetBottom(), (int32_t)gMapSizeMaxXY);
 
         MapRange validRange{ x0, y0, x1, y1 };
 
