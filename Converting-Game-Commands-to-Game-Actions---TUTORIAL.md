@@ -206,8 +206,8 @@ The rest of the function is hard to follow if broken up so consider it as a whol
         {
             for (int32_t y = y0; y <= y1; y += 32)
             {
-                if (x > 0x1FFF) // This should never happen as range is already verified
-                    continue;
+                if (x > 0x1FFF) // This should never happen as range is already verified but in theory you could pass 
+                    continue;   // a malformed range that makes this true.
                 if (y > 0x1FFF)
                     continue;
 
@@ -297,6 +297,11 @@ New code
         {
             for (int32_t y = validRange.GetTop(); y <= validRange.GetBottom(); y += 32)
             {
+                if (x > 0x1FFF)
+                    continue;
+                if (y > 0x1FFF)
+                    continue;
+
                 if (!(gScreenFlags & SCREEN_FLAGS_SCENARIO_EDITOR) && !gCheatsSandboxMode)
                 {
                     if (!map_is_location_in_park({ x, y }))
