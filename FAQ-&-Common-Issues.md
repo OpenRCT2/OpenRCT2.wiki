@@ -27,4 +27,25 @@ Mega Park is usually unlocked and shown upon successful completion of all RCT1 (
 ### Why do I get a 'It is not recommended to run OpenRCT2 with elevated permissions.' dialog on startup?
 Because you shouldn't be running OpenRCT2 as an administrator (on Windows) or as `root`/with `sudo` (on *nix). OpenRCT2 does not require elevated permissions. If your data files are stored somewhere your user account does not have read rights to, give your account rights or move the files somewhere else.
 
-The reason we explicitly warn against doing this is twofold - (1) OpenRCT2 connects to remote servers for multiplayer, and there is a small but non-zero chance that a remote code execution exploit may be discovered, and (2) an upcoming change will add a scripting system, which increases the risk of (1) happening. Running the process as admin dramatically increases the damage a RCE exploit could do.
+The reason we explicitly warn against doing this is twofold - (1) OpenRCT2 connects to remote servers for multiplayer, and there is a small but non-zero chance that a remote code execution exploit may be discovered, and (2) an upcoming change will add a scripting system, which increases the risk of (1) happening. Running the process as admin dramatically increases the damage an RCE exploit could do.
+
+### Does OpenRCT2 with all versions of RCT2?
+OpenRCT2 works fully with the following releases of RCT2:
+
+- the original CD version (expansion packs are recommend, otherwise the expansion rides and scenery will appear invisible)
+- the Triple Thrill Pack CD version
+- the GOG version (though not the Russian release, which is discussed below)
+- the Steam version
+- the Discord version
+- the CD Project Polish CD version
+
+OpenRCT2 partially works with the following releases of RCT2:
+
+- RCT Classic (there will be no sound and music, although you can copy those from the free RCT2 Mini Game to get a full set of assets)
+- RCT2 Mini Game (lacks some objects and most scenarios)
+- the GOG Russian version (font issues. OpenRCT2 ships with a full Russian sprite font set, so if you want to play in Russian, you should still install the _English_ GOG version)
+
+### I loaded an RCT1 save/scenario, but there are some differences.
+Currently (25 March 2019), OpenRCT2 still saves to the SV6 format that RCT2 uses, and is thus bound to its limits. This also means that imported saves and scenarios from RCT1 are bound to this. This will change in the future, when OpenRCT2 switches to its own save format.
+
+In addition to this, there are also a handful of mechanics that work a little differently in RCT2, compared to RCT1. This includes interest calcution (in RCT1, it's around 1.33%, in RCT2, it's always an integer percentage) and park value calculation. For this reason, park values are adjusted when loading RCT1 saves and scenarios in OpenRCT2, usually with a factor 10.
