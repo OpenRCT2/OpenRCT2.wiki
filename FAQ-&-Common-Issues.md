@@ -29,7 +29,7 @@ Because you shouldn't be running OpenRCT2 as an administrator (on Windows) or as
 
 The reason we explicitly warn against doing this is twofold - (1) OpenRCT2 connects to remote servers for multiplayer, and there is a small but non-zero chance that a remote code execution exploit may be discovered, and (2) an upcoming change will add a scripting system, which increases the risk of (1) happening. Running the process as admin dramatically increases the damage an RCE exploit could do.
 
-### Does OpenRCT2 with all versions of RCT2?
+### Does OpenRCT2 work with all versions of RCT2?
 OpenRCT2 works fully with the following releases of RCT2:
 
 - the original CD version (expansion packs are recommend, otherwise the expansion rides and scenery will appear invisible)
