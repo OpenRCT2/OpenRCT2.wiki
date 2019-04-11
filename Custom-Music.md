@@ -17,4 +17,4 @@ Quotes from that file:
     or "Custom Music 2".
 ```
 
-Third-party software to make this process easier is available. An example is [Music Manager](https://trigger-death.github.io/RCT2Tools/MusicManager/) by Robert Jordan (also known as [Trigger-death](https://github.com/trigger-death)).
+Third-party software to make this process easier is available. An example is [Music Manager](https://trigger-death.github.io/tools/rct2-tools/music-manager/) by Robert Jordan (also known as [Trigger-death](https://github.com/trigger-death)).
