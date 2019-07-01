@@ -2,6 +2,8 @@
 
 As of https://github.com/OpenRCT2/OpenRCT2/pull/5611, OpenRCT2 has Android builds.
 
+It should be noted that it has happened in the past that Android Builds broke for an extended period. If you want to keep them working, test new builds often, so breaking changes can be tracked down faster!
+
 Android builds use exactly the same code as our regular, "desktop" builds, only with different platform layer on top of that. It is likely at some point in time, Android support will become better (UI that you can tap with fingers, proper file picker, network-enabled builds, etc.), but it is low priority for the team. PRs are welcome.
 
 As OpenRCT2 is just the engine, you need to manually place the data in expected places. See discussion here: https://www.reddit.com/r/rct/comments/6i595z/openrct2_now_has_android_support/dj3o6qi/ for details.
