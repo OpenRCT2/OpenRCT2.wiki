@@ -21,7 +21,7 @@ The general problem is that the color or shape of many objects get changed by sw
 ## General glitches and non-rendering issues.
 
 - [ ] TTF font is not loaded at all when using OpenGL, see [#3868](https://github.com/OpenRCT2/OpenRCT2/issues/3868)
-- [ ] Rain and other weather effects aren't rendered ([#6515](https://github.com/OpenRCT2/OpenRCT2/issues/6515))
+- [x] Rain and other weather effects aren't rendered ([#6515](https://github.com/OpenRCT2/OpenRCT2/issues/6515))
 
 - [x] Severe graphical glitches when zooming out. **Partially fixed by [42029c0](https://github.com/OpenRCT2/OpenRCT2/commit/42029c031a2372405b1c4c64bcf8638201e1d398) but still needs improvements!!!**
 - [x] When saving track design with scenery you see severe graphical corruption. Especially notable if you move over the map.
