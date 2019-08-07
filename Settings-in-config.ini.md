@@ -1,5 +1,19 @@
 [config.ini](https://github.com/OpenRCT2/OpenRCT2/tree/develop/src/openrct2/config) is the main configuration file for OpenRCT2. It is divided into sections. Most options can be changed in-game, however some must be changed directly. Any plain text editor will work (Notepad, Notepad++, vim, ect.). Values are case-sensitive. Illegal values will be reset to default on next launch.
 
+# Sections
+- [[general]](#general)
+  - [Display](#display)
+  - [Map Rendering](#map-rendering)
+  - [Localization](#localization)
+  - [Controls](#controls)
+  - [Miscellaneous](#miscellaneous)
+- [[interface]](#interface)
+- [[sound]](#sound)
+- [[network]](#network)
+- [[notifications]](#notifications)
+- [[twitch]](#twitch)
+- [[fonts]](#fonts)
+
 ## [general]
 ### Display
 |option|legal values|default|description|
@@ -31,7 +45,7 @@
 |`render_weather_gloom`|`true`, `false`|`true`|Enable or disable weather gloom in-game|
 |`disable_lightning_effect`|`true`, `false`|`false`|Disables lightning effect during a thunderstorm|
 |`show_guest_purchases`|`true`, `false`|`false`|Show purchases that park guests have made during there time in the park|
-### Localisation
+### Localization
 |option|legal values|default|description|
 |------|------------|-------|-----------|
 |`language`|`en-GB`, `en-US`, `de-DE`, `nl-NL`, `fr-FR`, `hu-HU`, `pl-PL`, `es-ES`, `sv-SE`, `it-IT`, `pt-BR`, `zh-TW`, `zh-CN`, `fi-FI`, `ko-KR`, `ru-RU`, `cs-CZ`, `ja-JP`, `nb-NO`|`en-GB`|Changes what language is used|
