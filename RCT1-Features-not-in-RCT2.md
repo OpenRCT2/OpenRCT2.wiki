@@ -4,6 +4,7 @@ This page tracks features that existed in RCT1 and its expansions, but are not p
 |------|----------|-------|
 | Mix & match paths | | Separate path objects into path styles and railing styles |
 | Many more ground types | | TBD |
+| Ghost train windows | |
 | RCT1 Theme Song | Opt-in from options | |
 | Powered launch modes | Both types now enabled for various RCs | |
 | Finish building 5 coasters | Somewhat implemented, but buggy | Fix the bugs
