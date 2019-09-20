@@ -83,7 +83,7 @@ sudo zypper in SDL2-devel fontconfig libzip5 libzip-devel libpng16-devel libicu-
 ```
 
 #### Notes for Leap
-~~Leap uses gcc4 by default, OpenRCT2 needs gcc5. You'll need to fix the symlinks for g++ and c++ to point to g++-5. Tumbleweed is using gcc5 by default now.~~ Outdated as of 2019-01-04, OpenRCT2 requires C++17 which ships with GCC7+
+Some old Leap version uses old version of gcc by default, OpenRCT2 needs gcc7 or above. You'll need to fix the symlinks for g++ and c++ to point to g++-7. Leap 15 is using gcc7 by default.
 
 ### Alpine Linux
 Install dependancies:
