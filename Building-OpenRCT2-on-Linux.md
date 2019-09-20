@@ -79,8 +79,7 @@ Then you need to `emerge` required libraries and in case portage gives shows som
 Install dependencies:
 
 ```
-# Outdated as of 2019-01-04, OpenRCT2 requires C++17 which ships with GCC7+
-sudo zypper in SDL2-devel fontconfig libzip5 libzip-devel libpng speexdsp-devel curl libjansson-devel openssl glibc zlib cmake gcc gcc5 gcc5-c++
+sudo zypper in SDL2-devel fontconfig libzip5 libzip-devel libpng16-devel libicu-devel speexdsp-devel curl libcurl-devel libjansson-devel openssl openssl-devel glibc zlib cmake gcc gcc-c++ fontconfig-devel
 ```
 
 #### Notes for Leap
