@@ -11,10 +11,10 @@ The following guest name easter eggs are implemented in OpenRCT2. They are a sub
 | Mr Bean| Drives Go-Karts very slowly (speed set to 9) |
 | Chris Sawyer|Takes photos of rides, drives Go-Karts slightly faster (adds 14 to base speed) |
 |Katie Brayshaw|Waves|
-| Melanie Warn|Happiness and energy set to max, nausea set to 0%|
+| Melanie Warn|Happiness and energy set to max, nausea set to min|
 |Mia Sheridan|Nausea set to max|
-|Eilidh Bell|Happiness set to min, becomes 'red-faced' vandal|
-|Carol Young|Happiness starts decreasing|
+|Eilidh Bell|Is very angry and becomes 'red-faced' vandal|
+|Carol Young|Happiness is constantly decreasing|
 |Corina Massoura|Thinks "It's too crowded here"|
 |Frances McGowan|Needs to go to the toilet often|
 |Katherine McGowan|Is constantly hungry|
@@ -23,11 +23,11 @@ The following guest name easter eggs are implemented in OpenRCT2. They are a sub
 |Lisa Stirling|Leaves trash wherever she goes|
 |Donald MacRae|Constantly feels lost and thinks "I'm lost!"|
 |Katie Rodger|Wants to leave park immediately|
-|Emma Garrell|Makes guests on same tile have purple clothes (including herself)|
-|Joanne Barton|Has infinite pizza and trash, gives guests on same tile pizza and trash|
-|Felicity Anderson|Makes guests on same tile vomit|
+|Emma Garrell|Gets purple clothers, gives passing guests purple clothes|
+|Joanne Barton|Gets pizza and trash, gives passing guests pizza and trash|
+|Felicity Anderson|Makes guests she passes vomit|
 |Katie Smith|Jumps|
-|Nancy Stillwagon|Gives ice-cream to guests on same tile|
+|Nancy Stillwagon|Gives passing guests ice-cream|
 |David Ellis|Thinks "... and here we are on [ridename]!" while on [ridename]|
 
 ### Removed easter eggs ### 
