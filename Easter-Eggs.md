@@ -5,11 +5,11 @@ The following guest name easter eggs are implemented in OpenRCT2. They are a sub
 
 | Guest name   |       Effect|
 |--------------|-------------|
+| Damon Hill| Drives Go-Karts fastest (adds 55 to base speed) |
 | Michael Schumacher |  Drives Go-Karts very fast (adds 35 to base speed) |
 | Jacques Villeneuve |     Drives Go-Karts fast (adds 25 to base speed)   |
-| Damon Hill| Drives Go-Karts fastest (adds 55 to base speed) |
 | Mr Bean| Drives Go-Karts very slowly (speed set to 9) |
-| Chris Sawyer|Takes photos of rides, drives Go-Karts slightly faster (adds 14 to base speed) |
+| Chris Sawyer|Takes photos of the park, drives Go-Karts slightly faster (adds 14 to base speed) |
 |Katie Brayshaw|Waves|
 | Melanie Warn|Happiness and energy set to max, nausea set to min|
 |Mia Sheridan|Nausea set to max|
@@ -18,7 +18,7 @@ The following guest name easter eggs are implemented in OpenRCT2. They are a sub
 |Corina Massoura|Thinks "It's too crowded here"|
 |Frances McGowan|Needs to go to the toilet often|
 |Katherine McGowan|Is constantly hungry|
-|Simon Foster|Paints pictures of rides|
+|Simon Foster|Paints pictures of the park|
 |John Wardley|Thinks "Wow!"|
 |Lisa Stirling|Leaves trash wherever she goes|
 |Donald MacRae|Constantly feels lost and thinks "I'm lost!"|
