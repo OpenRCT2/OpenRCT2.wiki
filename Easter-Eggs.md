@@ -23,11 +23,11 @@ The following guest name easter eggs are implemented in OpenRCT2. They are a sub
 |Lisa Stirling|Guest starts littering|
 |Donald MacRae|Thinks "I'm lost!"|
 |Katie Rodger|Wants to leave park immediately|
-|Emma Garrell|Makes guests on same tile have purple shirts and trousers|
-|Joanne Barton|Receives pizza, litters|
+|Emma Garrell|Makes guests on same tile have purple clothes (including herself)|
+|Joanne Barton|Has infinite pizza and trash, gives guests on same tile pizza and trash|
 |Felicity Anderson|Makes guests on same tile vomit|
 |Katie Smith|Jumps|
-|Nancy Stillwagon|Gives ice-cream to guest in front when queueing|
+|Nancy Stillwagon|Gives ice-cream to guests on same tile|
 |David Ellis|Thinks "... and here we are on [ridename]!" while on [ridename]|
 
 ### Removed easter eggs ### 
