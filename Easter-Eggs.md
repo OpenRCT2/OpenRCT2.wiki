@@ -30,10 +30,15 @@ The following guest name easter eggs are implemented in OpenRCT2. They are a sub
 |Nancy Stillwagon|Gives passing guests ice-cream|
 |David Ellis|Thinks "... and here we are on [ridename]!" while on [ridename]|
 
-### Removed easter eggs ### 
+### Removed guest name easter eggs ### 
 The following guest name easter eggs are in vanilla RCT2 but not in OpenRCT2:
 
 | Guest name   |      Effect|
 |----------|-------------|
 | Andy Hine |  Thinks "Nice ride! But not as good as the Phoenix..." after riding a roller coaster |
 | Elissa White |  Thinks "I'm so excited - It's an Intamin ride!" while riding a Giga Coster |
+
+## Other easter eggs
+
+* If you click on a duck, it will quack
+* If you click on a flying balloon, it will either pop or bounce away from your cursor
