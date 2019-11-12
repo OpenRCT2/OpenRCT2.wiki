@@ -23,7 +23,7 @@ The following guest name easter eggs are implemented in OpenRCT2. They are a sub
 |Lisa Stirling|Guest starts littering|
 |Donald MacRae|Thinks "I'm lost!"|
 |Katie Rodger|Wants to leave park immediately|
-|Emma Garrell|Makes guests on same tile have purple shirts|
+|Emma Garrell|Makes guests on same tile have purple shirts and trousers|
 |Joanne Barton|Receives pizza, litters|
 |Felicity Anderson|Makes guests on same tile vomit|
 |Katie Smith|Jumps|
