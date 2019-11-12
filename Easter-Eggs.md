@@ -5,23 +5,23 @@ The following guest name easter eggs are implemented in OpenRCT2. They are a sub
 
 | Guest name   |       Effect|
 |--------------|-------------|
-| Michael Schumacher |  Drives Go-Karts fast (adds 35 to base speed) |
+| Michael Schumacher |  Drives Go-Karts very fast (adds 35 to base speed) |
 | Jacques Villeneuve |     Drives Go-Karts fast (adds 25 to base speed)   |
 | Damon Hill| Drives Go-Karts fastest (adds 55 to base speed) |
 | Mr Bean| Drives Go-Karts very slowly (speed set to 9) |
-| Chris Sawyer|Takes pictures of rides, drives Go-Karts slightly faster (adds 14 to base speed) |
+| Chris Sawyer|Takes photos of rides, drives Go-Karts slightly faster (adds 14 to base speed) |
 |Katie Brayshaw|Waves|
-| Melanie Warn|Happiness set to max|
+| Melanie Warn|Happiness and energy set to max, nausea set to 0%|
 |Mia Sheridan|Nausea set to max|
 |Eilidh Bell|Happiness set to min, becomes 'red-faced' vandal|
 |Carol Young|Happiness starts decreasing|
 |Corina Massoura|Thinks "It's too crowded here"|
-|Frances McGowan|Thinks "I need to go to the toilet"|
-|Katherine McGowan|Thinks "I'm hungry"|
+|Frances McGowan|Needs to go to the toilet often|
+|Katherine McGowan|Is constantly hungry|
 |Simon Foster|Paints pictures of rides|
 |John Wardley|Thinks "Wow!"|
-|Lisa Stirling|Guest starts littering|
-|Donald MacRae|Thinks "I'm lost!"|
+|Lisa Stirling|Leaves trash wherever she goes|
+|Donald MacRae|Constantly feels lost and thinks "I'm lost!"|
 |Katie Rodger|Wants to leave park immediately|
 |Emma Garrell|Makes guests on same tile have purple clothes (including herself)|
 |Joanne Barton|Has infinite pizza and trash, gives guests on same tile pizza and trash|
