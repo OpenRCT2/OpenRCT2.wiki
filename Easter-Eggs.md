@@ -23,9 +23,9 @@ The following guest name easter eggs are implemented in OpenRCT2. They are a sub
 |Lisa Stirling|Leaves trash wherever she goes|
 |Donald MacRae|Constantly feels lost and thinks "I'm lost!"|
 |Katie Rodger|Wants to leave park immediately|
-|Emma Garrell|Gets purple clothers, gives passing guests purple clothes|
-|Joanne Barton|Gets pizza and trash, gives passing guests pizza and trash|
-|Felicity Anderson|Makes guests she passes vomit|
+|Emma Garrell|Gets purple clothes, gives passing guests purple clothes|
+|Joanne Barton|Gets pizza and gives passing guests pizza|
+|Felicity Anderson|Makes passing guests vomit|
 |Katie Smith|Jumps|
 |Nancy Stillwagon|Gives passing guests ice-cream|
 |David Ellis|Thinks "... and here we are on [ridename]!" while on [ridename]|
