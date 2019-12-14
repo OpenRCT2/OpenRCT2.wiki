@@ -16,7 +16,7 @@ This page tracks features that existed in RCT1 and its expansions, but are not p
 | Water (transparent / opaque) | | TBD |
 | Pay for rides AND park entrance | Cheat | Use two park flags to indicate free / pay for rides and park |
 | Handymen default to mow grass | Opt-in option | |
-| Mountain tool available in game | Always available | |
+| Mountain tool available in game | Always available, enhanced so that it works with up to 64x64 area | |
 | Disable sound | Sound and music can be disabled in options | |
 | Separate window for research & development | Opt-out from options | |
 | Finance button on toolbar | Opt-in from options | |
