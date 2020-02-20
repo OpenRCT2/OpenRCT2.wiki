@@ -19,6 +19,7 @@ When all of the features we can implement without breaking compatibility with va
 * 19 scenery sets
 * 1 park entrance type
 * 255 rides
+* 200 staff members
 * 10000 sprites
 * 1024 user strings
 * 250 banners
