@@ -1,7 +1,7 @@
-Every tile on the current map is made up of rct_tile_elements. There can be multiple rct_tile_elements at each tile coordinate. The elements at each tile are in height order. The last element at a coordinate has the last_tile flag set. See also [[Map Generation]].
+Every tile on the current map is made up of `TileElement`. There can be multiple `TileElement`s at each tile coordinate. By default, the elements per tile are ordered by their base height and are contiguous in memory. The last element at a coordinate has the last_tile flag set. See also [[Map Generation]].
 
-# rct_tile_element Structure
-Each rct_tile_element is made up of 8 bytes. There are 8 different types of tile element and they all have the same structure for the first 4 bytes:
+# TileElement Structure
+Each `TileElement` is made up of 8 bytes. There are 8 different types of tile element and they all have the same structure for the first 4 bytes:
 
 | Byte | Offset Name | Notes
 |-----|-------------|------
@@ -36,7 +36,7 @@ Index | Description
 6 | For tracks this indicates they cannot be removed.
 7 | Last Tile at coordinate
 
-## Surface Elements
+## Surface Elements (`SurfaceElement` struct)
 
 | Byte | Offset Name | Notes
 |-----|-------------|------
@@ -46,7 +46,7 @@ Index | Description
 | 6 | Grass Length | 0 to 6 (0 = Mowed, 1 = Clear, 4 = Clumped, 6 = Heavily clumped)
 | 7 | Ownership | `0bOOOO_FFFF` where O is ownership flags and F are park fence direction flags.
 
-## Path Elements
+## Path Elements (`PathElement` struct)
 
 Depending on if the path is a queue or not modifies the structure.
 
@@ -59,7 +59,7 @@ Depending on if the path is a queue or not modifies the structure.
 | 7 | Additions Status | For each of the 4 edges there are 2 bits to indicate if seat occupied (1 for occupied) / bin fullness (0 for full, 3 for empty).
 | 7 | Ride Index | Index of the ride that the queue is connected to 0xFF for nothing.
 
-## Track Elements
+## Track Elements (`TrackElement` struct)
 
 The track element structure has two different forms depending on if its a maze or a regular ride.
 
@@ -72,7 +72,7 @@ The track element structure has two different forms depending on if its a maze o
 | 5 - 6 | Maze Entry | See [[Maze]].
 | 7 | Ride Index | Index of the ride that the track is connected to 0xFF for nothing.
 
-## Scenery Small (Single Tile) Elements
+## Scenery Small (Single Tile) Elements (`SmallSceneryElement` struct)
 
 | Byte | Offset Name | Notes
 |-----|-------------|------
@@ -83,7 +83,7 @@ The track element structure has two different forms depending on if its a maze o
 | 6 | Colour 1 | `0b???C_CCCC` where C is colour 1
 | 7 | Colour 2 | `0b???C_CCCC` where C is colour 2
 
-## Entrance Elements
+## Entrance Elements (`EntranceElement` struct)
 
 | Byte | Offset Name | Notes
 |-----|-------------|------
@@ -92,7 +92,7 @@ The track element structure has two different forms depending on if its a maze o
 | 6 | Path Type | The type of path that is used in the park entrance.
 | 7 | Ride Index | The ride index for the entrance/exit.
 
-## Wall Elements
+## Wall Elements (`WallElement` struct)
 
 | Byte | Offset Name | Notes
 |-----|-------------|------
@@ -104,7 +104,7 @@ The track element structure has two different forms depending on if its a maze o
 | 6 | Primary Colour | `0bSSSP_PPPP` where P is primary colour and S is secondary colour (Note top 2 bits are in flags).
 | 7 | Animation?? | `0bLHHH_HLLL` where L is ?? and H is ??.
 
-## Scenery Large (Multiple Tile) Elements
+## Scenery Large (Multiple Tile) Elements (`LargeSceneryElement` struct)
 
 | Byte | Offset Name | Notes
 |-----|-------------|------
@@ -113,7 +113,7 @@ The track element structure has two different forms depending on if its a maze o
 | 6 | Primary Colour | `0bBBBP_PPPP` where P is primary colour and B is middle 3 bits of banner index (if used).
 | 7 | Secondary Colour | `0bBBBS_SSSS` where S is secondary colour and B is first 3 bits of banner index (if used).
 
-## Banner Elements
+## Banner Elements (`BannerElement` struct)
 
 | Byte | Offset Name | Notes
 |-----|-------------|------
