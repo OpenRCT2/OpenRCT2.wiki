@@ -21,6 +21,7 @@ When all of the features we can implement without breaking compatibility with va
 * 255 rides
 * 200 staff members
 * 10000 sprites
+* 196096 map elements
 * 1024 user strings
 * 250 banners
 * 256x256 map size
