@@ -189,3 +189,5 @@ if [ ! -z "$src" ]; then
     ./scripts/run-clang-format.py $src
 fi
 ```
+
+Another way to format your code in-place is to run `git clang-format`.
