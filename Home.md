@@ -1,10 +1,10 @@
 ## IRC / Reddit
-Check out **OpenRCT2** on [gitter](https://gitter.im/OpenRCT2/OpenRCT2) where development chat takes place.
+Check out **OpenRCT2** on [Discord](https://discord.gg/fsEwSWs) where development chat takes place.
 
-The [OpenRCT2](http://www.reddit.com/r/openrct2) subreddit and [OpenRCT2/non-dev](https://gitter.im/OpenRCT2/OpenRCT2/non-dev) gitter can be used to discuss less technical issues or get help.
+The [OpenRCT2](http://www.reddit.com/r/openrct2) subreddit and the #general channel in the Discord server above can be used to discuss less technical issues or get help.
 
 ## What shall I work on?
-Ensure that you do not work on something that someone else is already working on. To do so, please have a chat with developers at [OpenRCT2's gitter](https://gitter.im/OpenRCT2/OpenRCT2).
+Ensure that you do not work on something that someone else is already working on. To do so, please have a chat with developers at [OpenRCT2's Discord](https://discord.gg/fsEwSWs).
 
 ## Pages
 ### General information
