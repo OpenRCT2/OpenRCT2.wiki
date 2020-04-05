@@ -28,7 +28,7 @@ Ensure that you do not work on something that someone else is already working on
 * Improve [[Language support]] by helping to translate.
 
 ### OSX
-* [[Building OpenRCT2 on OSX]]
+* [[Building OpenRCT2 on macOS using CMake]]
 * [[Debugging OpenRCT2 on OSX]]
 
 ### Linux
