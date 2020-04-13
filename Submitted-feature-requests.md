@@ -22,7 +22,6 @@ Ability to show all paths including invisible ones [(Jul 13, 2018)](https://gith
 **Build ride/select track design**  
 Add search and filter to 'build new ride' window [(Jun 20, 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/1404)  
 Option to hide pre-installed designs from track design list [(Jul 6, 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7763)  
-Option to hide pre-installed designs from track design list [(Jul 6, 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7763)  
 Display file paths/filenames in Track Designer/Manager [(Jan 19, 2020)](https://github.com/OpenRCT2/OpenRCT2/issues/10592)  
 Filter track designs by available scenery/vehicles [(Feb 8, 2020)](https://github.com/OpenRCT2/OpenRCT2/issues/10675)  
 Better track designs with unavailable scenery [(Aug 19, 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/1822)  
