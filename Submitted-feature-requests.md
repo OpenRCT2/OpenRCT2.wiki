@@ -133,7 +133,7 @@ Randomize shop item color [(Jun 23, 2015](https://github.com/OpenRCT2/OpenRCT2/i
 Change speed of powered rides [(Aug 17, 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/1809)  
 Maximum rotations on ferris wheel is 3 [(Nov 2, 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/2183)  
 Warn player if there is no free block section on ride open [(Nov 26, 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/2380)  
-Bug/Improvement Chain lifts should work in both directions (shuttle mode) [(Jun 18, 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/3901)  
+Chain lifts should work in both directions (shuttle mode) [(Jun 18, 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/3901)  
 Backward vehicles [(Nov 1, 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/4742)  
 Allow queue to enter ride entrance from the side [(Dec 28, 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/4940)  
 Force Go Karts to use empty spots if necessary [(Jan 18, 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/5089)  
