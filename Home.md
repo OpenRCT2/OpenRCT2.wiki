@@ -8,7 +8,7 @@ The [OpenRCT2](http://www.reddit.com/r/openrct2) subreddit and the #general chan
 Things you can do:
 * Improve the wiki pages.
 * Improve [[language support]] by helping to translate.
-* Contribute code or graphics. Check out the pages with [[information for contributors|Home#contributing]] below!
+* Contribute code or graphics. Check out the pages with [information for contributors](https://github.com/OpenRCT2/OpenRCT2/wiki#contributing) below!
 
 Ensure that you do not work on something that someone else is already working on. To do so, please have a chat with developers at [OpenRCT2's Discord](https://discord.gg/fsEwSWs).
 
