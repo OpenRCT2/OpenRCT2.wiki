@@ -47,7 +47,7 @@ Minimap view filtering [(Jul 7, 2017)](https://github.com/OpenRCT2/OpenRCT2/issu
 
 ## Interface  
 Alternative locations for toolbars [(Dec 7, 2014)](https://github.com/OpenRCT2/OpenRCT2/issues/622)  
-Allow changing text color in custom themes [(Jun 5, 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/1228)  
+Allow changing text colour in custom themes [(Jun 5, 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/1228)  
 Allow scrolling in park graphs [(Dec 21, 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/2533)  
 Change ride profit per hour to ride profit per month [(Dec 27, 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/2565)  
 Click on version hash to copy [(Jan 23, 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/2794)  
@@ -129,7 +129,7 @@ Scenery picker improvement regarding draw order (transparencies) [(Apr 13, 2020)
 ## Ride/shop options  
 Allow more than 31 trains per ride [(Jan 21, 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/714)  
 Additional launched freefall mode [(Jun 17, 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/1379)  
-Randomize shop item color [(Jun 23, 2015](https://github.com/OpenRCT2/OpenRCT2/issues/1438), [Oct 29, 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/2154)  
+Randomise shop item colour [(Jun 23, 2015](https://github.com/OpenRCT2/OpenRCT2/issues/1438), [Oct 29, 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/2154)  
 Change speed of powered rides [(Aug 17, 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/1809)  
 Maximum rotations on ferris wheel is 3 [(Nov 2, 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/2183)  
 Warn player if there is no free block section on ride open [(Nov 26, 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/2380)  
@@ -141,7 +141,7 @@ Trains without upstop wheels crash very easily on steep-up-to-slope-up [(Jul 19,
 ***Plug-in:*** Remove Go-Karts' victory lap in race mode [(Aug 20, 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/6206)  
 Allow multiple ORP sections if track has > 1 station [(Aug 23, 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/6212)  
 Boosters should work in both directions [(Oct 12, 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/6453)  
-***Plug-in:*** Set shop item color as default throughout park [(Oct 24, 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/6549)  
+***Plug-in:*** Set shop item colour as default throughout park [(Oct 24, 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/6549) (and [29 October 2015](https://github.com/OpenRCT2/OpenRCT2/issues/2154)).
 Make multiple rides calculate test-data at the same time [(Nov 19, 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/6703)  
 "Same price throughout park" box for all ride types [(Mar 6, 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7234)  
 ***Plug-in:*** Ride stats breakdown/itemization, virtual real-time testing, construction speedometer [(Apr 4, 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7378)  
@@ -155,7 +155,7 @@ Use boosters to change powered car speed [(Dec 12, 2018)](https://github.com/Ope
 ***Plug-in:*** User-configurable default prices for rides and shops [(Jan 20, 2019)](https://github.com/OpenRCT2/OpenRCT2/issues/8612)  
 Ability to raise/lower rides [(May 31, 2019)](https://github.com/OpenRCT2/OpenRCT2/issues/9340)  
 Add cycle detection to ride ratings calculation [(Jan 3, 2020)](https://github.com/OpenRCT2/OpenRCT2/issues/10508)  
-Randomize shop item colors when placing a new shop [(Mar 28, 2020)](https://github.com/OpenRCT2/OpenRCT2/issues/11113)  
+Randomize shop item colours when placing a new shop [(Mar 28, 2020)](https://github.com/OpenRCT2/OpenRCT2/issues/11113)  
 
 ## Staff/guest behavior/options  
 Allow more specific staff patrol area [(Jan 12, 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/681)  
@@ -173,7 +173,8 @@ Peeps should pathfind through transport rides [(Jul 4, 2018)](https://github.com
 Copy patrol areas from one worker to another [(Jul 6, 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7762)  
 No-Entry banners for staff [(Jul 21, 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7805)  
 Reuse already assigned mechanic when calling one for a breakdown [(Nov 10, 2019)](https://github.com/OpenRCT2/OpenRCT2/issues/10215)  
-***Plug-in:*** Handymen can create scenery [(Mar 28, 2020)](https://github.com/OpenRCT2/OpenRCT2/issues/11119)  
+***Plug-in:*** Handymen can create scenery [(Mar 28, 2020)](https://github.com/OpenRCT2/OpenRCT2/issues/11119)
+Change individual staff colour
 
 ## Scenarios  
 Ideas concerning scenario selection [(Mar 18, 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/3143)  
@@ -221,7 +222,7 @@ Subscribe to title sequences hosted on the internet [(Jan 2, 2018)](https://gith
 Output used DATs [(Jan 4, 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/6931)  
 ***Plug-in:*** Exploding balloons and ducks [(Mar 6, 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7237)  
 ***Plug-in:*** Count tiles above certain height [(Mar 13, 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7272)  
-Save colors with opacity channel [(Mar 19, 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7319)  
+Save colours with opacity channel [(Mar 19, 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7319)  
 More music options [(Jun 11, 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7660)  
 loading a ride with scenery doesn't load associated object files into scenerio or "map" [(Jun 13, 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7671)  
 Limit how much music is being played at the same time. [(Aug 27, 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7939)  
