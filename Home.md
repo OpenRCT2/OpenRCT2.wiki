@@ -45,7 +45,6 @@ Ensure that you do not work on something that someone else is already working on
 * [[Coding style]]
 * [[Commit messages]]
 * [[Features to implement]], for a list of features that are ready to be implemented right now without any more game functions being re-written.
-* [[Feature requests]], for a list of feature requests from the community
 * [[Submitted feature requests]], for a complete list of 
 all feature requests submitted as issues.
 * [[Dithering images]], for creating large images or realistic sprites that use the RCT2 palette.
