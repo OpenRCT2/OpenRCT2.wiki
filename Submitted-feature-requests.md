@@ -17,6 +17,7 @@ Enhanced transparency/visibility options [(Dec 13, 2015)](https://github.com/Ope
 'Height marks on scenery' view mode [(Apr 25, 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/3419)  
 Ability to show all paths including invisible ones [(Jul 13, 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7782)  
 'Show invisible objects' view mode [(Apr 5, 2019)](https://github.com/OpenRCT2/OpenRCT2/issues/9056)  
+Ability to hide guests but keep staff visible [(16 April 2020)](https://www.reddit.com/r/openrct2/comments/foei2y/openrct2_v025_released/fnjwox2/)
 
 ## Window enhancements  
 **Build ride/select track design**  
