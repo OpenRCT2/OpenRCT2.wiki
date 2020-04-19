@@ -144,9 +144,9 @@ void ShowAnimation(sint32 columns,
         isResizable ? WF_RESIZABLE : 0);
 }
 
-/// Template parameters should be prefixed with `_T`, e.g. `_TFoo`
-template<typename _TGenerator, typename _TSizeType = size_t>
-void take(_TGenerator g, _TSizeType num)
+/// Template parameters should be prefixed with `T`, e.g. `TFoo`
+template<typename TGenerator, typename TSizeType = size_t>
+void take(TGenerator g, TSizeType num)
 {
 }
 
