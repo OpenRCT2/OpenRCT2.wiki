@@ -2,17 +2,17 @@ This page tracks features that existed in RCT1 and its expansions, but are not p
 
 | RCT1 | OpenRCT2 | Plans |
 |------|----------|-------|
-| Mix & match paths | | Separate path objects into path styles and railing styles |
-| Many more ground types | | TBD |
-| Ghost train windows | |
+| Mix & match paths | Drawing code has been mostly split | Separate path objects into path styles and railing styles |
+| Many more ground types | Edge styles implemented, surface styles implemented but hidden | Will be enabled when the new save format is here |
+| Ghost train doors | In development, but needs new save format | Implement fully
 | RCT1 Theme Song | Opt-in from options | |
 | Powered launch modes | Both types now enabled for various RCs | |
-| Finish building 5 coasters | Somewhat implemented, but buggy | Fix the bugs
+| Finish building 5 coasters | Bugs have been solved |
 | Have fun objective | Available in scenario editor | |
 | Locked and hidden scenarios | Opt-out option and revamped scenario select window |  |
 | Junior RC, steep tracks | Implemented (requires compatible vehicles) | |
 | Vehicles always changable | Opt-in from options | |
-| Ice Cream stalls could be coloured | | Introduce new object format that allows using RCT1 version easily |
+| Ice Cream stalls could be coloured | Implemented, but needs new save format to actually change colours | Will be implemented properly in the new save format
 | Water (transparent / opaque) | | TBD |
 | Pay for rides AND park entrance | Cheat | Use two park flags to indicate free / pay for rides and park |
 | Handymen default to mow grass | Opt-in option | |
@@ -20,7 +20,7 @@ This page tracks features that existed in RCT1 and its expansions, but are not p
 | Disable sound | Sound and music can be disabled in options | |
 | Separate window for research & development | Opt-out from options | |
 | Finance button on toolbar | Opt-in from options | |
-| "Ride Improvements" in Research | | None.
+| "Ride Improvements" in Research | | Will not be implemented (might still go into a plug-in)
 | Smaller height increments | | TBD, new save format might include support |
 | Wooden coaster different banking in turns | | None |
 | Wooden coaster different paint scheme | | Extend "track style" (as seen on the Maze) |
