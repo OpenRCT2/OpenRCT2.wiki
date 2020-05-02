@@ -41,7 +41,7 @@ This solution is tested continuously with our own dockerfile and then travis.
 Install dependencies:
 
 ```
-sudo pacman -S sdl2 curl jansson speexdsp fontconfig libpng openssl libzip gcc gcc-libs icu
+sudo pacman -S sdl2 curl jansson speexdsp fontconfig libpng openssl libzip gcc gcc-libs icu duktape
 ```
 
 ### DNF (Fedora):
