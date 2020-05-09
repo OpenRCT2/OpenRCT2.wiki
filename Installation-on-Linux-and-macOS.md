@@ -68,6 +68,11 @@ Depot download complete : /home/<username>/.steam/ubuntu12_32\steamapps\content\
 ```
 There are a lot of small files and it can take a while to download them all, even on good link and with ssd. Remember, the game will not show up in your `installed` games list.
 
+You can also download RCT1 this way, if you own it. For that, execute this command:
+```
+download_depot 285310 285311
+```
+
 ### steamcmd
 
 Install SteamCMD from your Package Manager, or download the package manually
