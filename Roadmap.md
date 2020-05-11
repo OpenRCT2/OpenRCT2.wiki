@@ -7,12 +7,12 @@ The following roadmap outlines the significant changes or additions in each majo
 * New object json / zip format.
 * RCT2 no longer required for headless servers.
 
-#### 0.3
-* Exporting to SV6 removed, replaced with exporting to new save format.
-* Some limits removed.
+#### 0.3 (planned mid-2020)
+* EcmaScript 5 (JavaScript) integration for community mods and extended server functionality.
 
 #### 0.4
-* EcmaScript 5 (JavaScript) integration for community mods and extended server functionality.
+* Exporting to SV6 removed, replaced with exporting to new save format.
+* Some limits removed.
 
 ### 1.0
 * RCT2 not required (open graphics available)
