@@ -44,7 +44,7 @@
 |`render_weather_effects`|`true`, `false`|`true`|Enable or disable weather effects in-game|
 |`render_weather_gloom`|`true`, `false`|`true`|Enable or disable weather gloom in-game|
 |`disable_lightning_effect`|`true`, `false`|`false`|Disables lightning effect during a thunderstorm|
-|`show_guest_purchases`|`true`, `false`|`false`|Show purchases that park guests have made during there time in the park|
+|`show_guest_purchases`|`true`, `false`|`false`|Show purchases that park guests have made during their time in the park|
 ### Localization
 |option|legal values|default|description|
 |------|------------|-------|-----------|
