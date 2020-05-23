@@ -19,3 +19,6 @@ This page documents OpenRCT2's built-in tool for importing and exporting of spri
 * **openrct2 sprite export \<sprite file> \<sprite index> \<image to create>** Exports the sprite at the specified location in the sprite file to the image location.
 
 * **openrct2 sprite exportall \<sprite file name> \<image directory>** Exports all the sprites in the specified sprite location to the image directory. This is useful when creating open replacements for the sprites in the original game.
+
+* **openrct2 sprite exportalldat \<DAT identifier> \<image directory>** Exports all the sprites in the specified DAT to the image directory. This will also output JSON which includes the x and y offsets of the images. This feature is useful for converting legacy custom objects to JSON objects.
+
