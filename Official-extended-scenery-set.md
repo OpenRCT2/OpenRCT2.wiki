@@ -8,9 +8,9 @@ In order to qualify, an item must:
 
 The current list of candidates:
 
-|DAT name|Creator|Extends|Description|
-|--------|-------|-------|-----------|
-|XXBBBR01|ToonTowner|Brick walls/roofs|Base block|
+|DAT name|Creator|Extends|Description|In repository|
+|--------|-------|-------|-----------|-------------|
+|XXBBBR01|ToonTowner|Brick walls/roofs|Base block||
 |TTRFTL02|ToonTowner|Red tile roof with stucco sides||
 |TTRFTL03|ToonTowner|Red tile roof with stucco sides||
 |TTRFTL04|ToonTowner|Red tile roof with stucco sides||
@@ -38,7 +38,7 @@ The current list of candidates:
 |ACWWF32|Unknown|Wooden jungle fences|Full-height fence|
 
 ## Official DLC for RCT2
-Chris Sawyer released a handful of objects. These are drawn by Simon Foster and are thus good enough to include in the set.
+Chris Sawyer released a handful of objects. These are drawn by Simon Foster and are thus good enough to include in the set. As of 24 May 2020, these objects have been fully integrated in our object repository and will appear in the next objects release.
 
 |DAT name|Description|
 |--------|-----------|
