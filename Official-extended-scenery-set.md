@@ -54,3 +54,5 @@ Chris Sawyer released a handful of objects. These are drawn by Simon Foster and 
 "Featured objects" are objects that are of the same quality of official objects, but are not supplied with the game, in order to avoid ballooning the download size. They will be available on the objects downloader and might also appear in an add-on pack.
 
 - https://www.reddit.com/r/rct/comments/6jm1jt/2_ac_unitducts_custom_scenery_set/
+- Efteling theming
+- Villa Volta theme
