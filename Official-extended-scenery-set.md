@@ -22,7 +22,7 @@ The current list of candidates:
 |TTPIRF05|ToonTowner|Pirate roofs||
 |TTPIRF07|ToonTowner|Pirate roofs||
 |TTPIRF08|ToonTowner|Pirate roofs||
-|MG-PRAR|Mama Bear (RCT Fun)|Pirate walls|Passageway, usable as "door" for Ghost Train and Car Ride|
+|MG-PRAR|Mama Bear (RCT Fun)|Pirate walls|Passageway, usable as "door" for Ghost Train and Car Ride|Yes
 |TTRFWD01|ToonTowner|Mine roofs||
 |TTRFWD02|ToonTowner|Mine roofs||
 |TTRFWD03|ToonTowner|Mine roofs||
