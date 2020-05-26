@@ -11,6 +11,7 @@ The current list of candidates:
 |DAT name|Creator|Extends|Description|In repository|
 |--------|-------|-------|-----------|-------------|
 |XXBBBR01|ToonTowner|Brick walls/roofs|Base block||
+|XXWLBR04|ToonTowner|Brick walls/roofs|Brick wall with door||
 |TTRFTL02|ToonTowner|Red tile roof with stucco sides||
 |TTRFTL03|ToonTowner|Red tile roof with stucco sides||
 |TTRFTL04|ToonTowner|Red tile roof with stucco sides||
