@@ -12,11 +12,11 @@ The current list of candidates:
 |--------|-------|-------|-----------|-------------|
 |XXBBBR01|ToonTowner|Brick walls/roofs|Base block||
 |XXWLBR04|ToonTowner|Brick walls/roofs|Brick wall with door||
-|TTRFTL02|ToonTowner|Red tile roof with stucco sides||
-|TTRFTL03|ToonTowner|Red tile roof with stucco sides||
-|TTRFTL04|ToonTowner|Red tile roof with stucco sides||
-|TTRFTL07|ToonTowner|Red tile roof with stucco sides||
-|TTRFTL08|ToonTowner|Red tile roof with stucco sides||
+|TTRFTL02|ToonTowner|Red tile roof with stucco sides||Yes
+|TTRFTL03|ToonTowner|Red tile roof with stucco sides||Yes
+|TTRFTL04|ToonTowner|Red tile roof with stucco sides||Yes
+|TTRFTL07|ToonTowner|Red tile roof with stucco sides||Yes
+|TTRFTL08|ToonTowner|Red tile roof with stucco sides||Yes
 |TTPIRF02|ToonTowner|Pirate roofs||
 |TTPIRF03|ToonTowner|Pirate roofs||
 |TTPIRF04|ToonTowner|Pirate roofs||
