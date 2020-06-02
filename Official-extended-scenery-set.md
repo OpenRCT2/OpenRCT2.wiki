@@ -10,8 +10,7 @@ The current list of candidates:
 
 |DAT name|Creator|Extends|Description|In repository|
 |--------|-------|-------|-----------|-------------|
-|XXBBBR01|ToonTowner|Brick walls/roofs|Base block||
-|XXWLBR04|ToonTowner|Brick walls/roofs|Brick wall with door||
+|XXBBBR01|ToonTowner|Brick walls/roofs|Base block|Yes|
 |TTRFTL02|ToonTowner|Red tile roof with stucco sides||Yes
 |TTRFTL03|ToonTowner|Red tile roof with stucco sides||Yes
 |TTRFTL04|ToonTowner|Red tile roof with stucco sides||Yes
@@ -57,3 +56,9 @@ Chris Sawyer released a handful of objects. These are drawn by Simon Foster and 
 - https://www.reddit.com/r/rct/comments/6jm1jt/2_ac_unitducts_custom_scenery_set/
 - Efteling theming
 - Villa Volta theme
+
+## Under consideration
+
+|DAT name|Creator|Extends|Description|
+|--------|-------|-------|-----------|
+|XXWLBR04|ToonTowner|Brick walls/roofs|Brick wall with door|
