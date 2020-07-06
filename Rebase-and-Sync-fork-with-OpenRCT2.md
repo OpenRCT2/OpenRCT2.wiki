@@ -26,5 +26,7 @@ Eventually, even if you try to keep the fork as synced as possible, you'll have 
 To solve the merge conflicts:
 1. Sync your develop branch, as shown above
 2. `git checkout your-branch`
-3. `git rebase develop`: This will eventually print "merge conflict..." which will require you to open that file, solve the conflict, do `git add that-file` and `git rebase --continue`. There's no big secret here, just follow the instructions on the terminal
+3. `git rebase develop`: This will eventually print "merge conflict..." messages which will require you to open each file listed and solve the conflicts
+4. `git add -u`: Once you are **sure the conflicts pointed out have been solved**. You can search the repository for `<<<<` to be sure
+5. `git rebase --continue`: To continue the rebase.
 4. `git push -f origin`: Once the rebase is done and successful, push your rebased branch to GitHub
