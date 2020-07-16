@@ -1,5 +1,3 @@
-# How To Contribute
-
 # Introduction
 
 This page is a step-by-step explanation on how to contribute to the OpenRCT2 project, whether you're just getting started with programming or if you're already seasoned and just want to understand some details.
