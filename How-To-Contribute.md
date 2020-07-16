@@ -119,7 +119,11 @@ CI stands for continuous integration and basically is a bunch of scripts and job
 
 ### Sync and rebase branch
 
-When you forked the repository, you created a copy of your own and it is now a snapshot of the past. There will be times you want to make sure it is up-to-date with the original one, be it to have the latest changes or because it happens that the files you were dealing with were also changed by someone else and now your PR has "merge conflicts". This means that `git` doesn't know how to keep both changes of that person and yours, and you have to solve it yourself. OpenRCT2 will ask you to "please rebase" your PR and [this guide][openrct2-rebase-and-sync] has got you covered.
+When you forked the repository, you created a copy of your own and it is now a snapshot of the past. There will be times you want to make sure it is up-to-date with the original one, be it:
+- To have the latest changes 
+- Because your PR now has "merge conflicts". This means that `git` doesn't know how to integrate your changes and someone else's and you have to solve it yourself. OpenRCT2 will kindly ask you to "please rebase" your PR.
+
+[This guide][openrct2-rebase-and-sync] has got you covered for both of these operations.
 
 ### Contributors file
 
