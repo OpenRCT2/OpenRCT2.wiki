@@ -26,10 +26,10 @@ Coding style can be based on the following example source code. `///` comments a
 #include "window.h"
 
 /// Global (extern) variables are prefixed with 'g', followed by title case.
-sint32 gNumGuests = 0;
+int32_t gNumGuests = 0;
 
 /// Local (static) variables are prefixed with '_', followed by lower camel case.
-static sint32 _nextGuestIndex;
+static int32_t _nextGuestIndex;
 
 /// Local function declarations
 static rct_peep* GetLastGuest();
@@ -40,7 +40,7 @@ static rct_peep* GetLastGuest();
 /// Only local functions need documentation (javadoc style)
 /// Global functions should have their documentation in the header file.
 
-static rct_peep* CreateGuest(sint32 spawnIndex);
+static rct_peep* CreateGuest(const int32_t spawnIndex);
 {
     /// Arguments and local variables use camelCase
     rct_sprite* peepSprite = create_sprite(spawnIndex);
@@ -76,7 +76,7 @@ static rct_peep* GetLastGuest()
         // The following will iterate through the linked list
         // until the last peep is found.
         /// Pointer asterisks are placed next to the variable name.
-        /// E.g. sint32 a, *ptrA, *ptrB
+        /// E.g. int32_t a, *ptrA, *ptrB
         rct_peep* peep = gSprites[_nextGuestIndex];
         /// Always be explicit with NULL checks
         while (peep->next != nullptr)
@@ -99,18 +99,18 @@ static rct_peep* GetLastGuest()
  */
 struct PeepAnimation
 {
-    sint32 AnimationIndex;
-    sint32 AnimationLength;
+    int32_t AnimationIndex;
+    int32_t AnimationLength;
 };
 
 /// Local constants do not require underscore prefix. They are title case.
-static const sint32 WalkingAnimation[] =
+static const int32_t WalkingAnimation[] =
 {
     0, 0, 0, 1, 1, 1, 2, 2, 3, 2, 3, 2, 1, 0,
     3, 0, 0, 1, 1, 1, 2, 2, 3, 2, 2, 2, 1, 0
 };
 
-static const sint32 JumpingAnimation[] =
+static const int32_t JumpingAnimation[] =
 {
     8, 7, 9, 5, 5
 };
@@ -120,7 +120,7 @@ static const sint32 JumpingAnimation[] =
 /// Feel free to sign parts of the code with your name / user name
 
 // ~IntelOrca: This should be moved into Animation.cpp in the future.
-PeepAnimation CreateAnimation(sint32 startFrameIndex, sint32 length)
+PeepAnimation CreateAnimation(const int32_t startFrameIndex, const int32_t length)
 {
     PeepAnimation result;
     result.AnimationIndex = startFrameIndex;
@@ -130,9 +130,9 @@ PeepAnimation CreateAnimation(sint32 startFrameIndex, sint32 length)
 
 /// If a function definition runs over the line length limit, the arguments
 /// should be broken up as follows:
-void ShowAnimation(sint32 columns,
-                   sint32 rows,
-                   sint32 isResizable)
+void ShowAnimation(int32_t columns,
+                   int32_t rows,
+                   int32_t isResizable)
 {
     /// Function calls with many arguments can be broken up like the following.
     /// The closing parenthesis should appear at the end of the last argument.
@@ -163,7 +163,7 @@ void take(TGenerator g, TSizeType num)
 #include "common.h"
 
 /// Global (extern) variables are prefixed with g and then title case.
-extern sint32 gNumGuests;
+extern int32_t gNumGuests;
 
 /// Documentation for global functions are kept in the header file and use javadoc style.
 /**
@@ -171,7 +171,7 @@ extern sint32 gNumGuests;
  * @param spawnIndex The index of the spawn spot to create the guest at.
  * @return A new peep. 
  */
-rct_peep* CreateGuest(sint32 spawnIndex);
+rct_peep* CreateGuest(int32_t spawnIndex);
 
 #endif
 ```
