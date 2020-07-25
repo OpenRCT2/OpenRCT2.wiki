@@ -36,6 +36,17 @@ Argument | Variable | Description
 |`--verbose`| N/A | Output additional information to the console
 |`--help`| N/A | Prints out help for CLI
 
+### Setting permissions
+The quickest way to setup permissions as of v0.2.7, is for you to join the server from a client and then on the dedicated server's STDIN terminal, and then change yourself to 'admin' role. Executing `network.players` in the terminal will print information about all the players connected to the server. Typically you would be the first user to join, so you will like be player index 1. You can change your player group to admin by running:
+```
+network.players[1].group = 0
+```
+
+Now you can make further changes to the permissions using the client as you will be admin.
+
+You can modify other aspects of the server using the scripting API:
+https://github.com/OpenRCT2/OpenRCT2/blob/develop/distribution/openrct2.d.ts
+
 ## Running as a service on Linux with systemd
 To have an always-on server, OpenRCT2 needs to be run as a service. Create the file ```/etc/systemd/system/openrct2.service``` and change it where needed:
 ```
