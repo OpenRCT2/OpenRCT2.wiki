@@ -7,7 +7,7 @@ The following roadmap outlines the significant changes or additions in each majo
 * New object json / zip format.
 * RCT2 no longer required for headless servers.
 
-#### 0.3 (planned mid-2020)
+#### 0.3 (released 15 August 2020)
 * EcmaScript 5 (JavaScript) integration for community mods and extended server functionality.
 
 #### 0.4
