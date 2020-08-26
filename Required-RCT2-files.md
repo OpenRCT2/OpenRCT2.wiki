@@ -67,7 +67,7 @@ It can be obtained at no cost from some game sites or one of the following links
 
 #### Using the assets
 1. Install RCT Classic and the RCT2 Mini Game.
-2. Create a folder somewhere on your hard drive. E.g.: `C:\\Users\\Owner\\RCT2Assets`.
+2. Create a folder somewhere on your hard drive. E.g.: `C:\Users\Owner\RCT2Assets`.
 3. From the Mini game, copy the `Data` folder.
 4. Create subfolders called `Scenarios`, `ObjData` and `Tracks`.
 5. From RCT Classic, copy the following files to their appropriate subfolders:
@@ -75,4 +75,4 @@ It can be obtained at no cost from some game sites or one of the following links
   - All of the *.td6 files to Tracks
   - All of the *.sea files to Scenarios
 6. Uninstall the Mini Game and RCT Classic, if desired.
-7. Start OpenRCT2. When asked to provide the asset path, specify the folder you created in step 2 (e.g. `C:\\Users\\Owner\\RCT2Assets`).
+7. Start OpenRCT2. When asked to provide the asset path, specify the folder you created in step 2 (e.g. `C:\Users\Owner\RCT2Assets`).
