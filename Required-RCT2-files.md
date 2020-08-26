@@ -50,12 +50,12 @@ This will create a directory "extracted", in which you'll find another directory
 
 ### Existing install
 ### RCT Classic + RCT2: Mini Game
-RCT Classic contains all the ObjData from RCT2, as well as its other graphics and its tracks. However, the sound, music and scenarios, while present, are in a format that OpenRCT2 cannot read. Luckily, you can use a demo version of RCT2 for those.
+RCT Classic contains all the ObjData from RCT2, as well as its other graphics and its tracks. However, the sound and music, while present, are in a format that OpenRCT2 cannot yet read. Luckily, you can use a demo version of RCT2 for those.
 
 RollerCoaster Tycoon 2: Mini Game (RCT2:MG) is a demo released by Infogrames in 2002. It is very limited in what it can do:
 * It does not contain all ObjData. This will prevent many scenarios and saved games from opening.
 * It only has three of the scenarios.
-* Its scenarios use a different checksum algorithm, which means they will be detected as corrupt. To use them, you must enable the "Allow loading files with incorrect checksums" option.
+* Its scenarios use a different checksum algorithm, which means they will be detected as corrupt. (To use them anyway, you must enable the "Allow loading files with incorrect checksums" option.)
 
 But since the Mini Game does contain all of the music, you can neatly complement your OpenRCT2 install with it if you have RCT Classic. If you have RCT2, it is not needed, and if you have neither, it is useless. In that case, we recommend you obtain RCT2 TTP from GOG or Steam.
 
@@ -65,9 +65,14 @@ It can be obtained at no cost from some game sites or one of the following links
 * [Mega.nz mirror](https://mega.nz/#!P8IgzJbB!wBIT90AXReO8VgrF53ulAHctrRWMsvmy0g1HPLv1T3M),
 * [Download Free Games mirror](http://www.download-free-games.com/dl/rollercoaster_tycoon2).
 
-#### Using its assets
-Install the Mini game. Then copy the following files over from RCT Classic:
-- All of the *.pob files to ObjData
-- All of the *.td6 files to Tracks
-
-Then point OpenRCT2 to the Mini Game folder.
+#### Using the assets
+1. Install RCT Classic and the RCT2 Mini Game.
+2. Create a folder somewhere on your hard drive. E.g.: `C:\\Users\\Owner\\RCT2Assets`.
+3. From the Mini game, copy the `Data` folder.
+4. Create subfolders called `Scenarios`, `ObjData` and `Tracks`.
+5. From RCT Classic, copy the following files to their appropriate subfolders:
+  - All of the *.pob files to ObjData
+  - All of the *.td6 files to Tracks
+  - All of the *.sea files to Scenarios
+6. Uninstall the Mini Game and RCT Classic, if desired.
+7. Start OpenRCT2. When asked to provide the asset path, specify the folder you created in step 2 (e.g. `C:\\Users\\Owner\\RCT2Assets`).
