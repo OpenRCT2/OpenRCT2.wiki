@@ -50,9 +50,9 @@ This will create a directory "extracted", in which you'll find another directory
 
 ### Existing install
 ### RCT Classic + RCT2: Mini Game
-RCT Classic contains all the ObjData from RCT2, as well as its other graphics and its tracks. However, the sound and music, while present, are in a format that OpenRCT2 cannot yet read. Luckily, you can use a demo version of RCT2 for those.
+RCT Classic contains all the ObjData from RCT2, as well as its other graphics and its tracks. The scenarios are encrypted, but OpenRCT2 is able to decode them. However, the sound effects and music, while present, are in OGG format, which OpenRCT2 cannot yet read. (Adding support for this is tracked in issues [#12237](https://github.com/OpenRCT2/OpenRCT2/issues/12237) and [#10860](https://github.com/OpenRCT2/OpenRCT2/issues/10860).)
 
-RollerCoaster Tycoon 2: Mini Game (RCT2:MG) is a demo released by Infogrames in 2002. It is very limited in what it can do:
+Luckily, you can use a demo version of RCT2 for these sound effects. RollerCoaster Tycoon 2: Mini Game (RCT2:MG) is a demo released by Infogrames in 2002. It is very limited in what it can do:
 * It does not contain all ObjData. This will prevent many scenarios and saved games from opening.
 * It only has three of the scenarios.
 * Its scenarios use a different checksum algorithm, which means they will be detected as corrupt. (To use them anyway, you must enable the "Allow loading files with incorrect checksums" option.)
