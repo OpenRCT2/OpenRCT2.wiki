@@ -18,6 +18,16 @@ This package should work on current version of Ubuntu, 15.10. There is also a ve
 
 Source import and build are run usually once per day, so you can expect a fresh package every day (provided there are any changes)
 
+## Flatpak
+
+[Flatpaks](https://www.flatpak.org/) offer an easy way for installing and running applications regardless of your Linux distribution. You can follow [this guide to set up Flatpaks](https://flatpak.org/setup/) on your system if it isn't preinstalled.
+
+[Flathub](https://flathub.org/home) provides Flatpaks for OpenRCT2:
+- [Latest stable release](https://flathub.org/repo/appstream/io.openrct2.OpenRCT2.flatpakref)
+- [Latest development build](https://flathub.org/beta-repo/appstream/io.openrct2.OpenRCT2.flatpakref)
+
+Open the file with your software manager or install it with the command line: `flatpak install --from io.openrct2.OpenRCT2.flatpakref`. OpenRCT2 will be updated with your other applications or manually with `flatpak update`.
+
 # Windows
 
 The project is using continuous integration service named Appveyor, which was set up to package the build artifacts.
