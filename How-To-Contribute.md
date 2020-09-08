@@ -85,7 +85,7 @@ The first thing you'll want to do is to create a branch and leave the `develop` 
 
 To create a branch you can either:
 - [Use GitHub Desktop][github-branch-gh-desktop]
-- `git checkout -B name_of_your_branch` which will create and go to the branch.
+- `git checkout -b name_of_your_branch` which will create and go to the branch.
 
 Now you're ready to start changing the code!
 
