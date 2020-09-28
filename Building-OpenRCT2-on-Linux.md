@@ -19,6 +19,7 @@ To build natively on Linux, you will need a set of libraries set up. Since most 
 * `gl` (commonly provided by Mesa or GPU vendors; only for UI client, can be disabled)
 * `duktape` (unless scripting is disabled)
 * `cmake`
+* Google Benchmark (optional)
 
 Additionally, you can add support for Discord's Rich Presence API by cloning https://github.com/discordapp/discord-rpc into the root clone directory. Do note discord-rpc requires rapidjson, which [don't bother fixing their bugs](https://github.com/Tencent/rapidjson/issues/1205) and you may need the hackish workaround: https://github.com/janisozaur/rapidjson/commit/20f8604ee6cd078c1cb2346148c69c0c2c160db2
 
@@ -31,7 +32,7 @@ The exact package names will differ from distribution to distribution, but here'
 sudo apt-get install --no-install-recommends -y cmake libsdl2-dev libicu-dev \
     gcc pkg-config libjansson-dev libspeex-dev libspeexdsp-dev libcurl4-openssl-dev \
     libcrypto++-dev libfontconfig1-dev libfreetype6-dev libpng-dev libssl-dev libzip-dev \
-    build-essential make duktape-dev
+    build-essential make duktape-dev nlohmann-json3-dev libbenchmark-dev
 ```
 This listing should work on Debian and Ubuntu.
 
