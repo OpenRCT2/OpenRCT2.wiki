@@ -33,3 +33,4 @@
   - [ ] announce on /r/rct
   - [ ] post files to https://github.com/OpenRCT2/OpenRCT2/releases
   - [ ] update https://github.com/OpenRCT2/openrct2.github.io
+  - [ ] update https://github.com/OpenRCT2/openrct2-docker and push new docker image
