@@ -17,6 +17,6 @@ Status of limits
 |Walls|128|1000|Refactor work done
 |Banners|32|100|Refactor work done
 |Path additions|15|100|Refactor work done
-|Scenery groups|19|30|Needs rework of the Scenery window
+|Scenery groups|19|100|Needs rework of the Scenery window
 |Surface types|"15"|100|Refactor work done
 |Edge types|"16"|100|Refactor work done
