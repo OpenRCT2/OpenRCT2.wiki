@@ -84,6 +84,9 @@ static Peep* GetLastGuest()
             peep = peep->next;
         }
 
+        /// Always use the explicit auto* over auto
+        auto* peep2 = peep;
+
         /// Avoid comments that describe what the code says, e.g.
         // Returns the peep
         return peep;
