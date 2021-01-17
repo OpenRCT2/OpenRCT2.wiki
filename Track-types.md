@@ -1,4 +1,4 @@
-This is a list of the track types that OpenRCT2 supports. This information is needed to change the track type using `rides set type`.
+This is a list of the track types that OpenRCT2 supports. This information was needed to change the track type using `rides set type` but the 'Allow arbitrary ride type changes' cheat means users no longer are required to use the console command.
 
 | Index | Name |
 | ----- | ---- |
@@ -93,3 +93,5 @@ This is a list of the track types that OpenRCT2 supports. This information is ne
 |88|Mine Ride|
 |89|<not used>|
 |90|LIM Launched Roller Coaster|
+|91|Hybrid Coaster|
+|92|Single Rail Roller Coaster|
