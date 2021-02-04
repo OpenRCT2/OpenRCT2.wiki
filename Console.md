@@ -14,7 +14,26 @@ There is also a keyboard shortcut: it's the key that's between the Tab and Escap
 
 ##### Pressing the grave key again or typing _hide_, _quit_ or _exit_ will close the window.
 
-### Available Commands
+### Available Commands in headless
+Only API commands are available in headless console. You may reference [openrct2.d.ts](https://github.com/OpenRCT2/OpenRCT2/blob/develop/distribution/openrct2.d.ts) for details.  
+For example, if you want to get a ride information with give _<ride_id>_, try to use ``map.getRide(<ride_id>)``
+
+| Commands | Usage |
+| ------ | ----- |
+| ``cheats`` | APIs for cheats |
+| ``console`` | APIs for interacting with the stdout console |
+| ``context`` | Core APIs for plugins |
+| ``date`` | APIs for getting or setting the in-game date |
+| ``map`` | APIs for manipulating the map |
+| ``network`` | APIs for managing the server or interacting with the server or clients |
+| ``park`` | APIs for the park and management of it |
+| ``scenario`` | APIs for the current scenario |
+| ``ui`` | APIs for controlling the user interface.<br />These will only be available to servers and clients that are not running headless mode.|
+
+
+### Available Commands ingame (Legacy Commands)
+These commands below are only available ingame, not in headless console since after the plugin is implemented. They are categorized as legacy commands now.  
+Try to ``console.executeLegacy();`` if you want to use these in headless console. (e.g. ``console.executeLegacy('clear');``)
 
 | Command | Usage |
 | --------| ----- |
