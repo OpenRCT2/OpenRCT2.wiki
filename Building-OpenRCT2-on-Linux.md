@@ -92,7 +92,7 @@ Some old Leap version uses old version of gcc by default, OpenRCT2 needs gcc7 or
 ### Alpine Linux
 Install dependancies:
 ```
-apk add git gcc g++ libzip-dev curl-dev libressl-dev nlohmann-json sdl2-dev fontconfig-dev fts-dev
+apk add git gcc g++ make cmake libzip-dev curl-dev libressl-dev nlohmann-json sdl2-dev fontconfig-dev fts-dev icu-dev duktape-dev speexdsp-dev
 ```
 (Dependency fts may not be required in the future, see [#5520](https://github.com/OpenRCT2/OpenRCT2/issues/5520))  
 (You may wish to install Zenity or KDialog, see [#5521](https://github.com/OpenRCT2/OpenRCT2/issues/5521))
