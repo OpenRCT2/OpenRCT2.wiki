@@ -79,7 +79,7 @@ When needed additional adjustments were made to the 256 color sprites using Pro 
 
 Trees were rendered in Lightwave using a technique by Dave Gerrard:
 
-http://www.animationartist.com/2000/Tutorials/LWTrees/lwtrees.html
+https://web.archive.org/web/20070322150123/http://www.animationartist.com/2000/Tutorials/LWTrees/lwtrees.html
 
 The different scale trees were achieved by simply adjusting the scale of the tree and the foliage density.
 
