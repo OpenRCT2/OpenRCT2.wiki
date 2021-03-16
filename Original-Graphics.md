@@ -25,11 +25,11 @@ The process that was used to create the graphics for RCT1 and RCT2 is a mostly c
 
 ## Camera
 
-The camera is placed at a 45-degree angle on the vertical axis and looking down by 30 degrees [1]. The projection method is set to orthographic, this makes the view isometric. As for finding the correct orthographic scale, a cube the size of a single tile should be exactly 64 pixels in width when rendered.
+The camera is placed at a 45-degree angle on the vertical axis and looking down by 30 degrees. The projection method is set to orthographic, this makes the view isometric. As for finding the correct orthographic scale, a cube the size of a single tile should be exactly 64 pixels in width when rendered.
 
 ## Lighting
 
-Most objects were rendered with the same lighting rig [2]. One main light (directional light) is set up about 90 degrees anti-clockwise from the camera's angle. A dome of point lights ensures faces on the other side, and places in shadow aren't too dark and/or lose their detail. Additional filler lights are used to catch additional details that the main light fails to catch.
+Most objects were rendered with the same lighting rig [1]. One main light (directional light) is set up about 90 degrees anti-clockwise from the camera's angle. A dome of point lights ensures faces on the other side, and places in shadow aren't too dark and/or lose their detail. Additional filler lights are used to catch additional details that the main light fails to catch.
 
 The lights are placed relative to the camera. When rendering an object from multiple angles either the object itself is rotated, or the entire rig is (camera and all lights).
 
@@ -93,7 +93,4 @@ The different scale trees were achieved by simply adjusting the scale of the tre
 
 16-03-2021: This page is already pretty old since I first wrote it, some information may be incorrect based on more recent findings. I plan to update the page properly in the future, for now I'll provide my thoughts using notes.
 
-[1] I don't think the down look angle is correct for a  computer graphics isometric view, which differs from the traditional isometric view. The modified angle allows for sides to be perfect lines where the distribition of pixels is consistent. See the image to see what I'm refering to:
-https://lh3.googleusercontent.com/proxy/qh0fAyK_xFSZbKUEKXMCl7O4aIy0pgX7pso97tZw-kjAM7-f0Ms6i3essGC2_eWPQYNM27loA2ZFigk
-
-[2] There're a lot of inconsistencies in the lighting when putting objects side by side. This can be seen by looking at the shadows, but also seeing if the south-east or south-west face of a scenery block is lighter or darker then the other. My personal theory is that groups of scenery were rendered in a single scene, causing the lighting to be different for each object due to the positional difference.
+[1] There're a lot of inconsistencies in the lighting when putting objects side by side. This can be seen by looking at the shadows, but also seeing if the south-east or south-west face of a scenery block is lighter or darker then the other. My personal theory is that groups of scenery were rendered in a single scene, causing the lighting to be different for each object due to the positional difference.
