@@ -9,7 +9,7 @@ In order for the server to successfully accept clients, the port must be open fo
 
 You can also launch a server by command line, e.g.
 ```
-openrct2 host <saved game path> --port 22050
+openrct2 host <saved game path> --port 11753
 ```
 
 ### Dedicated server
