@@ -17,7 +17,7 @@ Roughly, it should look as follows:
     - This folder should have all folders and content from the original RCT2 base game.
     - If it is preferred to store the assets somewhere else, you can change the default location to that path in `config.ini`.
 - **OpenRCT2's data files** go into `/storage/emulated/0/openrct2`.
-    - This should `g2.dat`, `languages/` etc...
+    - This should be `g2.dat`, `languages/` etc...
     - On Windows these files are generally found in `Documents/OpenRCT2/bin/data`, if you didn't install OpenRCT2 into a different location manually.
     - Make sure you take the files you take are from the same version of OpenRCT2 as your APK. Easiest way to do this is to just download and install the most recent version for both Android and your Windows/MacOS/Linux OpenRCT2.
 - **OpenRCT2's user data path** (with `config.ini`) is `/storage/emulated/0/openrct2-user`.
