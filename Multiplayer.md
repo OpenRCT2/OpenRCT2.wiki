@@ -47,6 +47,10 @@ Now you can make further changes to the permissions using the client as you will
 You can modify other aspects of the server using the scripting API:
 https://github.com/OpenRCT2/OpenRCT2/blob/develop/distribution/openrct2.d.ts
 
+## Server hosting with a Docker container
+One of the easiest ways to get a dedicated server up and running, is by using the official Docker container:
+https://github.com/OpenRCT2/openrct2-docker
+
 ## Running as a service on Linux with systemd
 To have an always-on server, OpenRCT2 needs to be run as a service. Create the file ```/etc/systemd/system/openrct2.service``` and change it where needed:
 ```
