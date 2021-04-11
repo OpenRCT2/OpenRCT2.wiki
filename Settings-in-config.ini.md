@@ -135,7 +135,7 @@
 |`server_name`|any string, in double quotes|`"Server"`|The name of the server|
 |`server_description`|any string, in double quotes|`""`|The description of the server|
 |`server_greeting`|any string, in double quotes|`""`|The message to display to joining players of the server|
-|`master_server_url`|any string, in double quotes|`""`|The address of the master server|
+|`master_server_url`|any string, in double quotes|`""`|The address of the master server - fill in `"https://servers.openrct2.io"` if you want your server to appear on the official server list|
 |`provider_name`|any string, in double quotes|`""`|The name of the server operator|
 |`provider_email`|any string, in double quotes|`""`|The email of the server operator|
 |`provider_website`|any string, in double quotes|`""`|The website URL of the server operator|
