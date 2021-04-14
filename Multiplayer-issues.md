@@ -8,7 +8,6 @@ Issue(s) | Name
 [#5058](https://github.com/OpenRCT2/OpenRCT2/issues/5058) | Guests watch ghost rides/pieces
 [#2987](https://github.com/OpenRCT2/OpenRCT2/issues/2987) [#7417](https://github.com/OpenRCT2/OpenRCT2/issues/7417) | Using the set console command on any variable except `money` desyncs the client. Players will have to rejoin if done server-side.
 [#2294](https://github.com/OpenRCT2/OpenRCT2/issues/2294) [#3245](https://github.com/OpenRCT2/OpenRCT2/issues/3245) [#14476](https://github.com/OpenRCT2/OpenRCT2/issues/14476) | Object Selection
-N/A | ~~"Large tram" cheat~~
 
 ## Other:
 Issue(s) | Name
