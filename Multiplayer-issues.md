@@ -1,29 +1,19 @@
 ## Desynchronisation:
-Object selection: https://github.com/OpenRCT2/OpenRCT2/issues/2294 & https://github.com/OpenRCT2/OpenRCT2/issues/3245 (can still be opened with console)
-
-~~Park parameters/scenario_options (from Cheats menu or console)~~ https://github.com/OpenRCT2/OpenRCT2/pull/5254
-
-Using the set console command on any variable except "money" will desync the client. If done server-side then players will have to rejoin.
-
-Invention list (opened from console)
-
-~~Force a breakdown debugging tool isn't hidden/synced: https://github.com/OpenRCT2/OpenRCT2/issues/5199~~ https://github.com/OpenRCT2/OpenRCT2/commit/9efbf9c60e57a7be734ddf1909d6e39271254e63
-
-Setting map size while sandbox mode is on
-
-Peep spawns and path of park entrance (sandbox mode): https://github.com/OpenRCT2/OpenRCT2/issues/5216
-
-Guests watch ghost rides/pieces: https://github.com/OpenRCT2/OpenRCT2/issues/5058
-
-"Large tram" cheat.
+Issue(s) | Name
+-------- | ----
+[#14476](https://github.com/OpenRCT2/OpenRCT2/issues/14476) | Object Selection
+[#14475](https://github.com/OpenRCT2/OpenRCT2/issues/14475) | Invention list
+[#14474](https://github.com/OpenRCT2/OpenRCT2/issues/14474) | Map size
+[#5216](https://github.com/OpenRCT2/OpenRCT2/issues/5216) | Peep spawns and path of park entrance (sandbox mode)
+~~[#5199](https://github.com/OpenRCT2/OpenRCT2/issues/5199)~~ | ~~Force a breakdown debugging tool isn't synced~~
+[#5058](https://github.com/OpenRCT2/OpenRCT2/issues/5058) | Guests watch ghost rides/pieces
+[#2987](https://github.com/OpenRCT2/OpenRCT2/issues/2987) [#7417](https://github.com/OpenRCT2/OpenRCT2/issues/7417) | Using the set console command on any variable except `money` desyncs the client. Players will have to rejoin if done server-side.
+[#2294](https://github.com/OpenRCT2/OpenRCT2/issues/2294) [#3245](https://github.com/OpenRCT2/OpenRCT2/issues/3245) | Object selection
+N/A | ~~"Large tram" cheat~~
 
 ## Other:
-No saved track designs: https://github.com/OpenRCT2/OpenRCT2/issues/5097
-
-RCON/Headless server console:
-https://github.com/OpenRCT2/OpenRCT2/issues/3430
-https://github.com/OpenRCT2/OpenRCT2/issues/3774
-
-Headless server counts as player: https://github.com/OpenRCT2/OpenRCT2/issues/5141
-
-Master server doesn't support IPv6: https://github.com/OpenRCT2/OpenRCT2/issues/4953
+Issue(s) | Name
+-------- | ----
+[#5141](https://github.com/OpenRCT2/OpenRCT2/issues/5141) | Headless server counts as player
+[#5097](https://github.com/OpenRCT2/OpenRCT2/issues/5097) | No saved track designs
+[#3430](https://github.com/OpenRCT2/OpenRCT2/issues/3430) [#3774](https://github.com/OpenRCT2/OpenRCT2/issues/3774) | RCON/Headless server console
