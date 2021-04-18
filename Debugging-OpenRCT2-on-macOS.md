@@ -1,11 +1,10 @@
 # The information on this page is very outdated and concerns the mingw target only. Just use `lldb` for native builds.
-
 When debugging with `winedbg`, you probably found out that you can't:
 
   1. Set break/watch points (not even using the literal address),
   2. Use debug symbols.
 
-To debug OpenRCT2 with these features, a particularly strange setup has to be used. I've been searching for ways to debug cross-compiled MinGW executables, and finally found this StackOverflow post: http://stackoverflow.com/questions/3720434/can-gdb-be-used-on-a-cross-compiled-win32-application-on-the-target-platform
+To debug OpenRCT2 with these features, a particularly strange setup has to be used. I've been searching for ways to debug cross-compiled MinGW executables, and finally found this StackOverflow post: https://stackoverflow.com/questions/3720434/can-gdb-be-used-on-a-cross-compiled-win32-application-on-the-target-platform
 
 In summary, the setup is as follows:
 
@@ -25,7 +24,7 @@ After this, you can set breakpoints as you like!
 
      First, we compile gdb. To do this, we need a gcc compiler and the gdb source code. On later versions on OSX, gcc has been replaced with clang. So use a gcc compiler installed with MacPorts or HomeBrew. I used MacPorts' gcc49 package.
 
-     1. Grab the gdb source from GNU: http://www.gnu.org/software/gdb/download/. I used version 7.8.
+     1. Grab the gdb source from GNU: https://www.gnu.org/software/gdb/download/. I used version 7.8.
 
      2. Configure gdb using the following command **in the root directory**. That is, in the directory gcc-[version], **and not gcc-[version]/gcc**:
 
