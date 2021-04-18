@@ -19,7 +19,7 @@ _Note: this represents the needed files as of 10 January 2016._
   * Optional: The ObjData from Wacky Worlds, Time Twister and any custom content you like.
 * Scenarios:
   * Required: If you use the OpenRCT2 title sequence, no scenarios are needed. Six Flags Magic Mountain.SC6 is needed for the RCT2 title sequence.
-  * Optional: The standard scenarios from RCT2, and any custom scenarios you like. If you want the RCT1 scenarios, you can use the excellent conversions found here: http://www.mediafire.com/download/3cw47sd2wt3hues/ExactRCT1Recreations.zip
+  * Optional: The standard scenarios from RCT2, and any custom scenarios you like. If you want the RCT1 scenarios, you can use the excellent conversions found here: https://www.mediafire.com/download/3cw47sd2wt3hues/ExactRCT1Recreations.zip
 Or the original scenarios from RCT1.
 * Tracks:
   * Required: None.
@@ -31,7 +31,7 @@ If you place those files in the OpenRCT2 folder, it should automatically detect 
 The method to retrieve the files varies, as it depends on your operating system (Windows, OS X and various Linux distributions are supported) and your RCT2 media.
 * Disk version
 * [GOG version](https://www.gog.com/game/rollercoaster_tycoon_2)
-* [Steam version](http://store.steampowered.com/app/285330/)
+* [Steam version](https://store.steampowered.com/app/285330/)
 * Existing install
 * Mini game (follow these instructions if you don't own RCT2)
 
@@ -62,8 +62,7 @@ But since the Mini Game does contain all of the music, you can neatly complement
 #### Obtaining the Mini Game
 It can be obtained at no cost from some game sites or one of the following links:
 * [Archive.org mirror](https://archive.org/download/RollerCoasterTycoon2Demos/RCT2_Demo.exe),
-* [Mega.nz mirror](https://mega.nz/#!P8IgzJbB!wBIT90AXReO8VgrF53ulAHctrRWMsvmy0g1HPLv1T3M),
-* [Download Free Games mirror](http://www.download-free-games.com/dl/rollercoaster_tycoon2).
+* [Download Free Games mirror](https://www.download-free-games.com/dl/rollercoaster_tycoon2).
 
 #### Using the assets
 1. Install RCT Classic and the RCT2 Mini Game.
@@ -71,8 +70,8 @@ It can be obtained at no cost from some game sites or one of the following links
 3. From the Mini game, copy the `Data` folder.
 4. Create subfolders called `Scenarios`, `ObjData` and `Tracks`.
 5. From RCT Classic, copy the following files to their appropriate subfolders:
-  - All of the *.pob files to ObjData
-  - All of the *.td6 files to Tracks
-  - All of the *.sea files to Scenarios
+  * All of the *.pob files to ObjData
+  * All of the *.td6 files to Tracks
+  * All of the *.sea files to Scenarios
 6. Uninstall the Mini Game and RCT Classic, if desired.
 7. Start OpenRCT2. When asked to provide the asset path, specify the folder you created in step 2 (e.g. `C:\Users\Owner\RCT2Assets`).
