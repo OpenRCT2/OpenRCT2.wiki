@@ -105,7 +105,7 @@ In order for network games to be reliable, they must stay synchronised. This wor
 Currently there are still bugs relating to the initial connection setup and some of the user actions which cause the game state to diverge between the server and the client. If the client detects that its game state is not the same as the server, it will automatically disconnect. The client is able to reconnect to the server if this happens.
 
 If you would like to ignore de-synchronisation for testing purposes, you can enable the "stay connected" option in the options dialog. **Warning:** doing this can lead to strange side effects.
-![](http://i.imgur.com/OwdiEnX.png)
+![](https://i.imgur.com/OwdiEnX.png)
 
 Alternatively set the following configuration option as a client in your config.ini file. This will alert you when the game has desynchronised but keep the connection open so you can still play.
 
