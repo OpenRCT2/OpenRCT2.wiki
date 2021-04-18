@@ -1,0 +1,1 @@
+### Moved to https://github.com/OpenRCT2/OpenRCT2/wiki/Cheats
