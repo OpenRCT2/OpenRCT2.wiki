@@ -5,7 +5,6 @@
   * [Increasing of game limits](https://github.com/OpenRCT2/OpenRCT2/wiki/Increasing-of-game-limits)
 * Installation
   * [Getting packaged versions](https://github.com/OpenRCT2/OpenRCT2/wiki/Getting-packaged-versions)
-  * [Installation on Linux](https://github.com/OpenRCT2/OpenRCT2/wiki/Installation-on-Linux)
   * [Installation on Linux and macOS](https://github.com/OpenRCT2/OpenRCT2/wiki/Installation-on-Linux-and-macOS)
 * Building
   * [Android](https://github.com/OpenRCT2/OpenRCT2/wiki/Android)
