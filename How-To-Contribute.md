@@ -150,7 +150,7 @@ If it's the first time you're contributing with the project, make sure to update
 [openrct2-openmusic]: https://github.com/OpenRCT2/OpenMusic
 [openrct2-rebase-and-sync]: https://github.com/OpenRCT2/OpenRCT2/wiki/Rebase-and-Sync-fork-with-OpenRCT2
 [openrct2-repo]: https://github.com/OpenRCT2/OpenRCT2/
-[rct2-steam]: http://store.steampowered.com/app/285330/
-[rct2-gog]: http://www.gog.com/game/rollercoaster_tycoon_2
+[rct2-steam]: https://store.steampowered.com/app/285330/
+[rct2-gog]: https://www.gog.com/game/rollercoaster_tycoon_2
 [rct1-local]: https://github.com/OpenRCT2/OpenRCT2/wiki/Loading-RCT1-scenarios-and-data
 [wikipedia-fork]: https://en.wikipedia.org/wiki/Fork_(software_development)
