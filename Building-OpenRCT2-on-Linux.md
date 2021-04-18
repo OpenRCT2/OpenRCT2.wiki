@@ -1,32 +1,31 @@
 You can only build OpenRCT2 on little-endian architectures for now.
 
-This page tells you how to build the project. For instructions on how to get assets and run it check https://github.com/OpenRCT2/OpenRCT2/wiki/Installation-on-Linux-and-macOS.
+This page tells you how to build the project. For instructions on how to get assets and run it check [Installation-on-Linux-and-macOS](https://github.com/OpenRCT2/OpenRCT2/wiki/Installation-on-Linux-and-macOS).
 
 ## Required Packages (General)
 To build natively on Linux, you will need a set of libraries set up. Since most distributions come with a package manager, we expect you to use that. Required libraries include:
 
-* `sdl2` (only for UI client)
-* `freetype` (can be disabled)
-* `fontconfig` (can be disabled)
-* `libzip` (>= 1.0)
-* `libpng` (>= 1.2)
-* `speexdsp` (only for UI client)
-* `curl` (only if building with http support)
-* `openssl` (>= 1.0; only if building with multiplayer support)
-* `icu` (>= 59.0)
-* `zlib`
-* `gl` (commonly provided by Mesa or GPU vendors; only for UI client, can be disabled)
-* `duktape` (unless scripting is disabled)
-* `cmake`
-* `nlohmann-json` (>= 3.6.0)
-* Google Benchmark (optional)
+Package          | Note(s)
+-------          | -------
+`sdl2`           | Only for UI client)
+`freetype`       | Can be disabled.
+`fontconfig`     | Can be disabled.
+`libzip`         | >= 1.0
+`libpng`         | >= 1.2
+`speexdsp`       | Only for UI client.
+`curl`           | only if building with http support.
+`openssl`        | >= 1.0; Only if building with multiplayer support.
+`icu`            | >= 59.0
+`zlib`           |
+`gl`             | Commonly provided by Mesa or GPU vendors; only for UI client, can be disabled.
+`duktape`        | Unless scripting is disabled.
+`cmake`          |
+`nlohmann-json`  | >= 3.6.0
+Google Benchmark | Optional.
 
-Additionally, you can add support for Discord's Rich Presence API by cloning https://github.com/discordapp/discord-rpc into the root clone directory. Do note discord-rpc requires rapidjson, which [don't bother fixing their bugs](https://github.com/Tencent/rapidjson/issues/1205) and you may need the hackish workaround: https://github.com/janisozaur/rapidjson/commit/20f8604ee6cd078c1cb2346148c69c0c2c160db2
+Additionally, you can add support for Discord's Rich Presence API by cloning https://github.com/discordapp/discord-rpc into the root clone directory. Do note discord-rpc requires rapidjson, which [don't bother fixing their bugs](https://github.com/Tencent/rapidjson/issues/1205) and you may need the hackish workaround: [janisozaur/rapidjson/commit/20f8604ee6cd078c1cb2346148c69c0c2c160db2](https://github.com/janisozaur/rapidjson/commit/20f8604ee6cd078c1cb2346148c69c0c2c160db2)
 
 ### APT (Debian, Ubuntu)
-
-This solution is tested continuously by Travis.
-
 The exact package names will differ from distribution to distribution, but here's a short list of the common ones:
 ```
 sudo apt-get install --no-install-recommends -y cmake libsdl2-dev libicu-dev \
@@ -37,8 +36,7 @@ sudo apt-get install --no-install-recommends -y cmake libsdl2-dev libicu-dev \
 This listing should work on Debian and Ubuntu.
 
 ### pacman (Arch)
-
-This solution is tested continuously with our own dockerfile and then travis.
+This solution is tested continuously with our own dockerfile.
 
 Install dependencies:
 
@@ -79,7 +77,6 @@ net-misc/curl           abi_x86_32
 Then you need to `emerge` required libraries and in case portage gives shows some dependency issues, fix up the libraries with missing `abi_x86_32` flags by adding them to the list above.
 
 ### openSUSE
-
 Install dependencies:
 
 ```
@@ -103,9 +100,7 @@ Install these dependencies then build as normal:
 sudo eopkg install sdl2-devel curl-devel libspeex-devel fontconfig-devel libpng-devel openssl-devel libzip-devel libicu-devel mesalib-devel nlohmann-json
 ```
 
-
 ## Compiling
-
 ```
 mkdir build && cd build
 cmake .. # remember to set your build flags, e.g. -DCMAKE_BUILD_TYPE=RelWithDebInfo
@@ -170,7 +165,6 @@ make
 See the optimisation note above.
 
 ### Ninja
-
 You can switch from Make to Ninja, if you prefer:
 
 ```
@@ -182,8 +176,7 @@ DESTDIR=. ninja install
 ```
 
 #### discord-rpc
-
-https://github.com/OpenRCT2/OpenRCT2/pull/6658 added support for discord-rpc, Discord's Rich Presence client library. It gets automatically picked up when cloned into the root of repository. Our Travis-CI jobs offer packages with discord-rpc compiled in.
+[PR #6658](https://github.com/OpenRCT2/OpenRCT2/pull/6658) added support for discord-rpc, Discord's Rich Presence client library. It gets automatically picked up when cloned into the root of repository.
 
 ## Docker
 Docker is a nice way of doing things when you have problems installing all the dependencies or just want to test on clean system. Docker containers are ephemeral snapshots of a specified system (described via `Dockerfile`), where you can run your commands.
@@ -194,10 +187,10 @@ Let's see example from our current `build.sh`:
 PARENT=`readlink -f ../`
 chmod a+rwx `pwd`
 chmod g+s `pwd`
-docker run -u travis -v $PARENT:/work/openrct2 -w /work/openrct2/build -i -t openrct2/openrct2:32bit-only bash -c "cmake ../ $OPENRCT2_CMAKE_OPTS && make"
+docker run -u travis -v $PARENT:/work/openrct2 -w /work/openrct2/build -i -t openrct2/openrct2:32bit-only bash -ec "cmake ../ $OPENRCT2_CMAKE_OPTS && make"
 ```
 
-This runs specified command (`bash -c "cmake ../ $OPENRCT2_CMAKE_OPTS && make"`) interactively as a `travis` user (https://github.com/OpenRCT2/OpenRCT2/blob/develop/dockerfiles/32bit/Dockerfile#L7), having previously mounted your local (host's) `$PARENT` as container's `/work/openrct2`, and will use `/work/openrct2/build` as cwd.
+This runs specified command (`bash -ec "cmake ../ $OPENRCT2_CMAKE_OPTS && make"`) interactively as a `travis` user [dockerfiles/32bit/Dockerfile#L7](https://github.com/OpenRCT2/OpenRCT2/blob/develop/dockerfiles/32bit/Dockerfile#L7), having previously mounted your local (host's) `$PARENT` as container's `/work/openrct2`, and will use `/work/openrct2/build` as cwd.
 
 You may want to update mountpoints so you can reflect your local paths easily, especially when debugging.
 
@@ -210,9 +203,7 @@ The `install.sh` script should largely handle that case. Said script should also
 
 Keep in mind we have no capacity to test the script thoroughly and while some caution and code review has been applied, it's possible that the script doesn't work properly or even breaks things. We welcome any patch to solve these kinds of problems.
 
-The most competent part of the script has been written to support travis, if in doubt do as travis would do.
-
-Consult build matrix in `.travis.yml` or study `CMakeLists.txt` file to see what options are there, but in most basic case you should be fine with just
+Study `CMakeLists.txt` file to see what options are there, but in most basic case you should be fine with just
 ```
 export OPENRCT2_CMAKE_OPTS="-DCMAKE_TOOLCHAIN_FILE=../CMakeLists_mingw.txt" TARGET=windows
 ```
@@ -222,6 +213,6 @@ export OPENRCT2_CMAKE_OPTS="-DCMAKE_TOOLCHAIN_FILE=../CMakeLists_mingw.txt" TARG
 cmake -DCMAKE_BUILD_TYPE=Debug $OPENRCT2_CMAKE_OPTS ..
 make
 ```
-You can use either the script or invoke make directly.
+You can either use the script or invoke `make` directly.
 
-To launch the game, you would simply start `openrct2.exe` using wine or windows.
+To launch the game, you would simply start `openrct2.exe` using wine or Windows.
