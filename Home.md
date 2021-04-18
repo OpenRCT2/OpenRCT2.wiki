@@ -68,10 +68,10 @@ all feature requests submitted as issues.
 ### Platform-specific information
 #### Windows
 * [[Building OpenRCT2 on Windows]]
-#### OSX
+#### macOS
 * [[Installation on macOS|Installation on Linux and macOS]]
 * [[Building OpenRCT2 on macOS using CMake]]
-* [[Debugging OpenRCT2 on OSX]]
+* [[Debugging OpenRCT2 on macOS]]
 #### Linux
 * [[Installation on Linux|Installation on Linux and macOS]]
 * [[Building OpenRCT2 on Linux]]
