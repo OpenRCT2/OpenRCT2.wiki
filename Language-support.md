@@ -30,7 +30,7 @@ The .DAT files have been translated, using the ID for American English (1) for t
 The texts from both the game itself and the .DAT files have been extracted and are now used in OpenRCT2. It is recommended for Russian players to use the files from the regular (English) RCT2 version and not those from this less compatible Russian version.
 
 ## Polish
-While RCT1 was released in Polish, RCT2 was not. [CD Projekt has created their own translation](http://hms.pl/p/102/51035/rollercoaster-tycoon-2-pc-tak-pc-gry-gry.html), by replacing the English translations with Polish (in other words, in the same way Akella did the Russian translation). Polish is encoded using RCT2's own encoding scheme (see Encoding), which does support Polish characters. This is probably because RCT1 supported it. Presumably, RCT1 and RCT2 use the same encoding scheme.
+While RCT1 was released in Polish, RCT2 was not. [CD Projekt has created their own translation](https://hms.pl/p/102/51035/rollercoaster-tycoon-2-pc-tak-pc-gry-gry.html), by replacing the English translations with Polish (in other words, in the same way Akella did the Russian translation). Polish is encoded using RCT2's own encoding scheme (see Encoding), which does support Polish characters. This is probably because RCT1 supported it. Presumably, RCT1 and RCT2 use the same encoding scheme.
 
 # Strings in .DAT files
 RCT2's DAT files contain translations. Each of them is preceded by a code. Strings are terminated with a 00 character. An asterisk means that the translation is present, but not used.
