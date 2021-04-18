@@ -40,7 +40,10 @@
 
 ## New features
 * Game configuration, cache, scores and screenshots now saved in user documents directory under OpenRCT2.
-* [Cheats Window](https://github.com/OpenRCT2/OpenRCT2/wiki/Cheats-Window) (Ctrl-Alt-C for Windows and Linux, Cmd-Ctrl-C for OS X).
+* [Cheats](https://github.com/OpenRCT2/OpenRCT2/wiki/Cheats) (<kbd>Ctrl-Alt-C</kbd> for Windows and Linux, <kbd>Cmd-Ctrl-C</kbd> for macOS).
+  * Sandbox mode (edit park boundary).
+  * Toggle support limits (build at any height).
+  * Toggle disable clearance checks (place things in the same location as other things a.k.a zero clearance).
 * Screenshot format is now PNG and file names now contain the park name.
 * Ability to take screenshots of the entire map.
 * Change game speed via toolbar.
@@ -51,13 +54,10 @@
 * In-game [[Console]], for advanced features like:
  * Changing object selection while playing.
  * Changing research settings while playing.
-* Queue line paths can now build along with ordinary paths ([details](http://www.reddit.com/r/rct/comments/3do3m0/openrct2_i_just_added_a_feature_into_openrct2/) here).
+* Queue line paths can now build along with ordinary paths ([details](https://www.reddit.com/r/rct/comments/3do3m0/openrct2_i_just_added_a_feature_into_openrct2/) here).
 * Co-operative multiplayer or spectating.
  * Multiple clients.
  * Dedicated server support (headless mode).
-* Sandbox mode (edit park boundary).
-* Toggle support limits (build at any height).
-* Toggle disable clearance checks (place things in the same location as other things a.k.a zero clearance).
 * Custom title sequences (+ editor window).
 * Uncapped frame rate (extra draw frames between game ticks will be used to interpolate sprite movement for smoother look).
 * Hardware display (graphics routed through GPU to enable steam overlay and more compatible video capture).
