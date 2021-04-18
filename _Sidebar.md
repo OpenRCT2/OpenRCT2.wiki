@@ -14,7 +14,8 @@
   * [Building OpenRCT2 on Windows](https://github.com/OpenRCT2/OpenRCT2/wiki/Building-OpenRCT2-on-Windows)
   * [Building OpenRCT2 on Windows Subsystem for Linux](https://github.com/OpenRCT2/OpenRCT2/wiki/Building-OpenRCT2-on-Windows-Subsystem-for-Linux)
 * Features
-  * [Cheats Window](https://github.com/OpenRCT2/OpenRCT2/wiki/Cheats-Window)
+  * [Cheats](https://github.com/OpenRCT2/OpenRCT2/wiki/Cheats)
+    * [Sandbox Mode](https://github.com/OpenRCT2/OpenRCT2/wiki/Sandbox-Mode)
   * [Console](https://github.com/OpenRCT2/OpenRCT2/wiki/Console)
   * [Easter Eggs](https://github.com/OpenRCT2/OpenRCT2/wiki/Easter-Eggs)
   * [Loading RCT1 scenarios and data](https://github.com/OpenRCT2/OpenRCT2/wiki/Loading-RCT1-scenarios-and-data)
@@ -22,7 +23,6 @@
   * [Multiplayer](https://github.com/OpenRCT2/OpenRCT2/wiki/Multiplayer)
   * [Multiplayer issues](https://github.com/OpenRCT2/OpenRCT2/wiki/Multiplayer-issues)
   * [Multiplayer permissions](https://github.com/OpenRCT2/OpenRCT2/wiki/Multiplayer-permissions)
-  * [Sandbox Mode](https://github.com/OpenRCT2/OpenRCT2/wiki/Sandbox-Mode)
   * [Sprite compiler](https://github.com/OpenRCT2/OpenRCT2/wiki/Sprite-compiler)
 * Development
   * [Benchmarking & stress testing OpenRCT2](https://github.com/OpenRCT2/OpenRCT2/wiki/Benchmarking-&-stress-testing-OpenRCT2)
