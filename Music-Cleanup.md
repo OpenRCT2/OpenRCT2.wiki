@@ -13,7 +13,7 @@ All three of these have very similar compression ratios.
 
 ## Names
 
-All tracks have names: both "_____ style" and an even more official name (check the [sound credits](http://i.imgur.com/X9ke6OF.png)). We have heard from the composer for the RCT2 soundtrack that our [track listing](http://i.imgur.com/s9VngTD.png) is correct. This listing is consistent with the [MusicBrainz](http://musicbrainz.org/) tagging style.
+All tracks have names: both "_____ style" and an even more official name (check the [sound credits](https://i.imgur.com/X9ke6OF.png)). We have heard from the composer for the RCT2 soundtrack that our [track listing](https://i.imgur.com/s9VngTD.png) is correct. This listing is consistent with the [MusicBrainz](https://musicbrainz.org/) tagging style.
 
 |Filename|Style name|Official name|
 |--------|----------|-------------|
@@ -62,7 +62,7 @@ All tracks have names: both "_____ style" and an even more official name (check 
 
 ## Other files
 
-* css1 is a [special WAV for sound effects](http://freerct.github.io/RCTTechDepot-Archive/css1dat.html).
+* css1 is a [special WAV for sound effects](https://freerct.github.io/RCTTechDepot-Archive/css1dat.html).
 * css2 contains the long "crowd" sound effect.
 * css10 and css16 are nearly empty, and are probably unused. The rest are seemingly just WAV files named as DATs. Check the header: `RIFF %. WAVEfmt`.
 * css35 is titled "MPEG-1 layer III audio" and though its bitrate is high (488 kbps as FLAC), it's possible that it was transcoded from MP3.
