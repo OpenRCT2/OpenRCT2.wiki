@@ -1,1 +1,1 @@
-# [Moved here[(Debugging-OpenRCT2-on-macOS)
+# [Moved here](Debugging-OpenRCT2-on-macOS)
