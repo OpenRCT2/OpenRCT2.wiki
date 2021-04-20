@@ -1,6 +1,6 @@
-This is a copy of a post I made on reddit: https://www.reddit.com/r/rct/comments/4lcpjc/openrct2_psa_new_authentication_system_for/.
+This is a copy of a post made on reddit: https://www.reddit.com/r/rct/comments/4lcpjc/openrct2_psa_new_authentication_system_for/.
 
-See https://github.com/OpenRCT2/OpenRCT2/pull/3699 for technical details, this will only be a high-level/"what you can do with it" overview.
+See [#3699](https://github.com/OpenRCT2/OpenRCT2/pull/3699) for technical details, this will only be a high-level/"what you can do with it" overview.
 
 We have designed and implemented a new peer-to-peer *authentication* system that allows to reliably identify clients over network. It's based on RSA asymmetric cryptography, which we use to make server generate a token, that gets signed by client and verified again by server. This is **not** an encryption system.
 
@@ -35,7 +35,6 @@ There is also a new permission, `PERMISSION_PASSWORDLESS_LOGIN`, which you can a
 The way this system was designed, it should allow for future extension with a central authority (say openrct2.org) which hosts could use to pre-populate `users.json` on the fly with some sane values.
 
 Some quick facts:
-
    * This is *not* an encryption system.
    * The generated key is 2048 bits long, this should be more than enough for us.
    * We use OpenSSL's crypto module for handling cryptography.
