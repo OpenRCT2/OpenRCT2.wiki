@@ -1,6 +1,6 @@
 You can only build OpenRCT2 on little-endian architectures for now.
 
-This page tells you how to build the project. For instructions on how to get assets and run it check [Installation-on-Linux-and-macOS](https://github.com/OpenRCT2/OpenRCT2/wiki/Installation-on-Linux-and-macOS).
+This page tells you how to build the project. For instructions on how to get assets and run it check [[Installation-on-Linux-and-macOS]].
 
 ## Required Packages (General)
 To build natively on Linux, you will need a set of libraries set up. Since most distributions come with a package manager, we expect you to use that. Required libraries include:
@@ -39,7 +39,6 @@ This listing should work on Debian and Ubuntu.
 This solution is tested continuously with our own dockerfile.
 
 Install dependencies:
-
 ```
 sudo pacman -S sdl2 curl nlohmann-json speexdsp fontconfig libpng openssl libzip gcc gcc-libs icu duktape
 ```
@@ -63,7 +62,6 @@ This install requires either plain `x86` system or `amd64` with multilib enabled
 With regular `x86` system, you just need to configure the sources with cmake (see below) and compile.
 
 On `amd64` you first need to enable multilib and then add `abi_x86_32` to at least following libraries:
-
 ```
 # cat /etc/portage/package.use/abi_x86_32
 ## Please note that this library list may be incomplete due to USE flag differences
@@ -73,12 +71,10 @@ media-libs/sdl2-mixer   abi_x86_32
 media-libs/speex        abi_x86_32
 net-misc/curl           abi_x86_32
 ```
-
 Then you need to `emerge` required libraries and in case portage gives shows some dependency issues, fix up the libraries with missing `abi_x86_32` flags by adding them to the list above.
 
 ### openSUSE
 Install dependencies:
-
 ```
 sudo zypper in SDL2-devel fontconfig libzip5 libzip-devel libpng16-devel libicu-devel speexdsp-devel curl libcurl-devel nlohmann_json openssl openssl-devel glibc zlib cmake gcc gcc-c++ fontconfig-devel
 ```
@@ -87,7 +83,7 @@ sudo zypper in SDL2-devel fontconfig libzip5 libzip-devel libpng16-devel libicu-
 Some old Leap version uses old version of gcc by default, OpenRCT2 needs gcc7 or above. You'll need to fix the symlinks for g++ and c++ to point to g++-7. Leap 15 is using gcc7 by default.
 
 ### Alpine Linux
-Install dependancies:
+Install dependencies:
 ```
 apk add git gcc g++ make cmake libzip-dev curl-dev libressl-dev nlohmann-json sdl2-dev fontconfig-dev fts-dev icu-dev duktape-dev speexdsp-dev
 ```
@@ -106,34 +102,23 @@ mkdir build && cd build
 cmake .. # remember to set your build flags, e.g. -DCMAKE_BUILD_TYPE=RelWithDebInfo
 make
 ```
-
-This will generate a `openrct2` binary in the `build` directory. To run you have two options: `make install` or running it locally. 
-
+This will generate a `openrct2` binary in the `build` directory. To run you have two options: `make install` or running it locally.
 ### make install
-
-```
-make install
-```
-
 `make install` will download required resources (json objects, title sequences) and installs openrct2 under `/usr/local` by default, but `DESTDIR` will be properly honoured (see below).
 
 ### Running it from the build directory
-
 Alternatively you can install the required resources manually so can launch openrct2 from the project directory.
 You need a functional `data` directory next to the current working directory when you start `openrct2`.
 
 An easy way to generate such a data directory is by leveraging `make install`. Type the following in the `build` directory:
-
 ```
 DESTDIR=. make install
 ```
-
 Alternatively you can install these assets yourself. The following needs to satisfied:
-
-* `$build/data/` has to have contents of `$repo/data/`
-* `$build/data/g2.dat` needs to exist. Build it using `make g2` and then copy it into `data`.
-* `$build/data/object` has to have the extracted contents from https://github.com/OpenRCT2/objects/releases
-* (optional) `$build/data/title` has to have extracted contents from https://github.com/OpenRCT2/title-sequences/releases
+  * `$build/data/` has to have contents of `$repo/data/`
+  * `$build/data/g2.dat` needs to exist. Build it using `make g2` and then copy it into `data`.
+  * `$build/data/object` has to have the extracted contents from https://github.com/OpenRCT2/objects/releases
+  * (optional) `$build/data/title` has to have extracted contents from https://github.com/OpenRCT2/title-sequences/releases
 
 `$XDG_CONFIG_HOME/OpenRCT2/` (or `~/.config/OpenRCT2/` in its absence) has to have `config.ini` with `game_path` set to an RCT install. `openrct2` will ask you for this directory when it first starts.
 
@@ -143,7 +128,6 @@ Alternatively you can specify the data directory like this
 ```
 ./openrct2 --openrct-data-path=../data
 ```
-
 OR
 
 Just symlink the `data` directory in the current `build` directory, which is the easiest approach for development
@@ -153,7 +137,6 @@ ln -s ../data data
 
 ### Clang
 Building with clang works the same way as building with GCC, you just need to change the CXX environment variable. Keep in mind, that you need to have an empty build directory as cmake will not switch compilers after it has already generated a Makefile.
-
 ```
 mkdir build && cd build
 export CXX=$(which clang++)
@@ -161,12 +144,10 @@ export CXX=$(which clang++)
 cmake ..
 make
 ```
-
-See the optimisation note above.
+See the optimization note above.
 
 ### Ninja
 You can switch from Make to Ninja, if you prefer:
-
 ```
 mkdir build
 cd build
@@ -176,21 +157,19 @@ DESTDIR=. ninja install
 ```
 
 #### discord-rpc
-[PR #6658](https://github.com/OpenRCT2/OpenRCT2/pull/6658) added support for discord-rpc, Discord's Rich Presence client library. It gets automatically picked up when cloned into the root of repository.
+[#6658](https://github.com/OpenRCT2/OpenRCT2/pull/6658) added support for discord-rpc, Discord's Rich Presence client library. It gets automatically picked up when cloned into the root of repository.
 
 ## Docker
 Docker is a nice way of doing things when you have problems installing all the dependencies or just want to test on clean system. Docker containers are ephemeral snapshots of a specified system (described via `Dockerfile`), where you can run your commands.
 
 Let's see example from our current `build.sh`:
-
 ```
 PARENT=`readlink -f ../`
 chmod a+rwx `pwd`
 chmod g+s `pwd`
 docker run -u travis -v $PARENT:/work/openrct2 -w /work/openrct2/build -i -t openrct2/openrct2:32bit-only bash -ec "cmake ../ $OPENRCT2_CMAKE_OPTS && make"
 ```
-
-This runs specified command (`bash -ec "cmake ../ $OPENRCT2_CMAKE_OPTS && make"`) interactively as a `travis` user [dockerfiles/32bit/Dockerfile#L7](https://github.com/OpenRCT2/OpenRCT2/blob/develop/dockerfiles/32bit/Dockerfile#L7), having previously mounted your local (host's) `$PARENT` as container's `/work/openrct2`, and will use `/work/openrct2/build` as cwd.
+This runs the specified command (`bash -ec "cmake ../ $OPENRCT2_CMAKE_OPTS && make"`) interactively as a `travis` user [dockerfiles/32bit/Dockerfile#L7](https://github.com/OpenRCT2/OpenRCT2/blob/develop/dockerfiles/32bit/Dockerfile#L7), having previously mounted your local (host's) `$PARENT` as container's `/work/openrct2`, and will use `/work/openrct2/build` as cwd.
 
 You may want to update mountpoints so you can reflect your local paths easily, especially when debugging.
 
@@ -207,7 +186,6 @@ Study `CMakeLists.txt` file to see what options are there, but in most basic cas
 ```
 export OPENRCT2_CMAKE_OPTS="-DCMAKE_TOOLCHAIN_FILE=../CMakeLists_mingw.txt" TARGET=windows
 ```
-
 `build.sh` is (roughly) just a fancy wrapper for
 ```
 cmake -DCMAKE_BUILD_TYPE=Debug $OPENRCT2_CMAKE_OPTS ..
