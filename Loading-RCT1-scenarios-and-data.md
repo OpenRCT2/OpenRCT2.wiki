@@ -6,20 +6,18 @@ Install RCT1 with its normal Windows installer. Then install any expansions, the
 
 ### Method 2: Manual copy
 Alternatively, extract the files manually from the RCT1 CDs:
-
 1. Create a new folder somewhere on your hard drive.
 2. Create three subfolders in it: `Data`, `Scenarios`, and `Tracks`.
 3. Copy the following files to Data (from the LL CD / RCTdeluxe_install folder):
-  - `CSG1.1` (or `CSG1.DAT`)
-  - `CSG1i.DAT`
-  - `CSS17.DAT`
-  - `MP.DAT`
+  * `CSG1.1` or `CSG1.DAT`
+  * `CSG1i.DAT`
+  * `CSS17.DAT`
+  * `MP.DAT`
 4. Copy the contents of the Scenarios folder to Scenarios (from both the base CD and LL CD).
 5. Copy the contents of the Tracks folder to Tracks (again, from both the base CD and LL CD).
 
 ## Step 2: Point OpenRCT2 to the RCT1 files
-
-Once you have the files installed/extracted, point OpenRCT2 to those files: Either via the options window, or by editing OpenRCT2's configuration by hand.
+Once you have the files installed/extracted, point OpenRCT2 to those files either via the options window, or by editing OpenRCT2's configuration by hand.
 
 ### Method 1: Via options window
 Open the options window within OpenRCT2.
