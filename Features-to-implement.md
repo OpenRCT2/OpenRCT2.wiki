@@ -9,12 +9,12 @@ The following is a list of features that the project team would like to have in 
 * A window for hacks (currently still put under Cheats)
 
 ## Hacks (don't count as cheats, separate window and more for sandboxing)
-* Post custom news item
+* Post custom news item.
 
 ## Helpers
-* Drag a line of path (like track in OpenTTD)
+* Drag a line of path. (like track in OpenTTD)
 * Drag a line or rectangle of wall or roof for very quick scenery construction.
 * Cutting, copying, pasting and saving areas of scenery (a bit like saving track designs with scenery, but without the need for the track).
 
 ## Game mechanics
-* Make handymen capable of repairing vandalism
+* Make handymen capable of repairing vandalism.
