@@ -1,5 +1,5 @@
 # Build
-Follow [[Building-OpenRCT2-on-Linux]]
+Follow [[Building-OpenRCT2-on-Linux]].
 
 # Execute
 Download and Install: https://sourceforge.net/projects/vcxsrv/
