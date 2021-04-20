@@ -4,7 +4,7 @@
 - [7-Zip](https://www.7-zip.org/) (for deployment only)
 - [NSIS](https://nsis.sourceforge.io/Main_Page) (for deployment only)
 
-# Building 
+# Building
 1. Check out the repository. This can be done using [GitHub Desktop](https://desktop.github.com) or [other tools](https://help.github.com/articles/which-remote-url-should-i-use).
 2. Open a new `Developer Command Prompt for VS 2019`, then navigate to the repository (e.g. `cd C:\GitHub\OpenRCT2`).
 3. Run:
@@ -14,9 +14,9 @@
 
 Once you have ran msbuild once, further development can be done within Visual Studio by opening `openrct2.sln`.
 
-### Notes: 
-- If you're using Visual Studios, open `openrct2.sln` and be sure to right click on `openrct2-win` in 'Solution Explorer' and choose 'Set as StartUp Project'. Then de-bug it in x64 mode. This will build the game correctly.
-- If step 3 fail, try to open `openrct2.sln` and see if Visual Studios ask for extensions needed for the project.
+### Notes:
+* If you're using Visual Studio, open `openrct2.sln` and be sure to right click on `openrct2-win` in 'Solution Explorer' and choose 'Set as StartUp Project'. Then debug it in x64 mode. This will build the game correctly.
+* If step 3 fail, try to open `openrct2.sln` and see if Visual Studios ask for extensions needed for the project.
 
 ### Other examples:
 ```
