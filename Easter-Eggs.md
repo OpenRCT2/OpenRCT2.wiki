@@ -15,28 +15,27 @@ Melanie Warn       | Happiness and energy set to max, nausea set to min.
 Mia Sheridan       | Nausea set to max.
 Eilidh Bell        | Is very angry and becomes 'red-faced' vandal.
 Carol Young        | Happiness is constantly decreasing.
-Corina Massoura    | Thinks "It's too crowded here".
+Corina Massoura    | Thinks `It's too crowded here`.
 Frances McGowan    | Needs to go to the toilet often.
 Katherine McGowan  | Is constantly hungry.
 Simon Foster       | Paints pictures of the park.
-John Wardley       | Thinks "Wow!".
+John Wardley       | Thinks `Wow!`
 Lisa Stirling      | Leaves trash wherever she goes.
-Donald MacRae      | Constantly feels lost and thinks "I'm lost!"
+Donald MacRae      | Constantly feels lost and thinks `I'm lost!`
 Katie Rodger       | Wants to leave park immediately.
 Emma Garrell       | Gets purple clothes, gives passing guests purple clothes.
 Joanne Barton      | Gets pizza and gives passing guests pizza.
 Felicity Anderson  | Makes passing guests vomit.
 Katie Smith        | Jumps.
 Nancy Stillwagon   | Gives passing guests ice-cream.
-David Ellis        | Thinks "... and here we are on [ridename]!" while on [ridename].
+David Ellis        | Thinks `... and here we are on [ridename]!` while on [ridename].
 
 ### Removed guest name Easter eggs
 The following guest name Easter eggs are in vanilla RCT2 but not in OpenRCT2:
-
 Guest name   | Effect 
 ----------   | ------
-Andy Hine    | Thinks "Nice ride! But not as good as the Phoenix..." after riding a roller coaster.
-Elissa White | Thinks "I'm so excited - It's an Intamin ride!" while riding a Giga Coaster.
+Andy Hine    | Thinks `Nice ride! But not as good as the Phoenix...` after riding a roller coaster.
+Elissa White | Thinks `I'm so excited - It's an Intamin ride!` while riding a Giga Coaster.
 
 ## Other Easter eggs
 * If you click on a duck, it will quack.
