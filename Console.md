@@ -50,7 +50,7 @@ Command                                       | Usage
 `twitch`                                      | Related to the Twitch.tv API. Does nothing.
 `fix_banner_count`                            | Fixes corrupted banner count. (see [#667](https://github.com/OpenRCT2/OpenRCT2/issues/667))
 `scenario_initial_cash <amount of cash>`      | Sets scenario initial cash, so you can it do more precise at the scenario editor.
-`paint_segments `                             | Paints segment heights.
+`paint_segments`                              | Paints segment heights.
 `reset_user_strings`                          | Resets all user-defined strings, to fix incorrectly occurring 'Chosen name in use already' errors.
 `rides list`                                  | List all rides.
 `rides set mode [<ride id> <operating mode>]` | Set ride operational mode. Without arguments lists operating modes of all rides.
@@ -63,24 +63,26 @@ Command                                       | Usage
 `staff set energy <staff ID> <energy>`        | Set the energy level of a staff member. A value of 0 will freeze them in place.
 `staff set costume <staff ID> <costume ID>`   | Set entertainer costume.
 `remove_unused_objects`                       | Removes all unused objects from the object selection.
-`show_limits `                                | Shows the map data counts and limits.
+`show_limits`                                 | Shows the map data counts and limits.
 
 ### Variables
 These may be modified with the `set` and `get` commands:
 Variable                          | Accepted values
 --------                          | ---------------
 `park_rating`                     | Integer between 0 and 999
+`park_value`                      | Integer
+`company_value`                   | Integer
 `money`                           | Integer
 `scenario_initial_cash`           | Integer
 `current_loan`                    | Integer
 `max_loan`                        | Integer
 `guest_initial_cash`              | Integer
 `guest_initial_happiness`         | Integer
-`guest_initial_hunger	`           | Integer
+`guest_initial_hunger`            | Integer
 `guest_initial_thirst`            | Integer
 `guest_prefer_less_intense_rides` | 0 or 1
 `guest_prefer_more_intense_rides` | 0 or 1
-`forbid_marketing_campagns`       | 0 or 1
+`forbid_marketing_campaigns`      | 0 or 1
 `forbid_landscape_changes`        | 0 or 1
 `forbid_tree_removal`             | 0 or 1
 `forbid_high_construction`        | 0 or 1
@@ -88,14 +90,12 @@ Variable                          | Accepted values
 `no_money`                        | 0 or 1
 `difficult_park_rating`           | 0 or 1
 `difficult_guest_generation`      | 0 or 1
-`park_open`                       | 0 or 1
 `land_rights_cost`                | Integer
 `construction_rights_cost`        | Integer
-`climate`                         | One of "cool_and_wet", "warm", "hot_and_dry", or "cold"
+`park_open`                       | 0 or 1
+`climate`                         | One of:<br>`cool_and_wet`<br>`warm`<br>`hot_and_dry`<br>`cold`
 `game_speed`                      | Integer between 1 and 8
 `console_small_font`              | 0 or 1
-`test_unfinished_tracks`          | 0 or 1
-`no_test_crashes`                 | 0 or 1
 `location`                        | Two integers between 1 and 254
 `window_scale`                    | Integer
 `window_limit`                    | Integer
@@ -104,3 +104,4 @@ Variable                          | Accepted values
 `cheat_sandbox_mode`              | 0 or 1
 `cheat_disable_clearance_checks`  | 0 or 1
 `cheat_disable_support_limits`    | 0 or 1
+`current_rotation`                | Integer between 0 and 3
