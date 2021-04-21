@@ -1,7 +1,7 @@
 # Requirements
 * Xcode 10+
 
-# Building 
+# Building
 The recommended way of building OpenRCT2 for macOS is with Xcode. The Xcode build will create a self-contained application bundles which include all the necessary game files and dependencies.
 
 You can either:
