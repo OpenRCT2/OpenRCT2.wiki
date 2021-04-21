@@ -32,7 +32,7 @@
     * [CSS1.DAT](CSS1.DAT)
     * [Custom Music](Custom-Music)
     * Game Actions
-      * [Converting Game Commands to Game Actions TUTORIAL](Converting-Game-Commands-to-Game-Actions---TUTORIAL)
+      * [Converting Game Commands to Game Actions](Converting-Game-Commands-to-Game-Actions)
       * [Game Actions](Game-Actions)
       * [Game Commands](Game-Commands)
     * [G1 Elements Layout](G1-Elements-Layout)
