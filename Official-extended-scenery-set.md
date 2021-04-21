@@ -38,7 +38,6 @@ ACWWF32  | Unknown             | Wooden jungle fences            | Full-height f
 
 ## Official DLC for RCT2
 Chris Sawyer released a handful of objects. These are drawn by Simon Foster and are thus good enough to include in the set. As of 24 May 2020, these objects have been fully integrated in our object repository and will appear in the next objects release.
-
 DAT name | Description
 -------- | -----------
 SCGPANDA | Panda Theming
