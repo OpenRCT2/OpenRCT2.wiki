@@ -108,7 +108,7 @@ all feature requests submitted as issues.
 ### Technical information for contributors (historical)
 * [[Decompiling tips IDA]]
 * [[Decompiling tips OllyDbg]]
-* [[Converting game commands to game actions - tutorial]]
+* [[Converting-Game-Commands-to-Game-Actions]]
 * [[Game commands]]
 * [[Newly identified fields]]
 * [[Peep sprite type]]
