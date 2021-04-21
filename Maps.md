@@ -109,5 +109,5 @@ Byte | Offset Name | Notes
 ---- | ----------- | -----
 4    | Index       | Banner Index. Used to index into the gBanners array to get more information about the banner.
 5    | Position    | Position on the path that the banner is used across.
-6    | Flags       | `0bXXXX_NNNN` Where N is an edge that is able to be entered when set and no entry when unset. 
+6    | Flags       | `0bXXXX_NNNN` Where N is an edge that is able to be entered when set and no entry when unset.
 7    | Unused      | Not used.
