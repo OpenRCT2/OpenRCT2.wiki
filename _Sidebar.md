@@ -87,5 +87,4 @@
   * [STEX support removal](STEX-support-removal)
   * [Submitted feature requests](Submitted-feature-requests)
   * [Tutorials](Tutorials)
-  * [Using RCT1 assets](Using-RCT1-assets)
 * [Testing](Testing)
