@@ -19,7 +19,7 @@ Install Pulseaudio on WSL by:
 $ sudo add-apt-repository ppa:therealkenc/wsl-pulseaudio
 $ sudo apt-get update
 $ sudo apt-get install pulseaudio libpulse0
-``` 
+```
 Save the following at `/usr/local/bin/openrct2-wsl` and make it executable by `chmod +x /usr/local/bin/openrct2-wsl`:
 ```bash
 #!/bin/bash
