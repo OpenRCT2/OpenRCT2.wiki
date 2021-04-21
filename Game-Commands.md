@@ -1,10 +1,9 @@
-Vanilla RCT2 uses game commands to perform changes to the state of the game. It is guessed that the structure of the game commands was to allow for multiplayer that was never implemented. Early in OpenRCT2 development the game commands were integrated into a new network system to allow for multiplayer. The design of the game commands was little changed since then.
+Vanilla RCT2 uses game commands to perform changes to the state of the game. It is guessed that the structure of the game commands was to allow for multiplayer that was never implemented. Early in OpenRCT2 development the game commands were integrated into a new network system to allow for multiplayer. The design of the game commands has changed little since then.
 
 Game commands are called with the `game_do_command` function. The function handles passing parameters to the correct actual game command function and clean up after calling the command. `game_do_command` parameters are all 7 32bit general purpose registers of the cpu and the actual command (which is normally in the esi register). There is also an overload of the function that doesn't use pointers.
 ```
 uint32_t command, int32_t* eax, int32_t* ebx, int32_t* ecx, int32_t* edx, int32_t* esi, int32_t* edi, int32_t* ebp
 ```
-
 * `eax` is generally used for x coordinates
 * `ebx` the lowest 8 bits are `GAME_COMMAND_FLAG`'s. Which control many features of the command.
 * `ecx` is generally used for y coordinates
@@ -77,9 +76,7 @@ static money32 map_change_surface_style(
     }
     ...continued below
 ```
-
 This first part of the function is setting where the command took place and returning early if pause is pressed. Note how this function is incorrect and does not return `MONEY32_UNDEFINED` on failure. This is a mistake.
-
 ```
 ...continued
     // Do nothing if not in editor, sandbox mode or landscaping is forbidden
@@ -90,9 +87,7 @@ This first part of the function is setting where the command took place and retu
     }
 ...continued below
 ```
-
 Again another mistake not returning correctly. This was maybe a bad example to choose!
-
 ```
     money32 surfaceCost = 0;
     money32 edgeCost = 0;
@@ -137,9 +132,7 @@ Again another mistake not returning correctly. This was maybe a bad example to c
                     if (flags & GAME_COMMAND_FLAG_APPLY)
                     {
 ```
-
 This is the part of the function that only happens during an execute. Note how no state is modified outside of this if.
-
 ```
                         surfaceElement->SetSurfaceStyle(surfaceStyle);
 
@@ -176,9 +169,7 @@ This is the part of the function that only happens during an execute. Note how n
         }
     }
 ```
-
 The query section has iterated over every element to check to see if it could change it. The cost is still calculated but the actual change only happens during the Execute.
-
 ```
     if (flags & GAME_COMMAND_FLAG_APPLY && gGameCommandNestLevel == 1)
     {
@@ -192,7 +183,6 @@ The query section has iterated over every element to check to see if it could ch
     return (gParkFlags & PARK_FLAGS_NO_MONEY) ? 0 : surfaceCost + edgeCost;
 }
 ```
-
 The final section of the function saves another location of where the function happened and then returns the cost of the action. Note how it returns zero if no money is on.
 
 The flags make these functions hard to follow and passing parameters in register names is not intuitive. The lack of types mean failure is being passed in the same parameter as cost. There are also lots of repetition. Why for example does every function need to have `NO_MONEY` checks. It should all be handled centrally so that it is not forgotten. For that reason we created the new [[Game Actions]] framework.
