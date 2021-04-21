@@ -1,282 +1,314 @@
 ## Cheats
-Allow opening incomplete rides [(27 July 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/1690)  
-Freeze peep needs/values [(15 December 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/2501)  
-***Plug-in:*** Prevent excitement penalty on multiple rides of same type [(3 June 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/3812)  
-Set rides to 'indoor' status [(31 March 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/5335)  
-Allow all track pieces from any ride [(25 June 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/5704)  
-Don't make train length cheat max out trains and cars [(26 July 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/6023)  
-Higher booster speed limits [(17 November 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/6680)  
-***Plug-in:*** Automatic "Good value" ride pricing [(19 January 2019)](https://github.com/OpenRCT2/OpenRCT2/issues/8610)  
-Show technical data of rides/staff [(22 April 2019)](https://github.com/OpenRCT2/OpenRCT2/issues/9131)  
-Make 'Staff speed' cheat also work for staff hired after selecting a speed [(15 May 2019)](https://github.com/OpenRCT2/OpenRCT2/issues/9265)  
+Issue(s)                                                  | Plug-in | Name
+--------                                                  | ------- | ----
+[#9265](https://github.com/OpenRCT2/OpenRCT2/issues/9265) | No      | Make 'Staff speed' cheat also work for staff hired after selecting a speed
+[#9131](https://github.com/OpenRCT2/OpenRCT2/issues/9131) | No      | Show technical data of rides/staff
+[#8610](https://github.com/OpenRCT2/OpenRCT2/issues/8610) | Yes     | Automatic "Good value" ride pricing
+[#6680](https://github.com/OpenRCT2/OpenRCT2/issues/6680) | No      | Higher booster speed limits
+[#6023](https://github.com/OpenRCT2/OpenRCT2/issues/6023) | No      | Don't make train length cheat max out trains and cars
+[#5704](https://github.com/OpenRCT2/OpenRCT2/issues/5704) | No      | Allow all track pieces from any ride
+[#5335](https://github.com/OpenRCT2/OpenRCT2/issues/5335) | No      | Set rides to 'indoor' status
+[#3812](https://github.com/OpenRCT2/OpenRCT2/issues/3812) | Yes     | Prevent excitement penalty on multiple rides of same type
+[#2501](https://github.com/OpenRCT2/OpenRCT2/issues/2501) | No      | Freeze peep needs/values
+[#1690](https://github.com/OpenRCT2/OpenRCT2/issues/1690) | No      | Allow opening incomplete rides
 
-## View modes  
-'Invisible Trees' view mode [(22 July 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/1659)  
-Option to lock current view modes regardless of window preferences [(5 August 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/1734)  
-Enhanced transparency/visibility options [(13 December 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/2478)  
-'Height marks on scenery' view mode [(25 April 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/3419)  
-Ability to show all paths including invisible ones [(13 July 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7782)  
-'Show invisible objects' view mode [(5 April 2019)](https://github.com/OpenRCT2/OpenRCT2/issues/9056)  
-Ability to hide guests but keep staff visible [(16 April 2020)](https://www.reddit.com/r/openrct2/comments/foei2y/openrct2_v025_released/fnjwox2/)
+## View modes
+Issue(s)                                                    | Plug-in | Name
+--------                                                    | ------- | ----
+[#14513](https://github.com/OpenRCT2/OpenRCT2/issues/14513) | No      | Ability to hide guests but keep staff visible
+[#9056](https://github.com/OpenRCT2/OpenRCT2/issues/9056)   | No      | 'Show invisible objects' view mode
+[#7782](https://github.com/OpenRCT2/OpenRCT2/issues/7782)   | No      | Ability to show all paths including invisible ones
+[#3419](https://github.com/OpenRCT2/OpenRCT2/issues/3419)   | No      | 'Height marks on scenery' view mode
+[#2478](https://github.com/OpenRCT2/OpenRCT2/issues/2478)   | No      | Enhanced transparency/visibility options
+[#1734](https://github.com/OpenRCT2/OpenRCT2/issues/1734)   | No      | Option to lock current view modes regardless of window preferences
+[#165](https://github.com/OpenRCT2/OpenRCT2/issues/1659)    | No      | 'Invisible Trees' view mode
 
-## Window enhancements  
-**Build ride/select track design**  
-Add search and filter to 'build new ride' window [(20 June 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/1404)  
-Option to hide pre-installed designs from track design list [(6 July 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7763)  
-Display file paths/filenames in Track Designer/Manager [(19 January 2020)](https://github.com/OpenRCT2/OpenRCT2/issues/10592)  
-Filter track designs by available scenery/vehicles [(8 February 2020)](https://github.com/OpenRCT2/OpenRCT2/issues/10675)  
-Better track designs with unavailable scenery [(19 August 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/1822)  
-Show missing scenery items of track designs [(11 July 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/5860)  
+## Window enhancements
+**Build ride/select track design**
+Issue(s)                                                    | Plug-in | Name
+--------                                                    | ------- | ----
+[#10675](https://github.com/OpenRCT2/OpenRCT2/issues/10675) | No      | Filter track designs by available scenery/vehicles
+[#10592](https://github.com/OpenRCT2/OpenRCT2/issues/10592) | No      | Display file paths/filenames in Track Designer/Manager
+[#7763](https://github.com/OpenRCT2/OpenRCT2/issues/7763)   | No      | Option to hide pre-installed designs from track design list
+[#5860](https://github.com/OpenRCT2/OpenRCT2/issues/5860)   | No      | Show missing scenery items of track designs
+[#1822](https://github.com/OpenRCT2/OpenRCT2/issues/1822)   | No      | Better track designs with unavailable scenery
+[#1404](https://github.com/OpenRCT2/OpenRCT2/issues/1404)   | No      | Add search and filter to 'build new ride' window
 
-**Object selection**  
-Group scenery objects by theme in object selection [(22 June 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/1435)  
-Not all object selection window tabs are animated [(12 June 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/3860)  
-View items in scenery group [(25 March 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7346)  
+**Object selection**
+Issue(s)                                                  | Plug-in | Name
+--------                                                  | ------- | ----
+[#7346](https://github.com/OpenRCT2/OpenRCT2/issues/7346) | No      | View items in scenery group
+[#3860](https://github.com/OpenRCT2/OpenRCT2/issues/3860) | No      | Not all object selection window tabs are animated
+[#1435](https://github.com/OpenRCT2/OpenRCT2/issues/1435) | No      | Group scenery objects by theme in object selection
 
-**Build scenery**  
-Add search and filter to scenery window [(10 November 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/2274)  
+**Build scenery**
+Issue(s)                                                  | Plug-in | Name
+--------                                                  | ------- | ----
+[#2274](https://github.com/OpenRCT2/OpenRCT2/issues/2274) | No      | Add search and filter to scenery window
 
-**Ride list**  
-Add more ways to sort rides [(12 May 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/3577)  
-More ride sorting options [(25 August 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7933)  
+**Ride list**
+Issue(s)                                                  | Plug-in | Name
+--------                                                  | ------- | ----
+[#7933](https://github.com/OpenRCT2/OpenRCT2/issues/7933) | No      | More ride sorting options
+[#3577](https://github.com/OpenRCT2/OpenRCT2/issues/3577) | No      | Add more ways to sort rides
 
-**Minimap**  
-Minimap should be bigger [(20 January 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/2782)  
-Minimap zoom and filtering [(31 May 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/3785)  
-Minimap view filtering [(7 July 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/5823)  
+**Minimap**
+Issue(s)                                                  | Plug-in | Name
+--------                                                  | ------- | ----
+[#5823](https://github.com/OpenRCT2/OpenRCT2/issues/5823) | No      | Minimap view filtering
+[#3785](https://github.com/OpenRCT2/OpenRCT2/issues/3785) | No      | Minimap zoom and filtering
+[#2782](https://github.com/OpenRCT2/OpenRCT2/issues/2782) | No      | Minimap should be bigger
 
-## Interface  
-Alternative locations for toolbars [(7 December 2014)](https://github.com/OpenRCT2/OpenRCT2/issues/622)  
-Allow changing text colour in custom themes [(5 June 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/1228)  
-Allow scrolling in park graphs [(21 December 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/2533)  
-Change ride profit per hour to ride profit per month [(27 December 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/2565)  
-Click on version hash to copy [(23 January 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/2794)  
-Pin windows to prevent closing [(20 February 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/2981)  
-Option to stop ride window popping up when a ride has crashed [(8 May 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/3525)  
-Provide a notification when "disable clearance checks" is in effect [(9 May 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/3555)  
-Inform people about translating in the 'Language' option [(25 May 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/3736)  
-Create hacks window and menu [(20 June 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/3926)  
-Inconsistent drop-down lists [(3 July 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/3979)  
-The default permission window is too easy to misclick [(10 January 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/5033)  
-Make money fields clickable in order to type input [(10 January 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/5038)  
-"Calling mechanic..." message for broken rides improvements [(3 April 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/5340)  
-Manage tooltip delays [(20 April 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/5393)  
-Better typing windows [(8 July 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/5837)  
-Raise Track Designer ride limit [(26 July 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/6022)  
-Add title sequence editor to Debug Tools dropdown [(13 January 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7015)  
-Scale function should only scale GUI, not whole screen [(3 April 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7373)  
-Show which elements are in the way while building [(1 June 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7599)  
-Add an "originally built" date to rides [(5 July 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7761)  
-*Lock camera to vehicle in main window [(14 June 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7682)*  
-Show keyboard shortcuts in menus and tooltips [(31 July 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7843)  
-Make weekly profit consistent with monthly profit in financial window [(11 August 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7873)  
-Manually saving the game closes all in-progress construction windows. [(14 August 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7897)  
-Pause/unpause the game while interface is hidden [(22 April 2019)](https://github.com/OpenRCT2/OpenRCT2/issues/9133)  
-*Make main view follow a person/vehicle by double-clicking center view button [(2 August 2019)](https://github.com/OpenRCT2/OpenRCT2/issues/9711)*  
-Display object filename when hovering over object in park [(26 September 2019)](https://github.com/OpenRCT2/OpenRCT2/issues/10031)  
-Pixel scaler info text [(26 January 2020)](https://github.com/OpenRCT2/OpenRCT2/issues/10624)  
-RCT1 Theme Icons/Tabs [(23 February 2020)](https://github.com/OpenRCT2/OpenRCT2/issues/10827)  
-Highlight hovered object with scenery picker [(31 March 2020)](https://github.com/OpenRCT2/OpenRCT2/issues/11165)  
+## Interface
+Issue(s)                                                    | Plug-in | Name
+--------                                                    | ------- | ----
+[#11165](https://github.com/OpenRCT2/OpenRCT2/issues/11165) | No      | Highlight hovered object with scenery picker
+[#10827](https://github.com/OpenRCT2/OpenRCT2/issues/10827) | No      | RCT1 Theme Icons/Tabs
+[#10624](https://github.com/OpenRCT2/OpenRCT2/issues/10624) | No      | Pixel scaler info text
+[#10031](https://github.com/OpenRCT2/OpenRCT2/issues/10031) | No      | Display object filename when hovering over object in park
+[#9711](https://github.com/OpenRCT2/OpenRCT2/issues/9711)   | No      | *Make main view follow a person/vehicle by double-clicking center view button
+[#9133](https://github.com/OpenRCT2/OpenRCT2/issues/9133)   | No      | Pause/unpause the game while interface is hidden
+[#7897](https://github.com/OpenRCT2/OpenRCT2/issues/7897)   | No      | Manually saving the game closes all in-progress construction windows.
+[#7873](https://github.com/OpenRCT2/OpenRCT2/issues/7873)   | No      | Make weekly profit consistent with monthly profit in financial window
+[#7843](https://github.com/OpenRCT2/OpenRCT2/issues/7843)   | No      | Show keyboard shortcuts in menus and tooltips
+[#7761](https://github.com/OpenRCT2/OpenRCT2/issues/7761)   | No      | Add an "originally built" date to rides
+[#7682](https://github.com/OpenRCT2/OpenRCT2/issues/7682)   | No      | *Lock camera to vehicle in main window
+[#7599](https://github.com/OpenRCT2/OpenRCT2/issues/7599)   | No      | Show which elements are in the way while building
+[#7373](https://github.com/OpenRCT2/OpenRCT2/issues/7373)   | No      | Scale function should only scale GUI, not whole screen
+[#7015](https://github.com/OpenRCT2/OpenRCT2/issues/7015)   | No      | Add title sequence editor to Debug Tools dropdown
+[#6022](https://github.com/OpenRCT2/OpenRCT2/issues/6022)   | No      | Raise Track Designer ride limit
+[#5837](https://github.com/OpenRCT2/OpenRCT2/issues/5837)   | No      | Better typing windows
+[#5393](https://github.com/OpenRCT2/OpenRCT2/issues/5393)   | No      | Manage tooltip delays
+[#5340](https://github.com/OpenRCT2/OpenRCT2/issues/5340)   | No      | "Calling mechanic..." message for broken rides improvements
+[#5038](https://github.com/OpenRCT2/OpenRCT2/issues/5038)   | No      | Make money fields clickable in order to type input
+[#5033](https://github.com/OpenRCT2/OpenRCT2/issues/5033)   | No      | The default permission window is too easy to misclick
+[#3979](https://github.com/OpenRCT2/OpenRCT2/issues/3979)   | No      | Inconsistent drop-down lists
+[#3926](https://github.com/OpenRCT2/OpenRCT2/issues/3926)   | No      | Create hacks window and menu
+[#3736](https://github.com/OpenRCT2/OpenRCT2/issues/3736)   | No      | Inform people about translating in the 'Language' option
+[#3555](https://github.com/OpenRCT2/OpenRCT2/issues/3555)   | No      | Provide a notification when "disable clearance checks" is in effect
+[#3525](https://github.com/OpenRCT2/OpenRCT2/issues/3525)   | No      | Option to stop ride window popping up when a ride has crashed
+[#2981](https://github.com/OpenRCT2/OpenRCT2/issues/2981)   | No      | Pin windows to prevent closing
+[#2794](https://github.com/OpenRCT2/OpenRCT2/issues/2794)   | No      | Click on version hash to copy
+[#2565](https://github.com/OpenRCT2/OpenRCT2/issues/2565)   | No      | Change ride profit per hour to ride profit per month
+[#2533](https://github.com/OpenRCT2/OpenRCT2/issues/2533)   | No      | Allow scrolling in park graphs
+[#1228](https://github.com/OpenRCT2/OpenRCT2/issues/1228)   | No      | Allow changing text colour in custom themes
+[#622](https://github.com/OpenRCT2/OpenRCT2/issues/622)     | No      | Alternative locations for toolbars
 
-## Controls  
-Change track design height with SHIFT key [(16 September 2014)](https://github.com/OpenRCT2/OpenRCT2/issues/450)  
-Select multiple scenery objects for cluster placement [(18 June 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/1387)  
-Copy/paste scenery [(12 September 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/1926)  
-Click-drag path creation [(4 November 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/2198)  
-Up and down hotkeys for path construction [(1 December 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/2412)  
-Unable to buy land when not using money [(9 January 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/2674)  
-Ignore invisible/see-through objects during building [(17 January 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/2748)  
-Build scenery in a straight line [(19 January 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/2775)  
-Clear scenery, path, and terraform tools should use settings from last time they were opened [(10 February 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/2912)  
-Allow dragging to set patrol area [(15 February 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/2940)  
-Change object x to y [(17 February 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/2961)  
-***Plug-in:*** Automatically add path additions while building paths [(9 April 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/3269)  
-Change length and width of land tool independently [(30 April 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/3463)  
-Mask terrain for editing [(1 May 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/3466)  
-***Plug-in:*** Make vandalism [(8 May 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/3526)  
-Option to enable/disable 'same price throughout park' by default [(21 July 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/4148)  
-More natural camera dragging [(24 November 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/4826)  
-Allow tile inspector to raise multiple items [(31 January 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/5149)  
-Copy/paste multiple items in tile inspector [(19 February 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/5237)  
-Option to drag viewpoint by holding middle-button instead of right-button [(18 April 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/5388)  
-***Plug-in:*** Multiple path scenery objects on the same tile [(20 July 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/5958)  
-***Plug-in:*** Place objects on paths while press Ctrl [(27 August 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/6220)  
-Land leveling brush [(24 July 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/5997)  
-Allow keyboard combinations to work for placing paths [(19 January 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7057)  
-Allow selecting themes/tabs without automatically selecting the scenery in it [(2 April 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7372)  
-Track build hotkey should be enhanced for vertical track/helix curve [(4 May 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7489)  
-Height placement helpers when using shift/control keys [(28 May 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7575)  
-Build multiple tracked rides at once [(4 June 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7626)  
-***Plug-in:*** Scroll wheel input on cash-on-hand display increases or decreases loan amount [(4 July 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7757)  
-***Plug-in:*** Paint brush for coaster cars [(12 July 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7777)  
-***Plug-in:*** Improve save track with scenery experience [(13 July 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7778)  
-Tool to remove corrupt elements [(5 April 2019)](https://github.com/OpenRCT2/OpenRCT2/issues/9051)  
-Make scatter tool available for large scenery [(7 June 2019)](https://github.com/OpenRCT2/OpenRCT2/issues/9384)  
-Middle-click to rotate map [(18 August 2019)](https://github.com/OpenRCT2/OpenRCT2/issues/9900)  
-Make themed banners replace default queue banner [(18 December 2019)](https://github.com/OpenRCT2/OpenRCT2/issues/10393)  
-Quick-replace banners [(18 December 2019)](https://github.com/OpenRCT2/OpenRCT2/issues/10394)  
-Keep path objects when changing path type [(30 December 2019)](https://github.com/OpenRCT2/OpenRCT2/issues/10483)  
-Tile inspector function: copy tile [(4 February 2020)](https://github.com/OpenRCT2/OpenRCT2/issues/10658)  
-Select whether or not the scenery scatter tool places items on water [(23 February 2020)](https://github.com/OpenRCT2/OpenRCT2/issues/10825)  
-Height-restricted scenery scatter [(23 February 2020)](https://github.com/OpenRCT2/OpenRCT2/issues/10826)  
-Replace scenery mode [(27 March 2020)](https://github.com/OpenRCT2/OpenRCT2/issues/11093)  
-Circle Land Tool, etc. [(27 March 2020)](https://github.com/OpenRCT2/OpenRCT2/issues/11095)  
-Place multiple shops using hotkey [(28 March 2020)](https://github.com/OpenRCT2/OpenRCT2/issues/11115)  
-Quicksave/Quickload [(30 March 2020)](https://github.com/OpenRCT2/OpenRCT2/issues/11161)  
-***Plug-in:*** Peep vacuum (tool to delete peeps) [(9 April 2020)](https://github.com/OpenRCT2/OpenRCT2/issues/11253)  
-Scenery picker improvement regarding draw order (transparencies) [(13 April 2020)](https://github.com/OpenRCT2/OpenRCT2/issues/11288)  
+## Controls
+Issue(s)                                                    | Plug-in | Name
+--------                                                    | ------- | ----
+[#11288](https://github.com/OpenRCT2/OpenRCT2/issues/11288) | No      | Scenery picker improvement regarding draw order (transparencies)
+[#11253](https://github.com/OpenRCT2/OpenRCT2/issues/11253) | Yes     | Peep vacuum (tool to delete peeps)
+[#11161](https://github.com/OpenRCT2/OpenRCT2/issues/11161) | No      | Quicksave/Quickload
+[#11115](https://github.com/OpenRCT2/OpenRCT2/issues/11115) | No      | Place multiple shops using hotkey
+[#11095](https://github.com/OpenRCT2/OpenRCT2/issues/11095) | No      | Circle Land Tool, etc.
+[#11093](https://github.com/OpenRCT2/OpenRCT2/issues/11093) | No      | Replace scenery mode
+[#10826](https://github.com/OpenRCT2/OpenRCT2/issues/10826) | No      | Height-restricted scenery scatter
+[#10825](https://github.com/OpenRCT2/OpenRCT2/issues/10825) | No      | Select whether or not the scenery scatter tool places items on water
+[#10658](https://github.com/OpenRCT2/OpenRCT2/issues/10658) | No      | Tile inspector function: copy tile
+[#10483](https://github.com/OpenRCT2/OpenRCT2/issues/10483) | No      | Keep path objects when changing path type
+[#10394](https://github.com/OpenRCT2/OpenRCT2/issues/10394) | No      | Quick-replace banners
+[#10393](https://github.com/OpenRCT2/OpenRCT2/issues/10393) | No      | Make themed banners replace default queue banner
+[#9900](https://github.com/OpenRCT2/OpenRCT2/issues/9900)   | No      | Middle-click to rotate map
+[#9384](https://github.com/OpenRCT2/OpenRCT2/issues/9384)   | No      | Make scatter tool available for large scenery
+[#9051](https://github.com/OpenRCT2/OpenRCT2/issues/9051)   | No      | Tool to remove corrupt elements
+[#7778](https://github.com/OpenRCT2/OpenRCT2/issues/7778)   | Yes     | Improve save track with scenery experience
+[#7777](https://github.com/OpenRCT2/OpenRCT2/issues/7777)   | Yes     | Paint brush for coaster cars
+[#7757](https://github.com/OpenRCT2/OpenRCT2/issues/7757)   | Yes     | Scroll wheel input on cash-on-hand display increases or decreases loan amount
+[#7626](https://github.com/OpenRCT2/OpenRCT2/issues/7626)   | No      | Build multiple tracked rides at once
+[#7575](https://github.com/OpenRCT2/OpenRCT2/issues/7575)   | No      | Height placement helpers when using shift/control keys
+[#7489](https://github.com/OpenRCT2/OpenRCT2/issues/7489)   | No      | Track build hotkey should be enhanced for vertical track/helix curve
+[#7372](https://github.com/OpenRCT2/OpenRCT2/issues/7372)   | No      | Allow selecting themes/tabs without automatically selecting the scenery in it
+[#7057](https://github.com/OpenRCT2/OpenRCT2/issues/7057)   | No      | Allow keyboard combinations to work for placing paths
+[#5997](https://github.com/OpenRCT2/OpenRCT2/issues/5997)   | No      | Land leveling brush
+[#6220](https://github.com/OpenRCT2/OpenRCT2/issues/6220)   | Yes     | Place objects on paths while press Ctrl
+[#5958](https://github.com/OpenRCT2/OpenRCT2/issues/5958)   | Yes     | Multiple path scenery objects on the same tile
+[#5388](https://github.com/OpenRCT2/OpenRCT2/issues/5388)   | No      | Option to drag viewpoint by holding middle-button instead of right-button
+[#5237](https://github.com/OpenRCT2/OpenRCT2/issues/5237)   | No      | Copy/paste multiple items in tile inspector
+[#5149](https://github.com/OpenRCT2/OpenRCT2/issues/5149)   | No      | Allow tile inspector to raise multiple items
+[#4826](https://github.com/OpenRCT2/OpenRCT2/issues/4826)   | No      | More natural camera dragging
+[#4148](https://github.com/OpenRCT2/OpenRCT2/issues/4148)   | No      | Option to enable/disable 'same price throughout park' by default
+[#3526](https://github.com/OpenRCT2/OpenRCT2/issues/3526)   | Yes     | Make vandalism
+[#3466](https://github.com/OpenRCT2/OpenRCT2/issues/3466)   | No      | Mask terrain for editing
+[#3463](https://github.com/OpenRCT2/OpenRCT2/issues/3463)   | No      | Change length and width of land tool independently
+[#3269](https://github.com/OpenRCT2/OpenRCT2/issues/3269)   | Yes     | Automatically add path additions while building paths
+[#2961](https://github.com/OpenRCT2/OpenRCT2/issues/2961)   | No      | Change object x to y
+[#2940](https://github.com/OpenRCT2/OpenRCT2/issues/2940)   | No      | Allow dragging to set patrol area
+[#2912](https://github.com/OpenRCT2/OpenRCT2/issues/2912)   | No      | Clear scenery, path, and terraform tools should use settings from last time they were opened
+[#2775](https://github.com/OpenRCT2/OpenRCT2/issues/2775)   | No      | Build scenery in a straight line
+[#2748](https://github.com/OpenRCT2/OpenRCT2/issues/2748)   | No      | Ignore invisible/see-through objects during building
+[#2674](https://github.com/OpenRCT2/OpenRCT2/issues/2674)   | No      | Unable to buy land when not using money
+[#2412](https://github.com/OpenRCT2/OpenRCT2/issues/2412)   | No      | Up and down hotkeys for path construction
+[#2198](https://github.com/OpenRCT2/OpenRCT2/issues/2198)   | No      | Click-drag path creation
+[#1926](https://github.com/OpenRCT2/OpenRCT2/issues/1926)   | No      | Copy/paste scenery
+[#1387](https://github.com/OpenRCT2/OpenRCT2/issues/1387)   | No      | Select multiple scenery objects for cluster placement
+[#450](https://github.com/OpenRCT2/OpenRCT2/issues/450)     | No      | Change track design height with SHIFT key
 
-## Ride/shop options  
-Allow more than 31 trains per ride [(21 January 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/714)  
-Additional launched freefall mode [(17 June 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/1379)  
-Randomise shop item colour [(June 23, 2015](https://github.com/OpenRCT2/OpenRCT2/issues/1438), [Oct 29, 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/2154)  
-Change speed of powered rides [(17 August 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/1809)  
-Maximum rotations on ferris wheel is 3 [(2 November 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/2183)  
-Warn player if there is no free block section on ride open [(26 November 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/2380)  
-Chain lifts should work in both directions (shuttle mode) [(18 June 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/3901)  
-Backward vehicles [(1 November 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/4742)  
-Allow queue to enter ride entrance from the side [(28 December 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/4940)  
-Force Go Karts to use empty spots if necessary [(18 January 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/5089)  
-Trains without upstop wheels crash very easily on steep-up-to-slope-up [(19 July 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/5945)  
-***Plug-in:*** Remove Go-Karts' victory lap in race mode [(20 August 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/6206)  
-Allow multiple ORP sections if track has > 1 station [(23 August 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/6212)  
-Boosters should work in both directions [(12 October 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/6453)  
-***Plug-in:*** Set shop item colour as default throughout park [(24 October 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/6549) (and [29 October 2015](https://github.com/OpenRCT2/OpenRCT2/issues/2154)).
-Make multiple rides calculate test-data at the same time [(19 November 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/6703)  
-"Same price throughout park" box for all ride types [(6 March 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7234)  
-***Plug-in:*** Ride stats breakdown/itemization, virtual real-time testing, construction speedometer [(4 April 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7378)  
-Extend 'Enable all track pieces' to also include Twister RC pieces for the Vertical RC [(10 June 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7648)  
-Cannot continue building from track pieces raised 1 unit with tile inspector [(21 June 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7719)  
-Animated track pieces (tilt section, elevator lift hill) [(1 September 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7962)  
-When placing a track design with a hacked mode (or one that was allowed in RCT1 but not RCT2), it will change to the default [(16 October 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/8099)  
-Strange ride rating bonus for path in first slot [(26 October 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/8158)  
-Use boosters to change powered car speed [(12 December 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/8424)  
-'No entrance' option leaves a hole [(6 January 2019)](https://github.com/OpenRCT2/OpenRCT2/issues/8564)  
-***Plug-in:*** User-configurable default prices for rides and shops [(20 January 2019)](https://github.com/OpenRCT2/OpenRCT2/issues/8612)  
-Ability to raise/lower rides [(31 May 2019)](https://github.com/OpenRCT2/OpenRCT2/issues/9340)  
-Add cycle detection to ride ratings calculation [(3 January 2020)](https://github.com/OpenRCT2/OpenRCT2/issues/10508)  
-Randomize shop item colours when placing a new shop [(28 March 2020)](https://github.com/OpenRCT2/OpenRCT2/issues/11113)  
+## Ride/shop options
+Issue(s)                                                    | Plug-in | Name
+--------                                                    | ------- | ----
+[#11113](https://github.com/OpenRCT2/OpenRCT2/issues/11113) | No      | Randomize shop item colours when placing a new shop
+[#10508](https://github.com/OpenRCT2/OpenRCT2/issues/10508) | No      | Add cycle detection to ride ratings calculation
+[#9340](https://github.com/OpenRCT2/OpenRCT2/issues/9340)   | No      | Ability to raise/lower rides
+[#8612](https://github.com/OpenRCT2/OpenRCT2/issues/8612)   | Yes     | User-configurable default prices for rides and shops
+[#8564](https://github.com/OpenRCT2/OpenRCT2/issues/8564)   | No      | 'No entrance' option leaves a hole
+[#8424](https://github.com/OpenRCT2/OpenRCT2/issues/8424)   | No      | Use boosters to change powered car speed
+[#8158](https://github.com/OpenRCT2/OpenRCT2/issues/8158)   | No      | Strange ride rating bonus for path in first slot
+[#8099](https://github.com/OpenRCT2/OpenRCT2/issues/8099)   | No      | When placing a track design with a hacked mode (or one that was allowed in RCT1 but not RCT2), it will change to the default
+[#7962](https://github.com/OpenRCT2/OpenRCT2/issues/7962)   | No      | Animated track pieces (tilt section, elevator lift hill)
+[#7719](https://github.com/OpenRCT2/OpenRCT2/issues/7719)   | No      | Cannot continue building from track pieces raised 1 unit with tile inspector
+[#7648](https://github.com/OpenRCT2/OpenRCT2/issues/7648)   | No      | Extend 'Enable all track pieces' to also include Twister RC pieces for the Vertical RC
+[#7378](https://github.com/OpenRCT2/OpenRCT2/issues/7378)   | Yes     | Ride stats breakdown/itemization, virtual real-time testing, construction speedometer
+[#7234](https://github.com/OpenRCT2/OpenRCT2/issues/7234)   | No      | "Same price throughout park" box for all ride types
+[#6703](https://github.com/OpenRCT2/OpenRCT2/issues/6703)   | No      | Make multiple rides calculate test-data at the same time
+[#6549](https://github.com/OpenRCT2/OpenRCT2/issues/6549) [#2154](https://github.com/OpenRCT2/OpenRCT2/issues/2154) | Yes | Set shop item colour as default throughout park
+[#6453](https://github.com/OpenRCT2/OpenRCT2/issues/6453)   | No      | Boosters should work in both directions
+[#6212](https://github.com/OpenRCT2/OpenRCT2/issues/6212)   | No      | Allow multiple ORP sections if track has > 1 station
+[#6206](https://github.com/OpenRCT2/OpenRCT2/issues/6206)   | Yes     | Remove Go-Karts' victory lap in race mode
+[#5945](https://github.com/OpenRCT2/OpenRCT2/issues/5945)   | No      | Trains without upstop wheels crash very easily on steep-up-to-slope-up
+[#5089](https://github.com/OpenRCT2/OpenRCT2/issues/5089)   | No      | Force Go Karts to use empty spots if necessary
+[#4940](https://github.com/OpenRCT2/OpenRCT2/issues/4940)   | No      | Allow queue to enter ride entrance from the side
+[#4742](https://github.com/OpenRCT2/OpenRCT2/issues/4742)   | No      | Backward vehicles
+[#3901](https://github.com/OpenRCT2/OpenRCT2/issues/3901)   | No      | Chain lifts should work in both directions (shuttle mode)
+[#2380](https://github.com/OpenRCT2/OpenRCT2/issues/2380)   | No      | Warn player if there is no free block section on ride open
+[#2183](https://github.com/OpenRCT2/OpenRCT2/issues/2183)   | No      | Maximum rotations on ferris wheel is 3
+[#1809](https://github.com/OpenRCT2/OpenRCT2/issues/1809)   | No      | Change speed of powered rides
+[#2154](https://github.com/OpenRCT2/OpenRCT2/issues/2154)   | No      | Randomise shop item colour
+[#1379](https://github.com/OpenRCT2/OpenRCT2/issues/1379)   | No      | Additional launched freefall mode
+[#714](https://github.com/OpenRCT2/OpenRCT2/issues/714)     | No      | Allow more than 31 trains per ride
 
-## Staff/guest behavior/options  
-Allow more specific staff patrol area [(12 January 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/681)  
-More advanced options for staff [(24 June 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/1451)  
-Make guests AI find the First Aid Room more frequently than sitting on a bench [(23 September 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/1959)  
-Prevent staff from entering queues [(2 October 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/1999)  
-Closing and reopening a ride causes every peep to leave the queue [(11 February 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/2916)  
-Allow peeps to walk on construction rights ground [(20 April 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/3357)  
-Changing staff skins [(9 May 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/3545)  
-General improvements for setting patrol area [(7 March 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/5283)  
-"Show 'real' names of staff" [(10 June 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/5577)  
-***Plug-in:*** Change guest's clothes colours [(7 July 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/5827)  
-Pre-selectable orders for Handyman/Mechanic [(8 March 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7242)  
-Peeps should pathfind through transport rides [(4 July 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7758)  
-Copy patrol areas from one worker to another [(6 July 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7762)  
-No-Entry banners for staff [(21 July 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7805)  
-Reuse already assigned mechanic when calling one for a breakdown [(10 November 2019)](https://github.com/OpenRCT2/OpenRCT2/issues/10215)  
-***Plug-in:*** Handymen can create scenery [(28 March 2020)](https://github.com/OpenRCT2/OpenRCT2/issues/11119)
-Change individual staff colour
+## Staff/guest behavior/options
+Issue(s)                                                    | Plug-in | Name
+--------                                                    | ------- | ----
+[#11119](https://github.com/OpenRCT2/OpenRCT2/issues/11119) | Yes     | Handymen can create scenery
+[#10215](https://github.com/OpenRCT2/OpenRCT2/issues/10215) | No      | Reuse already assigned mechanic when calling one for a breakdown
+[#7805](https://github.com/OpenRCT2/OpenRCT2/issues/7805)   | No      | No-Entry banners for staff
+[#7762](https://github.com/OpenRCT2/OpenRCT2/issues/7762)   | No      | Copy patrol areas from one worker to another
+[#7758](https://github.com/OpenRCT2/OpenRCT2/issues/7758)   | No      | Peeps should pathfind through transport rides
+[#7242](https://github.com/OpenRCT2/OpenRCT2/issues/7242)   | No      | Pre-selectable orders for Handyman/Mechanic
+[#5827](https://github.com/OpenRCT2/OpenRCT2/issues/5827)   | Yes     | Change guest's clothes colours
+[#5577](https://github.com/OpenRCT2/OpenRCT2/issues/5577)   | No      | "Show 'real' names of staff"
+[#5283](https://github.com/OpenRCT2/OpenRCT2/issues/5283)   | No      | General improvements for setting patrol area
+[#3545](https://github.com/OpenRCT2/OpenRCT2/issues/3545)   | No      | Changing staff skins
+[#3357](https://github.com/OpenRCT2/OpenRCT2/issues/3357)   | No      | Allow peeps to walk on construction rights ground
+[#2916](https://github.com/OpenRCT2/OpenRCT2/issues/2916)   | No      | Closing and reopening a ride causes every peep to leave the queue
+[#1999](https://github.com/OpenRCT2/OpenRCT2/issues/1999)   | No      | Prevent staff from entering queues
+[#1959](https://github.com/OpenRCT2/OpenRCT2/issues/1959)   | No      | Make guests AI find the First Aid Room more frequently than sitting on a bench
+[#1318](https://github.com/OpenRCT2/OpenRCT2/issues/1318)   | No      | Change individual staff colour
+[#1451](https://github.com/OpenRCT2/OpenRCT2/issues/1451)   | No      | More advanced options for staff
+[#681](https://github.com/OpenRCT2/OpenRCT2/issues/681)     | No      | Allow more specific staff patrol area
 
-## Scenarios  
-Ideas concerning scenario selection [(18 March 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/3143)  
-Preview thumbnail for new scenario screen [(31 March 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/3207)  
-Scenario indexes for custom scenarios [(1 November 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/4739)  
-Random available rides like in RCT1 [(5 January 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/4999)  
-Custom tabs in scenario selection [(18 February 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/5235)  
-***Plug-in:*** Allow setting the maximum build height (tree-height) [(6 February 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7133)  
-Limit number of guests in park [(8 February 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7151)  
-Increase the maximum parameters for park goals [(20 May 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7546)  
-***Plug-in:*** Persistent scenario savegames [(7 August 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7860)  
-Scenario Editor modifications [(1 August 2019)](https://github.com/OpenRCT2/OpenRCT2/issues/9700)  
-Better "harder park rating" [(18 February 2020)](https://github.com/OpenRCT2/OpenRCT2/issues/10732)  
-More detailed scenario guest options [(28 March 2020)](https://github.com/OpenRCT2/OpenRCT2/issues/11116)  
-More granular pass/fail conditions [(28 March 2020)](https://github.com/OpenRCT2/OpenRCT2/issues/11117)  
-Options to change all base costs [(28 March 2020)](https://github.com/OpenRCT2/OpenRCT2/issues/11120)  
+## Scenarios
+Issue(s)                                                    | Plug-in | Name
+--------                                                    | ------- | ----
+[#11120](https://github.com/OpenRCT2/OpenRCT2/issues/11120) | No      | Options to change all base costs
+[#11117](https://github.com/OpenRCT2/OpenRCT2/issues/11117) | No      | More granular pass/fail conditions
+[#11116](https://github.com/OpenRCT2/OpenRCT2/issues/11116) | No      | More detailed scenario guest options
+[#10732](https://github.com/OpenRCT2/OpenRCT2/issues/10732) | No      | Better "harder park rating"
+[#9700](https://github.com/OpenRCT2/OpenRCT2/issues/9700)   | No      | Scenario Editor modifications
+[#7860](https://github.com/OpenRCT2/OpenRCT2/issues/7860)   | Yes     | Persistent scenario savegames
+[#7546](https://github.com/OpenRCT2/OpenRCT2/issues/7546)   | No      | Increase the maximum parameters for park goals
+[#7151](https://github.com/OpenRCT2/OpenRCT2/issues/7151)   | No      | Limit number of guests in park
+[#7133](https://github.com/OpenRCT2/OpenRCT2/issues/7133)   | Yes     | Allow setting the maximum build height (tree-height)
+[#5235](https://github.com/OpenRCT2/OpenRCT2/issues/5235)   | No      | Custom tabs in scenario selection
+[#4999](https://github.com/OpenRCT2/OpenRCT2/issues/4999)   | No      | Random available rides like in RCT1
+[#4739](https://github.com/OpenRCT2/OpenRCT2/issues/4739)   | No      | Scenario indexes for custom scenarios
+[#3207](https://github.com/OpenRCT2/OpenRCT2/issues/3207)   | No      | Preview thumbnail for new scenario screen
+[#3143](https://github.com/OpenRCT2/OpenRCT2/issues/3143)   | No      | Ideas concerning scenario selection
 
-## Objects  
-Paths should be decoupled from their railings [(8 November 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/2253)  
-Allow disabling auto-import of custom objects when loading save [(21 August 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7925)  
-Add notification of excluded WWTT objects [(28 September 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/8031)  
-    
-## Misc. features  
-Larger variety of Rollercoaster screams [(15 August 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/1787)  
-List of useful features/enhancements for future releases [(17 August 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/1808)  
-Start new sandbox game [(5 November 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/2214)  
-Option to make the time longer [(17 February 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/2962)  
-Different advertising for different 'guest intensities' (Like in RCT3) [(21 May 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/3689)  
-Add support for loading any scenario in title sequences [(2 June 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/3800)  
-Tracked ride converter [(22 June 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/3935)  
-***Plug-in:*** Time-lapse mode [(24 July 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/4170)  
-***Plug-in:*** Achievements [(30 August 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/4355)  
-***Plug-in:*** Stopwatch with pause function [(29 September 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/4498)  
-Display text in title sequences [(29 September 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/4500)  
-***Plug-in:*** Add Twitch alternative: YouTube Gaming [(9 October 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/4570)  
-Allow maps bigger than 254x254 [(28 December 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/4933)  
-Twitch integration enhancements [(4 July 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/5782)  
-***Plug-in:*** Unlock things by purchasing land/construction rights they are built on [(20 July 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/5957)  
-Map generators should list and allow input of seeds [(25 September 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/6302)  
-Fountains and Signs Not Paused in Convert Save to Scenario [(30 September 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/6336)  
-***Plug-in:*** Console command to remove all entrances [(20 October 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/6527)  
-Adding scenery and paths to Track Designer [(18 December 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/6844)  
-Subscribe to title sequences hosted on the internet [(2 January 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/6911)  
-'Move to' when editing location command in title sequence editor [(2 January 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/6912)  
-Output used DATs [(4 January 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/6931)  
-***Plug-in:*** Exploding balloons and ducks [(6 March 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7237)  
-***Plug-in:*** Count tiles above certain height [(13 March 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7272)  
-Save colours with opacity channel [(19 March 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7319)  
-More music options [(11 June 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7660)  
-loading a ride with scenery doesn't load associated object files into scenerio or "map" [(13 June 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7671)  
-Limit how much music is being played at the same time. [(27 August 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7939)  
-***Plug-in:*** Automatically purchase land [(27 December 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/8534)  
-***Plug-in:*** New easter egg name: Rambo [(20 January 2019)](https://github.com/OpenRCT2/OpenRCT2/issues/8616)  
-ZIP file opening [(13 September 2019)](https://github.com/OpenRCT2/OpenRCT2/issues/9983)  
-Horizontal Clipping > SV6 output [(4 February 2020)](https://github.com/OpenRCT2/OpenRCT2/issues/10656)  
-Add the ability to load loose (unpacked) sound files [(2 March 2020)](https://github.com/OpenRCT2/OpenRCT2/issues/10860)  
-No-entry sign default to "no entry" [(28 March 2020)](https://github.com/OpenRCT2/OpenRCT2/issues/11114)  
+## Objects
+Issue(s)                                                  | Plug-in | Name
+--------                                                  | ------- | ----
+[#8031](https://github.com/OpenRCT2/OpenRCT2/issues/8031) | No      | Add notification of excluded WWTT objects
+[#7925](https://github.com/OpenRCT2/OpenRCT2/issues/7925) | No      | Allow disabling auto-import of custom objects when loading save
+[#2253](https://github.com/OpenRCT2/OpenRCT2/issues/2253) | No      | Paths should be decoupled from their railings
 
-## Touch/Android  
-Touchscreen compability [(20 October 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/2091)  
-Add setup activity page to Android [(13 July 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/5883)  
-Improving the touchscreen support on windows (map scrolling) [(8 July 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/4014)  
-Better touchpad integration [(8 August 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/6140)  
-Touchscreen controls on Android [(10 August 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/6146)  
-Implement SHIFT key alternative [(18 March 2020)](https://github.com/OpenRCT2/OpenRCT2/issues/10964)  
-    
-## Multiplayer  
-Nickname/description for manually added multiplayer servers [(5 October 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/2032)  
-Server commands [(20 November 2015)](https://github.com/OpenRCT2/OpenRCT2/issues/2351)  
-Add UPnP support [(6 January 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/2661)  
-Add ban IP feature / action log for players / setting password during game [(7 January 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/2667)  
-Post chat message when the group of a player has been changed [(26 January 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/2816)  
-Command to save game on a server [(1 February 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/2854)  
-Clickable links in chat [(2 February 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/2868)  
-***Plug-in:*** Commands to control twitch avatars [(7 February 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/2896)  
-Multiplayer suggestions [(8 February 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/2897)  
-Keep chat up / open a chat window [(27 February 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/3023)  
-Flags of server region on server/player list. [(8 March 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/3116)  
-Incorporate OpenRCT2 login system [(21 March 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/3155)  
-Custom kick message [(5 April 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/3248)  
-Multiplayer map marking [(11 April 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/3285)  
-'Rcon Password support' - join instantly as a host for a server! (or another specific group) [(26 April 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/3430)  
-Make disable clearance checks a local setting [(17 May 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/3641)  
-Reserved player slots [(29 May 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/3772)  
-RCON console / server commands [(30 May 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/3774)  
-Additional options for hash system [(14 June 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/3878)  
-New permission - open/close all rides [(23 June 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/3938)  
-Audit log / permission to modify/delete users' own creations only [(4 July 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/3986)  
-Start server with cheats enabled [(8 July 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/4005)  
-Cheats stay enabled over multiple games (even after joining multiplayer) [(10 July 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/4045)  
-"Greeting" Window for admin's comments when user connects to server [(30 July 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/4193)  
-Owner rights on placed down coasters/scenery/etc [(7 October 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/4550)  
-Scrolling chat [(5 November 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/4754)  
-(Headless) (Windows) Terminating server does not save the game [(8 December 2016)](https://github.com/OpenRCT2/OpenRCT2/issues/4860)  
-Server side settings [(13 February 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/5215)  
-Better "Permission Denied" display [(5 March 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/5277)  
-Default Group List [(17 July 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/5927)  
-Info log of a player to display what the person last actions were and when. [(12 August 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/6161)  
-"Control guest" feature [(25 September 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/6304)  
-Extend the "money effect" with "player name effect" for multiplayer [(18 December 2017)](https://github.com/OpenRCT2/OpenRCT2/issues/6849)  
-Console commands do not sync across multiplayer [(15 April 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7417)  
-Allow users/groups/permission commands from the console [(15 June 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7698)  
-More granular permissions [(9 August 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/7866)  
-Wiki: clarification of groups.json [(18 October 2018)](https://github.com/OpenRCT2/OpenRCT2/issues/8111)  
-Separate track design permission [(16 December 2019)](https://github.com/OpenRCT2/OpenRCT2/issues/10388)
+## Misc. features
+Issue(s)                                                    | Plug-in | Name
+--------                                                    | ------- | ----
+[#11114](https://github.com/OpenRCT2/OpenRCT2/issues/11114) | No      | No-entry sign default to "no entry"
+[#10860](https://github.com/OpenRCT2/OpenRCT2/issues/10860) | No      | Add the ability to load loose (unpacked) sound files
+[#10656](https://github.com/OpenRCT2/OpenRCT2/issues/10656) | No      | Horizontal Clipping > SV6 output
+[#9983](https://github.com/OpenRCT2/OpenRCT2/issues/9983)   | No      | ZIP file opening
+[#8616](https://github.com/OpenRCT2/OpenRCT2/issues/8616)   | Yes     | New easter egg name: Rambo
+[#8534](https://github.com/OpenRCT2/OpenRCT2/issues/8534)   | Yes     | Automatically purchase land
+[#7939](https://github.com/OpenRCT2/OpenRCT2/issues/7939)   | No      | Limit how much music is being played at the same time.
+[#7671](https://github.com/OpenRCT2/OpenRCT2/issues/7671)   | No      | loading a ride with scenery doesn't load associated object files into scenerio or "map"
+[#7660](https://github.com/OpenRCT2/OpenRCT2/issues/7660)   | No      | More music options
+[#7319](https://github.com/OpenRCT2/OpenRCT2/issues/7319)   | No      | Save colours with opacity channel
+[#7272](https://github.com/OpenRCT2/OpenRCT2/issues/7272)   | Yes     | Count tiles above certain height
+[#7237](https://github.com/OpenRCT2/OpenRCT2/issues/7237)   | Yes     | Exploding balloons and ducks
+[#6931](https://github.com/OpenRCT2/OpenRCT2/issues/6931)   | No      | Output used DATs
+[#6912](https://github.com/OpenRCT2/OpenRCT2/issues/6912)   | No      | 'Move to' when editing location command in title sequence editor
+[#6911](https://github.com/OpenRCT2/OpenRCT2/issues/6911)   | No      | Subscribe to title sequences hosted on the internet
+[#6844](https://github.com/OpenRCT2/OpenRCT2/issues/6844)   | No      | Adding scenery and paths to Track Designer
+[#6527](https://github.com/OpenRCT2/OpenRCT2/issues/6527)   | Yes     | Console command to remove all entrances
+[#6336](https://github.com/OpenRCT2/OpenRCT2/issues/6336)   | No      | Fountains and Signs Not Paused in Convert Save to Scenario
+[#6302](https://github.com/OpenRCT2/OpenRCT2/issues/6302)   | No      | Map generators should list and allow input of seeds
+[#5957](https://github.com/OpenRCT2/OpenRCT2/issues/5957)   | Yes     | Unlock things by purchasing land/construction rights they are built on
+[#5782](https://github.com/OpenRCT2/OpenRCT2/issues/5782)   | No      | Twitch integration enhancements
+[#4933](https://github.com/OpenRCT2/OpenRCT2/issues/4933)   | No      | Allow maps bigger than 254x254
+[#4570](https://github.com/OpenRCT2/OpenRCT2/issues/4570)   | Yes     | Add Twitch alternative: YouTube Gaming
+[#4500](https://github.com/OpenRCT2/OpenRCT2/issues/4500)   | No      | Display text in title sequences
+[#4498](https://github.com/OpenRCT2/OpenRCT2/issues/4498)   | Yes     | Stopwatch with pause function
+[#4355](https://github.com/OpenRCT2/OpenRCT2/issues/4355)   | Yes     | Achievements
+[#4170](https://github.com/OpenRCT2/OpenRCT2/issues/4170)   | Yes     | Time-lapse mode
+[#3935](https://github.com/OpenRCT2/OpenRCT2/issues/3935)   | No      | Tracked ride converter
+[#3800](https://github.com/OpenRCT2/OpenRCT2/issues/3800)   | No      | Add support for loading any scenario in title sequences
+[#3689](https://github.com/OpenRCT2/OpenRCT2/issues/3689)   | No      | Different advertising for different 'guest intensities' (Like in RCT3)
+[#2962](https://github.com/OpenRCT2/OpenRCT2/issues/2962)   | No      | Option to make the time longer
+[#2214](https://github.com/OpenRCT2/OpenRCT2/issues/2214)   | No      | Start new sandbox game
+[#1808](https://github.com/OpenRCT2/OpenRCT2/issues/1808)   | No      | List of useful features/enhancements for future releases
+[#1787](https://github.com/OpenRCT2/OpenRCT2/issues/1787)   | No      | Larger variety of Rollercoaster screams
+
+## Touch/Android
+Issue(s)                                                    | Plug-in | Name
+--------                                                    | ------- | ----
+[#10964](https://github.com/OpenRCT2/OpenRCT2/issues/10964) | No      | Implement SHIFT key alternative
+[#6146](https://github.com/OpenRCT2/OpenRCT2/issues/6146)   | No      | Touchscreen controls on Android
+[#6140](https://github.com/OpenRCT2/OpenRCT2/issues/6140)   | No      | Better touchpad integration
+[#5883](https://github.com/OpenRCT2/OpenRCT2/issues/5883)   | No      | Add setup activity page to Android
+[#4014](https://github.com/OpenRCT2/OpenRCT2/issues/4014)   | No      | Improving the touchscreen support on windows (map scrolling)
+[#2091](https://github.com/OpenRCT2/OpenRCT2/issues/2091)   | No      | Touchscreen compability
+
+## Multiplayer
+Issue(s)                                                    | Plug-in | Name
+--------                                                    | ------- | ----
+[#10388](https://github.com/OpenRCT2/OpenRCT2/issues/10388) | No      | Separate track design permission
+[#8111](https://github.com/OpenRCT2/OpenRCT2/issues/8111)   | No      | Wiki: clarification of groups.json
+[#7866](https://github.com/OpenRCT2/OpenRCT2/issues/7866)   | No      | More granular permissions
+[#7698](https://github.com/OpenRCT2/OpenRCT2/issues/7698)   | No      | Allow users/groups/permission commands from the console
+[#7417](https://github.com/OpenRCT2/OpenRCT2/issues/7417)   | No      | Console commands do not sync across multiplayer
+[#6849](https://github.com/OpenRCT2/OpenRCT2/issues/6849)   | No      | Extend the "money effect" with "player name effect" for multiplayer
+[#6304](https://github.com/OpenRCT2/OpenRCT2/issues/6304)   | No      | "Control guest" feature
+[#6161](https://github.com/OpenRCT2/OpenRCT2/issues/6161)   | No      | Info log of a player to display what the person last actions were and when.
+[#5927](https://github.com/OpenRCT2/OpenRCT2/issues/5927)   | No      | Default Group List
+[#5277](https://github.com/OpenRCT2/OpenRCT2/issues/5277)   | No      | Better "Permission Denied" display
+[#5215](https://github.com/OpenRCT2/OpenRCT2/issues/5215)   | No      | Server side settings
+[#4860](https://github.com/OpenRCT2/OpenRCT2/issues/4860)   | No      | (Headless) (Windows) Terminating server does not save the game
+[#4754](https://github.com/OpenRCT2/OpenRCT2/issues/4754)   | No      | Scrolling chat
+[#4550](https://github.com/OpenRCT2/OpenRCT2/issues/4550)   | No      | Owner rights on placed down coasters/scenery/etc
+[#4193](https://github.com/OpenRCT2/OpenRCT2/issues/4193)   | No      | "Greeting" Window for admin's comments when user connects to server
+[#4045](https://github.com/OpenRCT2/OpenRCT2/issues/4045)   | No      | Cheats stay enabled over multiple games (even after joining multiplayer)
+[#4005](https://github.com/OpenRCT2/OpenRCT2/issues/4005)   | No      | Start server with cheats enabled
+[#3986](https://github.com/OpenRCT2/OpenRCT2/issues/3986)   | No      | Audit log / permission to modify/delete users' own creations only
+[#3938](https://github.com/OpenRCT2/OpenRCT2/issues/3938)   | No      | New permission - open/close all rides
+[#3878](https://github.com/OpenRCT2/OpenRCT2/issues/3878)   | No      | Additional options for hash system
+[#3774](https://github.com/OpenRCT2/OpenRCT2/issues/3774)   | No      | RCON console / server commands
+[#3772](https://github.com/OpenRCT2/OpenRCT2/issues/3772)   | No      | Reserved player slots
+[#3641](https://github.com/OpenRCT2/OpenRCT2/issues/3641)   | No      | Make disable clearance checks a local setting
+[#3430](https://github.com/OpenRCT2/OpenRCT2/issues/3430)   | No      | 'Rcon Password support' - join instantly as a host for a server (or another specific group)
+[#3285](https://github.com/OpenRCT2/OpenRCT2/issues/3285)   | No      | Multiplayer map marking
+[#3248](https://github.com/OpenRCT2/OpenRCT2/issues/3248)   | No      | Custom kick message
+[#3155](https://github.com/OpenRCT2/OpenRCT2/issues/3155)   | No      | Incorporate OpenRCT2 login system
+[#3116](https://github.com/OpenRCT2/OpenRCT2/issues/3116)   | No      | Flags of server region on server/player list.
+[#3023](https://github.com/OpenRCT2/OpenRCT2/issues/3023)   | No      | Keep chat up / open a chat window
+[#2897](https://github.com/OpenRCT2/OpenRCT2/issues/2897)   | No      | Multiplayer suggestions
+[#2896](https://github.com/OpenRCT2/OpenRCT2/issues/2896)   | Yes     | Commands to control twitch avatars
+[#2868](https://github.com/OpenRCT2/OpenRCT2/issues/2868)   | No      | Clickable links in chat
+[#2854](https://github.com/OpenRCT2/OpenRCT2/issues/2854)   | No      | Command to save game on a server
+[#2816](https://github.com/OpenRCT2/OpenRCT2/issues/2816)   | No      | Post chat message when the group of a player has been changed
+[#2667](https://github.com/OpenRCT2/OpenRCT2/issues/2667)   | No      | Add ban IP feature / action log for players / setting password during game
+[#2661](https://github.com/OpenRCT2/OpenRCT2/issues/2661)   | No      | Add UPnP support
+[#2351](https://github.com/OpenRCT2/OpenRCT2/issues/2351)   | No      | Server commands
+[#2032](https://github.com/OpenRCT2/OpenRCT2/issues/2032)   | No      | Nickname/description for manually added multiplayer servers
