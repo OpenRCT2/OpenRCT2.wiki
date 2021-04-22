@@ -29,21 +29,21 @@ If you place those files in the OpenRCT2 folder, it should automatically detect 
 
 ## How to retrieve
 The method to retrieve the files varies, as it depends on your operating system (Windows, OS X and various Linux distributions are supported) and your RCT2 media.
-* Disk version
-* [GOG version](https://www.gog.com/game/rollercoaster_tycoon_2)
-* [Steam version](https://store.steampowered.com/app/285330/)
-* Existing install
-* Mini game (follow these instructions if you don't own RCT2)
+  * Disk version
+  * [GOG version](https://www.gog.com/game/rollercoaster_tycoon_2)
+  * [Steam version](https://store.steampowered.com/app/285330/)
+  * Existing install
+  * Mini game (follow these instructions if you don't own RCT2)
 
 ### Disc version
 On Windows, the easiest way is to install RollerCoaster Tycoon 2 and simply point OpenRCT2 to the install directory. On Linux (and possibly macOS?), copy the file `data2.cab` from the CD to a place where you want to extract the files. Then you can use a tool called `unshield` like this:
-
-```unshield -d extracted/ x data2.cab```
-
-If unshield throws a `Failed to open data2.cab as an InstallShield Cabinet File`, try 
-
-```unshield -d extracted/ x data1.hdr``` 
-
+```
+unshield -d extracted/ x data2.cab
+```
+If unshield throws a `Failed to open data2.cab as an InstallShield Cabinet File`, try
+```
+unshield -d extracted/ x data1.hdr
+```
 instead.
 
 This will create a directory "extracted", in which you'll find another directory called "Default_File_Group". That directory contains all the required files.
@@ -61,8 +61,8 @@ But since the Mini Game does contain all of the music, you can neatly complement
 
 #### Obtaining the Mini Game
 It can be obtained at no cost from some game sites or one of the following links:
-* [Archive.org mirror](https://archive.org/download/RollerCoasterTycoon2Demos/RCT2_Demo.exe),
-* [Download Free Games mirror](https://www.download-free-games.com/dl/rollercoaster_tycoon2).
+* [Archive.org mirror](https://archive.org/download/RollerCoasterTycoon2Demos/RCT2_Demo.exe)
+* [Download Free Games mirror](https://www.download-free-games.com/dl/rollercoaster_tycoon2)
 
 #### Using the assets
 1. Install RCT Classic and the RCT2 Mini Game.
