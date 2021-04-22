@@ -40,7 +40,7 @@ Ensure that you do not work on something that someone else is already working on
 * [[Replay system]]
 
 ### Contributing
-See a step-by-step guide on [How to Contribute](https://github.com/OpenRCT2/OpenRCT2/wiki/How-To-Contribute), or skip to a relevant section below.
+See a step-by-step guide on [[How to Contribute]], or skip to a relevant section below.
 
 #### General information for contributors
 * [[Coding style]]
