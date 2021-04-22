@@ -47,8 +47,8 @@
 * Screenshot format is now PNG and file names now contain the park name.
 * Ability to take screenshots of the entire map.
 * Change game speed via toolbar.
-* Random [[map generation]] available in scenario editor (accessible via the view menu). 
-* Auto-saving (frequency adjustable). 
+* Random [[map generation]] available in scenario editor (accessible via the view menu).
+* Auto-saving (frequency adjustable).
 * Ability to open extra viewports.
 * Built-in Twitch integration (chat driven interactions).
 * In-game [[Console]], for advanced features like:
