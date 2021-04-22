@@ -13,7 +13,7 @@ where clamp(-2.5,max_negative_g,0) indicates that negative gs below 2.5 will not
 * For lateral Gs above 2.8, a value of 3.75 is added to the intensity, and 2 is added to the nausea.
 * If the lateral Gs also exceed 3.1, the excitement rating is halved, and a further 8.5 is added to the intensity, and 4 is added to the nausea.
 
-All three values are then multiplied by a constant which depends on the type of ride. 
+All three values are then multiplied by a constant which depends on the type of ride.
 
 Therefore, there is a large penalty for excessive lateral Gs, while there is no direct penalty for excessive positive or negative Gs (however, they can raise your intensity, which you may then be penalized for).
 
