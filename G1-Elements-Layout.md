@@ -3,7 +3,7 @@ A G1 element is typically a sprite. It is basically an image.
 There would appear to be two image formats that the G1 element can be.
 
 ## RLE Compressed G1 Element
-Run length encoded element. 
+Run length encoded element.
 
 The first y words are offsets to the corresponding y line. You use this to jump to the correct line if you do not require info from the first line.
 
