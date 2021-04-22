@@ -15,7 +15,7 @@ This page documents OpenRCT2's built-in tool for importing and exporting of spri
 * `openrct2 sprite build \<sprite file> \<json path> [silent]`
   * Creates a new sprite file and uses the supplied JSON file to add sprites. This also accepts the modes as described in **append**.
 
-    Every time the game is compiled, the images in \resources\g2\ will get added in this way automatically. It should be noted that if an image already uses the OpenRCT2 colour palette, none of the modes will change the output. Therefore, if the result of dithering is not to your liking, you can add your own custom image and still use dithering with this command for the other images. To learn how to do dithering yourself, see [dithering images](../wiki/Dithering-Images). If *silent* is not used, the added sprites will be displayed.
+    Every time the game is compiled, the images in \resources\g2\ will get added in this way automatically. It should be noted that if an image already uses the OpenRCT2 colour palette, none of the modes will change the output. Therefore, if the result of dithering is not to your liking, you can add your own custom image and still use dithering with this command for the other images. To learn how to do dithering yourself, see [[dithering images]]. If *silent* is not used, the added sprites will be displayed.
 * `openrct2 sprite export \<sprite file> \<sprite index> \<image to create>`
   * Exports the sprite at the specified location in the sprite file to the image location.
 * `openrct2 sprite exportall \<sprite file name> \<image directory>`
