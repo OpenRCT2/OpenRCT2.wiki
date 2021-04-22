@@ -83,7 +83,7 @@ Index | Object Type
     * [ ] Prohibit walls
     * [ ] Has secondary colour
     * [ ] No supports
-    * [ ] SMALL_SCENERY_FLAG_VISIBLE_WHEN_ZOOMED 
+    * [ ] SMALL_SCENERY_FLAG_VISIBLE_WHEN_ZOOMED
     * [ ] SMALL_SCENERY_FLAG_COG
     * [ ] Allow supports above
     * [ ] SMALL_SCENERY_FLAG_HALF_SPACE
