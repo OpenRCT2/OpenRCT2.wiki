@@ -1,5 +1,5 @@
 # TD6 files
-The TD6 file format is well documented in the [Tycoon Technical Depot][td6]. 
+The TD6 file format is well documented in the [Tycoon Technical Depot][td6].
 
 ### Checksums
 TD6 files are stored using the Run Length Encoding format described in Tycoon Technical Depot. The checksum uses the same format as described [here][checksum].
