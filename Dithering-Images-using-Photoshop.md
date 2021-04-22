@@ -1,4 +1,4 @@
-This guide will show how to dither images using Photoshop. For more information about dithering in general, see [Dithering Images](https://github.com/OpenRCT2/OpenRCT2/wiki/Dithering-Images).
+This guide will show how to dither images using Photoshop. For more information about dithering in general, see [[Dithering Images]].
 
 ### Requirements:
 * Photoshop (the previewed version is CS6)
