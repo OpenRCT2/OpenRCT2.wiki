@@ -23,7 +23,7 @@ Once all errors have been fixed we can start building:
 ```bash
 make -j$(sysctl -n hw.availcpu) install
 ```
-Now, before executing the game, link the just installed openrct2 data folder to the current directory to help `openrct2` find it. Then run the game. 
+Now, before executing the game, link the just installed openrct2 data folder to the current directory to help `openrct2` find it. Then run the game.
 ```bash
 ln -s ./install/share/openrct2 data
 ./openrct2
