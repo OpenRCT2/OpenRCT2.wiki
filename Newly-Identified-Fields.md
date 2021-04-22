@@ -1,16 +1,13 @@
-**This is no longer maintained.**
+# This is no longer maintained.
 
-The following is a list of fields and addresses whose meaning has been identified but are not yet named in the code base. These values are collected here to be committed in regular batches. 
+The following is a list of fields and addresses whose meaning has been identified but are not yet named in the code base. These values are collected here to be committed in regular batches.
 
 ***
 ## New things
-
 * The last two bytes in the `rct_peep_thought` struct contain a time counter for each thought
 * Peep C4 has something to do with making peep go to locations. If set to 0 they all head to your first ride.
-
 * Ride variables:
   * var_124 and var_126 keep track of customers per hour in some way. Possibly historical data?
-
 * Window variables:
   * var_48E seems to be taking care of tab icon animations.
   * var_492 is taking care of graph icon animation below walking guy animated by var_48E in park -> rating tab, but is also used for other purposes in other menus.
@@ -29,7 +26,7 @@ The following is a list of fields and addresses whose meaning has been identifie
 
 `0x65E7A3` is a function that applies an intensity penalty to a ride's excitement rating.
 
-`0x97D4F0` is a 8-byte wide array, arranged by ride type. in the byte at f2, bit 7 (0x80) indicates whether a ride is a roller coaster, but also seems to be set for ghost house, log flume and river rapids. 
+`0x97D4F0` is a 8-byte wide array, arranged by ride type. in the byte at f2, bit 7 (0x80) indicates whether a ride is a roller coaster, but also seems to be set for ghost house, log flume and river rapids.
 
 `0x9A9808` is the pop up text you get when you are in clear scenery mode (right click to remove/modify) and another unidentified mode.
 
