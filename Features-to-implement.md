@@ -1,6 +1,6 @@
 The following is a list of features that the project team would like to have in the game at some point. Do not add features to this list yourself: discuss them on [Discord](https://discord.gg/ZXZd8D8) and/or open a feature request (under 'Issues').
 
-* Readding missing RCT1 land types, coasters, etc. 
+* Readding missing RCT1 land types, coasters, etc.
 
 ## Windows
 * A mature window that opens when loading a park failed due to missing objects. Display the missing objects, and ignore / replace checkboxes (placeholder for now). Suggested in [#1748](https://github.com/OpenRCT2/OpenRCT2/issues/1748) as a better alternative to the console.
