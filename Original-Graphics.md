@@ -13,7 +13,6 @@ This is a list of the software originally used. Most can, however, be replaced w
 The process that was used to create the graphics for RCT1 and RCT2 is a mostly consistent one and can be broken down into the following steps.
 
 **Steps**
-
 1. Modeling
 2. Render
 3. Remove background
@@ -53,8 +52,8 @@ In order to achieve the dithering, Simon Foster originally used DeBabelizer Pro 
 ## Cropping
 The last step to finish the graphics is the cropping process. Simon Foster made a two-part tutorial on this process:
 
-* [Part 1](https://www.youtube.com/watch?v=5UKKaTGwIqc)
-* [Part 2](https://www.youtube.com/watch?v=p6Fci7NWYUo)
+* [Part 1](https://youtu.be/5UKKaTGwIqc)
+* [Part 2](https://youtu.be/p6Fci7NWYUo)
 
 Originally Simon delivered the graphics for vehicles as sprite sheets, where the same point within each sprite would act as the center point of the image.
 
@@ -71,8 +70,8 @@ https://web.archive.org/web/20070322150123/https://www.animationartist.com/2000/
 The different scale trees were achieved by simply adjusting the scale of the tree and the foliage density.
 
 # Sources
-* https://www.youtube.com/watch?v=5UKKaTGwIqc
-* https://www.youtube.com/watch?v=p6Fci7NWYUo
+* https://youtu.be/5UKKaTGwIqc
+* https://youtu.be/p6Fci7NWYUo
 * Email (Private)
 
 # Notes
