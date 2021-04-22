@@ -32,7 +32,7 @@ Cheat                            | Usage
 -----                            | -----
 Close Park / Open Park           | Forces the park to close or open.
 Park parameters...               | Opens the park parameters options from the scenario editor.
-Sandbox mode                     | See [Sandbox Mode](https://github.com/OpenRCT2/OpenRCT2/wiki/Sandbox-Mode). _**WARNING:** Many features associated with this cheat are still buggy, use at your own risk._
+Sandbox mode                     | See [[Sandbox Mode]]. _**WARNING:** Many features associated with this cheat are still buggy, use at your own risk._
 Unlock all prices                | Toggles RCT1-style pricing (e.g. both ride price and entrance price)
 Force park rating                | If the box is checked, keeps the park rating at the specified value.
 Win scenario                     | Win the scenario regardless of if the objective has been completed.
