@@ -83,7 +83,7 @@ To return a result either the `MakeResult` function or `std::make_unique<GameAct
 ```
 `MakeResult()` returns a default constructed result. This will be GA_ERROR::OK.
 ```
-    GameActionResult::Ptr Execute() const 
+    GameActionResult::Ptr Execute() const
     {
         gCash -= (gBankLoan - _value);
         gBankLoan = _value;
