@@ -7,6 +7,6 @@ It is [claimed](https://support.steampowered.com/kb_article.php?ref=7388-QPFN-24
 NTFS [slows down significantly](https://stackoverflow.com/questions/115882/how-do-you-deal-with-lots-of-small-files) with 10,000+ files in one folder. UNIX-like systems are claimed to have issues as well. If ZIP-like files are not desired, subfolder support may need to be added.
 
 # Compression
-RCT2 uses [poorly-compressed](https://github.com/OpenRCT2/OpenRCT2/wiki/Music-Cleanup) WAVs. FLACs are smaller and may load more quickly. Other files can probably be compressed more heavily as well, although the benefits of this may not be noticeable. Music occupies the majority (~2/3) of a default RCT2 install.
+RCT2 uses [poorly-compressed](Music-Cleanup) WAVs. FLACs are smaller and may load more quickly. Other files can probably be compressed more heavily as well, although the benefits of this may not be noticeable. Music occupies the majority (~2/3) of a default RCT2 install.
 
 Object files use a simple RLE (Run Length Encoding) encoder to compress objects. This could/should be replaced with something more powerful such as zip. At present when a save file has embedded objects all of those objects will be copied into the main folder. This might not be the most efficient way of doing this. Ideally the user should decide if they want their object folder to be flooded with these new files.
