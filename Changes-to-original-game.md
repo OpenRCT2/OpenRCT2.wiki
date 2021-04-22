@@ -40,7 +40,7 @@
 
 ## New features
 * Game configuration, cache, scores and screenshots now saved in user documents directory under OpenRCT2.
-* [Cheats](https://github.com/OpenRCT2/OpenRCT2/wiki/Cheats) (<kbd>Ctrl-Alt-C</kbd> for Windows and Linux, <kbd>Cmd-Ctrl-C</kbd> for macOS).
+* [[Cheats]] (<kbd>Ctrl-Alt-C</kbd> for Windows and Linux, <kbd>Cmd-Ctrl-C</kbd> for macOS).
   * Sandbox mode (edit park boundary).
   * Toggle support limits (build at any height).
   * Toggle disable clearance checks (place things in the same location as other things a.k.a zero clearance).
