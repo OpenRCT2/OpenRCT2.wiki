@@ -101,7 +101,7 @@ Windows
 Download and Extract this: https://steamcdn-a.akamaihd.net/client/installer/steamcmd.zip
 ```
 
-then, simply run: 
+then, simply run:
 ```
 steamcmd +@sSteamCmdForcePlatformType windows +login <username> <password> +force_install_dir ./RCT2 +app_update 285330 +quit
 ```
