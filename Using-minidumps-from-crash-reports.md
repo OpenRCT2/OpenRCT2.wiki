@@ -1,5 +1,4 @@
 # Minidumps and breakpad
-
 With https://github.com/OpenRCT2/OpenRCT2/pull/3236, OpenRCT2 gained another library: breakpad.
 
 Breakpad is a small project whose aim is to handle producing minidumps across all three major systems. As of 2016-07-12 it is only enabled for Windows, as this is the biggest part of our target users and the only one that does not produce any meaningful reports by default.
@@ -11,7 +10,6 @@ The upload process is manual and so is decoding said dumps users kindly provide.
 For minidumps to work, the original binary and attached symbol file (`.pdb`) is required. It is not possible to generate `.pdb` post-factum or re-create binary for which the minidump was done. We provide both of these conveniently packaged as part of our AppVeyor build for each CI run.
 
 ## Linux
-
 It is possible to extract at least some information from the provided dumps.
 
 There are some prebuilt versions of breakpad and its tools available from https://android.googlesource.com/platform/prebuilts/google-breakpad/linux-x86/+/studio-master-dev (other platforms are available too, check for most recent branch)
@@ -24,7 +22,6 @@ You can download `dump_syms.exe` from https://hg.mozilla.org/mozilla-central/raw
 For `minidump_stackwalk` either compile breakpad manually or use a package provided for your distribution. For Arch see https://aur.archlinux.org/packages/google-breakpad-git/.
 
 Let's take an [example dump](https://github.com/OpenRCT2/OpenRCT2/files/360008/2434566d-15dd-41e7-861e-6f589d7979db.6c702fb.txt) from here: https://github.com/OpenRCT2/OpenRCT2/issues/4062#issuecomment-232133914. You will see in its filename it was done for build on commit 6c702fb. You can download debug symbols from here: https://ci.appveyor.com/project/IntelOrca/openrct2-ject9/build/0.0.5.3787/artifacts
-
 ```
 $ wine dump_syms_vc1600.exe openrct2.pdb > openrct2.sym
 $ # you can check where to place symbols with:
