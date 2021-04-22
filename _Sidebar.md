@@ -1,90 +1,90 @@
 * [Home](https://github.com/OpenRCT2/OpenRCT2/wiki)
 * [FAQ & Common Issues](FAQ-&-Common-Issues)
-* [Roadmap](Roadmap)
-  * [Features to implement](Features-to-implement)
-  * [Increasing of game limits](Increasing-of-game-limits)
+* [[Roadmap]]
+  * [[Features to implement]]
+  * [[Increasing of game limits]]
 * Installation
-  * [Getting packaged versions](Getting-packaged-versions)
-  * [Installation on Linux and macOS](Installation-on-Linux-and-macOS)
+  * [[Getting packaged versions]]
+  * [[Installation on Linux and macOS]]
 * Building
-  * [Android](Android)
-  * [Building OpenRCT2 on Linux](Building-OpenRCT2-on-Linux)
-  * [Building OpenRCT2 on macOS using CMake](Building-OpenRCT2-on-macOS-using-CMake)
-  * [Building OpenRCT2 on macOS using Xcode](Building-OpenRCT2-on-macOS-using-Xcode)
-  * [Building OpenRCT2 on Windows](Building-OpenRCT2-on-Windows)
-  * [Building OpenRCT2 on Windows Subsystem for Linux](Building-OpenRCT2-on-Windows-Subsystem-for-Linux)
+  * [[Android]]
+  * [[Building OpenRCT2 on Linux]]
+  * [[Building OpenRCT2 on macOS using CMake]]
+  * [[Building OpenRCT2 on macOS using Xcode]]
+  * [[Building OpenRCT2 on Windows]]
+  * [[Building OpenRCT2 on Windows Subsystem for Linux]]
 * Features
-  * [Cheats](Cheats)
-    * [Sandbox Mode](Sandbox-Mode)
-  * [Console](Console)
-  * [Easter Eggs](Easter-Eggs)
-  * [Loading RCT1 scenarios and data](Loading-RCT1-scenarios-and-data)
-  * [Map Generation](Map-Generation)
-  * [Multiplayer](Multiplayer)
-    * [Multiplayer issues](Multiplayer-issues)
-    * [Multiplayer permissions](Multiplayer-permissions)
-  * [Sprite compiler](Sprite-compiler)
+  * [[Cheats]]
+    * [[Sandbox Mode]]
+  * [[Console]]
+  * [[Easter Eggs]]
+  * [[Loading RCT1 scenarios and data]]
+  * [[Map Generation]]
+  * [[Multiplayer]]
+    * [[Multiplayer issues]]
+    * [[Multiplayer permissions]]
+  * [[Sprite compiler]]
 * Development
   * [Benchmarking & stress testing OpenRCT2](Benchmarking-&-stress-testing-OpenRCT2)
-  * [Coding Style](Coding-Style)
-  * [Commit Messages](Commit-Messages)
+  * [[Coding Style]]
+  * [[Commit Messages]]
   * Data Structures
-    * [CSS1.DAT](CSS1.DAT)
-    * [Custom Music](Custom-Music)
+    * [[CSS1.DAT]]
+    * [[Custom Music]]
     * Game Actions
-      * [Converting Game Commands to Game Actions](Converting-Game-Commands-to-Game-Actions)
-      * [Game Actions](Game-Actions)
-      * [Game Commands](Game-Commands)
-    * [G1 Elements Layout](G1-Elements-Layout)
-    * [game.cfg structure](game.cfg-structure)
-    * [Maps](Maps)
-    * [Music Cleanup](Music-Cleanup)
-    * [Objects](Objects)
-    * [Official extended scenery set](Official-extended-scenery-set)
-    * [Peep AI](Peep-AI)
-    * [Peep Sprite Type](Peep-Sprite-Type)
-    * [RCT1 ride and vehicle types and their RCT2 equivalents](RCT1-ride-and-vehicle-types-and-their-RCT2-equivalents)
-    * [RCT12_MAX_SOMETHING versus MAX_SOMETHING](RCT12_MAX_SOMETHING-versus-MAX_SOMETHING)
-    * [Ride rating calculation](Ride-rating-calculation)
-    * [SV6 Ride Structure](SV6-Ride-Structure)
-    * [Settings in config.ini](Settings-in-config.ini)
-    * [Sizes and angles in the game world](Sizes-and-angles-in-the-game-world)
-    * [Sprite List csg1.dat](Sprite-List-csg1.dat)
-    * [Sprite List g1.dat](Sprite-List-g1.dat)
-    * [Strings used in RCT1](Strings-used-in-RCT1)
-    * [Strings used in the game](Strings-used-in-the-game)
-    * [TD6 format](TD6-format)
-    * [Terminology](Terminology)
-    * [Track Data](Track-Data)
-    * [Track types](Track-types)
-    * [Vehicle Sprite Layout](Vehicle-Sprite-Layout)
-    * [Widget colours](Widget-colours)
-  * [Debugging OpenRCT2 on macOS](Debugging-OpenRCT2-on-macOS)
-  * [OpenGL renderer](OpenGL-renderer)
-    * [OpenGL renderengine issues](OpenGL-renderengine-issues)
-  * [Overall program structure](Overall-program-structure)
-  * [Rebase and Sync fork with OpenRCT2](Rebase-and-Sync-fork-with-OpenRCT2)
-  * [Release Checklist](Release-Checklist)
-  * [Replay System](Replay-System)
+      * [[Converting Game Commands to Game Actions]]
+      * [[Game Actions]]
+      * [[Game Commands]]
+    * [[G1 Elements Layout]]
+    * [[game.cfg structure]]
+    * [[Maps]]
+    * [[Music Cleanup]]
+    * [[Objects]]
+    * [[Official extended scenery set]]
+    * [[Peep AI]]
+    * [[Peep Sprite Type]]
+    * [[RCT1 ride and vehicle types and their RCT2 equivalents]]
+    * [[RCT12_MAX_SOMETHING versus MAX_SOMETHING]]
+    * [[Ride rating calculation]]
+    * [[SV6 Ride Structure]]
+    * [[Settings in config.ini]]
+    * [[Sizes and angles in the game world]]
+    * [[Sprite List csg1.dat]]
+    * [[Sprite List g1.dat]]
+    * [[Strings used in RCT1]]
+    * [[Strings used in the game]]
+    * [[TD6 format]]
+    * [[Terminology]]
+    * [[Track Data]]
+    * [[Track types]]
+    * [[Vehicle Sprite Layout]]
+    * [[Widget colours]]
+  * [[Debugging OpenRCT2 on macOS]]
+  * [[OpenGL renderer]]
+    * [[OpenGL renderengine issues]]
+  * [[Overall program structure]]
+  * [[Rebase and Sync fork with OpenRCT2]]
+  * [[Release Checklist]]
+  * [[Replay System]]
   * Reverse Engineering
-    * [Decompiling Tips IDA](Decompiling-Tips-IDA)
-    * [Decompiling Tips OllyDbg](Decompiling-Tips-OllyDbg)
-    * [Dithering Images](Dithering-Images)
-    * [Dithering Images using Photoshop](Dithering-Images-using-Photoshop)
-  * [Using minidumps from crash reports](Using-minidumps-from-crash-reports)
-  * [Using Track Block Get Previous](Using-Track-Block-Get-Previous)
+    * [[Decompiling Tips IDA]]
+    * [[Decompiling Tips OllyDbg]]
+    * [[Dithering Images]]
+    * [[Dithering Images using Photoshop]]
+  * [[Using minidumps from crash reports]]
+  * [[Using Track Block Get Previous]]
 * History
-  * [Changes to original game](Changes-to-original-game)
-  * [External influences](External-influences)
-  * [Found bugs and limitations in RCT2](Found-bugs-and-limitations-in-RCT2)
-  * [Known Issues from the RCT2 Readme](Known-Issues-from-the-RCT2-Readme)
-  * [Language support](Language-support)
-  * [Newly Identified Fields](Newly-Identified-Fields)
-  * [Original Graphics](Original-Graphics)
-  * [Performance](Performance)
-  * [RCT1 Features not in RCT2](RCT1-Features-not-in-RCT2)
-  * [Required RCT2 files](Required-RCT2-files)
-  * [STEX support removal](STEX-support-removal)
-  * [Submitted feature requests](Submitted-feature-requests)
-  * [Tutorials](Tutorials)
-* [Testing](Testing)
+  * [[Changes to original game]]
+  * [[External influences]]
+  * [[Found bugs and limitations in RCT2]]
+  * [[Known Issues from the RCT2 Readme]]
+  * [[Language support]]
+  * [[Newly Identified Fields]]
+  * [[Original Graphics]]
+  * [[Performance]]
+  * [[RCT1 Features not in RCT2]]
+  * [[Required RCT2 files]]
+  * [[STEX support removal]]
+  * [[Submitted feature requests]]
+  * [[Tutorials]]
+* [[Testing]]
