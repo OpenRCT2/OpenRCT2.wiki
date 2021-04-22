@@ -32,7 +32,7 @@ David Ellis        | Thinks `... and here we are on [ridename]!` while on [riden
 
 ### Removed guest name Easter eggs
 The following guest name Easter eggs are in vanilla RCT2 but not in OpenRCT2:
-Guest name   | Effect 
+Guest name   | Effect
 ----------   | ------
 Andy Hine    | Thinks `Nice ride! But not as good as the Phoenix...` after riding a roller coaster.
 Elissa White | Thinks `I'm so excited - It's an Intamin ride!` while riding a Giga Coaster.
