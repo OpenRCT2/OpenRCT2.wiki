@@ -107,7 +107,7 @@ See a step-by-step guide on [[How to Contribute]], or skip to a relevant section
 ### Technical information for contributors (historical)
 * [[Decompiling tips IDA]]
 * [[Decompiling tips OllyDbg]]
-* [[Converting-Game-Commands-to-Game-Actions]]
+* [[Converting Game Commands to Game Actions]]
 * [[Game commands]]
 * [[Newly identified fields]]
 * [[Peep sprite type]]
