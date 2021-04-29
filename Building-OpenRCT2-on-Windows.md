@@ -1,8 +1,8 @@
 # Requirements
-- Windows 7 / 8 / 10
-- Visual Studio 2019 (Enterprise / Professional / [Community (Free)](https://www.visualstudio.com/products/visual-studio-community-vs))
-- [7-Zip](https://www.7-zip.org/) (for deployment only)
-- [NSIS](https://nsis.sourceforge.io/Main_Page) (for deployment only)
+* Windows 7 / 8 / 10
+* Visual Studio 2019 (Enterprise / Professional / [Community (Free)](https://www.visualstudio.com/products/visual-studio-community-vs))
+* [7-Zip](https://www.7-zip.org/) (for deployment only)
+* [NSIS](https://nsis.sourceforge.io/Main_Page) (for deployment only)
 
 # Building
 1. Check out the repository. This can be done using [GitHub Desktop](https://desktop.github.com) or [other tools](https://help.github.com/articles/which-remote-url-should-i-use).
@@ -10,13 +10,13 @@
 3. Run:
    1. `msbuild openrct2.proj /t:build /p:platform=x64` for 64-bit version.
    2. `msbuild openrct2.proj /t:build /p:platform=Win32` for 32-bit version.
-4. Run the game, `bin\openrct2`.
+4. Run the game: `bin\openrct2`.
 
 Once you have ran msbuild once, further development can be done within Visual Studio by opening `openrct2.sln`.
 
 ### Notes:
 * If you're using Visual Studio, open `openrct2.sln` and be sure to right click on `openrct2-win` in 'Solution Explorer' and choose 'Set as StartUp Project'. Then debug it in x64 mode. This will build the game correctly.
-* If step 3 fail, try to open `openrct2.sln` and see if Visual Studios ask for extensions needed for the project.
+* If step 3 fails, try to open `openrct2.sln` and see if Visual Studios ask for extensions needed for the project.
 
 ### Other examples:
 ```
