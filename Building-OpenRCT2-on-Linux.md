@@ -1,10 +1,9 @@
-You can only build OpenRCT2 on little-endian architectures for now.
+OpenRCT2 can only be built on little-endian architectures for now.
 
 This page tells you how to build the project. For instructions on how to get assets and run it check [[Installation-on-Linux-and-macOS]].
 
 ## Required Packages (General)
 To build natively on Linux, you will need a set of libraries set up. Since most distributions come with a package manager, we expect you to use that. Required libraries include:
-
 Package          | Note(s)
 -------          | -------
 `sdl2`           | Only for UI client)
@@ -80,7 +79,7 @@ sudo zypper in SDL2-devel fontconfig libzip5 libzip-devel libpng16-devel libicu-
 ```
 
 #### Notes for Leap
-Some old Leap version uses old version of gcc by default, OpenRCT2 needs gcc7 or above. You'll need to fix the symlinks for g++ and c++ to point to g++-7. Leap 15 is using gcc7 by default.
+Some old Leap versions use an old version of gcc by default, while OpenRCT2 needs gcc7 or later. You'll need to fix the symlinks for g++ and c++ to point to g++-7. Leap 15 uses gcc7 by default.
 
 ### Alpine Linux
 Install dependencies:
@@ -187,7 +186,7 @@ Study `CMakeLists.txt` file to see what options are there, but in most basic cas
 ```
 export OPENRCT2_CMAKE_OPTS="-DCMAKE_TOOLCHAIN_FILE=../CMakeLists_mingw.txt" TARGET=windows
 ```
-`build.sh` is (roughly) just a fancy wrapper for
+`build.sh` is roughly just a fancy wrapper for
 ```
 cmake -DCMAKE_BUILD_TYPE=Debug $OPENRCT2_CMAKE_OPTS ..
 make
