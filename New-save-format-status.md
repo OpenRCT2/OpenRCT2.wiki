@@ -9,11 +9,11 @@ The current approach is to first work on the former, so that changes can be test
 
 What              | Current value | Planned value | Status
 ----              | ------------- | ------------- | ------
-Rides in park     | 255           | 500           | Most uint8_t have been replaced by uin16_t, `null` value still has to be changed to `0xFFFF`
-Trains per ride   | 31            | 255           | Not started
+Rides in park     | 255           | 1000          | Most uint8_t have been replaced by uin16_t, `null` value still has to be changed to `0xFFFF`
+Trains per ride   | 31            | 255           | Refactor work done
 Stations per ride | 4             | 255           | Refactor work done
 Object limits     |               |               |
-Rides             | 128           | 500           | Refactor work done
+Rides             | 128           | 1000          | Refactor work done
 Small scenery     | 252           | 1000          | Refactor work done
 Large scenery     | 252           | 1000          | Refactor work done
 Walls             | 128           | 1000          | Refactor work done
