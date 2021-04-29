@@ -1,6 +1,6 @@
 OpenRCT2 can only be built on little-endian architectures for now.
 
-This page tells you how to build the project. For instructions on how to get assets and run it check [[Installation-on-Linux-and-macOS]].
+This page tells you how to build the project. For instructions on how to get assets and run it check [[installation on Linux and macOS]].
 
 ## Required Packages (General)
 To build natively on Linux, you will need a set of libraries set up. Since most distributions come with a package manager, we expect you to use that. Required libraries include:
