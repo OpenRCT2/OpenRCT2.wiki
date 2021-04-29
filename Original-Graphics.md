@@ -2,12 +2,14 @@ The original graphics for Rollercoaster Tycoon 1 and 2 were made by Simon Foster
 
 # Software
 This is a list of the software originally used. Most can, however, be replaced with modern software.
-* Modeling: Lightwave
-* Animation and rendering RCT1: Raydream Studio (now called Carrara)
-* Rendering - RCT2: 3ds Max
-* Dithering - RCT1: DeBabelizer Pro
-* Dithering - RCT2: Paintshop Pro or Photoshop
-* Image Editing: Pro Motion
+Type                 | Game | Software
+----                 | ---- | --------
+Modeling             |      | Lightwave
+Animation, rendering | RCT1 | Raydream Studio (now called Carrara)
+Rendering            | RCT2 | 3ds Max
+Dithering            | RCT1 | DeBabelizer Pro
+Dithering            | RCT2 | Paintshop Pro or Photoshop
+Image Editing        |      | Pro Motion
 
 # Setup and Process
 The process that was used to create the graphics for RCT1 and RCT2 is a mostly consistent one and can be broken down into the following steps.
