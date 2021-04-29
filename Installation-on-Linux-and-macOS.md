@@ -7,7 +7,6 @@ We use a file called `g2.dat` to provide few graphic assets we need. To create t
 ```
 make g2
 ```
-
 The file needs to be with the OpenRCT2 data directory. We search for few paths: `data/`, `/var/lib/openrct2`, `/usr/share/openrct2` and you can specify your own path with `--openrct-data-path=path`.
 
 # Installing the game
@@ -51,7 +50,6 @@ If you're using macOS, this command is a little different. Assuming you have Ste
 ```
 /Applications/Steam.app/Contents/MacOS/steam_osx -console
 ```
-
 You should now see an additional "tab" in the top menu called `CONSOLE`. If you have `steam://` links installed, you can also try using [steam://open/console](steam://open/console)
 
 Once in console, execute this command:
@@ -78,33 +76,13 @@ download_depot 285310 285311
 
 ### steamcmd
 Install SteamCMD from your Package Manager, or download the package manually
-
-Ubuntu/Debian
-```
-sudo apt-get install steamcmd
-```
-RedHat/CentOS
-```
-yum install steamcmd
-```
-Arch Linux
-```
-pacman -S steamcmd
-```
-Mac OS X
-```
-curl -sSfqL 'https://steamcdn-a.akamaihd.net/client/installer/steamcmd_osx.tar.gz' | tar zxvf -
-```
-Windows
-
-```
-Download and Extract this: https://steamcdn-a.akamaihd.net/client/installer/steamcmd.zip
-```
-
-then, simply run:
-```
-steamcmd +@sSteamCmdForcePlatformType windows +login <username> <password> +force_install_dir ./RCT2 +app_update 285330 +quit
-```
+OS            | Command(s)
+--            | ----------
+Ubuntu/Debian | `sudo apt-get install steamcmd`
+RedHat/CentOS | `yum install steamcmd`
+Arch Linux    | `pacman -S steamcmd`
+macOS         | `curl -sSfqL 'https://steamcdn-a.akamaihd.net/client/installer/steamcmd_osx.tar.gz' \| tar zxvf -`
+Windows       | 1. Download and extract this: https://steamcdn-a.akamaihd.net/client/installer/steamcmd.zip<br>2. Run this: `steamcmd +@sSteamCmdForcePlatformType windows +login <username> <password> +force_install_dir ./RCT2 +app_update 285330 +quit`
 
 ## Retail
 Use `wine` to execute the Windows installer if there is any, use `unshield` on the installer or copy the files if they are available like that.
@@ -125,9 +103,9 @@ mv "$EXTRACTDIR/Minimum" "$EXTRACTDIR/RCT2"
 ```
 
 # Letting OpenRCT2 know the game path
-On first launch of OpenRCT2 it will launch a dialog box asking you to provide a path of your assets. On Linux it will use either `zenity` or `kdialog`, it will fail if these are not available.
+On first launch of OpenRCT2 it will launch a dialog box asking you to provide a path of your assets. On Linux it will use either `zenity` or `kdialog`. It will fail if these are not available.
 
-If it fails or you would like to change the path used, you can use `set-rct2` command of OpenRCT2:
+If it fails or you would like to change the path used, you can use the `set-rct2` command:
 ```
 openrct2 set-rct2 /your/path/to/data
 ```
