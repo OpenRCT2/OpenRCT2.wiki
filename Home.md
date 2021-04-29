@@ -118,4 +118,4 @@ See a step-by-step guide on [[How to Contribute]], or skip to a relevant section
 * [Kevin Burke](https://kev.inburke.com/) a blog by @kevinburke.
 
 #### Check out the wiki locally
-You may find it more convenient to edit the wiki in a text editor on your own machine; if so, run `git clone git@github.com:OpenRCT2/OpenRCT2.wiki.git`, edit, commit, and push as you see fit.
+*If you have push access*, you may find it more convenient to edit the wiki in a text editor on your own machine; if so, run `git clone git@github.com:OpenRCT2/OpenRCT2.wiki.git`, edit, commit, and push as you see fit.
