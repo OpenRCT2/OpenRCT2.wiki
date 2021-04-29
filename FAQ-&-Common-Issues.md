@@ -6,7 +6,7 @@ Virus scanners employ a technique called "heuristics" that looks at how a progra
 As of June 2019, we have made a few changes in order to reduce the amount of virus scanners falsely reporting malware. This will hopefully reduce the problem. If your virus scanners still detects malware, please add OpenRCT2 to your virus scanner's whitelist, or switch to one of a different vendor.
 
 ### Can OpenRCT2 increase the number of ...?
-See [[Increasing-of-game-limits]].
+See [[Increasing of game limits]].
 
 ### When using multiplayer, I get frequent desyncs.
 This is because the original RCT2 had no multiplayer, and was thus not set up to accommodate it. This doesn't mean we won't fix it, however. Most desync issues are already reported, but if it isn't, please report it. See [here](Multiplayer-issues#desynchronisation) for a list of most causes.
