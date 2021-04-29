@@ -1,4 +1,4 @@
-_This page is a work in progress by Gymnasiast._
+_This page is a work in progress by [Gymnasiast](https://github.com/Gymnasiast)._
 
 As of 10 January 2016, OpenRCT2 needs some files from RCT2 in order to run. This page describes which files you need and where to retrieve them.
 
@@ -7,7 +7,6 @@ You can either do a full install of RCT2 and point OpenRCT2 to its files, or onl
 
 ## Required and optional files
 _Note: this represents the needed files as of 10 January 2016._
-
 * Data:
   * Required: g1.dat
   * Optional: CSS1.DAT and CSS2.DAT (sound effects)
@@ -61,8 +60,8 @@ But since the Mini Game does contain all of the music, you can neatly complement
 
 #### Obtaining the Mini Game
 It can be obtained at no cost from some game sites or one of the following links:
-* [Archive.org mirror](https://archive.org/download/RollerCoasterTycoon2Demos/RCT2_Demo.exe)
-* [Download Free Games mirror](https://www.download-free-games.com/dl/rollercoaster_tycoon2)
+  * [Archive.org mirror](https://archive.org/download/RollerCoasterTycoon2Demos/RCT2_Demo.exe)
+  * [Download Free Games mirror](https://www.download-free-games.com/dl/rollercoaster_tycoon2)
 
 #### Using the assets
 1. Install RCT Classic and the RCT2 Mini Game.
@@ -70,8 +69,8 @@ It can be obtained at no cost from some game sites or one of the following links
 3. From the Mini game, copy the `Data` folder.
 4. Create subfolders called `Scenarios`, `ObjData` and `Tracks`.
 5. From RCT Classic, copy the following files to their appropriate subfolders:
-  * All of the *.pob files to ObjData
-  * All of the *.td6 files to Tracks
-  * All of the *.sea files to Scenarios
+    * All of the *.pob files to ObjData
+    * All of the *.td6 files to Tracks
+    * All of the *.sea files to Scenarios
 6. Uninstall the Mini Game and RCT Classic, if desired.
 7. Start OpenRCT2. When asked to provide the asset path, specify the folder you created in step 2 (e.g. `C:\Users\Owner\RCT2Assets`).
