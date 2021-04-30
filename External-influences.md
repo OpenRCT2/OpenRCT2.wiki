@@ -1,5 +1,4 @@
 This page contains a list of all external projects that have in some way been influenced by OpenRCT2 either by the fixes of bugs reported or code contributions to those projects for the purpose of OpenRCT2.
-
 Project | |
 --------|-|
 [boringssl](https://boringssl.googlesource.com/boringssl/) | [Fix android compilation](https://github.com/google/boringssl/commit/d3ec6f1adb389de1a5d9159f56ccce225a17c363) |
