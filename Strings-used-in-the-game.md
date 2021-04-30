@@ -1,7 +1,6 @@
 Here are a list of strings used in RCT2. Generally they are referred to by their hex coordinates; for an example, see address `0x6c59f1` in the exe file, which sets the current string ID to "Too low!".
 
 This file does not include OpenRCT2's changes and additions to it. Open the [en-GB.txt](https://github.com/OpenRCT2/OpenRCT2/blob/develop/data/language/en-GB.txt) file for an up to date strings file.
-
 ```
 STR_0000    :
 STR_0001    :{STRINGID} {COMMA16}
