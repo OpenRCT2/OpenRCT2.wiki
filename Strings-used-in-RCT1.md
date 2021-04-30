@@ -1,6 +1,5 @@
 Extracted by marijnvdwerf.
 Corrected by gymnasiast.
-
 ```
 STR_0000    :
 STR_0001    :{STRINGID} {COMMA16}
