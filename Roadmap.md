@@ -11,7 +11,7 @@ The following roadmap outlines the significant changes or additions in each majo
 * EcmaScript 5 (JavaScript) integration for community mods and extended server functionality.
 
 #### 0.4
-* Exporting to SV6 removed, replaced with exporting to new save format.
+* New save format, SV6 limited to importing only
 * Some limits removed.
 
 ### 1.0
