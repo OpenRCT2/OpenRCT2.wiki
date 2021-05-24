@@ -3,17 +3,17 @@ This page tracks features that existed in RCT1 and its expansions, but are not p
 RCT1                                        | OpenRCT2                                           | Plans
 ----                                        | --------                                           | -----
 Mix & match paths                           | Drawing code has been mostly split                 | Separate path objects into path styles and railing styles
-Many more ground types                      | Edge styles implemented, surface styles implemented but hidden | Will be enabled when the new save format is here
-Ghost train doors                           | In development, but needs new save format          | Implemented fully
+Many more ground types                      | Implemented                                        | 
+Ghost train doors                           | Implemented                                        |
 RCT1 Theme Song                             | Opt-in from options                                |
-Powered launch modes                        | Both types now enabled for various RCs             |
+Powered launch modes                        | Both types now enabled for various roller coasters |
 Finish building 5 coasters                  | Bugs have been solved                              |
 Have fun objective                          | Available in scenario editor                       |
 Locked and hidden scenarios                 | Opt-out option and revamped scenario select window |
-Junior RC, steep tracks                     | Implemented (requires compatible vehicles)         |
-Vehicles always changable                   | Opt-in from options                                |
+Steel Mini RC, steep tracks                 | Implemented (requires compatible vehicles)         |
+Vehicles always switchable                  | Implemented                                        |
 Ice Cream stalls could be coloured          | Implemented, but needs new save format to actually change colours | Will be implemented properly in the new save format
-Water (transparent / opaque)                |                                                    | TBD
+Water (transparent / opaque)                | Toggle to make water opaque in the view options    |
 Pay for rides AND park entrance             | Cheat                                              | Use two park flags to indicate free / pay for rides and park
 Handymen default to mow grass               | Opt-in option                                      |
 Mountain tool available in game             | Always available, enhanced so that it works with up to 64x64 area
