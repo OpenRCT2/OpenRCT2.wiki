@@ -1,5 +1,3 @@
-The following is a process of how to solve common problems with the game, providing that they have a solution.
-
 ### Why does my virus scanner not trust OpenRCT2?
 Virus scanners employ a technique called "heuristics" that looks at how a program behaves, in order to try and detect malware it doesn't (yet) specifically know about. However, this can cause false positives. It is not clear what exactly causes them to flag OpenRCT2, but it might be the frequent updates or the fact it checks for administrative permissions. We certainly haven't put malware into OpenRCT2.
 
@@ -38,19 +36,24 @@ The reason we explicitly warn against doing this is twofold:
 
 ### Does OpenRCT2 work with all versions of RCT2?
 OpenRCT2 works fully with the following releases of RCT2:
-  * Original CD version (expansion packs are recommend, otherwise the expansion rides and scenery will appear invisible)
+  * Original CD version (expansion packs are recommended, otherwise the expansion rides and scenery will appear invisible)
   * Triple Thrill Pack CD version
   * GOG version (not the Russian release, which is discussed below)
   * Steam version
-  * Discord version
-  * CD Project Polish CD version
+  * Discord Nitro version
+  * CD Projekt Polish CD version
 
 OpenRCT2 partially works with the following releases of RCT2:
   * RCT Classic (there will be no sound and music, although you can copy those from the free RCT2 Mini Game to get a full set of assets)
   * RCT2 Mini Game (lacks some objects and most scenarios)
-  * GOG Russian version (font issues. OpenRCT2 ships with a full Russian sprite font set, so if you want to play in Russian, you should still install the _English_ GOG version)
+  * Akella/GOG Russian version (font issues. OpenRCT2 ships with a full Russian sprite font set, so if you want to play in Russian, you should still install the _English_ GOG version)
 
 ### I loaded an RCT1 save/scenario, but there are some differences.
 Currently (25 March 2019), OpenRCT2 still saves to the SV6 format that RCT2 uses, and is thus bound to its limits. This also means that imported saves and scenarios from RCT1 are bound to this. This will change in the future, when OpenRCT2 switches to its own save format.
 
 In addition to this, there are also a handful of mechanics that work a little differently in RCT2, compared to RCT1. This includes interest calculation (in RCT1, it's around 1.33%, in RCT2, it's always an integer percentage) and park value calculation. For this reason, park values are adjusted when loading RCT1 saves and scenarios in OpenRCT2, usually with a factor 10.
+
+### How can I add the scenarios from RCT1?
+There are two options:
+1. Linking OpenRCT2 to RCT1. This not only makes the scenarios available, but also additional land types and some other small features. This is the best solution. You do need to own RCT1 with Loopy Landscapes or RCT Deluxe for this, though. It can be bought from sites like GOG, Fanatical or Steam, going as low as $1-$3 during sales.
+2. Using recreated scenarios. These are pretty close matches, but not as close as using the originals. However, they can be downloaded for free [here](http://www.mediafire.com/download/3cw47sd2wt3hues/ExactRCT1Recreations.zip).
