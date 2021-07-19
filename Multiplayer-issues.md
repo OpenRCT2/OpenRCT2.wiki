@@ -1,7 +1,6 @@
 ## Desynchronisation:
 Issue(s)                                                      | Name
 --------                                                      | ----
-[#15025](https://github.com/OpenRCT2/OpenRCT2/issues/15025)   | Desynced clients can erroneously close rides
 [#14544](https://github.com/OpenRCT2/OpenRCT2/issues/14544)   | Allow forcing breakdowns in multiplayer
 [#14475](https://github.com/OpenRCT2/OpenRCT2/issues/14475)   | Invention list
 [#14474](https://github.com/OpenRCT2/OpenRCT2/issues/14474)   | Map size
