@@ -50,7 +50,7 @@ Code | Language             | Present in original | Present in WW | Present in T
 10   | Simplified Chinese   | Yes                 | Yes*          | No            | Expansions not officially released in this language.
 11   | Traditional Chinese  | Yes                 | No            | Yes*          | Expansions not officially released in this language.
 12   | Unknown              | No                  | No            | No            | Might have been reserved for Polish. (RCT1 had a regular release in Polish)
-13   | Brazilian Portuguese | Yes                 | No            | Yes*          |Expansions not officially released in this language.
+13   | Brazilian Portuguese | Yes                 | No            | Yes*          | Expansions not officially released in this language.
 
 # Encoding
 For Latin languages, RCT2 used its own encoding, which is based on [Windows-1252](https://en.wikipedia.org/wiki/Windows-1252). It replaces some characters that RCT2 does not use with formatting codes and Polish characters. This does have the side effect that there is no support for Danish, Norwegian and Icelandic, as the æ, ø and ð are missing, even though there _is_ support for Swedish. Support for Finnish is not complete either, but only š and ž are missing, which (according to Wikipedia) are only used in loanwords.
