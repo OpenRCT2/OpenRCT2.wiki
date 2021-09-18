@@ -1,6 +1,7 @@
 Data about track pieces lives in a few places in RCT2.
 
 First, there is the ordering of track pieces, which is used everywhere in the game; you might see a comparison to `72h` to check if a track piece is an on-ride photo for example. Here is the list. The first two digits are the hex numbers corresponding to the order.
+
 Hex    | Description
 ---    | -----------
 **00** | flat
