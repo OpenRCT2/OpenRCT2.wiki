@@ -10,7 +10,6 @@
   * [[Android]]
   * [[Building OpenRCT2 on Linux]]
   * [[Building OpenRCT2 on macOS using CMake]]
-  * [[Building OpenRCT2 on macOS using Xcode]]
   * [[Building OpenRCT2 on Windows]]
   * [[Building OpenRCT2 on Windows Subsystem for Linux]]
 * Features
