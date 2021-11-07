@@ -16,12 +16,12 @@ Navigate to the directory OpenRCT2 is in (`cd`), then make a build directory and
 cd /path/to/repo/OpenRCT2
 mkdir build && cd build
 cmake .. -DCMAKE_INSTALL_PREFIX=./install
-make -j$(sysctl -n hw.availcpu) install # the install step builds openrct, g2 and downloads OpenRCT2 data
+make -j$(sysctl -n hw.logicalcpu) install # the install step builds openrct, g2 and downloads OpenRCT2 data
 ```
 If any libraries are missing, you will see an error message. Adjust as needed or check out the `Troubleshooting` section below.
 Once all errors have been fixed we can start building:
 ```bash
-make -j$(sysctl -n hw.availcpu) install
+make -j$(sysctl -n hw.logicalcpu) install
 ```
 Now, before executing the game, link the just installed openrct2 data folder to the current directory to help `openrct2` find it. Then run the game.
 ```bash
@@ -32,7 +32,7 @@ ln -s ./install/share/openrct2 data
 
 After the first install, you can build the `openrct2` binaries, no install required:
 ```bash
-make -j$(sysctl -n hw.availcpu)
+make -j$(sysctl -n hw.logicalcpu)
 ```
 
 ### Troubleshooting
