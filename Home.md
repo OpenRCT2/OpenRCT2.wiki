@@ -66,7 +66,7 @@ See a step-by-step guide on [[How to Contribute]], or skip to a relevant section
 
 ### Platform-specific information
 #### Windows
-* [Building OpenRCT2 on Windows](https://linkify.me/oyKn9Ah)
+* [[Building OpenRCT2 on Windows]]
 #### macOS
 * [[Installation on macOS|Installation on Linux and macOS]]
 * [[Building OpenRCT2 on macOS using CMake]]
