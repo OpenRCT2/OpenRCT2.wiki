@@ -1,4 +1,4 @@
-* [Home](https://github.com/OpenRCT2/OpenRCT2/wiki)
+* [[Home]]
 * [FAQ & Common Issues](FAQ-&-Common-Issues)
 * [[Roadmap]]
   * [[Features to implement]]
