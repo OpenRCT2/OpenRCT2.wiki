@@ -18,10 +18,10 @@ Start | End    | Description
 17478 | 18549  | Articulated Coaster Train (Wooden Twister)
 18550 | 18765  | Wild Mouse cars
 18766 | 19029  | Side Friction Coaster train
-19030 | 19829  | Some sort of inverted coaster, possibly Giovanola?
+19030 | 19829  | Inverted Coaster (2-Across)
 19830 | 20081  | Inverted Hairpin Coaster car
-20082 | 21281  | Inverted Coaster (4 across?)
-21282 | 22481  | Some type of invert, possibly inverted boomerang?
+20082 | 21281  | Inverted Coaster (4 across)
+21282 | 22481  | Compact Inverted Coaster (Face-Off Cars)
 22482 | 24701  | Suspended Swinging Coaster train
 24702 | 26921  | Suspended Swinging Coaster (Aeroplane Cars)
 26922 | 27265  | Mini Suspended Coaster train
