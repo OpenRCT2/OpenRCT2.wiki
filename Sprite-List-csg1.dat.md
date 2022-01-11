@@ -28,7 +28,7 @@ Start | End    | Description
 27266 | 27657  | Steel Mini/Junior Coaster (Ladybird Cars)
 27658 | 28049  | Steel Mini/Junior Coaster (Log Cars)
 28050 | 28229  | Virginia Reel
-28230 | 28778  | No idea, possibly Intamin half pipe?
+28230 | 28778  | Steel Mini/Junior Coaster (Spinning Cars)
 40418 | 41861  | Land edge graphics
 40506 | 40589  | Land edge: brick
 40590 | 40925  | Land edge: rusty iron
