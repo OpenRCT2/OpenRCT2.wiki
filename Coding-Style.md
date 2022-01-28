@@ -33,9 +33,7 @@ static int32_t _nextGuestIndex;
 /// Local function declarations
 static Peep* GetLastGuest();
 
-/// All functions should be prefixed with the name of the source file followed
-/// by '_'. In this case 'example_'. The name of the function should be lower
-/// case with underscores for spaces.
+/// All functions should be Upper CamelCase (PascalCase)
 /// Only local functions need documentation (javadoc style)
 /// Global functions should have their documentation in the header file.
 
