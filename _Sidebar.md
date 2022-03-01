@@ -22,6 +22,7 @@
   * [[Multiplayer]]
     * [[Multiplayer issues]]
     * [[Multiplayer permissions]]
+    * [[Master Server]]
   * [[Sprite compiler]]
 * Development
   * [Benchmarking & stress testing OpenRCT2](Benchmarking-&-stress-testing-OpenRCT2)
