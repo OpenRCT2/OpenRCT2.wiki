@@ -49,7 +49,7 @@ OpenRCT2 partially works with the following releases of RCT2:
   * Akella/GOG Russian version (font issues. OpenRCT2 ships with a full Russian sprite font set, so if you want to play in Russian, you should still install the _English_ GOG version)
 
 ### I loaded an RCT1 save/scenario, but there are some differences.
-Currently (25 March 2019), OpenRCT2 still saves to the SV6 format that RCT2 uses, and is thus bound to its limits. This also means that imported saves and scenarios from RCT1 are bound to this. This will change in the future, when OpenRCT2 switches to its own save format.
+Until the beginning of December 2021, OpenRCT2 still used the SV6 format that RCT2 uses, and was thus bound to its limits. This also meant that imported saves and scenarios from RCT1 are bound to them. Since then, the new save format was merged, which has removed the most visible differences. As of 28 March 2022, this has not made its way to a release, but it will be included in the v0.4.0 release.
 
 In addition to this, there are also a handful of mechanics that work a little differently in RCT2, compared to RCT1. This includes interest calculation (in RCT1, it's around 1.33%, in RCT2, it's always an integer percentage) and park value calculation. For this reason, park values are adjusted when loading RCT1 saves and scenarios in OpenRCT2, usually with a factor 10.
 
@@ -57,3 +57,7 @@ In addition to this, there are also a handful of mechanics that work a little di
 There are two options:
 1. Linking OpenRCT2 to RCT1. This not only makes the scenarios available, but also additional land types and some other small features. This is the best solution. You do need to own RCT1 with Loopy Landscapes or RCT Deluxe for this, though. It can be bought from sites like GOG, Fanatical or Steam, going as low as $1-$3 during sales.
 2. Using recreated scenarios. These are pretty close matches, but not as close as using the originals. However, they can be downloaded for free [here](http://www.mediafire.com/download/3cw47sd2wt3hues/ExactRCT1Recreations.zip).
+
+### Some letters are substituted for others (e.g. all l’s are replaced with j’s)
+
+This happens when the `g2.dat` file is out of date. This is usually the result of only replacing openrct2.exe instead of the all the data files. This can easily be solved by reinstalling OpenRCT2 (your saves and scenario progress will not be erased if you do so).
