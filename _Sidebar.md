@@ -12,6 +12,7 @@
   * [[Building OpenRCT2 on macOS using CMake]]
   * [[Building OpenRCT2 on Windows]]
   * [[Building OpenRCT2 on Windows Subsystem for Linux]]
+  * [[Building OpenRCT2 on MSYS2 MinGW]]
 * Features
   * [[Cheats]]
     * [[Sandbox Mode]]
