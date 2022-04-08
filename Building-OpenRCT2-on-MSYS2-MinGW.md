@@ -18,9 +18,11 @@ Package          | Note(s)
 `duktape`        | Unless scripting is disabled. (Not available in MSYS2s package repo, see lower section)
 Google Benchmark | Optional. 
 
+A number of those packages are prefixed in MSYS2s repos for the different MSYSTEMs, see the below section for the actual package names.
+
 Additionally, you can add support for Discord's Rich Presence API by cloning https://github.com/discordapp/discord-rpc into the root clone directory. Do note discord-rpc requires rapidjson, which [don't bother fixing their bugs](https://github.com/Tencent/rapidjson/issues/1205) and you may need the hackish workaround: [janisozaur/rapidjson/commit/20f8604ee6cd078c1cb2346148c69c0c2c160db2](https://github.com/janisozaur/rapidjson/commit/20f8604ee6cd078c1cb2346148c69c0c2c160db2)
 
-### MinGW64
+### MinGW-64Bit
 
 ```
 pacman -S mingw-w64-x86_64-SDL2 mingw-w64-x86_64-freetype mingw-w64-x86_64-fontconfig mingw-w64-x86_64-libzip mingw-w64-x86_64-libpng mingw-w64-x86_64-speexdsp mingw-w64-x86_64-curl mingw-w64-x86_64-openssl mingw-w64-x86_64-icu mingw-w64-x86_64-zlib mingw-w64-x86_64-mesa mingw-w64-x86_64-cmake mingw-w64-x86_64-nlohmann-json
@@ -42,13 +44,14 @@ rm -rf 18634d0f06090b4bc453aa6e81f3126b/
 ```
 mkdir build && cd build
 cmake -DCMAKE_BUILD_TYPE=Debug $OPENRCT2_CMAKE_OPTS .. -G "MinGW Makefiles" # Remember to set any other build flags
-make
+mingw32-make
 ```
 
 This will generate a `openrct2` binary in the `build` directory. To run you have two options: `make install` or running it locally.
+**DO NOT USE `make`, It does not work properly with the Msys/MinGW terminal!**
 
 ### make install
-`make install` will download required resources (json objects, title sequences) and installs openrct2 under `/usr/local` by default, but `DESTDIR` will be properly honoured (see below).
+`mingw32-make install` will download required resources (json objects, title sequences) and installs openrct2 under `/usr/local` by default, but `DESTDIR` will be properly honoured (see below).
 
 ### Running it from the build directory
 Alternatively you can install the required resources manually so can launch openrct2 from the project directory.
@@ -79,4 +82,4 @@ Just symlink the `data` directory in the current `build` directory, which is the
 ln -s ../data data
 ```
 
-That should work, but it might require a little debugging.
+That should work, but it might require a little debugging. This is still quite finicky at the end of the day.
