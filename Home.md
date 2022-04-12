@@ -1,3 +1,5 @@
+[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://standwithukraine.pp.ua)
+
 ## IRC / Reddit
 Check out **OpenRCT2** on [Discord](https://discord.gg/fsEwSWs) where development chat takes place.
 
