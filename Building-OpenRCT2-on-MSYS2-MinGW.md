@@ -16,7 +16,7 @@ Package          | Note(s)
 `cmake`          |
 `nlohmann-json`  | >= 3.6.0
 `duktape`        | Unless scripting is disabled. (Not available in MSYS2s package repo, see lower section)
-'benchmark'      | Optional. 
+`benchmark`      | Optional. 
 
 Most required packages are prefixed in MSYS2s repos for the different MSYSTEMs, see the below section for the actual package names.
 
