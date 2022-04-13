@@ -12,13 +12,13 @@ Package          | Note(s)
 `openssl`        | >= 1.0; Only if building with multiplayer support.
 `icu`            | >= 59.0
 `zlib`           |
-`gl`             | Commonly provided by Mesa or GPU vendors; only for UI client, can be disabled.
+`mesa`           | Commonly provided by Mesa or GPU vendors; only for UI client, can be disabled.
 `cmake`          |
 `nlohmann-json`  | >= 3.6.0
 `duktape`        | Unless scripting is disabled. (Not available in MSYS2s package repo, see lower section)
-Google Benchmark | Optional. 
+'benchmark'      | Optional. 
 
-A number of those packages are prefixed in MSYS2s repos for the different MSYSTEMs, see the below section for the actual package names.
+Most required packages are prefixed in MSYS2s repos for the different MSYSTEMs, see the below section for the actual package names.
 
 Additionally, you can add support for Discord's Rich Presence API by cloning https://github.com/discordapp/discord-rpc into the root clone directory. Do note discord-rpc requires rapidjson, which [don't bother fixing their bugs](https://github.com/Tencent/rapidjson/issues/1205) and you may need the hackish workaround: [janisozaur/rapidjson/commit/20f8604ee6cd078c1cb2346148c69c0c2c160db2](https://github.com/janisozaur/rapidjson/commit/20f8604ee6cd078c1cb2346148c69c0c2c160db2)
 
