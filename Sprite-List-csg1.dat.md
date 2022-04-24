@@ -29,6 +29,59 @@ Start | End    | Description
 27658 | 28049  | Steel Mini/Junior Coaster (Log Cars)
 28050 | 28229  | Virginia Reel
 28230 | 28778  | Steel Mini/Junior Coaster (Spinning Cars)
+28779 | 29078  | Suspended Monorail Train
+29079 | 29168  | Streamlined Monorail Train
+29169 | 29348  | Small Monorail Train
+29349 | 29396  | Steam Train Coal-car
+29397 | 29588  | Steam Train Engine
+29589 | 29636  | American Steam Train Coal-car
+29637 | 29828  | American Steam Train Engine
+29829 | 29860  | Reverser Coaster bottom car
+29861 | 29988  | Reverser Coaster train
+29989 | 30180  | Closed Train Car
+30181 | 30372  | Open Air Train Car
+30373 | 30532  | Wooden Wild Mouse Cars
+30533 | 30692  | Wooden Wild Mine Cars
+30693 | 31060  | Steel Mini Rocket Cars
+31061 | 31796  | Water Coaster Boats
+31797 | 32140  | Mini Suspended Lay-down Cars
+32141 | 32204  | Steeplechase Horses
+32205 | 32268  | Steeplechase Motorbikes
+32269 | 32332  | Swans
+32333 | 32412  | Monorail Cycle
+32413 | 32524  | Canoes
+32525 | 32652  | Rowing Boats
+32653 | 32684  | Flying Saucer Bumper Cars?
+32685 | 32716  | Bumper Boats
+32717 | 32748  | Jetskis
+32749 | 32812  | Water Trikes
+32813 | 32876  | Vintage Cars
+32877 | 33228  | Mini Helicopters
+33229 | 33292  | Sports Cars
+33293 | 33356  | Racing Cars
+33357 | 33444  | Pickup Trucks
+33445 | 33624  | River Rapids Boats
+33625 | 33656  | River Rapids Splash
+33657 | 34088  | Splash Boats
+34089 | 34120  | Splash Boats Splash
+34121 | 34168  | River Rafts
+34169 | 34264  | Log Flume Logs
+34265 | 34296  | Log Flume Splash
+34297 | 34360  | Go Karts
+34361 | 34424  | Dodgems
+34425 | 35064  | Bobsleigh Trains
+35065 | 35736  | Dinghy
+35737 | 36716  | Mine Coaster Trains
+36717 | 36772  | Open Chairlift Cars
+36773 | 36828  | Closed Chairlift Cars
+36829 | 37208  | Topspin Car
+37209 | 37912  | Space Rings
+37913 | 38172  | Reverse Freefall Cars
+38173 | 39484  | Vertical Drop Trains
+39485 | 40288  | Air Powered Train
+40289 | 40352  | Cat Cars
+40353 | 40353  | Empty Sprite
+40354 | 40417  | Ghost Train Cars
 40418 | 41861  | Land edge graphics
 40506 | 40589  | Land edge: brick
 40590 | 40925  | Land edge: rusty iron
