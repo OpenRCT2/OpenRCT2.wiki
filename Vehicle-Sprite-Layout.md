@@ -27,10 +27,10 @@ Sprite Group | Default sprite precision | Incline | Banking | Starting Yaw Offse
 slopeFlat | 32 | 0 | 0 |0 | flat | 
 slopes12 | 4 | 11.1026 | 0 |0 | gentleSlopes  | 
 slopes12 | 4 | -11.1026 | 0 |0 | gentleSlopes  | 
-slopes25 | 32 | 22.2052 | 0 |0 | gentleSlopes  | Min precision 8 for diag steep slopes
-slopes25 | 32 | -22.2052 | 0 |0 | gentleSlopes | Min precision 8 for diag steep slopes
-slopes42 | 8 | 40.36 | 0 | 0 | steepSlopes | Min precision 8 for diag steep slopes. Defaults to 4 on rides with additional spinning frames
-slopes42 | 8 | -40.36 | 0 | 0 | steepSlopes  | Min precision 8 for diag steep slopes. Defaults to 4 on rides with additional spinning frames
+slopes25 | 32 | 22.2052 | 0 |0 | gentleSlopes  | Min precision 8 for diag steep slopes. Defaults to 4 on rides with additional spinning frames
+slopes25 | 32 | -22.2052 | 0 |0 | gentleSlopes | Min precision 8 for diag steep slopes. Defaults to 4 on rides with additional spinning frames
+slopes42 | 8 | 40.36 | 0 | 0 | steepSlopes | Min precision 8 for diag steep slopes
+slopes42 | 8 | -40.36 | 0 | 0 | steepSlopes  | Min precision 8 for diag steep slopes
 slopes60 | 32 | 58.5148 | 0 | 0 | steepSlopes  | 
 slopes60 | 32 | -58.5148 | 0 | 0 | steepSlopes  | 
 slopes75 | 4 | 75 | 0 | 0 | verticalSlopes | 
