@@ -5,6 +5,7 @@ Legacy sprite groups combined multiple angles into a single sprite group, new sp
 All vehicles start facing the Northeast direction. This is sprite_direction 0 (sprite_direction is used to control the vehicle's yaw). Vehicles turn clockwise as sprite_direction increases in 360/n increments where n is the sprite precision. One revolution of the vehicle with a particular pitch and roll is called a rank.
 
 ![image](https://user-images.githubusercontent.com/3454156/166624613-978ec4af-5d2d-4202-89fe-dddfe8d16b75.png)
+
 *The order begins at the Northeast direction and rotates clockwise*
 
 The only exception to the Northeast rule is diagonal sprite groups, since no cardinally-aligned track piece uses the same slopes as the diagonal slopes. Diagonal track sprites start aligned to the diagonal (East) instead of Northeast. This is allowed because sprite_direction is divided by the precision to get the correctly-rotated sprite in each rank, and because of that a 45-degree offset is allowed when the diagonal sprite groups have a precision set to 4; if the precision is set to 8 or higher (potentially because a new track element uses the slope), the sprites must use the Northeast rule.
@@ -14,6 +15,7 @@ Every vehicle (almost) has to have its riders. Rider sprites use the same order 
 If a vehicle is animated in any way (animated, swinging, or spinning), the animation frames of a given angle are contiguous. The number of these frames is known as the base_num_frames.
 
 ![image](https://user-images.githubusercontent.com/3454156/166625587-f58495fd-19f1-4479-bfe0-16e40748a2e7.png)
+
 *The animation frames are contiguous for the given angle*
 
 The base_num_frames for swinging and spinning coasters are properly calculated from the flags that determine spin and swing type. The base_num_frames for animated rides is assumed to be 4 despite the animation code, and the overrideVerticalFrames flag and value must be set according to the animation type.
