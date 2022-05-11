@@ -117,3 +117,5 @@ It's recommended to re-render any audio file in Audacity to the following settin
 4. Put the parkobj file in `\Documents\OpenRCT2\object\` and you are now able to select your own tune in the game!
 
 And there you go! You have successfully added custom music to the game!
+
+Afternote: If you want to update the file after you have already shared it around, please update the version number in the json file! For minor change it to `1.1`, or for major changes to `2.0` or something higher if you already made changes before.
