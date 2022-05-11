@@ -15,7 +15,7 @@
 Once you have ran msbuild once, further development can be done within Visual Studio by opening `openrct2.sln`.
 
 ### Notes:
-* If you get errors when building the game, or graphics appear to glitch, your project might need to update its dependencies. Run msbuild
+* If you get errors when building the game, or graphics appear to glitch, your project might need to update its dependencies. Run the msbuild again to update your dependencies.
 * If you're using Visual Studio, open `openrct2.sln` and be sure to right click on `openrct2-win` in 'Solution Explorer' and choose 'Set as StartUp Project'. Then debug it in x64 mode. This will build the game correctly.
 * If step 3 fails, try to open `openrct2.sln` and see if Visual Studios ask for extensions needed for the project.
 
