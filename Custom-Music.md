@@ -1,3 +1,5 @@
+## Custom music in vanilla
+
 RollerCoaster Tycoon 2 supports two custom music tracks that could be used by rides. OpenRCT2 also supports this feature.
 
 In RCT2's `Data` directory, you can find a file called `CUSTOM.TXT`. Inside that file are instructions on how to correctly create the two custom songs.
@@ -16,3 +18,101 @@ Quotes from that file:
     or "Custom Music 2".
 ```
 Third-party software to make this process easier is available. An example is [Music Manager](https://trigger-death.github.io/tools/rct2-tools/music-manager/) by Robert Jordan (also known as [Trigger-death](https://github.com/trigger-death)).
+
+## Custom music in OpenRCT2
+NB: Only in version 0.4.0 onward.
+
+[Video Tutorial](https://youtu.be/AavaaLHgdYk)
+
+Recommended applications:
+* WinRar / 7-Zip
+* Audacity
+* Notepad++
+
+### Making a custom `.parkobj` file.
+Make a zipfile and rename .zip to .parkobj at the end.
+Make sure to use the following standard format when naming your files!
+<username>.<type>.<name>.parkobj
+For <Type> in this case, just use "music". (For Example: `auraspecs.music.galaxy.parkobj`)
+
+This renamed zipfile needs to contain the following files:
+* `object.json` and <name>.wav
+
+### Making the `object.json`
+Create as text document and rename this file to `object.json`.
+
+Copy and paste the following code in the `object.json`.
+```{
+    "id": "<username>.music.<name>",
+    "authors": [
+        "<author name>"
+    ],
+    "version": "1.0",
+    "objectType": "music",
+    "properties": {
+        "tracks": [
+            {
+                "source": "<name>.wav",
+                "name": "<artist> - <song name>"
+            }
+        ]
+    },
+    "strings": {
+        "name": {
+            "en-GB": "<name you want displayed in the game>"
+        }
+    }
+}
+```
+
+Replace the follow:
+* `<username>` : Your username
+* `<name>` : Name of your file, make it something recognizable.
+* `<author name>` : Full name of the artist.
+* `<artist>` : Artist name of the creator.
+* `<song name>` : Song title.
+* `<name you want to displayed in the game>` : This is the name you will see in the drop down menu and object selection.
+
+Please keep in mind if the language file doesn't exist for a specific language it defaults to "en-GB".
+
+Example:
+```{
+    "id": "auraspecs.music.galaxy",
+    "authors": [
+        "Karst van Galen Last"
+    ],
+    "version": "1.0",
+    "objectType": "music",
+    "properties": {
+        "tracks": [
+            {
+                "source": "galaxy.wav",
+                "name": "Jalmaan - Pandora"
+            }
+        ]
+    },
+    "strings": {
+        "name": {
+            "en-GB": "Galaxy style"
+        }
+    }
+}
+```
+
+### Adding the wav file and keeping the size low.
+The wav file can be any music file that is rendered with PCM encoding.
+It's recommended to re-render any audio file in Audacity to the following settings to minimize the size of the file:
+
+1. Set the project bitrate (see the lower left of audacity) should be set to 22050 Hz. // This so the bitrate is low enough to make the file size small, but not so low that it's noticable in game.  
+![](https://steamuserimages-a.akamaihd.net/ugc/1845908871833742235/A6266366732388C8B3DCB900C23D44D18EFF0D83/)
+
+
+2. Export as WAV, and when saving you can set the Encoding to the following: "Unsigned 8-bit PCM".
+![](https://steamuserimages-a.akamaihd.net/ugc/1845908871833752066/F77D3E854FB96DB162A35EDCEB07A7849B182C44/)  
+  Please make sure the file is named the same as `<name>.wav` so it matches with the json file.
+
+3. Add both the `.json` and `.wav` file to the parkobj file and you are set.
+
+4. Put the parkobj file in `\Documents\OpenRCT2\object\` and you are now able to select your own tune in the game!
+
+And there you go! You have successfully added custom music to the game!
