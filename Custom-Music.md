@@ -30,10 +30,11 @@ Recommended applications:
 * Notepad++
 
 ### Making a custom `.parkobj` file.
-Make a zipfile and rename .zip to .parkobj at the end.
-Make sure to use the following standard format when naming your files!
-<username>.<type>.<name>.parkobj
-For <Type> in this case, just use "music". (For Example: `auraspecs.music.galaxy.parkobj`)
+Create a zip file and rename the `.zip` extension to `.parkobj`.  
+(It has to be a zip file! 7z or rar formats do not work!)  
+Make sure to use the following standard format when naming your files!  
+`<username>.<type>.<name>.parkobj`  
+For `<type>` in this case, just use "music". (For Example: `auraspecs.music.galaxy.parkobj`)
 
 This renamed zipfile needs to contain the following files:
 * `object.json` and <name>.wav
