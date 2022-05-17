@@ -62,7 +62,7 @@ This folder contains the following required folders and files: _'language', 'obj
 Last but not least, you will need the OpenRCT2 app.
 
 #### Steps
-1. [Download](https://bit.ly/35vp2mn) the Android APK on your phone. Make sure the version of the game is the same of the one that was used for the OpenRCT2 data files.
+1. [Download](https://openrct2.org/downloads) the Android APK on your phone. Make sure the version of the game is the same of the one that was used for the OpenRCT2 data files.
 2. Launch the APK on your phone to install the app.
    * Your phone may complain the APK is untrusted. This happens to all APK's that are not installed through Google's Play Store. You can enable the "Allow unknown sources" setting to continue installation. Make sure to disable the setting again after the installation is complete.
 3. Launch the app from your phone's home screen or app launcher.
