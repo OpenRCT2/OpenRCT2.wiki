@@ -74,3 +74,6 @@ It can be obtained at no cost from some game sites or one of the following links
     * All of the *.sea files to Scenarios
 6. Uninstall the Mini Game and RCT Classic, if desired.
 7. Start OpenRCT2. When asked to provide the asset path, specify the folder you created in step 2 (e.g. `C:\Users\Owner\RCT2Assets`).
+
+Full file listing of steam version:
+[dir.txt](https://github.com/OpenRCT2/OpenRCT2/files/8761183/dir.txt)
