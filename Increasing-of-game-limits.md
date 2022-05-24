@@ -1,4 +1,4 @@
-In November 2021, OpenRCT2 introduces the new save format (NSF) to the develop version, after working on it (on and off) for several years. With version v0.4.0, it also found its way to a release.
+In November 2021, OpenRCT2 introduced the new save format (NSF) to the develop version, after working on it (on and off) for several years. With version v0.4.0, it also found its way to a release.
 
 This new save format was needed to solve several limitations of the old SV6 format, which was inherited from vanilla RCT2 and used to save parks until that point. (It is still possible to _import_ SV6 parks, and that will never change. The same applies to SV4 saves.)
 
