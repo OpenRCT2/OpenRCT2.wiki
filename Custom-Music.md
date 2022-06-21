@@ -20,7 +20,8 @@ Quotes from that file:
 Third-party software to make this process easier is available. An example is [Music Manager](https://trigger-death.github.io/tools/rct2-tools/music-manager/) by Robert Jordan (also known as [Trigger-death](https://github.com/trigger-death)).
 
 ## Custom music in OpenRCT2
-NB: Only in version 0.4.0 onward.
+NB: Only in version 0.4.0 onward.  
+If you use the latest develop version you can also use FLAC or OGG Vorbis. We recommend using OGG Vorbis to keep file size low.
 
 [Video Tutorial](https://youtu.be/AavaaLHgdYk)
 
@@ -101,6 +102,7 @@ Example:
 ```
 
 ### Adding the wav file and keeping the size low.
+_If you are using the develop version of OpenRCT2, you can use OGG Vorbis instead._  
 The wav file can be any music file that is rendered with PCM encoding.
 It's recommended to re-render any audio file in Audacity to the following settings to minimize the size of the file:
 
