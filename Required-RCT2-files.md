@@ -32,6 +32,7 @@ The method to retrieve the files varies, as it depends on your operating system 
   * [GOG version](https://www.gog.com/game/rollercoaster_tycoon_2)
   * [Steam version](https://store.steampowered.com/app/285330/)
   * Existing install
+  * [.Zip archive](https://archive.org/download/OpenRCT2Assets/RCT.zip) (follow these instructions if you don't own RCT2)
   * Mini game (follow these instructions if you don't own RCT2)
 
 ### Disc version
@@ -47,7 +48,9 @@ instead.
 
 This will create a directory "extracted", in which you'll find another directory called "Default_File_Group". That directory contains all the required files.
 
-### Existing install
+### .Zip archive
+All required files can be downloaded at https://archive.org/download/OpenRCT2Assets/RCT.zip. After downloading, extract the files to a location of your choice. When asked to provide the asset path, specify the location of the extracted files.
+
 ### RCT Classic + RCT2: Mini Game
 RCT Classic contains all the ObjData from RCT2, as well as its other graphics and its tracks. The scenarios are encrypted, but OpenRCT2 is able to decode them. However, the sound effects and music, while present, are in OGG format, which OpenRCT2 cannot yet read. (Adding support for this is tracked in issues [#12237](https://github.com/OpenRCT2/OpenRCT2/issues/12237) and [#10860](https://github.com/OpenRCT2/OpenRCT2/issues/10860).)
 
