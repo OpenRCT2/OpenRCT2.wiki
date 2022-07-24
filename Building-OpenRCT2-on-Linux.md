@@ -49,7 +49,8 @@ sudo dnf install gcc gcc-c++ json-devel \
     openssl-devel SDL2-devel libicu-devel \
     speexdsp-devel libcurl-devel \
     cmake fontconfig-devel freetype-devel \
-    libpng-devel libzip-devel mesa-libGL-devel
+    libpng-devel libzip-devel mesa-libGL-devel \
+    libvorbis-devel flac-devel
 ```
 
 ### Gentoo
