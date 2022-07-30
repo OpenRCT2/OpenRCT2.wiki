@@ -96,6 +96,7 @@ If you get the following popup:
    * If you have the phone connected to a desktop via USB, you can copy the file off the phone to your desktop and edit it there with programs like Notepad. Afterwards copy the edited file back to the phone's storage.
 3. Inside 'config.ini', find the `game_path` property.
 4. Ensure this is set to `/sdcard/rct2` or `/storage/emulated/0/rct2` (should work for most phones), or your device's internal storage location.
+5. Copy the complete contents of your openrct2 subfolder of Documents in windows to this folder /storage/emulated/0/openrct2-user
 
 If it still does not work, you have installed the RCT2 assets in the incorrect location, or the assets are incomplete. Please review the steps for the RCT2 assets again. If that does not work, please review the technical chapter about [Paths](#Paths).
 
