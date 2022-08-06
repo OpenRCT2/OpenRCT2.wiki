@@ -15,12 +15,11 @@ TTRFTL03 | ToonTowner          | Red tile roof with stucco sides |             |
 TTRFTL04 | ToonTowner          | Red tile roof with stucco sides |             | Yes
 TTRFTL07 | ToonTowner          | Red tile roof with stucco sides |             | Yes
 TTRFTL08 | ToonTowner          | Red tile roof with stucco sides |             | Yes
-TTPIRF02 | ToonTowner          | Pirate roofs                    |             |
-TTPIRF03 | ToonTowner          | Pirate roofs                    |             |
-TTPIRF04 | ToonTowner          | Pirate roofs                    |             |
-TTPIRF05 | ToonTowner          | Pirate roofs                    |             |
-TTPIRF07 | ToonTowner          | Pirate roofs                    |             |
-TTPIRF08 | ToonTowner          | Pirate roofs                    |             |
+TTPIRF02 | ToonTowner          | Pirate roofs                    |             | Yes
+TTPIRF03 | ToonTowner          | Pirate roofs                    |             | Yes
+TTPIRF04 | ToonTowner          | Pirate roofs                    |             | Yes
+TTPIRF07 | ToonTowner          | Pirate roofs                    |             | Yes
+TTPIRF08 | ToonTowner          | Pirate roofs                    |             | Yes
 MG-PRAR  | Mama Bear (RCT Fun) | Pirate walls                    | Passageway, usable as "door" for Ghost Train and Car Ride | Yes
 TTRFWD01 | ToonTowner          | Mine roofs                      |             |
 TTRFWD02 | ToonTowner          | Mine roofs                      |             |
@@ -57,3 +56,4 @@ WTRPINK  | Pink water
 DAT name | Creator    | Extends           | Description
 -------- | -------    | -------           | -----------
 XXWLBR04 | ToonTowner | Brick walls/roofs | Brick wall with door
+TTPIRF05 | ToonTowner | Pirate roofs      | Pirate roof with chimney
