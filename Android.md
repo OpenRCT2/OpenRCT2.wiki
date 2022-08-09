@@ -70,7 +70,7 @@ Last but not least, you will need the OpenRCT2 app.
 
 **Result:** OpenRCT2 should launch, like shown in the fourth reference screenshot.
 
-The first launch may take some time, or crash once or twice, but after a while it should work.
+The first launch may take some time, or crash once or twice, but after a while it should work. If you run into any errors, take a look at the [Potential problems](#potential-problems) section.
 
 ### Reference image
 Your folders should look like this:
