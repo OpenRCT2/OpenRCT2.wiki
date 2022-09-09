@@ -40,7 +40,7 @@ This solution is tested continuously with our own dockerfile.
 
 Install dependencies:
 ```
-sudo pacman -S sdl2 curl nlohmann-json speexdsp fontconfig libpng openssl libzip gcc gcc-libs icu cmake ninja flac libvorbis
+sudo pacman -S base-devel sdl2 curl nlohmann-json speexdsp fontconfig libpng openssl libzip icu cmake ninja flac libvorbis
 ```
 
 ### DNF (Fedora):
