@@ -36,7 +36,6 @@ sudo apt-get install --no-install-recommends -y cmake libsdl2-dev libicu-dev \
 This listing should work on Debian and Ubuntu.
 
 ### pacman (Arch)
-This solution is tested continuously with our own dockerfile.
 
 Install dependencies:
 ```
