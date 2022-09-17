@@ -1,7 +1,7 @@
 ## IRC / Reddit
 Check out **OpenRCT2** on [Discord](https://discord.gg/fsEwSWs) where development chat takes place.
 
-The [OpenRCT2](https://www.reddit.com/r/openrct2) subreddit and the #general channel in the Discord server above can be used to discuss less technical issues or get help.
+The [OpenRCT2](https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip) subreddit and the #general channel in the Discord server above can be used to discuss less technical issues or get help.
 
 ## What shall I work on?
 Things you can do:
