@@ -2,28 +2,26 @@ This page tracks features that existed in RCT1 and its expansions, but are not p
 
 RCT1                                        | OpenRCT2                                           | Plans
 ----                                        | --------                                           | -----
-Mix & match paths                           | Drawing code has been mostly split                 | Separate path objects into path styles and railing styles
-Many more ground types                      | Implemented                                        | 
-Ghost train doors                           | Implemented                                        |
+Mix & match paths                           | Implemented                                        |
+Many more terrain types                     | Implemented as terrain surface/edge objects        | 
+Ghost terrain edge train doors              | Implemented                                        |
 RCT1 Theme Song                             | Opt-in from options                                |
 Powered launch modes                        | Both types now enabled for various roller coasters |
 Finish building 5 coasters                  | Bugs have been solved                              |
 Have fun objective                          | Available in scenario editor                       |
 Locked and hidden scenarios                 | Opt-out option and revamped scenario select window |
-Steel Mini RC, steep tracks                 | Implemented (requires compatible vehicles)         |
+Steel Mini RC, steep tracks                 | Implemented as the Classic Mini Roller Coaster     |
 Vehicles always switchable                  | Implemented                                        |
-Ice Cream stalls could be coloured          | Implemented, but needs new save format to actually change colours | Will be implemented properly in the new save format
+Ice Cream stalls could be coloured          | Implemented                                        |
 Water (transparent / opaque)                | Toggle to make water opaque in the view options    |
-Pay for rides AND park entrance             | Cheat                                              | Use two park flags to indicate free / pay for rides and park
+Pay for rides AND park entrance             | Implemented as scenario option                     |
 Handymen default to mow grass               | Opt-in option                                      |
 Mountain tool available in game             | Always available, enhanced so that it works with up to 64x64 area
-Disable sound                               | Sound and music can be disabled in options         |
 Separate window for research & development  | Opt-out from options                               |
-Finance button on toolbar                   | Opt-in from options                                |
+Finance button & Mute button on toolbar     | Opt-in from options                                |
 "Ride Improvements" in Research             |                                                    | Will not be implemented (might still go into a plug-in)
 Smaller height increments                   |                                                    | TBD, new save format might include support
-Wooden coaster different banking in turns   |                                                    | Planned
-Wooden coaster different paint scheme       |                                                    | Extend "track style" (as seen on the Maze)
+Wooden coaster different banking & track paint scheme   | Implemented as the Classic Wooden Rollercoaster |
 Stand-up coaster different banking in turns |                                                    | Planned
 Banner texts always uppercase only          | Can be set in the Options window                   |
 Supports spawn under every track piece      |                                                    | TBD, perhaps a "RCT1 rendering mode" or a plug-in
