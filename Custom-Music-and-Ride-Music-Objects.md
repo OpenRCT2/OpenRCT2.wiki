@@ -1,6 +1,5 @@
 ## Custom music in OpenRCT2
-NB: Only in version 0.4.0 onward.  
-If you use the latest develop version you can also use FLAC or OGG Vorbis. We recommend using OGG Vorbis to keep file size low.
+NB: Ride Music objects were added in version `0.4.0` make sure you on this or a later version of the game.
 
 [Video Tutorial](https://youtu.be/AavaaLHgdYk)
 
