@@ -1,24 +1,3 @@
-## Custom music in vanilla
-
-RollerCoaster Tycoon 2 supports two custom music tracks that could be used by rides. OpenRCT2 also supports this feature.
-
-In RCT2's `Data` directory, you can find a file called `CUSTOM.TXT`. Inside that file are instructions on how to correctly create the two custom songs.
-
-Quotes from that file:
-```
- Custom ride music
- -----------------
- Additional ride music may be added as follows:
- 1. Convert the new music file into a .WAV file, PCM format, 22,050Hz,
-    16bit, Stereo.
- 2. Move the file into the 'Data' subfolder in the RollerCoaster Tycoon 2
-    installed folder, and rename it to either CUSTOM1.WAV or CUSTOM2.WAV
- 3. Run the game as normal. The additional music file should be recognized
-    by the game, and will appear in music selection menus as "Custom Music 1"
-    or "Custom Music 2".
-```
-Third-party software to make this process easier is available. An example is [Music Manager](https://trigger-death.github.io/tools/rct2-tools/music-manager/) by Robert Jordan (also known as [Trigger-death](https://github.com/trigger-death)).
-
 ## Custom music in OpenRCT2
 NB: Only in version 0.4.0 onward.  
 If you use the latest develop version you can also use FLAC or OGG Vorbis. We recommend using OGG Vorbis to keep file size low.
@@ -54,7 +33,7 @@ Copy and paste the following code in the `object.json`.
     "properties": {
         "tracks": [
             {
-                "source": "<name>.wav",
+                "source": "<name>.ogg",
                 "name": "<artist> - <song name>"
             }
         ]
@@ -88,7 +67,7 @@ Example:
     "properties": {
         "tracks": [
             {
-                "source": "galaxy.wav",
+                "source": "galaxy.ogg",
                 "name": "Jalmaan - Pandora"
             }
         ]
@@ -101,8 +80,47 @@ Example:
 }
 ```
 
-### Adding the wav file and keeping the size low.
-_If you are using the develop version of OpenRCT2, you can use OGG Vorbis instead._  
+Make sure your JSON file is correct by testing it in [JSONLint](https://jsonlint.com/).
+
+### Adding the audio file
+
+OpenRCT2 accepts three audio formats, WAV, FLAC and OGG Vorbis. Due to the differences in size it's highly recommended to use OGG Vorbis format to keep the size low without losing too much in audio quality. If you really care about some of the high frequencies please use FLAC, but this will be barely noticeable in the game.
+
+You can drag and drop an MP3 or any audio file into an online audio converter, DAW or a audio editing program like Audacity. You can export this to OGG Vorbis in whatever quality you like. Recommended is 192kbps. Make sure to rename the file to exactly match `<name>.ogg` in the JSON file.
+
+Add both the `.json` and audio file to the parkobj file and you are set.
+
+Put the parkobj file in `\Documents\OpenRCT2\object\` and you are now able to select your own tune in the game!
+
+And there you go! You have successfully added custom music to the game!
+
+Afternote: If you want to update the file after you have already shared it around, please update the version number in the json file! For minor change it to `1.1`, or for major changes to `2.0` or something higher if you already made changes before.
+
+## Custom music in vanilla
+
+RollerCoaster Tycoon 2 supports two custom music tracks that could be used by rides. OpenRCT2 also supports this feature.
+
+In RCT2's `Data` directory, you can find a file called `CUSTOM.TXT`. Inside that file are instructions on how to correctly create the two custom songs.
+
+Quotes from that file:
+```
+ Custom ride music
+ -----------------
+ Additional ride music may be added as follows:
+ 1. Convert the new music file into a .WAV file, PCM format, 22,050Hz,
+    16bit, Stereo.
+ 2. Move the file into the 'Data' subfolder in the RollerCoaster Tycoon 2
+    installed folder, and rename it to either CUSTOM1.WAV or CUSTOM2.WAV
+ 3. Run the game as normal. The additional music file should be recognized
+    by the game, and will appear in music selection menus as "Custom Music 1"
+    or "Custom Music 2".
+```
+Third-party software to make this process easier is available. An example is [Music Manager](https://trigger-death.github.io/tools/rct2-tools/music-manager/) by Robert Jordan (also known as [Trigger-death](https://github.com/trigger-death)).
+
+### Keeping the size of a WAV File low.
+
+!Disclaimer: Only use WAV if you are using version 0.4.0 or want to replace CUSTOM1.WAV and CUSTOM2.WAV.!
+
 The wav file can be any music file that is rendered with PCM encoding.
 It's recommended to re-render any audio file in Audacity to the following settings to minimize the size of the file:
 
@@ -113,11 +131,3 @@ It's recommended to re-render any audio file in Audacity to the following settin
 2. Export as WAV, and when saving you can set the Encoding to the following: "Unsigned 8-bit PCM".
 ![](https://steamuserimages-a.akamaihd.net/ugc/1845908871833752066/F77D3E854FB96DB162A35EDCEB07A7849B182C44/)  
   Please make sure the file is named the same as `<name>.wav` so it matches with the json file.
-
-3. Add both the `.json` and `.wav` file to the parkobj file and you are set.
-
-4. Put the parkobj file in `\Documents\OpenRCT2\object\` and you are now able to select your own tune in the game!
-
-And there you go! You have successfully added custom music to the game!
-
-Afternote: If you want to update the file after you have already shared it around, please update the version number in the json file! For minor change it to `1.1`, or for major changes to `2.0` or something higher if you already made changes before.
