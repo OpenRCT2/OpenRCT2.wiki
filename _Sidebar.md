@@ -31,7 +31,7 @@
   * [[Commit Messages]]
   * Data Structures
     * [[CSS1.DAT]]
-    * [[Custom Music]]
+    * [[Custom Music and Ride Music Objects]]
     * Game Actions
       * [[Converting Game Commands to Game Actions]]
       * [[Game Actions]]
