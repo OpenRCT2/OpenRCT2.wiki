@@ -1,7 +1,7 @@
 # Requirements
 * Windows 7 / 8 / 10
 * Visual Studio 2019 (Enterprise / Professional / [Community (Free)](https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip)
-* [7-Zip](https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip)) (for deployment only)
+* [7-Zip](https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip) (for deployment only)
 * [NSIS](https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip) (for deployment only)
 
 # Building
