@@ -27,7 +27,7 @@ Open the file with your software manager or install it with the command line: `f
 # Windows
 The project is using the continuous integration service named GitHub Actions, which is set up to package the build artifacts.
 
-They can be downloaded from [Installer](http://goo-gl.me/yLp7R).
+They can be downloaded from [this overview page](https://openrct2.org/downloads).
 
 Each commit (or set of commits, if pushed in bulk) has its own job.
 
