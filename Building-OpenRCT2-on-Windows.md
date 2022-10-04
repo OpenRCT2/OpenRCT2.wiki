@@ -1,8 +1,8 @@
 # Requirements
 * Windows 7 / 8 / 10
-* Visual Studio 2019 (Enterprise / Professional / [Community (Free)](https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip)
-* [7-Zip](https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip) (for deployment only)
-* [NSIS](https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip) (for deployment only)
+* Visual Studio 2019 (Enterprise / Professional / [Community (Free)](https://www.visualstudio.com/products/visual-studio-community-vs)
+* [7-Zip](https://www.7-zip.org/) (for deployment only)
+* [NSIS](https://nsis.sourceforge.io/Main_Page) (for deployment only)
 
 # Building
 1. Check out the repository. This can be done using [GitHub Desktop](https://desktop.github.com) or [other tools](https://help.github.com/articles/which-remote-url-should-i-use).
