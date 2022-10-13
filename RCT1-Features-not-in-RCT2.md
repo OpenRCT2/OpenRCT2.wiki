@@ -2,9 +2,10 @@ This page tracks features that existed in RCT1 and its expansions, but are not p
 
 RCT1                                        | OpenRCT2                                           | Plans
 ----                                        | --------                                           | -----
-Mix & match paths                           | Implemented                                        |
+Mix & match footpath surfaces/railings      | Implemented, footpath objects are now separated into footpath surface & railings objects. Old RCT2 custom footpaths cannot use this new system and are now known as Legacy Footpaths.          |
+Many more footpath surface/railing types    | Implemented as footpath surface/railings objects   | 
 Many more terrain types                     | Implemented as terrain surface/edge objects        | 
-Ghost terrain edge train doors              | Implemented                                        |
+Ghost train terrain edge doors              | Implemented, used on the reimplemented terrain edges that originally had them and they are available for future custom terrain edges                                                        |
 RCT1 Theme Song                             | Opt-in from options                                |
 Powered launch modes                        | Both types now enabled for various roller coasters |
 Finish building 5 coasters                  | Bugs have been solved                              |
