@@ -35,7 +35,7 @@ Ensure that you do not work on something that someone else is already working on
 * [[Cheats]]
   * [[Sandbox mode]]
 * [[Console]]
-* [[Custom music]]
+* [[Custom music and ride music objects]]
 * [[Map generation]]
 * [[Replay system]]
 
