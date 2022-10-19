@@ -18,6 +18,9 @@ Package          | Note(s)
 `duktape`        | Unless scripting is disabled.
 `benchmark`      | Optional. 
 `innoextract`    | Optional runtime dependency; used for GOG installer extraction during setup
+`libvorbis`      |
+`libogg`         |
+`flac`           |
 
 All required packages are compiled for use in a singular MSYSTEM each, see below for each MSYSTEM's copy of these packages.
 
