@@ -12,58 +12,75 @@ Package          | Note(s)
 `openssl`        | >= 1.0; Only if building with multiplayer support.
 `icu`            | >= 59.0
 `zlib`           |
-`mesa`           | Commonly provided by Mesa or GPU vendors; only for UI client, can be disabled.
+`mesa`           | Only for UI client, can be disabled.
 `cmake`          |
 `nlohmann-json`  | >= 3.6.0
 `duktape`        | Unless scripting is disabled.
 `benchmark`      | Optional. 
+`innoextract`    | Optional runtime dependency; used for GOG installer extraction during setup
 
-Most required packages are prefixed in MSYS2s repos for the different MSYSTEMs, see the below section for the actual package names.
+All required packages are compiled for use in a singular MSYSTEM each, see below for each MSYSTEM's copy of these packages.
 
 Additionally, you can add support for Discord's Rich Presence API by cloning https://github.com/discordapp/discord-rpc into the root clone directory. Do note discord-rpc requires rapidjson, which [don't bother fixing their bugs](https://github.com/Tencent/rapidjson/issues/1205) and you may need the hackish workaround: [janisozaur/rapidjson/commit/20f8604ee6cd078c1cb2346148c69c0c2c160db2](https://github.com/janisozaur/rapidjson/commit/20f8604ee6cd078c1cb2346148c69c0c2c160db2)
 
 ### MinGW64
-
 ```
 pacman -S mingw-w64-x86_64-SDL2 mingw-w64-x86_64-freetype mingw-w64-x86_64-fontconfig mingw-w64-x86_64-libzip mingw-w64-x86_64-libpng mingw-w64-x86_64-speexdsp mingw-w64-x86_64-curl mingw-w64-x86_64-openssl mingw-w64-x86_64-icu mingw-w64-x86_64-zlib mingw-w64-x86_64-mesa mingw-w64-x86_64-cmake mingw-w64-x86_64-nlohmann-json mingw-w64-x86_64-duktape
 ```
+And optionally
+```
+pacman -S mingw-w64-x86_64-benchmark mingw-w64-x86_64-innoextract
+```
 
 ### MinGW32
-
 ```
 pacman -S mingw-w64-i686-SDL2 mingw-w64-i686-freetype mingw-w64-i686-fontconfig mingw-w64-i686-libzip mingw-w64-i686-libpng mingw-w64-i686-speexdsp mingw-w64-i686-curl mingw-w64-i686-openssl mingw-w64-i686-icu mingw-w64-i686-zlib mingw-w64-i686-mesa mingw-w64-i686-cmake mingw-w64-i686-nlohmann-json mingw-w64-i686-duktape
 ```
+And optionally
+```
+pacman -S mingw-w64-i686-benchmark mingw-w64-i686-innoextract
+```
 
 ### UCRT64
-
 ```
 pacman -S mingw-w64-ucrt-x86_64-SDL2 mingw-w64-ucrt-x86_64-freetype mingw-w64-ucrt-x86_64-fontconfig mingw-w64-ucrt-x86_64-libzip mingw-w64-ucrt-x86_64-libpng mingw-w64-ucrt-x86_64-speexdsp mingw-w64-ucrt-x86_64-curl mingw-w64-ucrt-x86_64-openssl mingw-w64-ucrt-x86_64-icu mingw-w64-ucrt-x86_64-zlib mingw-w64-ucrt-x86_64-mesa mingw-w64-ucrt-x86_64-cmake mingw-w64-ucrt-x86_64-nlohmann-json mingw-w64-ucrt-x86_64-duktape
 ```
+And optionally
+```
+pacman -S mingw-w64-ucrt-x86_64-benchmark mingw-w64-ucrt-x86_64-innoextract
+```
 
 ### Clang64
-
 ```
 pacman -S mingw-w64-clang-x86_64-SDL2 mingw-w64-clang-x86_64-freetype mingw-w64-clang-x86_64-fontconfig mingw-w64-clang-x86_64-libzip mingw-w64-clang-x86_64-libpng mingw-w64-clang-x86_64-speexdsp mingw-w64-clang-x86_64-curl mingw-w64-clang-x86_64-openssl mingw-w64-clang-x86_64-icu mingw-w64-clang-x86_64-zlib mingw-w64-clang-x86_64-mesa mingw-w64-clang-x86_64-cmake mingw-w64-clang-x86_64-nlohmann-json mingw-w64-clang-x86_64-duktape
 ```
+And optionally
+```
+pacman -S mingw-w64-clang-x86_64-benchmark mingw-w64-clang-x86_64-innoextract
+```
 
 ### Clang32
-
 ```
 pacman -S mingw-w64-clang-i686-SDL2 mingw-w64-clang-i686-freetype mingw-w64-clang-i686-fontconfig mingw-w64-clang-i686-libzip mingw-w64-clang-i686-libpng mingw-w64-clang-i686-speexdsp mingw-w64-clang-i686-curl mingw-w64-clang-i686-openssl mingw-w64-clang-i686-icu mingw-w64-clang-i686-zlib mingw-w64-clang-i686-mesa mingw-w64-clang-i686-cmake mingw-w64-clang-i686-nlohmann-json mingw-w64-clang-i686-duktape
+```
+And optionally
+```
+pacman -S mingw-w64-clang-i686-benchmark mingw-w64-clang-i686-innoextract
 ```
 
 ## Compiling
 
-### GCC Toolchain
+### GCC Toolchain (`mingw-x86_64`, `mingw-i686`, and `ucrt-x86_64`)
+
+MSYS2's default `cmake` configuration uses `ninja`, but also provides options the option to use GNU Make
 
 ```
 mkdir build && cd build
-cmake .. # Remember to set your build flags, e.g. -DCMAKE_BUILD_TYPE=RelWithDebInfo
+cmake -G "MinGW Makefiles" .. # Remember to set your build flags, e.g. -DCMAKE_BUILD_TYPE=RelWithDebInfo, you must specify the generator if you want to use make and not ninja
 mingw32-make
 ```
 
 This will generate a `openrct2` binary in the `build` directory. To run you have two options: `make install` or running it locally.
-**DO NOT USE `make`, It does not build OpenRCT2 properly with the Msys/MinGW terminal!**
 
 ### make install
 `mingw32-make install` will download required resources (json objects, title sequences) and installs openrct2 under `/usr/local` by default, but `DESTDIR` will be properly honoured (see below).
@@ -97,7 +114,7 @@ Just symlink the `data` directory in the current `build` directory, which is the
 ln -s ../data data
 ```
 
-### Clang
+### Clang (`clang-x86_64` and `clang-i686`)
 Building with clang works the same way as building with GCC, you just need to change the CXX environment variable. Keep in mind, that you need to have an empty build directory as cmake will not switch compilers after it has already generated a Makefile.
 ```
 mkdir build && cd build
