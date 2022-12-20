@@ -18,7 +18,7 @@ The general problem is that the color or shape of many objects get changed by sw
 * [x] TTF font is not loaded at all when using OpenGL, see [#3868](https://github.com/OpenRCT2/OpenRCT2/issues/3868)
 * [x] Rain and other weather effects aren't rendered ([#6515](https://github.com/OpenRCT2/OpenRCT2/issues/6515))
 
-* [x] Severe graphical glitches when zooming out. **Partially fixed by [42029c0](https://github.com/OpenRCT2/OpenRCT2/commit/42029c031a2372405b1c4c64bcf8638201e1d398) but still needs improvements!!!**
+* [x] Severe graphical glitches when zooming out.
 * [x] When saving track design with scenery you see severe graphical corruption. Especially notable if you move over the map.
 * [x] Day and night cycle only affects (certain parts of) the UI or only a part of the gameplay screen gets affected, this changes and so it is not a bug with the exact same symptoms every time. (Seems like it got fixed, need confirmation and further testing)
 * [x] Only the vehicles of the rides (red stripes) get rendered at the map of rides and stalls. ([#7039](https://github.com/OpenRCT2/OpenRCT2/issues/7039))
