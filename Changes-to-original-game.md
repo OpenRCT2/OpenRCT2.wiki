@@ -1,6 +1,6 @@
 ## Graphical user interface (GUI) improvements
 * Game runs in a resizeable window.
- * Fullscreen toggle supported.
+  * Fullscreen toggle supported.
 * The land and water tools now allow modifying areas up to 64x64 tiles.
 * The land ownership tool in the scenario editor now also allows modifying areas up to 64x64 tiles.
 * Park window viewport is resizeable.
@@ -52,12 +52,12 @@
 * Ability to open extra viewports.
 * Built-in Twitch integration (chat driven interactions).
 * In-game [[Console]], for advanced features like:
- * Changing object selection while playing.
- * Changing research settings while playing.
+  * Changing object selection while playing.
+  * Changing research settings while playing.
 * Queue line paths can now build along with ordinary paths ([details](https://www.reddit.com/r/rct/comments/3do3m0/openrct2_i_just_added_a_feature_into_openrct2/) here).
 * Co-operative multiplayer or spectating.
- * Multiple clients.
- * Dedicated server support (headless mode).
+  * Multiple clients.
+  * Dedicated server support (headless mode).
 * Custom title sequences (+ editor window).
 * Uncapped frame rate (extra draw frames between game ticks will be used to interpolate sprite movement for smoother look).
 * Hardware display (graphics routed through GPU to enable steam overlay and more compatible video capture).
@@ -69,9 +69,9 @@
 * Display scaling.
 * Scenery picker, which allows one to click a scenery items and selects it in the scenery window, including its colours.
 * New track elements:
- * Booster support for the Looping and Corkscrew roller coaster (RCT1), Steel Twister, Giga and Junior roller coaster (RCT Classic), the Classic Mini and Vertical Drop Roller Coaster.
- * On-ride photo support for the Mini Roller Coaster and Bobsleigh Roller Coaster.
- * Inverted helix support on the Lay-down Roller Coaster.
+  * Booster support for the Looping and Corkscrew roller coaster (RCT1), Steel Twister, Giga and Junior roller coaster (RCT Classic), the Classic Mini and Vertical Drop Roller Coaster.
+  * On-ride photo support for the Mini Roller Coaster and Bobsleigh Roller Coaster.
+  * Inverted helix support on the Lay-down Roller Coaster.
 * Ability to load and save heightmaps (as PNG).
 * Shops and stalls autorotate to face paths (optional).
 * Option for early scenario completion.
