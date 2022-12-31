@@ -1,70 +1,71 @@
 ## RCTC file equivalents
 The files for RCTC unpacked the sounds in CSS1.DAT into individual OGG Vorbis files. Below is a table of how the sounds in CSS1.DAT map to the sound files for RCTC.
-CSS1.DAT index | RCTC file name                      | Notes
--------------- | --------------                      | -----
-0              | CLIMB4                              |
-1              | TRACKS1                             |
-2              | TRACKS3                             |
-3              | COASTER4                            |
-4              | BCLICK2                             |
-5              | BRELESE1                            |
-6              | BUILDLAN                            |
-7              | COASTER2                            |
-8              | COASTER3                            |
-9              | COASTER5                            |
-10             | COASTER7                            |
-11             | COASTER8                            |
-12             | TRACKS2                             |
-13             | BUY1                                |
-14             | EXPLOS1                             |
-15             | SPLOSH1                             | This is the closest match. See [new sounds section](CSS1.DAT/#new-sounds-in-rctc) for details.
-16             | BSPLASH2                            |
-17             | SSPLASH1                            |
-18             | STEAMWH6                            |
-19             | train+steamwhistle                  |
-20             | coaster_splash1                     |
-21             | kart4                               |
-22             | Rocket_launch1                      |
-23             | Rocket_launch2                      |
-24             | Vomit1                              |
-25             | Vomit2                              |
-26             | Vomit3                              |
-27             | Vomit4                              |
-28             | Rain4_stereo                        |
-29             | Thunder1                            |
-30             | Thunder2                            |
-31             | Train_tracks                        |
-32             | Water_river                         |
-33             | Balloonpop2                         |
-34             | Metal_Hammer3                       |
-35             | Screams1                            |
-36             | toilet3                             |
-37             | BCLICK3                             |
-38             | duck2                               |
-39             | warning1                            |
-40             | window1                             |
-41             | Laugh6                              |
-42             | Laugh8                              |
-43             | Laugh17                             |
-44             | Applause                            |
-45             | Horror_effect3                      |
-46             | Scream_3                            |
-47             | Scream_2                            |
-48             | airbrakes4                          |
-49             | airbrakes3                          |
-50             | error_1                             |
-51             | airbrakes2a                         |
-52             | Dragon_Fyre_lift_hill_(Arrow_steel) |
-53             | Comet_lift_hill_(woodie)_2          |
-54             | Zachs_Zoomer_running_(woodie)_2     |
-55             | Arrow_wild_mouse_lift_hill_2        |
-56             | Raging_Bull_lift_hill_(B&M_steel)_2 |
-57             | Chang_running_roar_2                | An uncompressed copy is included in the Steam release of RCTC, as well as the OGG Vorbis copy version.
-58             | Scream_1a                           |
-59             | bell5_streetcar_double_2            |
-60             | doorcreak6                          |
-61             | doorcreak6r                         |
-62             | portcullis1                         |
+
+CSS1.DAT index | OpenRCT2 enum name      | RCTC file name                      | Notes
+-------------- | ----------------------- | ----------------------------------- | -----
+0              | LiftClassic             | CLIMB4                              |
+1              | TrackFrictionClassicWood| TRACKS1                             |
+2              | FrictionClassic         | TRACKS3                             |
+3              | Scream1                 | COASTER4                            |
+4              | Click1                  | BCLICK2                             |
+5              | Click2                  | BRELESE1                            |
+6              | PlaceItem               | BUILDLAN                            |
+7              | Scream2                 | COASTER2                            |
+8              | Scream3                 | COASTER3                            |
+9              | Scream4                 | COASTER5                            |
+10             | Scream5                 | COASTER7                            |
+11             | Scream6                 | COASTER8                            |
+12             | LiftFrictionWheels      | TRACKS2                             |
+13             | Purchase                | BUY1                                |
+14             | Crash                   | EXPLOS1                             |
+15             | LayingOutWater          | SPLOSH1                             | This is the closest match. See [new sounds section](CSS1.DAT/#new-sounds-in-rctc) for details.
+16             | Water1                  | BSPLASH2                            |
+17             | Water2                  | SSPLASH1                            |
+18             | TrainWhistle            | STEAMWH6                            |
+19             | TrainDeparting          | train+steamwhistle                  |
+20             | WaterSplash             | coaster_splash1                     |
+21             | GoKartEngine            | kart4                               |
+22             | RideLaunch1             | Rocket_launch1                      |
+23             | RideLaunch2             | Rocket_launch2                      |
+24             | Cough1                  | Vomit1                              |
+25             | Cough2                  | Vomit2                              |
+26             | Cough3                  | Vomit3                              |
+27             | Cough4                  | Vomit4                              |
+28             | Rain                    | Rain4_stereo                        |
+29             | Thunder1                | Thunder1                            |
+30             | Thunder2                | Thunder2                            |
+31             | TrackFrictionTrain      | Train_tracks                        |
+32             | TrackFrictionWater      | Water_river                         |
+33             | BalloonPop              | Balloonpop2                         |
+34             | MechanicFix             | Metal_Hammer3                       |
+35             | Scream7                 | Screams1                            |
+36             | ToiletFlush             | toilet3                             |
+37             | Click3                  | BCLICK3                             |
+38             | Quack                   | duck2                               |
+39             | NewsItem                | warning1                            |
+40             | WindowOpen              | window1                             |
+41             | Laugh1                  | Laugh6                              |
+42             | Laugh2                  | Laugh8                              |
+43             | Laugh3                  | Laugh17                             |
+44             | Applause                | Applause                            |
+45             | HauntedHouseScare       | Horror_effect3                      |
+46             | HauntedHouseScream1     | Scream_3                            |
+47             | HauntedHouseScream2     | Scream_2                            |
+48             | BlockBrakeClose         | airbrakes4                          |
+49             | BlockBrakeRelease       | airbrakes3                          |
+50             | Error                   | error_1                             |
+51             | BrakeRelease            | airbrakes2a                         |
+52             | LiftArrow               | Dragon_Fyre_lift_hill_(Arrow_steel) |
+53             | LiftWood                | Comet_lift_hill_(woodie)_2          |
+54             | TrackFrictionWood       | Zachs_Zoomer_running_(woodie)_2     |
+55             | LiftWildMouse           | Arrow_wild_mouse_lift_hill_2        |
+56             | LiftBM                  | Raging_Bull_lift_hill_(B&M_steel)_2 |
+57             | TrackFrictionBM         | Chang_running_roar_2                | An uncompressed copy is included in the Steam release of RCTC, as well as the OGG Vorbis copy version.
+58             | Scream8                 | Scream_1a                           |
+59             | Tram                    | bell5_streetcar_double_2            |
+60             | DoorOpen                | doorcreak6                          |
+61             | DoorClose               | doorcreak6r                         |
+62             | Portcullis              | portcullis1                         |
 
 ### New sounds in RCTC
 There are 4 sounds in RCTC's game file that are not found in RCT2's CSS1.DAT file.
