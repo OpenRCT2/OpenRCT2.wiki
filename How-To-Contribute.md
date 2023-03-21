@@ -36,7 +36,6 @@ Now you need to clone, which is essentially downloading the repository to your c
 OpenRCT2 supports different platforms and the instructions will vary depending on what you have and want to use. Pick the appropriate tutorial from the list below and have fun:
   * [[Building OpenRCT2 on Linux]]
   * [[Building OpenRCT2 on macOS using CMake]]
-  * [[Building OpenRCT2 on macOS using Xcode]] (recommended)
   * [[Building OpenRCT2 on Windows]]
   * [[Building OpenRCT2 on Windows Subsystem for Linux]]
 
