@@ -1,12 +1,12 @@
 # Requirements
 * Windows 7 / 8 / 10
-* Visual Studio 2019 (Enterprise / Professional / [Community (Free)](https://www.visualstudio.com/products/visual-studio-community-vs)
+* Visual Studio 2022 (Enterprise / Professional / [Community (Free)](https://www.visualstudio.com/products/visual-studio-community-vs)
 * [7-Zip](https://www.7-zip.org/) (for deployment only)
 * [NSIS](https://nsis.sourceforge.io/Main_Page) (for deployment only)
 
 # Building
 1. Check out the repository. This can be done using [GitHub Desktop](https://desktop.github.com) or [other tools](https://help.github.com/articles/which-remote-url-should-i-use).
-2. Open a new `Developer Command Prompt for VS 2019`, then navigate to the repository (e.g. `cd C:\GitHub\OpenRCT2`).
+2. Open a new `Developer Command Prompt for VS 2022`, then navigate to the repository (e.g. `cd C:\GitHub\OpenRCT2`).
 3. Run:
    1. `msbuild openrct2.proj /t:build /p:platform=x64` for 64-bit version.
    2. `msbuild openrct2.proj /t:build /p:platform=Win32` for 32-bit version.
