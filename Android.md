@@ -30,6 +30,8 @@ The following folders from RCT2 are required: _'Data', 'ObjData'_
 
 The following folders are optional: _'Landscapes', 'Saved Games', 'Scenarios', 'Tracks'_
 
+The other folders and files are not used by OpenRCT2.
+
 #### Steps
 1. Get hold of the RCT2 asset folders from the game's installation folder as described above.
 2. On your Android phone's main storage, create a folder called 'rct2'.
@@ -123,7 +125,7 @@ Some examples:
 ### Launching from ADB
 If you have the ADB (Android Debug Bridge) commandline tool installed, you can launch the game with `am` (activity manager) to pass in additional arguments, like `--verbose`:
 ```
-> adb shell am start \
+adb shell am start \
     -a android.intent.action.MAIN \
     -n io.openrct2.debug/io.openrct2.MainActivity \
     --esa commandLineArgs --verbose,--rct2-data-path="/sdcard/rct2"
@@ -132,11 +134,11 @@ Following `commandLineArgs`, is the comma-seperated list of arguments for OpenRC
 
 To read out the logs, you can run this on Windows:
 ```
-> adb logcat | findstr /i openrct2
+adb logcat | findstr /i openrct2
 ```
 Or this on MacOS/Linux:
 ```
-> adb logcat | grep --ignore-case openrct2
+adb logcat | grep --ignore-case openrct2
 ```
 
 More info regarding ABD [here](https://developer.android.com/studio/command-line/adb).
