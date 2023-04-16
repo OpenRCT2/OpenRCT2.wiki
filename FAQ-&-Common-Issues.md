@@ -53,7 +53,7 @@ OpenRCT2 partially works with the following releases of RCT2:
 ### I loaded an RCT1 save/scenario, but there are some differences.
 Until the beginning of December 2021, OpenRCT2 still used the SV6 format that RCT2 uses, and was thus bound to its limits. This also meant that imported saves and scenarios from RCT1 are bound to them. Since then, the new save format was merged, which has removed the most visible differences. As of 28 March 2022, this has not made its way to a release, but it will be included in the v0.4.0 release.
 
-In addition to this, there are also a handful of mechanics that work a little differently in RCT2, compared to RCT1. This includes interest calculation (in RCT1, it's around 1.33%, in RCT2, it's always an integer percentage) and park value calculation. For this reason, park values are adjusted when loading RCT1 saves and scenarios in OpenRCT2, usually with a factor 10.
+In addition to this, there are also a handful of mechanics that work a little differently in RCT2, compared to RCT1. This includes park value calculation. For this reason, park values are adjusted when loading RCT1 saves and scenarios in OpenRCT2, usually with a factor 10.
 
 ### How can I add the scenarios from RCT1?
 There are two options:
