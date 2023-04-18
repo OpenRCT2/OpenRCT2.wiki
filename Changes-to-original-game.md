@@ -75,6 +75,7 @@
 * Ability to load and save heightmaps (as PNG).
 * Shops and stalls autorotate to face paths (optional).
 * Option for early scenario completion.
+* Research funding automatically stops when all researchable items have been invented.
 
 ## Localisation
 * UTF-8 support.
