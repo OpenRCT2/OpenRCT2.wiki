@@ -28,47 +28,47 @@ Additionally, you can add support for Discord's Rich Presence API by cloning htt
 
 ### MinGW64
 ```
-pacman -S mingw-w64-x86_64-SDL2 mingw-w64-x86_64-freetype mingw-w64-x86_64-fontconfig mingw-w64-x86_64-libzip mingw-w64-x86_64-libpng mingw-w64-x86_64-speexdsp mingw-w64-x86_64-curl mingw-w64-x86_64-openssl mingw-w64-x86_64-icu mingw-w64-x86_64-zlib mingw-w64-x86_64-mesa mingw-w64-x86_64-cmake mingw-w64-x86_64-nlohmann-json mingw-w64-x86_64-duktape
+pacman -S mingw-w64-x86_64-{SDL2,freetype,fontconfig,libzip,libpng,speexdsp,curl,openssl,icu,zlib,mesa,cmake,nlohmann-json,duktape libvorbis,libogg,flac}
 ```
 And optionally
 ```
-pacman -S mingw-w64-x86_64-benchmark mingw-w64-x86_64-innoextract
+pacman -S mingw-w64-x86_64-{benchmark,innoextract}
 ```
 
 ### MinGW32
 ```
-pacman -S mingw-w64-i686-SDL2 mingw-w64-i686-freetype mingw-w64-i686-fontconfig mingw-w64-i686-libzip mingw-w64-i686-libpng mingw-w64-i686-speexdsp mingw-w64-i686-curl mingw-w64-i686-openssl mingw-w64-i686-icu mingw-w64-i686-zlib mingw-w64-i686-mesa mingw-w64-i686-cmake mingw-w64-i686-nlohmann-json mingw-w64-i686-duktape
+pacman -S mingw-w64-i686-{SDL2,freetype,fontconfig,libzip,libpng,speexdsp,curl,openssl,icu,zlib,mesa,cmake,nlohmann-json,duktape libvorbis,libogg,flac}
 ```
 And optionally
 ```
-pacman -S mingw-w64-i686-benchmark mingw-w64-i686-innoextract
+pacman -S mingw-w64-i686-{benchmark,innoextract}
 ```
 
 ### UCRT64
 ```
-pacman -S mingw-w64-ucrt-x86_64-SDL2 mingw-w64-ucrt-x86_64-freetype mingw-w64-ucrt-x86_64-fontconfig mingw-w64-ucrt-x86_64-libzip mingw-w64-ucrt-x86_64-libpng mingw-w64-ucrt-x86_64-speexdsp mingw-w64-ucrt-x86_64-curl mingw-w64-ucrt-x86_64-openssl mingw-w64-ucrt-x86_64-icu mingw-w64-ucrt-x86_64-zlib mingw-w64-ucrt-x86_64-mesa mingw-w64-ucrt-x86_64-cmake mingw-w64-ucrt-x86_64-nlohmann-json mingw-w64-ucrt-x86_64-duktape
+pacman -S mingw-w64-ucrt-{SDL2,freetype,fontconfig,libzip,libpng,speexdsp,curl,openssl,icu,zlib,mesa,cmake,nlohmann-json,duktape libvorbis,libogg,flac}
 ```
 And optionally
 ```
-pacman -S mingw-w64-ucrt-x86_64-benchmark mingw-w64-ucrt-x86_64-innoextract
+pacman -S mingw-w64-ucrt-x86_64-{benchmark,innoextract}
 ```
 
 ### Clang64
 ```
-pacman -S mingw-w64-clang-x86_64-SDL2 mingw-w64-clang-x86_64-freetype mingw-w64-clang-x86_64-fontconfig mingw-w64-clang-x86_64-libzip mingw-w64-clang-x86_64-libpng mingw-w64-clang-x86_64-speexdsp mingw-w64-clang-x86_64-curl mingw-w64-clang-x86_64-openssl mingw-w64-clang-x86_64-icu mingw-w64-clang-x86_64-zlib mingw-w64-clang-x86_64-mesa mingw-w64-clang-x86_64-cmake mingw-w64-clang-x86_64-nlohmann-json mingw-w64-clang-x86_64-duktape
+pacman -S mingw-w64-clang-{SDL2,freetype,fontconfig,libzip,libpng,speexdsp,curl,openssl,icu,zlib,mesa,cmake,nlohmann-json,duktape libvorbis,libogg,flac}
 ```
 And optionally
 ```
-pacman -S mingw-w64-clang-x86_64-benchmark mingw-w64-clang-x86_64-innoextract
+pacman -S mingw-w64-clang-{benchmark,innoextract}
 ```
 
 ### Clang32
 ```
-pacman -S mingw-w64-clang-i686-SDL2 mingw-w64-clang-i686-freetype mingw-w64-clang-i686-fontconfig mingw-w64-clang-i686-libzip mingw-w64-clang-i686-libpng mingw-w64-clang-i686-speexdsp mingw-w64-clang-i686-curl mingw-w64-clang-i686-openssl mingw-w64-clang-i686-icu mingw-w64-clang-i686-zlib mingw-w64-clang-i686-mesa mingw-w64-clang-i686-cmake mingw-w64-clang-i686-nlohmann-json mingw-w64-clang-i686-duktape
+pacman -S mingw-w64-clang-i686-{SDL2,freetype,fontconfig,libzip,libpng,speexdsp,curl,openssl,icu,zlib,mesa,cmake,nlohmann-json,duktape libvorbis,libogg,flac}
 ```
 And optionally
 ```
-pacman -S mingw-w64-clang-i686-benchmark mingw-w64-clang-i686-innoextract
+pacman -S mingw-w64-clang-i686-{benchmark,innoextract}
 ```
 
 ## Compiling
@@ -128,10 +128,10 @@ make
 See the optimization note above.
 
 ### Ninja
-You can switch from Make to Ninja, if you prefer:
+If you prefer to use ninja just run cmake without the -G flag:
 ```
 mkdir build && cd build
-cmake .. -G Ninja # Any other arguments you want, for example -DCMAKE_BUILD_TYPE=RelWithDebInfo
+cmake .. # Any other arguments you want, for example -DCMAKE_BUILD_TYPE=RelWithDebInfo
 ninja # No need to specify parallel, it does that automatically
 DESTDIR=. ninja install
 ```
