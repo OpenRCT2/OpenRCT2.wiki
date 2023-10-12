@@ -28,7 +28,7 @@ Additionally, you can add support for Discord's Rich Presence API by cloning htt
 
 ### MinGW64
 ```
-pacman -S mingw-w64-x86_64-{SDL2,freetype,fontconfig,libzip,libpng,speexdsp,curl,openssl,icu,zlib,mesa,cmake,nlohmann-json,duktape libvorbis,libogg,flac}
+pacman -S mingw-w64-x86_64-{SDL2,freetype,fontconfig,libzip,libpng,speexdsp,curl,openssl,icu,zlib,mesa,cmake,nlohmann-json,duktape,libvorbis,libogg,flac}
 ```
 And optionally
 ```
@@ -37,7 +37,7 @@ pacman -S mingw-w64-x86_64-{benchmark,innoextract}
 
 ### MinGW32
 ```
-pacman -S mingw-w64-i686-{SDL2,freetype,fontconfig,libzip,libpng,speexdsp,curl,openssl,icu,zlib,mesa,cmake,nlohmann-json,duktape libvorbis,libogg,flac}
+pacman -S mingw-w64-i686-{SDL2,freetype,fontconfig,libzip,libpng,speexdsp,curl,openssl,icu,zlib,mesa,cmake,nlohmann-json,duktape,libvorbis,libogg,flac}
 ```
 And optionally
 ```
@@ -46,7 +46,7 @@ pacman -S mingw-w64-i686-{benchmark,innoextract}
 
 ### UCRT64
 ```
-pacman -S mingw-w64-ucrt-{SDL2,freetype,fontconfig,libzip,libpng,speexdsp,curl,openssl,icu,zlib,mesa,cmake,nlohmann-json,duktape libvorbis,libogg,flac}
+pacman -S mingw-w64-ucrt-{SDL2,freetype,fontconfig,libzip,libpng,speexdsp,curl,openssl,icu,zlib,mesa,cmake,nlohmann-json,duktape,libvorbis,libogg,flac}
 ```
 And optionally
 ```
@@ -55,7 +55,7 @@ pacman -S mingw-w64-ucrt-x86_64-{benchmark,innoextract}
 
 ### Clang64
 ```
-pacman -S mingw-w64-clang-{SDL2,freetype,fontconfig,libzip,libpng,speexdsp,curl,openssl,icu,zlib,mesa,cmake,nlohmann-json,duktape libvorbis,libogg,flac}
+pacman -S mingw-w64-clang-{SDL2,freetype,fontconfig,libzip,libpng,speexdsp,curl,openssl,icu,zlib,mesa,cmake,nlohmann-json,duktape,libvorbis,libogg,flac}
 ```
 And optionally
 ```
@@ -64,7 +64,7 @@ pacman -S mingw-w64-clang-{benchmark,innoextract}
 
 ### Clang32
 ```
-pacman -S mingw-w64-clang-i686-{SDL2,freetype,fontconfig,libzip,libpng,speexdsp,curl,openssl,icu,zlib,mesa,cmake,nlohmann-json,duktape libvorbis,libogg,flac}
+pacman -S mingw-w64-clang-i686-{SDL2,freetype,fontconfig,libzip,libpng,speexdsp,curl,openssl,icu,zlib,mesa,cmake,nlohmann-json,duktape,libvorbis,libogg,flac}
 ```
 And optionally
 ```
