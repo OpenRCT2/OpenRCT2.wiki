@@ -32,3 +32,18 @@ With game and expansions a bunch of track designs are provided. Below there's a 
 | Steeplechase          |           | TD4    | RollerCoaster Tycoon |       |
 | Venom Rail            |           | TD4    | RollerCoaster Tycoon |       |
 | Woodchip              |           | TD4    | RollerCoaster Tycoon |       |
+| Cycle Monorail 1      |           | TD4    | Added Attractions    |       |
+| Flying Coaster 1      |           | TD4    | Added Attractions    |       |
+| Flying Coaster 2      |           | TD4    | Added Attractions    |       |
+| Heartline Twister 1   |           | TD4    | Added Attractions    |       |
+| Reverser Coaster      |           | TD4    | Added Attractions    |       |
+| Side Friction 1       |           | TD4    | Added Attractions    |       |
+| Side Friction 2       |           | TD4    | Added Attractions    |       |
+| Steel Mouse 1         |           | TD4    | Added Attractions    |       |
+| Steel Mouse 2         |           | TD4    | Added Attractions    |       |
+| Steel Twister 1       |           | TD4    | Added Attractions    |       |
+| Virginia Reel 1       |           | TD4    | Added Attractions    |       |
+| Virginia Reel 2       |           | TD4    | Added Attractions    |       |
+| Virginia Reel 3       |           | TD4    | Added Attractions    |       |
+| Wood Twister 1        |           | TD4    | Added Attractions    |       |
+| Wood Twister 2        |           | TD4    | Added Attractions    |       |
