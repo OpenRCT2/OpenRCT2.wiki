@@ -57,6 +57,7 @@
     * [[TD6 format]]
     * [[Terminology]]
     * [[Track Data]]
+    * [[Track Designs]]
     * [[Track types]]
     * [[Vehicle Sprite Layout]]
     * [[Widget colours]]
