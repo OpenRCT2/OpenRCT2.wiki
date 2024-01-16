@@ -15,3 +15,20 @@ With game and expansions a bunch of track designs are provided. Below there's a 
 | Figure 8 Track        |           | TD4    | RollerCoaster Tycoon |       |
 | Fizzly                |           | TD4    | RollerCoaster Tycoon |       |
 | Flight of the Phoenix |           | TD4    | RollerCoaster Tycoon |       |
+| Force 9               |           | TD4    | RollerCoaster Tycoon |       |
+| Logger's Revenge      |           | TD4    | RollerCoaster Tycoon |       |
+| Manic Miner           |           | TD4    | RollerCoaster Tycoon |       |
+| Mega Track            |           | TD4    | RollerCoaster Tycoon |       |
+| Mini Bob              |           | TD4    | RollerCoaster Tycoon |       |
+| Mini Cars             |           | TD4    | RollerCoaster Tycoon |       |
+| Mini Maze             |           | TD4    | RollerCoaster Tycoon |       |
+| Mini Miner            |           | TD4    | RollerCoaster Tycoon |       |
+| Mischief              |           | TD4    | RollerCoaster Tycoon |       |
+| Raging Rocket         |           | TD4    | RollerCoaster Tycoon |       |
+| Red Baron             |           | TD4    | RollerCoaster Tycoon |       |
+| Ropey Rapids          |           | TD4    | RollerCoaster Tycoon |       |
+| Shuttle Loop          |           | TD4    | RollerCoaster Tycoon |       |
+| Spiral Maze           |           | TD4    | RollerCoaster Tycoon |       |
+| Steeplechase          |           | TD4    | RollerCoaster Tycoon |       |
+| Venom Rail            |           | TD4    | RollerCoaster Tycoon |       |
+| Woodchip              |           | TD4    | RollerCoaster Tycoon |       |
