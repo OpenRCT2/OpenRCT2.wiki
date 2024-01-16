@@ -47,4 +47,4 @@ With game and expansions a bunch of track designs are provided. Below there's a 
 | Virginia Reel 3       |           | TD4    | Added Attractions / Loopy Landscapes |                                      |
 | Wood Twister 1        |           | TD4    | Added Attractions / Loopy Landscapes |                                      |
 | Wood Twister 2        |           | TD4    | Added Attractions / Loopy Landscapes |                                      |
-| u(####)               |           |        | RollerCoaster Tycoon Deluxe          | Collection of 257 user created rides |
+| u(####)               |           | td4    | RollerCoaster Tycoon Deluxe          | Collection of 257 user created rides |
