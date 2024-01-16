@@ -48,3 +48,16 @@ With game and expansions a bunch of track designs are provided. Below there's a 
 | Wood Twister 1        |           | TD4    | Added Attractions / Loopy Landscapes |                                      |
 | Wood Twister 2        |           | TD4    | Added Attractions / Loopy Landscapes |                                      |
 | u(####)               |           | td4    | RollerCoaster Tycoon Deluxe          | Collection of 257 user created rides |
+| Aerial Cycles         |           | TD6    | RollerCoaster Tycoon 2               |                                      |
+| Atomizer              |           | TD6    | RollerCoaster Tycoon 2               |                                      |
+| Automania             |           | TD6    | RollerCoaster Tycoon 2               |                                      |
+| Bat Flight            |           | TD6    | RollerCoaster Tycoon 2               |                                      |
+| Batty Bikers          |           | TD6    | RollerCoaster Tycoon 2               |                                      |
+| Big Twister           |           | TD6    | RollerCoaster Tycoon 2               |                                      |
+| Black Panther         |           | TD6    | RollerCoaster Tycoon 2               |                                      |
+| Black Widow           |           | TD6    | RollerCoaster Tycoon 2               |                                      |
+| Blue Hurricane        |           | TD6    | RollerCoaster Tycoon 2               |                                      |
+| Brainstorm            |           | TD6    | RollerCoaster Tycoon 2               |                                      |
+| Bumble Bee            |           | TD6    | RollerCoaster Tycoon 2               |                                      |
+| Cairngorm Bobsleds    |           | TD6    | RollerCoaster Tycoon 2               |                                      |
+| Calamity Mine         |           | TD6    | RollerCoaster Tycoon 2               | Six Flags                            |
