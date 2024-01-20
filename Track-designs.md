@@ -78,7 +78,7 @@ With game and expansions a bunch of track designs are provided. Below there's a 
 | Crush Hour                |           | TD6    | RollerCoaster Tycoon 2               |                                      |
 | Danglefeet                |           | TD6    | RollerCoaster Tycoon 2               |                                      |
 | Deep Freeze               |           | TD6    | RollerCoaster Tycoon 2               |                                      |
-| Déjà Vu                   |           | TD6    | RollerCoaster Tycoon 2               | Six Flags                            |
+| Déjà Vu                   | Corkscrew RC | TD6    | RollerCoaster Tycoon 2               | Six Flags                            |
 | Demon Drop                |           | TD6    | RollerCoaster Tycoon 2               |                                      |
 | Dizzymouse                |           | TD6    | RollerCoaster Tycoon 2               |                                      |
 | Doubledrop                |           | TD6    | Rollercoaster Tycoon 2               |                                      |
@@ -93,4 +93,19 @@ With game and expansions a bunch of track designs are provided. Below there's a 
 | Fizzly                    |           | TD6    | RollerCoaster Tycoon 2               |                                      |
 | Flashback                 |           | TD6    | RollerCoaster Tycoon 2               |                                      |
 | Flight of the Phoenix     |           | TD6    | RollerCoaster Tycoon 2               |                                      |
-| Flying Dutchman Gold Mine |           | TD6    | RollerCoaster Tycoon 2               |                                      |
+| Flying Dutchman Gold Mine |           | TD6    | RollerCoaster Tycoon 2               | Six Flags                            |
+| Force Nine                |           | TD6    | RollerCoaster Tycoon 2               |                                      |
+| Fright Flight             |           | TD6    | RollerCoaster Tycoon 2               |                                      |
+| Frightmare                |           | TD6    | RollerCoaster Tycoon 2               |                                      |
+| Fungicide                 |           | TD6    | RollerCoaster Tycoon 2               |                                      |
+| Garden Explorer           |           | TD6    | RollerCoaster Tycoon 2               |                                      |
+| Garden Golf               | Minigolf  | TD6    | RollerCoaster Tycoon 2               |                                      |
+| Ghost Train               |           | TD6    | RollerCoaster Tycoon 2               |                                      |
+| Glowing Embers            |           | TD6    | RollerCoaster Tycoon 2               |                                      |
+| Glow-Worm                 |           | TD6    | RollerCoaster Tycoon 2               |                                      |
+| Gold Rush                 |           | TD6    | RollerCoaster Tycoon 2               |                                      |
+| Golden Eagle              |           | TD6    | RollerCoaster Tycoon 2               |                                      |
+| Goliath                   | Giga RC   | TD6    | RollerCoaster Tycoon 2               | Six Flags                            |
+| Goliath                       | Hyper-Twister RC | TD6    | RollerCoaster Tycoon 2                  | Six Flags                            |
+| Gravity Gale                  |                  | TD6    | RollerCoaster Tycoon 2               |                                      |
+| Great American Scream Machine |                  | TD6    | RollerCoaster Tycoon 2               | Six Flags                            |
