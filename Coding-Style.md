@@ -168,6 +168,9 @@ void take(TGenerator g, TSizeType num)
 /// for the rest of the header file.
 #include "common.h"
 
+/// Constants use constexpr (not #define) and use title case with a "k" prefix.
+constexpr uint8_t kMapBaseZ = 7;
+
 /// Global (extern) variables are prefixed with g and then title case.
 extern int32_t gNumGuests;
 
