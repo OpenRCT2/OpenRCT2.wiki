@@ -171,6 +171,9 @@ void take(TGenerator g, TSizeType num)
 /// Constants use constexpr (not #define) and use title case with a "k" prefix.
 constexpr uint8_t kMapBaseZ = 7;
 
+/// Actual macros (that are not expressible as constexpr) use SHOUTING_SNAKE_CASE.
+#define SOME_MACRO(foo, bar) .foo = bar
+
 /// Global (extern) variables are prefixed with g and then title case.
 extern int32_t gNumGuests;
 
