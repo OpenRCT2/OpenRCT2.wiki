@@ -16,7 +16,7 @@
 * Features
   * [[Cheats]]
     * [[Sandbox Mode]]
-  * [[Console]]
+  * [[Legacy console]]
   * [[Easter Eggs]]
   * [[Loading RCT1 scenarios and data]]
   * [[Map Generation]]
