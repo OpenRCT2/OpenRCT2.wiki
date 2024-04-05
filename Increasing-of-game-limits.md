@@ -1,6 +1,6 @@
 After being worked on for several years, OpenRCT2 introduced the new save format (NSF) to a develop version in November 2021. By April of the next year, the NSF found its way to a release with version [v0.4.0](https://github.com/OpenRCT2/OpenRCT2/releases/tag/v0.4.0).
 
-# Issues with SV6 and SC6
+## Issues with SV6 and SC6
 
 Up until that point, OpenRCT2 was still using vanilla RCT2's formats for saving games and scenarios: SV6 and SC6 respectively. The old formats had many limits and technical restrictions, as seen below:
 
@@ -32,7 +32,7 @@ Some of the technical restrictions of the vanilla formats are:
   * The space allocated for these structures cannot be raised as it is fixed in the original game memory.
   * Changing structures makes SV6 saved games and SC6 scenarios incompatible with vanilla RCT2.
 
-# New Save Format (NSF)
+## New Save Format (NSF)
 
 As such, to greatly expand the capabilities of OpenRCT2, it was essential to create a wholly new save format.
 
