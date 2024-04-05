@@ -35,6 +35,7 @@
 * Restored reverse-incline launched mode, maximum height and steep inclines for the Junior Roller Coaster.
 * Rocket Cars support up to 3 cars per train again.
 * Boosters on the Looping and Corkscrew roller coasters.
+* Allow choosing footpath surfaces and railing types independently.
 * Ability to use sprites from RCT1, for example the booster sprites.
 * All land edges have been reintroduced (white, yellow, red, green and purple stucco, brown and grey sandstone, rust, brick and the two skyscrapers).
 
