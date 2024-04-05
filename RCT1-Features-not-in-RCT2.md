@@ -2,34 +2,37 @@ This page tracks features that existed in RCT1 and its expansions, but are not p
 
 RCT1                                        | OpenRCT2                                           | Plans
 ----                                        | --------                                           | -----
-Mix & match footpath surfaces/railings      | Implemented, footpath objects are now separated into footpath surface & railings objects. Old RCT2 custom footpaths cannot use this new system and are now known as Legacy Footpaths.          |
-Many more footpath surface/railing types    | Implemented as footpath surface/railings objects   | 
-Many more terrain types                     | Implemented as terrain surface/edge objects        | 
-Ghost train terrain edge doors              | Implemented, used on the reimplemented terrain edges that originally had them and they are available for future custom terrain edges                                                        |
 RCT1 Theme Song                             | Opt-in from options                                |
-Powered launch modes                        | Both types now enabled for various roller coasters |
-Finish building 5 coasters                  | Bugs have been solved                              |
-Have fun objective                          | Available in scenario editor                       |
-Locked and hidden scenarios                 | Opt-out option and revamped scenario select window |
-Steel Mini RC, steep tracks                 | Implemented as the Classic Mini Roller Coaster     |
-Vehicles always switchable                  | Implemented                                        |
-Ice Cream stalls could be coloured          | Implemented                                        |
+Mix & match footpath surfaces/railings      | Implemented, footpath objects are now separated into footpath surface & railings objects. Old RCT2 custom footpaths cannot use this new system and are now known as Legacy Footpaths. |
+Many more footpath surface/railing types    | Implemented as footpath surface/railings objects   | 
+See-through footpaths                       | implemented as an option separate from underground/inside view |
 Water (transparent / opaque)                | Toggle to make water opaque in the view options    |
-Pay for rides AND park entrance             | Implemented as scenario option                     |
-Handymen default to mow grass               | Opt-in option                                      |
-Mountain tool available in game             | Always available, enhanced so that it works with up to 64x64 area
+Many more terrain types                     | Implemented as terrain surface/edge objects        | 
+Ghost train terrain edge doors              | Implemented, used on the re-implemented terrain edges that originally had them and they are available for future custom terrain edges |
+Mountain tool available in game             | Always available, enhanced so that it works with up to 64x64 area |
+Banner texts always uppercase only          | Opt-in from options                                |
+Handymen default to mow grass               | Opt-in from options                                |
 Separate window for research & development  | Opt-out from options                               |
 Finance button & Mute button on toolbar     | Opt-in from options                                |
 Annual interest rate of 1.33%               | Implemented                                        |
-"Ride Improvements" in Research             |                                                    | Will not be implemented (might still go into a plug-in)
-Jumping Fountains and Garden Clock as seperate researchable items   |                            | TBD
+Pay for rides AND park entrance             | Available in scenario editor                       |
+Finish building 5 coasters                  | Bugs have been solved                              |
+Have fun objective                          | Available in scenario editor                       |
+Locked scenarios                            | Opt-out from options                               |
+Scenarios organized by source               | Opt-out from options                               |
+Hidden scenario                             |                                                    | TBD
+Jumping Fountains and Garden Clock as separate researchable items |                              | TBD
 Smaller height increments                   |                                                    | TBD, new save format might include support
-Wooden coaster different banking & track paint scheme   | Implemented as the Classic Wooden Rollercoaster |
-Stand-up coaster different banking in turns |                                                    | Planned
-Banner texts always uppercase only          | Can be set in the Options window                   |
 Supports spawn under every track piece      |                                                    | TBD, perhaps a "RCT1 rendering mode" or a plug-in
+"Ride Improvements" in Research             |                                                    | Will not be implemented (might still go into a plug-in)
+Ice Cream stalls could be coloured          | Implemented                                        |
+Powered launch modes                        | Both types now enabled for various roller coasters |
+Vehicles that use the same tracks are switchable | Implemented                                   |
+Wooden coaster with different banking & track paint scheme | Implemented as the Classic Wooden Roller Coaster |
+Steel mini coaster with steep tracks and reverse-incline launched shuttle mode | Implemented as the Classic Mini Roller Coaster |
+Stand-up coaster with different banking in turns | Implemented as the Classic Stand-up Roller Coaster |
 ----                                        | --------                                           | -----
-RCT1 classic vehicles                       |                                                    | In Progress
+RCT1 vehicles                               |                                                    | In Progress
 ---
 * [Some paths are not in RCT2.](https://www.reddit.com/r/rct/comments/2cb121/rct_1_footpaths_in_rct_2/) Also, RCT1 allowed the player to [mix and match supports](https://i.imgur.com/HEZ0OXA.jpg) and paths. RCT2 pairs paths with supports and a queue line. Additional paths that recreate the potential paths possible in RCT1 could be made and inserted into RCT2 with the Visual Pathmaker. (https://forums.rctspace.com/index.php?showtopic=8278)
 * Many ground types that were in RCT1, such as the rusted sides, are removed in RCT2 and instead added as walls. This removed some features such as using them for underground tunnels.
