@@ -33,7 +33,6 @@
 * Ability to group scenario list by origin, including unlocking of scenarios (optional).
 * Ability to open SC4 and SV4 files with rides, paths, scenery, vehicles, guests and other aspects intact.
 * Allow choosing footpath surfaces and railing types independently.
-* Restored reverse-incline launched mode, maximum height and steep inclines for the Junior Roller Coaster.
 * Rocket Cars support up to 3 cars per train again.
 * Boosters on the Looping and Corkscrew roller coasters.
 * Ability to use sprites from RCT1, for example the booster sprites.
