@@ -33,6 +33,7 @@
 * Ability to group scenario list by origin, including unlocking of scenarios (optional).
 * Ability to open SC4 and SV4 files with rides, paths, scenery, vehicles, guests and other aspects intact.
 * Allow choosing footpath surfaces and railing types independently.
+* Ability to see through footpaths (implemented as an option separate from underground/inside view).
 * Boosters on the Looping and Corkscrew roller coasters.
 * Ability to use sprites from RCT1, for example the booster sprites.
 * All land edges have been reintroduced (white, yellow, red, green and purple stucco, brown and grey sandstone, rust, brick and the two skyscrapers).
