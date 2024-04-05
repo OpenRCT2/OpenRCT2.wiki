@@ -25,7 +25,7 @@
 * Restored stand-alone Research and Development window.
 * SC4 files can now also be opened as well as SV4 files in the scenario editor.
   * Command line interface available: `openrct2 edit ./forest_frontiers.sc4`
-* OpenRCT2 allows switching to every vehicle that uses the same track (e.g. switching from Cheshire Cats to Vintage Cars is now possible again).
+* Allow switching to any vehicle that uses the same track (e.g. switching from Cheshire Cats to Vintage Cars).
 * The "Have fun" objective can now be selected in the scenario editor.
 * Enable traffic light UI via themes.
 * Allow both types of powered launch (with and without passing the station) for every roller coaster that supported one type in RCT2.
