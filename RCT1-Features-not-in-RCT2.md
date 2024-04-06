@@ -5,7 +5,7 @@ RCT1                                        | OpenRCT2                          
 RCT1 Theme Song                             | Opt-in from options                                |
 Mix & match footpath surfaces/railings      | Implemented, footpath objects are now separated into footpath surface & railings objects. Old RCT2 custom footpaths cannot use this new system and are now known as Legacy Footpaths. |
 Many more footpath surface/railing types    | Implemented as footpath surface/railings objects   | 
-See-through footpaths                       | implemented as an option separate from underground/inside view |
+See-through footpaths                       | Implemented as an option separate from underground/inside view |
 Water (transparent / opaque)                | Toggle to make water opaque in the view options    |
 Many more terrain types                     | Implemented as terrain surface/edge objects        | 
 Ghost train terrain edge doors              | Implemented, used on the re-implemented terrain edges that originally had them and they are available for future custom terrain edges |
