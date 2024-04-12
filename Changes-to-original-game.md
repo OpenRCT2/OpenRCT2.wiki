@@ -1,6 +1,14 @@
+## Platform, rendering and performance improvements
+* Support for macOS, Linux, FreeBSD and Android.
+* OpenGL renderer (experimental).
+* Multithreaded rendering (experimental).
+* (Adjustable) display scaling.
+* Game can now also be run in borderless fullscreen and windowed mode.
+* Uncapped frame rate (extra draw frames between game ticks will be used to interpolate sprite movement for asmoother look).
+* Vsync can now be toggled off.
+* Hardware display (graphics routed through GPU to enable Steam overlay and improved video capture compatibility).
+
 ## Graphical user interface (GUI) improvements
-* Game runs in a resizeable window.
-  * Fullscreen toggle supported.
 * The land and water tools now allow modifying areas up to 64x64 tiles.
 * The land ownership tool in the scenario editor now also allows modifying areas up to 64x64 tiles.
 * Park window viewport is resizeable.
@@ -59,14 +67,9 @@
   * Multiple clients.
   * Dedicated server support (headless mode).
 * Custom title sequences (+ editor window).
-* Uncapped frame rate (extra draw frames between game ticks will be used to interpolate sprite movement for smoother look).
-* Hardware display (graphics routed through GPU to enable steam overlay and more compatible video capture).
 * Increased limits for maximum of circuits per roller coaster to 20 and people on mazes to 64.
 * Clear scenery now has toggles for paths, small and large scenery.
 * Day / night cycle (enable in options).
-* Support for macOS, Linux, FreeBSD and Android.
-* OpenGL rendering (experimental).
-* Display scaling.
 * Scenery picker, which allows one to click a scenery items and selects it in the scenery window, including its colours.
 * New track elements:
   * Booster support for the Looping and Corkscrew roller coaster (RCT1), Steel Twister, Giga and Junior roller coaster (RCT Classic), the Classic Mini and Vertical Drop Roller Coaster.
