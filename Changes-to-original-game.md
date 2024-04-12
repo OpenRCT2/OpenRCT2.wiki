@@ -5,10 +5,10 @@
 * The land ownership tool in the scenario editor now also allows modifying areas up to 64x64 tiles.
 * Park window viewport is resizeable.
 * Text input is no longer done through a MS Windows input box.
-* File selection is no longer done through a MS Windows dialog Box.
+* File selection is done by an in-game dialogue box by default instead of the (now optional) MS Windows system dialog box.
 * Place scenery random cluster tool available in game.
 * Options window now uses a tab interface, as seen in Chris Sawyer's Locomotion.
-  * Options window now available from the title screen.
+  * Options window now also available from the title screen.
 * Changing the window colours is possible. Presets for RCT1 and RCT2 colour schemes are included by default.
 * Returning to ride selection window is now possible when choosing designs from a particular ride.
 * Always show the current day in the date (no need to invoke tooltip)
