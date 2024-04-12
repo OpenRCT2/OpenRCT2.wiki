@@ -1,12 +1,12 @@
 ## Platform, rendering and performance improvements
 * Support for macOS, Linux, FreeBSD and Android.
 * OpenGL renderer (experimental).
+* Hardware display renderer (same as software renderer, but graphics are routed through GPU to enable Steam overlay and improved video capture compatibility).
 * Multithreaded rendering (experimental).
 * (Adjustable) display scaling.
 * Game can now also be run in borderless fullscreen and windowed mode.
 * Uncapped frame rate (extra draw frames between game ticks will be used to interpolate sprite movement for asmoother look).
 * Vsync can now be toggled off.
-* Hardware display (graphics routed through GPU to enable Steam overlay and improved video capture compatibility).
 
 ## Graphical user interface (GUI) improvements
 * The land and water tools now allow modifying areas up to 64x64 tiles.
