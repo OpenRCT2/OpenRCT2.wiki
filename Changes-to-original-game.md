@@ -5,7 +5,7 @@
 * Multithreaded rendering (experimental).
 * (Adjustable) display scaling.
 * Game can now also be run in borderless fullscreen and windowed mode.
-* Uncapped frame rate (extra draw frames between game ticks will be used to interpolate sprite movement for asmoother look).
+* Uncapped frame rate (extra draw frames between game ticks will be used to interpolate sprite movement for a smoother look).
 * Vsync can now be toggled off.
 
 ## Graphical user interface (GUI) improvements
