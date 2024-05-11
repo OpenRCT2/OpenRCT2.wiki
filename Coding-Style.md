@@ -93,14 +93,14 @@ static Peep* GetLastGuest()
 /// Use regions to allow text editors to collapse large blocks of code
 #pragma region Animation Tables
 
-/// Public structure members are title case.
+/// Public structure members are camelCase.
 /**
  * Represents a currently running animation.
  */
 struct PeepAnimation
 {
-    int32_t AnimationIndex;
-    int32_t AnimationLength;
+    int32_t animationIndex;
+    int32_t animationLength;
 };
 
 class PeepAction
