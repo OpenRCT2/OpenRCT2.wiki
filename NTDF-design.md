@@ -3,7 +3,7 @@ _This page is a work in progress by Gymnasiast. Do not make any changes to this 
 ## General notes
 All strings are UTF-8 and preceded by their length.
 
-## Design
+## Comparison between TD6 and NTDF
 
 | Data | TD6 | NTDF | Comments |
 |------|-----|------|----------|
@@ -48,3 +48,68 @@ All strings are UTF-8 and preceded by their length.
 |Space required|-|TileCoordsXY
 |Vehicle colour 3|32 × uint8|Merged with other two
 |Lift hill speed + num circuits|1 × uint8|2 × uint8|Stored separately in NTDF
+
+## New structures
+
+An NTDF file will contain a few blocks/chunks:
+1. Ride/vehicle settings block
+2. Operating settings block
+3. Colour/appearance settings block
+4. Statistics block
+5. Station statistics blocks (preceded by number)
+
+### Ride/vehicle settings block
+| Name | Representation |
+|------|----------------|
+|NTDF version|uint64_t|
+|Minimum backwards compatible NTDF version|uint64_t|
+|RTD|object identifier string (may be empty in order to represent a general/scenery blueprint|
+|Vehicle|uint8 + DAT object or object identifier strings
+|Num trains
+|Num cars per train
+
+### Operating settings block
+| Name | Representation |
+|------|----------------|
+|Ride mode|uint8|
+|Lift hill speed|uint8
+|Num circuits|uint8
+|Additional operating setting
+|Departure flags|uint8|uint8
+|Minimum waiting time|uint8|uint8
+|Maximum waiting time|uint8|uint8
+
+### Colour/appearance settings block
+| Name | Representation |
+|------|----------------|
+|Track colour schemes|4 × 3 × uint8|
+|Entrance style|object identifier string|
+|Vehicle colour settings|uint8|
+|Vehicle colours|n × 3 × uint8 (preceded by length (uint64))
+
+### Statistics block
+
+Keeps the same order as the Ride window
+
+| Name | Representation |
+|------|----------------|
+|Excitement|uint16|
+|Intensity|uint16|
+|Nausea|uint16|
+|Max. speed|
+|Average speed|
+|Max pos. vertical G|uint8|uint8
+|Max neg. vertical G|sint8|sint8
+|Max lat. G|uint8|uint8
+|Total air time|
+|Num drops|
+|Highest drop height|
+|Num inversions|
+|Space required|
+|Upkeep cost
+
+### Station statistics block
+| Name | Representation |
+|------|----------------|
+|Ride time
+|Ride length
