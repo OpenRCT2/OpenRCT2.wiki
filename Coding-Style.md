@@ -185,7 +185,13 @@ extern int32_t gNumGuests;
  */
 Peep* CreateGuest(int32_t spawnIndex);
 
-#endif
+/// Enums should be enum classes with specified types.
+enum class ClimateType : uint8_t
+{
+    coolAndWet,
+    warm,
+    hotAndDry,
+};
 ```
 
 ## `clang-format` and Git hooks
