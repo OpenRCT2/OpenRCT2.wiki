@@ -6,6 +6,7 @@
 * Installation
   * [[Getting packaged versions]]
   * [[Installation on Linux and macOS]]
+  * [[Minimum Install]]
 * Building
   * [[Android]]
   * [[Building OpenRCT2 on Linux]]
@@ -85,7 +86,6 @@
   * [[Original Graphics]]
   * [[Performance]]
   * [[RCT1 Features not in RCT2]]
-  * [[Required RCT2 files]]
   * [[STEX support removal]]
   * [[Submitted feature requests]]
   * [[Tutorials]]
