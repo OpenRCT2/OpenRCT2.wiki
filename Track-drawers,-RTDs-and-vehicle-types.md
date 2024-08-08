@@ -10,3 +10,8 @@ Examples:
 - The RTDs for Twister RC, Vertical Drop C and Flying RC use the same track drawer, just with different supports.
 - The RTD for the Water Coaster uses both the Junior RC track drawer and the Splash Boats track drawer.
 - The RTD for the dinghy slide uses two track drawers, one for regular track and one for covered track.
+
+Put shortly:
+- The track drawers draws the track
+- The RTD contains the metadata
+- The vehicle type supplies the vehicle images and vehicle-specific behaviour
