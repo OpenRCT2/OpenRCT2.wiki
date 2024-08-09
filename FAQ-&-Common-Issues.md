@@ -44,10 +44,10 @@ OpenRCT2 works fully with the following releases of RCT2:
   * Steam version
   * Discord Nitro version
   * CD Projekt Polish CD version
+  * RCT Classic
 
 OpenRCT2 partially works with the following releases of RCT2:
-  * RCT Classic (there will be no sound and music, although you can copy those from the free RCT2 Mini Game to get a full set of assets)
-  * RCT2 Mini Game (lacks some objects and most scenarios)
+  * RCT2 Mini Game (lacks some objects, which will appear invisible, and most scenarios)
   * Akella/GOG Russian version (font issues. OpenRCT2 ships with a full Russian sprite font set, so if you want to play in Russian, you should still install the _English_ GOG version)
 
 ### I loaded an RCT1 save/scenario, but there are some differences.
