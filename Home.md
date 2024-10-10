@@ -15,7 +15,7 @@ Ensure that you do not work on something that someone else is already working on
 ### General information
 * [[Changes to original game]], for a list of changes and features that have been made and implemented so far.
 * [FAQ & common issues](FAQ-&-Common-Issues)
-* [[Required RCT2 files]] for running the game.
+* [[Minimum install]] for running the game.
 * [[Known Issues from the RCT2 Readme]]
 * [[Found bugs and limitations in RCT2]]
 * [[Settings in config.ini]] for a list of settings that can be configured in config.ini.
