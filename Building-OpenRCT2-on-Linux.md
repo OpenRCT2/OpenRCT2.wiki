@@ -20,7 +20,7 @@ Package          | Note(s)
 `gl`             | Commonly provided by Mesa or GPU vendors; only for UI client, can be disabled.
 `duktape`        | Shipped with the code. Not used if scripting is disabled.
 `cmake`          |
-`nlohmann-json`  | >= 3.6.0
+`nlohmann-json`  | >= 3.9.0
 Google Benchmark | Optional.
 `libvorbis`      |
 `libogg`         |
