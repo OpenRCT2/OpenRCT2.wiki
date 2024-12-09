@@ -14,7 +14,7 @@ Clear loan | Pays back all loan money.
 ### Date Cheats
 Cheat                   | Usage
 -----                   | -----
-Set Date                | Set date to date sepcified in the entry box.
+Set Date                | Set date to date specified in the entry box.
 Reset Date              | Reset date to March 1st Year 1.
 
 ### Guest Cheats
