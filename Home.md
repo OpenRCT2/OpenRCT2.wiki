@@ -1,7 +1,7 @@
 ## IRC / Reddit
 Check out **OpenRCT2** on [Discord](https://discord.gg/fsEwSWs) where development chat takes place.
 
-The [OpenRCT2](https://www.reddit.com/r/openrct2) subreddit and the #general channel in the Discord server above can be used to discuss less technical issues or get help.
+The [OpenRCT2](https://www.reddit.com/r/openrct2) subreddit and the #openrct2-talk channel in the Discord server above can be used to discuss less technical issues or you can get help in the #help channel on the Discord.
 
 ## What shall I work on?
 Things you can do:
