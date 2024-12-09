@@ -5,7 +5,8 @@ The cheats menu is where one can find many of the newly implemented features in 
 ### Financial Cheats
 Cheat      | Usage
 -----      | -----
-+5K Money  | Gives 5,000 more cash when pressed.
+Add Money  | Gives the amount of money specified in the entry box.
+Set Money  | Sets player's available funds to the amount in the entry box.
 Clear loan | Pays back all loan money.
 
 ### Guest Cheats
@@ -26,7 +27,6 @@ Disable vandalism       | Disables the ability for guests to vandalize the parks
 Disable littering       | Stops the guests from littering and vomiting in your park.
 Large tram              | Sends 250 guests into the park.
 Remove guests           | Removes all the guests from your park and closes all attractions.
-EXPLODE!!!              | Some of the guests in your park start exploding. Pressing the button repeatedly increases the number of guests that explode (Spamming the button might cause the game to crash!)
 
 ### Park Cheats
 Cheat                            | Usage
