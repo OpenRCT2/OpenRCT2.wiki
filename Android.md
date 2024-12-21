@@ -155,13 +155,8 @@ More info regarding ABD [here](https://developer.android.com/studio/command-line
 
 
 2024-12-21 Walkthrough
-2024-12-21
 
 How to install and run OpenRCT2 on Android:
-
-Carter Moody
-
-Existing Android Wiki: <https://github.com/OpenRCT2/OpenRCT2/wiki/Android>
 
 1. Determine which version you want. In this tutorial I will use the latest version.
 
@@ -377,15 +372,3 @@ Updating the game on Android (no PC required):
 \
 \
 \
-\
-\
-
-
-Posts to comment
-
-1. <https://old.reddit.com/r/openrct2/comments/108l4b7/how_to_play_on_android/>
-
-2. <https://old.reddit.com/r/openrct2/comments/qviu7t/a_small_probably_terrible_guide_to_installing_to/>
-
-3.
-
