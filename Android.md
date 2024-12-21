@@ -151,3 +151,115 @@ adb logcat | grep --ignore-case openrct2
 ```
 
 More info regarding ABD [here](https://developer.android.com/studio/command-line/adb).
+
+
+
+2024-12-21 Walkthrough
+1. Determine which version you want. In this tutorial I will use the latest version.
+    1. All versions release at the same time, so you can use the latest release for both PC and Android and they should match
+    2. Double check the version matches for both PC and Android downloads
+2. PC steps
+    3. Download RCT2 from GOG (not covered in this tutorial. Optionally, also install RCT1)
+    4. Download OpenRCT2 for your Windows PC
+        1. [https://openrct2.io/download/release](https://openrct2.io/download/release) OR [https://github.com/OpenRCT2/OpenRCT2/releases](https://github.com/OpenRCT2/OpenRCT2/releases)
+        2. Choose any version.
+    5. Install the game (not covered in this tutorial)
+    6. Launch the game to verify it is installed correctly
+    7. Stage RCT2 files
+        3. Create new folder anywhere called “OpenRCT2_Staging”
+        4. Enter OpenRCT2_Staging folder
+            1. Create new folder called “rct2”
+            2. Enter rct2 folder
+                1. Copy files from your GOG RCT2 Installation Directory
+                    1. The default installation path for GOG RCT2 is: C:\Program Files (x86)\GOG Galaxy\Games\RollerCoaster Tycoon 2 Triple Thrill Pack\
+                    2. Copy the following folders to the OpenRCT2_Staging\**rct2**\ folder:
+                        1. “Data” folder
+                        2. “ObjData” folder
+                    3. Note: The following folders are optional: 'Landscapes', 'Saved Games', 'Scenarios', 'Tracks'
+    8. Stage OpenRCT2 files
+        5. Enter OpenRCT2_Staging folder
+            3. Create new folder called “openrct2”
+            4. Enter openrct2 folder
+                2. Copy files from your OpenRCT2 Installation Directory
+                    4. The default installation path for OpenRCT2 is C:\Users\cartm\Documents\OpenRCT2\
+                    5. Enter the “bin” folder
+                    6. Enter the “data” folder”
+                    7. Copy the following folders and files to the OpenRCT2_Staging\**openrct2**\ folder:
+                        3. “language” folder
+                        4. “object” folder
+                        5. “sequence” folder
+                        6. “shaders” folder
+                        7. “g2.dat” file
+    9. Optional custom content staging
+        6. Enter OpenRCT2_Staging folder
+            5. Create new folder called “openrct2-user”
+            6. Enter openrct2-user folder
+                3. Copy files from your OpenRCT2 Installation Directory
+                    8. The default installation path for OpenRCT2 is C:\Users\cartm\Documents\OpenRCT2\
+                    9.  Copy the following folders and files to the OpenRCT2_Staging\**openrct2-user**\ folder:
+                        8. “plugin” folder
+                        9. “save” folder
+                        10. “scenario” folder
+                        11. “track” folder
+    10. Optional RCT1 file staging
+        7. Create new folder anywhere called “OpenRCT2_Staging”
+        8. Enter OpenRCT2_Staging folder
+            7. Create new folder called “rct1”
+            8. Enter rct1 folder
+                4. Copy files from your GOG RCT2 Installation Directory
+                    10. The default installation path for GOG RCT2 is: C:\Program Files (x86)\GOG Galaxy\Games\RollerCoaster Tycoon Deluxe\
+                    11. Enter the “RollerCoaster Tycoon Deluxe” folder
+                    12. Copy the entire contents to the OpenRCT2_Staging\**rct1**\ folder
+    11. Copy files to Android
+        9. Zip the OpenRCT2_Staging folder
+        10. Copy the zipped folder to the root of your Android storage
+        11. Extract the zip’s contents to the root of Android storage
+            9. i.e. Android storage should now look like this
+                5. sdcard\
+                    13. openrct2\
+                    14. openrct2-user\		 (optional)
+                    15. rct1\			 (optional)
+                    16. rct2\
+3. Android steps
+    12. Download OpenRCT2 APK
+        12. [https://openrct2.io/download/release](https://openrct2.io/download/release) OR [https://github.com/OpenRCT2/OpenRCT2/releases](https://github.com/OpenRCT2/OpenRCT2/releases)
+        13. Choose the same version as you chose for OpenRCT2 PC Download above
+    13. Install APK
+        14. Launch the APK on your phone to install the app.
+        15. Your phone may complain the APK is untrusted. This happens to all APK's that are not installed through Google's Play Store. You can enable the "Allow unknown sources" setting to continue installation. Make sure to disable the setting again after the installation is complete.
+    14. Launch the app from your phone's home screen or app launcher.
+    15. Accept the permissions to read and write to disk (so the game can read the assets and create saved games).
+    16. Optional
+        16. Configure path to RCT1 if it does not import automatically
+            10. Open the openrct2-user folder
+            11. Edit config.ini
+            12. Enter a value for “rct1_path” variable
+                6. EX: rct1_path = "/sdcard/rct1"
+            13. Save the file
+            14. Relaunch OpenRCT2 Android and check for RCT1 scenarios
+
+Updating the game on Android (no PC required):
+
+
+
+1. Download OpenRCT2 Portable
+    1. [https://openrct2.io/download/release](https://openrct2.io/download/release) OR [https://github.com/OpenRCT2/OpenRCT2/releases](https://github.com/OpenRCT2/OpenRCT2/releases)
+    2. Choose the latest Windows x86 Portable release
+2. Unzip those files
+3. Enter the “data” folder
+4. Copy the following folders and files to the sdcard\**openrct2**\ folder:
+    3. “language” folder
+    4. “object” folder
+    5. “sequence” folder
+    6. “shaders” folder
+    7. “g2.dat” file
+5. Uninstall your OpenRCT2 app
+    8. NOTE: At time of writing an update-in-place failed. I had to uninstall the app. (Do not delete your folders!!!)
+6. Download the latest OpenRCT2 APK as before
+    9. [https://openrct2.io/download/release](https://openrct2.io/download/release) OR [https://github.com/OpenRCT2/OpenRCT2/releases](https://github.com/OpenRCT2/OpenRCT2/releases)
+    10. Choose the same version as you chose for OpenRCT2 PC Download above
+7. Install APK
+    11. Launch the APK on your phone to install the app.
+    12. Your phone may complain the APK is untrusted. This happens to all APK's that are not installed through Google's Play Store. You can enable the "Allow unknown sources" setting to continue installation. Make sure to disable the setting again after the installation is complete.
+8. Launch the app from your phone's home screen or app launcher.
+9. Accept the permissions to read and write to disk (so the game can read the assets and create saved games).
