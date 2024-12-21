@@ -263,3 +263,4 @@ Updating the game on Android (no PC required):
     12. Your phone may complain the APK is untrusted. This happens to all APK's that are not installed through Google's Play Store. You can enable the "Allow unknown sources" setting to continue installation. Make sure to disable the setting again after the installation is complete.
 8. Launch the app from your phone's home screen or app launcher.
 9. Accept the permissions to read and write to disk (so the game can read the assets and create saved games).
+
