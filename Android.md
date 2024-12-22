@@ -156,8 +156,6 @@ More info regarding ABD [here](https://developer.android.com/studio/command-line
 
 2024-12-21 Walkthrough
 
-How to install and run OpenRCT2 on Android:
-
 1. Determine which version you want. In this tutorial I will use the latest version.
 
    1. All versions release at the same time, so you can use the latest release for both PC and Android and they should match
@@ -232,15 +230,15 @@ How to install and run OpenRCT2 on Android:
 
       1. Enter OpenRCT2\_Staging folder
 
-         1. Create new folder called “openrct2-user”
+         1. Create new folder called “openrct2-user-FromPC”
 
-         2. Enter openrct2-user folder
+         2. Enter openrct2-user-FromPC folder
 
             1. Copy files from your OpenRCT2 Installation Directory
 
                1. The default installation path for OpenRCT2 is C:\Users\cartm\Documents\OpenRCT2\\
 
-               2.  Copy the following folders and files to the OpenRCT2\_Staging\\**openrct2-user**\ folder:
+               2.  Copy the following folders and files to the OpenRCT2\_Staging\\**openrct2-user-FromPC**\ folder:
 
                   1. “plugin” folder
 
@@ -282,9 +280,9 @@ How to install and run OpenRCT2 on Android:
 
                1. openrct2\\
 
-               2. openrct2-user\  (optional)
+               2. openrct2-user-FromPC\  (optional)
 
-               3. rct1\  (optional)
+               3. rct1\   (optional)
 
                4. rct2\\
 
@@ -308,7 +306,17 @@ How to install and run OpenRCT2 on Android:
 
    5. Optional
 
-      1. Configure path to RCT1 if it does not import automatically
+      1. Import custom content from the openrct2-user-FromPC folder
+
+         1. Open file explorer on your Android
+
+         2. Go to the root of sdcard
+
+         3. Notice folder openrct2-user which was created when launching OpenRCT2 Android for the first time
+
+         4. Copy the contents of openrct2-user-FromPC into openrct2-user
+
+      2. Configure path to RCT1 if it does not import automatically
 
          1. Open the openrct2-user folder
 
@@ -368,7 +376,3 @@ Updating the game on Android (no PC required):
 8. Launch the app from your phone's home screen or app launcher.
 
 9. Accept the permissions to read and write to disk (so the game can read the assets and create saved games).
-
-\
-\
-\
