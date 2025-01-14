@@ -6,8 +6,7 @@ OpenRCT2 has support for Android, but it does require some additional steps of m
 * Setup can be a bit challenging and finicky due to the differences between Android phones.
 * User interface is not optimized for phones.
 * Controls are not optimized for phones. (Currently: single tap is left-click, double tap is right-click)
-* Multiplayer is currently not supported.
-* Plugins are currently not supported.
+* Plugins and multiplayer is only supported since v0.4.10 (#21631).
 
 **If you have experience with Android development and are interested in helping out, it would be highly appreciated!**
 
