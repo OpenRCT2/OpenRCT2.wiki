@@ -152,6 +152,7 @@ adb logcat | grep --ignore-case openrct2
 More info regarding ABD [here](https://developer.android.com/studio/command-line/adb).
 
 
+# Step-by-step guide
 
 2024-12-21 Walkthrough
 
