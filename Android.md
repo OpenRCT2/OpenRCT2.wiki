@@ -105,9 +105,9 @@ game_path = "/storage/emulated/0/rct2"
 
 If it still does not work, you have installed the RCT2 assets in the incorrect location, or the assets are incomplete. Please review the steps for the [RCT2 assets](#RCT2-assets) again. If that does not work, please review the technical chapter about [Paths](#Paths).
 
-### Sprite or text issues
+### Mismatched g2.dat size (or sprite or text issues)
 
-If you launch the game but there are some sprite or text issues (like all 'L' characters replaced with something else), then you have installed OpenRCT2 data files from a different version than what the APK is.
+If you launch the game and you get a warning about "Mismatched g2.dat", or there are some sprite or text issues (like all 'L' characters replaced with something else), then you have installed OpenRCT2 data files from a different version than what the APK is.
 
 - When using the release version APK; use the OpenRCT2 data files from the exact same release version.
 - When using the develop version APK; use the OpenRCT2 data files from exact same develop version and commit hash. The commit hash is the scrambled text that comes after the version number, for example in `v0.4.5-ed875a1` the commit hash is the `ed875a1` part. **Both the APK and the data files must have the same commit hash.**
