@@ -36,7 +36,7 @@ Some of the technical restrictions of the vanilla formats are:
 
 As such, to greatly expand the capabilities of OpenRCT2, it was essential to create a wholly new save format.
 
-We created one PARK format to replace both the SV6 and SC6 formats. Due to the aforementioned technical restrictions of the vanilla formats, the NSF is not compatible with vanilla RCT2.
+We created one [PARK format](https://github.com/OpenRCT2/OpenRCT2/pull/10664) to replace both the SV6 and SC6 formats. Due to the aforementioned technical restrictions of the vanilla formats, the NSF is not compatible with vanilla RCT2.
 
 Also note that:
   * It is still possible to _import_ SV6 saves and SC6 scenarios, and that will never change. The same applies to SV4 saves from RCT1.
