@@ -93,6 +93,9 @@ Post ticks currently only apply to the tweener and is only run in variable frame
 
 `Draw` at a high level takes care of running the drawing and painting functions using an object that implements `IDrawingEngine`. Specific details for [[drawing|Drawing]] will be elsewhere, but this interface allows us to implement different renderers in a standardized way. Currently there are only two drawing engines, the software based `X8DrawingEngine` and the hardware based `OpenGLDrawingEngine`.
 
+
 ## Object Loading
+
+_outdated_
 
 Every save file has a list of all objects that are required for the scenario. Objects are split into 11 different types. There is a maximum number of objects for each type that can be loaded in each save. When the game first starts it creates an installed objects list of all available objects that are in the object folder. When a save is loaded it checks the installed objects list for a location of the object and loads it. Every object has a checksum to prevent corruption issues. The checksum is checked every time an object is loaded. For more information about the object structure see [[Objects]].
