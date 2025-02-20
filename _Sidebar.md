@@ -30,6 +30,7 @@
   * [Benchmarking & stress testing OpenRCT2](Benchmarking-&-stress-testing-OpenRCT2)
   * [[Coding Style]]
   * [[Commit Messages]]
+  * [[Overall program structure]]
   * Data Structures
     * [[CSS1.DAT]]
     * [[Custom Music and Ride Music Objects]]
@@ -66,7 +67,6 @@
   * [[Debugging OpenRCT2 on macOS]]
   * [[OpenGL renderer]]
     * [[OpenGL renderengine issues]]
-  * [[Overall program structure]]
   * [[Rebase and Sync fork with OpenRCT2]]
   * [[Release Checklist]]
   * [[Replay System]]
