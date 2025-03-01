@@ -14,7 +14,7 @@ Banner texts always uppercase only          | Opt-in from options               
 Handymen default to mow grass               | Opt-in from options                                |
 Separate window for research & development  | Opt-out from options                               |
 Finance button & Mute button on toolbar     | Opt-in from options                                |
-Annual interest rate of 1.33%               | Implemented                                        |
+Annual interest rate of 1.33%               | Implemented as a scenario option used in imported RCT1 parks. Only used when importing RCT1 parks, not available for new parks. |
 Pay for rides AND park entrance             | Available in scenario editor                       |
 Finish building 5 coasters                  | Bugs have been solved                              |
 Have fun objective                          | Available in scenario editor                       |
