@@ -11,7 +11,7 @@ Many more terrain types                     | Implemented as terrain surface/edg
 Ghost train terrain edge doors              | Implemented, used on the re-implemented terrain edges that originally had them and they are available for future custom terrain edges |
 Mountain tool available in game             | Always available, enhanced so that it works with up to 64x64 area |
 Banner texts always uppercase only          | Opt-in from options                                |
-Handymen default to mow grass               | Opt-in from options                                |
+Handymen default to mow grass               | Opt-in from hidden option in config.ini (handymen_mow_default) |
 Separate window for research & development  | Opt-out from options                               |
 Finance button & Mute button on toolbar     | Opt-in from options                                |
 Annual interest rate of 1.33%               | Implemented as a scenario option used in imported RCT1 parks. Only used when importing RCT1 parks, not available for new parks. |
