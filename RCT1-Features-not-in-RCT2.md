@@ -21,7 +21,7 @@ Have fun objective                          | Available in scenario editor      
 Locked scenarios                            | Opt-out from options                               |
 Scenarios organized by source               | Opt-out from options                               |
 Hidden scenario                             |                                                    | TBD
-Jumping Fountains and Garden Clock as separate researchable items | Available from the start in scenarios where they were researchable |
+Jumping Fountains and Garden Clock as separate researchable items | Available from the start in RCT1 scenarios where they were researchable |
 Smaller height increments                   |                                                    | TBD, new save format might include support
 Supports spawn under every track piece      |                                                    | TBD, perhaps a "RCT1 rendering mode" or a plug-in
 "Ride Improvements" in Research             |                                                    | Will not be implemented (might still go into a plug-in)
