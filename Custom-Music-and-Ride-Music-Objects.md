@@ -97,7 +97,7 @@ Afternote: If you want to update the file after you have already shared it aroun
 
 ## Custom music in vanilla
 
-RollerCoaster Tycoon 2 supports two custom music tracks that could be used by rides. OpenRCT2 also supports this feature.
+RollerCoaster Tycoon 2 supports two custom music tracks that could be used by rides. OpenRCT2 also supports this feature for backwards compatibility in RCT1 and RCT2 scenario/save files only. This feature is not available for new parks made in OpenRCT2 as music parkobjs should now be used instead.
 
 In RCT2's `Data` directory, you can find a file called `CUSTOM.TXT`. Inside that file are instructions on how to correctly create the two custom songs.
 
