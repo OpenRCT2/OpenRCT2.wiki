@@ -28,9 +28,10 @@ Supports spawn under every track piece      |                                   
 Ice Cream stalls could be coloured          | Implemented                                        |
 Powered launch modes                        | Both types now enabled for various roller coasters |
 Vehicles that use the same tracks are switchable | Implemented                                   |
-Wooden coaster with different banking & track paint scheme | Implemented as the Classic Wooden Roller Coaster |
-Steel mini coaster with steep tracks and reverse-incline launched shuttle mode | Implemented as the Classic Mini Roller Coaster |
-Stand-up coaster with different banking in turns | Implemented as the Classic Stand-up Roller Coaster |
+Wooden coaster with different banking angle & track paint scheme | Implemented as the Classic Wooden Roller Coaster |
+Steel mini coaster with steep tracks & reverse-incline launched shuttle mode | Implemented as the Classic Mini Roller Coaster |
+Stand-up coaster with different banking angle & extra operating modes | Implemented as the Classic Stand-up Roller Coaster |
+Wooden twister roller coaster with different banking angle | Implemented as the Classic Wooden Twister Roller Coaster |
 ----                                        | --------                                           | -----
 RCT1 vehicles                               |                                                    | In Progress
 ---
