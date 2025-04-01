@@ -14,5 +14,11 @@ The following roadmap outlines the significant changes or additions in each majo
 * New save format, SV6 limited to importing only
 * Some limits removed.
 
+#### 0.5
+As soon as one of the following projects is merged, the next version will be v0.5.0:
+* New Track Design Format (NTDF)
+* Graphics support in asset packs
+* Addition of proper sandbox games and support for adding new scenario campaigns
+
 ### 1.0
 * RCT2 not required (open graphics available)
