@@ -6,9 +6,9 @@
 * Installation
   * [[Getting packaged versions]]
   * [[Installation on Linux and macOS]]
+  * [[Android]]
   * [[Minimum Install]]
 * Building
-  * [[Android]]
   * [[Building OpenRCT2 on Linux]]
   * [[Building OpenRCT2 on macOS using CMake]]
   * [[Building OpenRCT2 on Windows]]
