@@ -120,7 +120,7 @@ DESTDIR=. make install
 ```
 Alternatively you can install these assets yourself. The following needs to satisfied:
   * `$build/data/` has to have contents of `$repo/data/`
-  * `$build/data/g2.dat` needs to exist. Build it using `make g2` and then copy it into `data`.
+  * Additionally, `$build/data/` needs to contain `g2.dat`, `tracks.dat` and `fonts.dat`. Build these using `make graphics` and then copy them into `data`.
   * `$build/data/object` has to have the extracted contents from https://github.com/OpenRCT2/objects/releases
   * (optional) `$build/data/sequence` has to have extracted contents from https://github.com/OpenRCT2/title-sequences/releases
 
