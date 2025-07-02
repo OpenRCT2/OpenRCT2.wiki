@@ -49,7 +49,7 @@ There are a few ways to get these files:
    * If you use the OpenRCT2 Launcher on Windows, the data file folder is `Documents/OpenRCT2/bin/data`.
 * b) Download a portable ZIP with the correct version from the [website](https://openrct2.org/downloads). (Windows or MacOS does not matter) The data files are in the folder called _'data'_.
 
-This folder contains the following required folders and files: _'language', 'object', 'sequence', 'shaders', 'g2.dat'_
+This folder contains the following required folders and files: _'language', 'object', 'sequence', 'shaders', 'fonts.dat', 'g2.dat', 'tracks.dat'_
 
 #### Steps
 
@@ -224,7 +224,11 @@ More info regarding ABD [here](https://developer.android.com/studio/command-line
 
                   4. “shaders” folder
 
-                  5. “g2.dat” file
+                  5. “fonts.dat” file
+
+                  6. “g2.dat” file
+
+                  7. “tracks.dat” file
 
    7. Optional custom content staging
 
@@ -355,7 +359,11 @@ Updating the game on Android (no PC required):
 
    4. “shaders” folder
 
-   5. “g2.dat” file
+   5. “fonts.dat” file
+
+   6. “g2.dat” file
+
+   7. “tracks.dat” file
 
 5. Uninstall your OpenRCT2 app
 
