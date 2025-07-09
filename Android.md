@@ -192,13 +192,13 @@ More info regarding ABD [here](https://developer.android.com/studio/command-line
 
                1b. The default installation path for Steam RCT2 is: SteamLibrary\steamapps\common\RollerCoaster Tycoon 2\\
 
-               2. Copy the following folders to the OpenRCT2\_Staging\\**rct2**\ folder:
+            2. Copy the following folders to the OpenRCT2\_Staging\\**rct2**\ folder:
 
-                  1. “Data” folder
+               1. “Data” folder
 
-                  2. “ObjData” folder
+               2. “ObjData” folder
 
-               3. Note: The following folders are optional: 'Landscapes', 'Saved Games', 'Scenarios', 'Tracks'
+            3. Note: The following folders are optional: 'Landscapes', 'Saved Games', 'Scenarios', 'Tracks'
 
    6. Stage OpenRCT2 files
 
@@ -270,9 +270,9 @@ More info regarding ABD [here](https://developer.android.com/studio/command-line
 
                1b. The default installation path for Steam RCT Deluxe is: SteamLibrary\steamapps\common\RollerCoaster Tycoon Deluxe\\
 
-               2. Enter the “RollerCoaster Tycoon Deluxe” folder
+            2. Enter the “RollerCoaster Tycoon Deluxe” folder
 
-               3. Copy the entire contents to the OpenRCT2\_Staging\\**rct1**\ folder
+            3. Copy the entire contents to the OpenRCT2\_Staging\\**rct1**\ folder
 
    9. Copy files to Android
 
