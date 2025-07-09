@@ -164,7 +164,7 @@ More info regarding ABD [here](https://developer.android.com/studio/command-line
 
 2. PC steps
 
-   1. Download RCT2 from GOG (not covered in this tutorial. Optionally, also install RCT1)
+   1. Download RCT2 from GOG or Steam (not covered in this tutorial. Optionally, also install RCT1)
 
    2. Download OpenRCT2 for your Windows PC
 
@@ -186,9 +186,11 @@ More info regarding ABD [here](https://developer.android.com/studio/command-line
 
          2. Enter rct2 folder
 
-            1. Copy files from your GOG RCT2 Installation Directory
+            1. Copy files from your GOG or Steam RCT2 Installation Directory
 
-               1. The default installation path for GOG RCT2 is: C:\Program Files (x86)\GOG Galaxy\Games\RollerCoaster Tycoon 2 Triple Thrill Pack\\
+               1a. The default installation path for GOG RCT2 is: C:\Program Files (x86)\GOG Galaxy\Games\RollerCoaster Tycoon 2 Triple Thrill Pack\\
+
+               1b. The default installation path for Steam RCT2 is: SteamLibrary\steamapps\common\RollerCoaster Tycoon 2\\
 
                2. Copy the following folders to the OpenRCT2\_Staging\\**rct2**\ folder:
 
@@ -262,9 +264,11 @@ More info regarding ABD [here](https://developer.android.com/studio/command-line
 
          2. Enter rct1 folder
 
-            1. Copy files from your GOG RCT2 Installation Directory
+            1. Copy files from your GOG RCT2 or Steam RCT Deluxe Installation Directory
 
-               1. The default installation path for GOG RCT2 is: C:\Program Files (x86)\GOG Galaxy\Games\RollerCoaster Tycoon Deluxe\\
+               1a. The default installation path for GOG RCT2 is: C:\Program Files (x86)\GOG Galaxy\Games\RollerCoaster Tycoon Deluxe\\
+
+               1b. The default installation path for Steam RCT Deluxe is: SteamLibrary\steamapps\common\RollerCoaster Tycoon Deluxe\\
 
                2. Enter the “RollerCoaster Tycoon Deluxe” folder
 
