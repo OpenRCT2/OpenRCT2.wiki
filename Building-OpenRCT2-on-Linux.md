@@ -25,6 +25,7 @@ Google Benchmark | Optional.
 `libvorbis`      |
 `libogg`         |
 `flac`           |
+`zstd`           |
 
 Additionally, you can add support for Discord's Rich Presence API by cloning https://github.com/discordapp/discord-rpc into the root clone directory. Do note discord-rpc requires rapidjson, which [don't bother fixing their bugs](https://github.com/Tencent/rapidjson/issues/1205) and you may need the hackish workaround: [janisozaur/rapidjson/commit/20f8604ee6cd078c1cb2346148c69c0c2c160db2](https://github.com/janisozaur/rapidjson/commit/20f8604ee6cd078c1cb2346148c69c0c2c160db2)
 
@@ -35,7 +36,7 @@ sudo apt-get install --no-install-recommends -y cmake libsdl2-dev libicu-dev \
     gcc pkg-config libspeex-dev libspeexdsp-dev libcurl4-openssl-dev \
     libcrypto++-dev libfontconfig1-dev libfreetype6-dev libpng-dev libssl-dev libzip-dev \
     build-essential make nlohmann-json3-dev libbenchmark-dev \
-    libflac-dev libvorbis-dev
+    libflac-dev libvorbis-dev libzstd-dev
 ```
 This listing should work on Debian and Ubuntu.
 
@@ -43,7 +44,7 @@ This listing should work on Debian and Ubuntu.
 
 Install dependencies:
 ```
-sudo pacman -S base-devel sdl2 curl nlohmann-json speexdsp fontconfig libpng openssl libzip icu cmake ninja flac libvorbis
+sudo pacman -S base-devel sdl2 curl nlohmann-json speexdsp fontconfig libpng openssl libzip icu cmake ninja flac libvorbiszstd
 ```
 
 ### DNF (Fedora):
@@ -54,7 +55,7 @@ sudo dnf install gcc gcc-c++ json-devel \
     speexdsp-devel libcurl-devel \
     cmake fontconfig-devel freetype-devel \
     libpng-devel libzip-devel mesa-libGL-devel \
-    libvorbis-devel flac-devel
+    libvorbis-devel flac-devel libzstd-devel
 ```
 
 ### Gentoo
