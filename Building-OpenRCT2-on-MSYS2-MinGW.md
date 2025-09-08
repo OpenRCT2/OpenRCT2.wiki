@@ -21,56 +21,19 @@ Package          | Note(s)
 `libvorbis`      |
 `libogg`         |
 `flac`           |
+`zstd`           |
 
-All required packages are compiled for use in a singular MSYSTEM each, see below for each MSYSTEM's copy of these packages.
-
-Additionally, you can add support for Discord's Rich Presence API by cloning https://github.com/discordapp/discord-rpc into the root clone directory. Do note discord-rpc requires rapidjson, which [don't bother fixing their bugs](https://github.com/Tencent/rapidjson/issues/1205) and you may need the hackish workaround: [janisozaur/rapidjson/commit/20f8604ee6cd078c1cb2346148c69c0c2c160db2](https://github.com/janisozaur/rapidjson/commit/20f8604ee6cd078c1cb2346148c69c0c2c160db2)
-
-### MinGW64
+You can add support for Discord's Rich Presence API by cloning https://github.com/discordapp/discord-rpc into the root clone directory. Do note discord-rpc requires rapidjson, which [don't bother fixing their bugs](https://github.com/Tencent/rapidjson/issues/1205) and you may need the hackish workaround: [janisozaur/rapidjson/commit/20f8604ee6cd078c1cb2346148c69c0c2c160db2](https://github.com/janisozaur/rapidjson/commit/20f8604ee6cd078c1cb2346148c69c0c2c160db2)
 ```
-pacman -S mingw-w64-x86_64-{SDL2,freetype,fontconfig,libzip,libpng,speexdsp,curl,openssl,icu,zlib,mesa,cmake,nlohmann-json,duktape,libvorbis,libogg,flac}
+pacman -S pactoys
+```
+```
+pacboy sync --needed SDL2 freetype fontconfig libzip libpng speexdsp curl openssl icu zlib mesa cmake nlohmann-json duktape libvorbis libogg flac zstd
 ```
 And optionally
 ```
-pacman -S mingw-w64-x86_64-{benchmark,innoextract}
+pacboy sync --needed benchmark innoextract
 ```
-
-### MinGW32
-```
-pacman -S mingw-w64-i686-{SDL2,freetype,fontconfig,libzip,libpng,speexdsp,curl,openssl,icu,zlib,mesa,cmake,nlohmann-json,duktape,libvorbis,libogg,flac}
-```
-And optionally
-```
-pacman -S mingw-w64-i686-{benchmark,innoextract}
-```
-
-### UCRT64
-```
-pacman -S mingw-w64-ucrt-{SDL2,freetype,fontconfig,libzip,libpng,speexdsp,curl,openssl,icu,zlib,mesa,cmake,nlohmann-json,duktape,libvorbis,libogg,flac}
-```
-And optionally
-```
-pacman -S mingw-w64-ucrt-x86_64-{benchmark,innoextract}
-```
-
-### Clang64
-```
-pacman -S mingw-w64-clang-{SDL2,freetype,fontconfig,libzip,libpng,speexdsp,curl,openssl,icu,zlib,mesa,cmake,nlohmann-json,duktape,libvorbis,libogg,flac}
-```
-And optionally
-```
-pacman -S mingw-w64-clang-{benchmark,innoextract}
-```
-
-### Clang32
-```
-pacman -S mingw-w64-clang-i686-{SDL2,freetype,fontconfig,libzip,libpng,speexdsp,curl,openssl,icu,zlib,mesa,cmake,nlohmann-json,duktape,libvorbis,libogg,flac}
-```
-And optionally
-```
-pacman -S mingw-w64-clang-i686-{benchmark,innoextract}
-```
-
 ## Compiling
 
 ### GCC Toolchain (`mingw-x86_64`, `mingw-i686`, and `ucrt-x86_64`)
