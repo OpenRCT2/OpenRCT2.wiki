@@ -16,7 +16,7 @@ For running OpenRCT2, the following things need to be present on the phone:
 * OpenRCT2 data files;
 * Installed OpenRCT2 app.
 
-The minimum required Android version is Android 4.4 (KitKat).
+As of writing, the minimum required Android version is Android 7.0 ([SDK 24](https://github.com/OpenRCT2/OpenRCT2/blob/develop/src/openrct2-android/app/build.gradle#L21)).
 
 ### RCT2 assets
 The Android version (just like other versions) requires assets from the original RCT2 game to work. This means you need to copy the RCT2 installation folder to your phone.
