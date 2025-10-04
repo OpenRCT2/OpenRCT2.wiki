@@ -23,7 +23,7 @@ The Android version (just like other versions) requires assets from the original
 
 There a few ways to get these files:
 * a) Install RCT2 on a Windows computer and navigate to the installation folder.
-* b) If you have RCT2 GOG edition, but only have access to a MacOS or Linux machine: follow step 2 of [this guide](https://openrct2.io/getting-started/index.html) to extract the RCT2 files from a GOG installer.
+* b) If you own RCT on either Steam or GOG, but do not have access to a Windows computer: there's a few ways to get the files, like on MacOS described [here](https://docs.openrct2.io/en/latest/installing/installing-on-macos.html#from-a-gog-com-offline-installer) and the steps for Linux are described [here](https://docs.openrct2.io/en/latest/installing/installing-on-linux-bsd.html#getting-the-rct2-files-required).
 
 The following folders from RCT2 are required: _'Data', 'ObjData'_
 
