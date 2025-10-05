@@ -47,7 +47,9 @@ The Android version currently does not ship with the OpenRCT2 data files. You ne
 There are a few ways to get these files:
 * a) Get them from an already installed OpenRCT2 on a desktop computer, which is the same version as the Android app you are planning to download.
    * If you use the OpenRCT2 Launcher on Windows, the data file folder is `Documents/OpenRCT2/bin/data`.
-* b) Download a portable ZIP with the correct version from the [website](https://openrct2.org/downloads). (Windows or MacOS does not matter) The data files are in the folder called _'data'_.
+* b) Download a Windows portable ZIP with the correct version from the [website](https://openrct2.org/downloads). 
+   * Click "View all versions" for the variant that matches your APK (release or develop), scroll down to "Other artifacts". 
+   * Once downloaded, the data files are in the folder called _'data'_.
 
 This folder contains the following required folders and files: _'language', 'object', 'sequence', 'shaders', 'fonts.dat', 'g2.dat', 'tracks.dat'_
 
