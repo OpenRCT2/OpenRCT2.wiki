@@ -44,7 +44,7 @@ This listing should work on Debian and Ubuntu.
 
 Install dependencies:
 ```
-sudo pacman -S base-devel sdl2 curl nlohmann-json speexdsp fontconfig libpng openssl libzip icu cmake ninja flac libvorbiszstd
+sudo pacman -S base-devel sdl2 curl nlohmann-json speexdsp fontconfig libpng openssl libzip icu cmake ninja flac libvorbis zstd
 ```
 
 ### DNF (Fedora):
