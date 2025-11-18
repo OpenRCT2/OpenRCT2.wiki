@@ -213,71 +213,71 @@ dd if=door2.sample of=door2.pcm ibs=16 skip=1
 dd if=door3.sample of=door3.pcm ibs=16 skip=1
 
 # Convert the raw pcm data to wav files
-gst-launch filesrc location=lift1.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=lift1.wav
-gst-launch filesrc location=straight-running.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=straight-running.wav
-gst-launch filesrc location=running-fast.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=running-fast.wav
-gst-launch filesrc location=scream1.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=scream1.wav
-gst-launch filesrc location=click1.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=click1.wav
-gst-launch filesrc location=click2.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=click2.wav
-gst-launch filesrc location=place-item.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=place-item.wav
-gst-launch filesrc location=scream2.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=scream2.wav
-gst-launch filesrc location=scream3.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=scream3.wav
-gst-launch filesrc location=scream4.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=scream4.wav
-gst-launch filesrc location=scream5.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=scream5.wav
-gst-launch filesrc location=scream6.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=scream6.wav
-gst-launch filesrc location=lift2.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=lift2.wav
-gst-launch filesrc location=kaching.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=kaching.wav
-gst-launch filesrc location=crash.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=crash.wav
-gst-launch filesrc location=water1.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=water1.wav
-gst-launch filesrc location=water2.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=water2.wav
-gst-launch filesrc location=water3.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=water3.wav
-gst-launch filesrc location=steam-train-whistle.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=steam-train-whistle.wav
-gst-launch filesrc location=steam-train-departing.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=steam-train-departing.wav
-gst-launch filesrc location=splash.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=splash.wav
-gst-launch filesrc location=go-kart-engine.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=go-kart-engine.wav
-gst-launch filesrc location=launch1.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=launch1.wav
-gst-launch filesrc location=launch2.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=launch2.wav
-gst-launch filesrc location=cough1.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=cough1.wav
-gst-launch filesrc location=cough2.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=cough2.wav
-gst-launch filesrc location=cough3.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=cough3.wav
-gst-launch filesrc location=cough4.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=cough4.wav
+gst-launch-1.0 filesrc location=lift1.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=lift1.wav
+gst-launch-1.0 filesrc location=straight-running.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=straight-running.wav
+gst-launch-1.0 filesrc location=running-fast.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=running-fast.wav
+gst-launch-1.0 filesrc location=scream1.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=scream1.wav
+gst-launch-1.0 filesrc location=click1.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=click1.wav
+gst-launch-1.0 filesrc location=click2.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=click2.wav
+gst-launch-1.0 filesrc location=place-item.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=place-item.wav
+gst-launch-1.0 filesrc location=scream2.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=scream2.wav
+gst-launch-1.0 filesrc location=scream3.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=scream3.wav
+gst-launch-1.0 filesrc location=scream4.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=scream4.wav
+gst-launch-1.0 filesrc location=scream5.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=scream5.wav
+gst-launch-1.0 filesrc location=scream6.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=scream6.wav
+gst-launch-1.0 filesrc location=lift2.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=lift2.wav
+gst-launch-1.0 filesrc location=kaching.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=kaching.wav
+gst-launch-1.0 filesrc location=crash.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=crash.wav
+gst-launch-1.0 filesrc location=water1.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=water1.wav
+gst-launch-1.0 filesrc location=water2.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=water2.wav
+gst-launch-1.0 filesrc location=water3.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=water3.wav
+gst-launch-1.0 filesrc location=steam-train-whistle.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=steam-train-whistle.wav
+gst-launch-1.0 filesrc location=steam-train-departing.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=steam-train-departing.wav
+gst-launch-1.0 filesrc location=splash.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=splash.wav
+gst-launch-1.0 filesrc location=go-kart-engine.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=go-kart-engine.wav
+gst-launch-1.0 filesrc location=launch1.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=launch1.wav
+gst-launch-1.0 filesrc location=launch2.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=launch2.wav
+gst-launch-1.0 filesrc location=cough1.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=cough1.wav
+gst-launch-1.0 filesrc location=cough2.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=cough2.wav
+gst-launch-1.0 filesrc location=cough3.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=cough3.wav
+gst-launch-1.0 filesrc location=cough4.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=cough4.wav
 #This one is in stereo!
-gst-launch filesrc location=rain1.pcm ! audio/x-raw-int, rate=22050, channels=2, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=2, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=rain1.wav
-gst-launch filesrc location=thunder1.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=thunder1.wav
-gst-launch filesrc location=thunder2.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=thunder2.wav
-gst-launch filesrc location=rain2.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=rain2.wav
-gst-launch filesrc location=rain3.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=rain3.wav
-gst-launch filesrc location=balloon-pop.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=balloon-pop.wav
-gst-launch filesrc location=hammer.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=hammer.wav
-gst-launch filesrc location=scream7.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=scream7.wav
-gst-launch filesrc location=toilet-flush.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=toilet-flush.wav
-gst-launch filesrc location=click3.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=click3.wav
-gst-launch filesrc location=duck-quack.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=duck-quack.wav
-gst-launch filesrc location=message.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=message.wav
-gst-launch filesrc location=open-window.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=open-window.wav
-gst-launch filesrc location=laugh1.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=laugh1.wav
-gst-launch filesrc location=laugh2.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=laugh2.wav
-gst-launch filesrc location=laugh3.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=laugh3.wav
+gst-launch-1.0 filesrc location=rain1.pcm ! audio/x-raw,format=S16LE,channels=2,rate=22050 ! wavenc ! filesink location=rain1.wav
+gst-launch-1.0 filesrc location=thunder1.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=thunder1.wav
+gst-launch-1.0 filesrc location=thunder2.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=thunder2.wav
+gst-launch-1.0 filesrc location=rain2.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=rain2.wav
+gst-launch-1.0 filesrc location=rain3.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=rain3.wav
+gst-launch-1.0 filesrc location=balloon-pop.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=balloon-pop.wav
+gst-launch-1.0 filesrc location=hammer.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=hammer.wav
+gst-launch-1.0 filesrc location=scream7.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=scream7.wav
+gst-launch-1.0 filesrc location=toilet-flush.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=toilet-flush.wav
+gst-launch-1.0 filesrc location=click3.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=click3.wav
+gst-launch-1.0 filesrc location=duck-quack.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=duck-quack.wav
+gst-launch-1.0 filesrc location=message.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=message.wav
+gst-launch-1.0 filesrc location=open-window.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=open-window.wav
+gst-launch-1.0 filesrc location=laugh1.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=laugh1.wav
+gst-launch-1.0 filesrc location=laugh2.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=laugh2.wav
+gst-launch-1.0 filesrc location=laugh3.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=laugh3.wav
 #This one is in stereo!
-gst-launch filesrc location=won-scenario.pcm ! audio/x-raw-int, rate=22050, channels=2, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=2, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=won-scenario.wav
-gst-launch filesrc location=haunted-house1.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=haunted-house1.wav
-gst-launch filesrc location=haunted-house2.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=haunted-house2.wav
-gst-launch filesrc location=cry1.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=cry1.wav
-gst-launch filesrc location=brake1.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=brake1.wav
-gst-launch filesrc location=brake2.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=brake2.wav
-gst-launch filesrc location=error.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=error.wav
-gst-launch filesrc location=brake3.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=brake3.wav
-gst-launch filesrc location=lift3.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=lift3.wav
-gst-launch filesrc location=lift4-woodenrc.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=lift4-woodenrc.wav
-gst-launch filesrc location=woodenrc-running.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=woodenrc-running.wav
-gst-launch filesrc location=lift5-steelmouse.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=lift5-steelmouse.wav
-gst-launch filesrc location=lift6-bm.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=lift6-bm.wav
-gst-launch filesrc location=straight-running-bm.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=straight-running-bm.wav
-gst-launch filesrc location=cry2.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=cry2.wav
-gst-launch filesrc location=tram.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=tram.wav
-gst-launch filesrc location=door1.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=door1.wav
-gst-launch filesrc location=door2.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=door2.wav
-gst-launch filesrc location=door3.pcm ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! audioconvert ! audio/x-raw-int, rate=22050, channels=1, endianness=1234, width=16, depth=16, signed=true ! wavenc ! filesink location=door3.wav
+gst-launch-1.0 filesrc location=won-scenario.pcm ! audio/x-raw,format=S16LE,channels=2,rate=22050 ! wavenc ! filesink location=won-scenario.wav
+gst-launch-1.0 filesrc location=haunted-house1.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=haunted-house1.wav
+gst-launch-1.0 filesrc location=haunted-house2.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=haunted-house2.wav
+gst-launch-1.0 filesrc location=cry1.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=cry1.wav
+gst-launch-1.0 filesrc location=brake1.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=brake1.wav
+gst-launch-1.0 filesrc location=brake2.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=brake2.wav
+gst-launch-1.0 filesrc location=error.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=error.wav
+gst-launch-1.0 filesrc location=brake3.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=brake3.wav
+gst-launch-1.0 filesrc location=lift3.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=lift3.wav
+gst-launch-1.0 filesrc location=lift4-woodenrc.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=lift4-woodenrc.wav
+gst-launch-1.0 filesrc location=woodenrc-running.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=woodenrc-running.wav
+gst-launch-1.0 filesrc location=lift5-steelmouse.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=lift5-steelmouse.wav
+gst-launch-1.0 filesrc location=lift6-bm.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=lift6-bm.wav
+gst-launch-1.0 filesrc location=straight-running-bm.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=straight-running-bm.wav
+gst-launch-1.0 filesrc location=cry2.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=cry2.wav
+gst-launch-1.0 filesrc location=tram.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=tram.wav
+gst-launch-1.0 filesrc location=door1.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=door1.wav
+gst-launch-1.0 filesrc location=door2.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=door2.wav
+gst-launch-1.0 filesrc location=door3.pcm ! audio/x-raw,format=S16LE,channels=1,rate=22050 ! wavenc ! filesink location=door3.wav
 
 # Remove temporary files
 rm samples.dat
