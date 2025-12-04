@@ -8,12 +8,7 @@ The following is a list of features that the project team would like to have in 
 * A new first-time start up screen (or if install path is incorrect). Displays the status of the game, whether it can find install files, and a directory browser selection, see [#1648](https://github.com/OpenRCT2/OpenRCT2/issues/1648). Various changes may be required to allow the game to run without g1.dat and other RCT2 files (TTF fonts can be used).
 * A window for hacks (currently still put under Cheats)
 
-## Hacks (don't count as cheats, separate window and more for sandboxing)
-* Post custom news item.
-
 ## Helpers
-* Drag a line of path. (like track in OpenTTD)
-* Drag a line or rectangle of wall or roof for very quick scenery construction.
 * Cutting, copying, pasting and saving areas of scenery (a bit like saving track designs with scenery, but without the need for the track).
 
 ## Game mechanics
