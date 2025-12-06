@@ -24,14 +24,14 @@ Package          | Note(s)
 `zstd`           |
 
 You can add support for Discord's Rich Presence API by cloning https://github.com/discordapp/discord-rpc into the root clone directory. Do note discord-rpc requires rapidjson, which [don't bother fixing their bugs](https://github.com/Tencent/rapidjson/issues/1205) and you may need the hackish workaround: [janisozaur/rapidjson/commit/20f8604ee6cd078c1cb2346148c69c0c2c160db2](https://github.com/janisozaur/rapidjson/commit/20f8604ee6cd078c1cb2346148c69c0c2c160db2)
-```
+```bash
 pacman -S pactoys
 ```
-```
+```bash
 pacboy sync --needed SDL2 freetype fontconfig libzip libpng speexdsp curl openssl icu zlib mesa cmake nlohmann-json duktape libvorbis libogg flac zstd
 ```
 And optionally
-```
+```bash
 pacboy sync --needed benchmark innoextract
 ```
 ## Compiling
@@ -40,7 +40,7 @@ pacboy sync --needed benchmark innoextract
 
 MSYS2's default `cmake` configuration uses `ninja`, but also provides options the option to use GNU Make
 
-```
+```bash
 mkdir build && cd build
 cmake -G "MinGW Makefiles" .. # Remember to set your build flags, e.g. -DCMAKE_BUILD_TYPE=RelWithDebInfo, you must specify the generator if you want to use make and not ninja
 mingw32-make
@@ -56,7 +56,7 @@ Alternatively you can install the required resources manually so can launch open
 You need a functional `data` directory next to the current working directory when you start `openrct2`.
 
 An easy way to generate such a data directory is by leveraging `make install`. Type the following in the `build` directory:
-```
+```bash
 DESTDIR=. make install
 ```
 Alternatively you can install these assets yourself. The following needs to satisfied:
@@ -70,19 +70,19 @@ Alternatively you can install these assets yourself. The following needs to sati
 Keep in mind you can symlink stuff and that filesystems are case sensitive!
 
 Alternatively you can specify the data directory like this:
-```
+```bash
 ./openrct2 --openrct-data-path=../data
 ```
 OR
 
 Just symlink the `data` directory in the current `build` directory, which is the easiest approach for development
-```
+```bash
 ln -s ../data data
 ```
 
 ### Clang (`clang-x86_64` and `clang-i686`)
 Building with clang works the same way as building with GCC, you just need to change the CXX environment variable. Keep in mind, that you need to have an empty build directory as cmake will not switch compilers after it has already generated a Makefile.
-```
+```bash
 mkdir build && cd build
 export CXX=$(which clang++) # OpenRCT2 is purely a C++ project, there's no need to set CC
 cmake ..
@@ -92,7 +92,7 @@ See the optimization note above.
 
 ### Ninja
 If you prefer to use ninja just run cmake without the -G flag:
-```
+```bash
 mkdir build && cd build
 cmake .. # Any other arguments you want, for example -DCMAKE_BUILD_TYPE=RelWithDebInfo
 ninja # No need to specify parallel, it does that automatically
