@@ -77,7 +77,7 @@ Camera_Shutter | The sound of a camera shutter. Plays when you take a screenshot
 tutorial_hint  | A strange, synthetic sound. Plays when the game opens a hint window.
 
 ## Extraction script
-```
+```bash
 #!/bin/bash
 # Separate the CSS1 metadata from the samples
 dd if=css1.dat ibs=260 skip=1 of=samples.dat
