@@ -2,9 +2,9 @@
 See [[building OpenRCT2 on Linux]].
 
 # Execute
-Download and install: https://sourceforge.net/projects/vcxsrv/
+Download and install: https://vcxsrv.com/ (follow the step-by-step installation guide). This will allow WSL to launch graphical applications. If the X server is running and OpenRCT2's window still won't show up, try running `export DISPLAY=:0`.
 
-Download and extract: https://www.freedesktop.org/wiki/Software/PulseAudio/Ports/Windows/Support/
+If you want audio, download and extract: https://www.freedesktop.org/wiki/Software/PulseAudio/Ports/Windows/Support/
 
 Add the following to `etc/pulse/default.pa` where you extracted PulseAudio:
 ```bash
@@ -31,7 +31,7 @@ Save the following at `/usr/local/bin/openrct2` and make it executable with `chm
 #!/bin/bash -e
 DISPLAY=:99 PULSE_SERVER=tcp:localhost ./openrct2
 ```
-Launch openrct2 by:
+Launch OpenRCT2 by:
 ```bash
 $ openrct2-wsl
 $ openrct2
