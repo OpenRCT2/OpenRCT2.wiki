@@ -2,7 +2,7 @@
 See [[building OpenRCT2 on Linux]].
 
 # Execute
-Download and install: https://vcxsrv.com/ (follow the step-by-step installation guide). This will allow WSL to launch graphical applications. If the X server is running and OpenRCT2's window still won't show up, try running `export DISPLAY=:0`.
+Download and install: https://vcxsrv.com/ (follow the step-by-step installation guide). This will allow WSL to launch graphical applications. If the X server is running and OpenRCT2's window still won't show up, try the command `export DISPLAY=:0` before attempting to launch the game.
 
 If you want audio, download and extract: https://www.freedesktop.org/wiki/Software/PulseAudio/Ports/Windows/Support/
 
