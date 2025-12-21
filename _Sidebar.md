@@ -26,6 +26,7 @@
     * [[Multiplayer permissions]]
     * [[Master Server]]
   * [[Sprite compiler]]
+  * [[New track pieces not supported by the old TD6 format]]
 * Development
   * [Benchmarking & stress testing OpenRCT2](Benchmarking-&-stress-testing-OpenRCT2)
   * [[Coding Style]]
