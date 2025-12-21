@@ -22,6 +22,7 @@ Ensure that you do not work on something that someone else is already working on
 * [[Using multiplayer|Multiplayer]]
 * [[Language support]]
 * [[Loading RCT1 scenarios and data]]
+* [[New track pieces not supported by the old TD6 format]]
 * [[Roadmap]]
 * [[Tutorials]]
 * [[RCT1 features not in RCT2]]
