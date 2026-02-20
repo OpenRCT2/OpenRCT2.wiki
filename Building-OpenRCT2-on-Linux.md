@@ -12,7 +12,6 @@ Package          | Note(s)
 `fontconfig`     | Can be disabled.
 `libzip`         | >= 1.0
 `libpng`         | >= 1.2
-`speexdsp`       | Only for UI client.
 `curl`           | only if building with http support.
 `openssl`        | >= 1.0; Only if building with multiplayer support.
 `icu`            | >= 59.0
@@ -33,7 +32,7 @@ Additionally, you can add support for Discord's Rich Presence API by cloning htt
 The exact package names will differ from distribution to distribution, but here's a short list of the common ones:
 ```bash
 sudo apt-get install --no-install-recommends -y cmake libsdl2-dev libicu-dev \
-    gcc pkg-config libspeex-dev libspeexdsp-dev libcurl4-openssl-dev \
+    gcc pkg-config libcurl4-openssl-dev \
     libcrypto++-dev libfontconfig1-dev libfreetype6-dev libpng-dev libssl-dev libzip-dev \
     build-essential make nlohmann-json3-dev libbenchmark-dev \
     libflac-dev libvorbis-dev libzstd-dev
@@ -44,7 +43,7 @@ This listing should work on Debian and Ubuntu.
 
 Install dependencies:
 ```bash
-sudo pacman -S base-devel sdl2 curl nlohmann-json speexdsp fontconfig libpng openssl libzip icu cmake ninja flac libvorbis zstd
+sudo pacman -S base-devel sdl2 curl nlohmann-json fontconfig libpng openssl libzip icu cmake ninja flac libvorbis zstd
 ```
 
 ### DNF (Fedora):
@@ -52,7 +51,7 @@ Run the following for dependencies, then proceed with Linux build instructions.
 ```bash
 sudo dnf install gcc gcc-c++ json-devel \
     openssl-devel SDL2-devel libicu-devel \
-    speexdsp-devel libcurl-devel \
+    libcurl-devel \
     cmake fontconfig-devel freetype-devel \
     libpng-devel libzip-devel mesa-libGL-devel \
     libvorbis-devel flac-devel libzstd-devel
@@ -72,7 +71,6 @@ On `amd64` you first need to enable multilib and then add `abi_x86_32` to at lea
 dev-cpp/nlohmann_json   abi_x86_32
 media-libs/libsdl2      abi_x86_32
 media-libs/sdl2-mixer   abi_x86_32
-media-libs/speex        abi_x86_32
 net-misc/curl           abi_x86_32
 ```
 Then you need to `emerge` required libraries and in case portage gives shows some dependency issues, fix up the libraries with missing `abi_x86_32` flags by adding them to the list above.
@@ -80,7 +78,7 @@ Then you need to `emerge` required libraries and in case portage gives shows som
 ### openSUSE
 Install dependencies:
 ```bash
-sudo zypper install SDL2-devel fontconfig libzip5 libzip-devel libpng16-devel libicu-devel speexdsp-devel curl libcurl-devel nlohmann_json openssl openssl-devel glibc zlib cmake gcc gcc-c++ fontconfig-devel
+sudo zypper install SDL2-devel fontconfig libzip5 libzip-devel libpng16-devel libicu-devel curl libcurl-devel nlohmann_json openssl openssl-devel glibc zlib cmake gcc gcc-c++ fontconfig-devel
 ```
 
 #### Notes for Leap
@@ -89,7 +87,7 @@ Some old Leap versions use an old version of gcc by default, while OpenRCT2 need
 ### Alpine Linux
 Install dependencies:
 ```bash
-apk add git gcc g++ make cmake libzip-dev curl-dev nlohmann-json sdl2-dev fontconfig-dev fts-dev icu-dev speexdsp-dev
+apk add git gcc g++ make cmake libzip-dev curl-dev nlohmann-json sdl2-dev fontconfig-dev fts-dev icu-dev
 ```
 (Dependency fts may not be required in the future, see [#5520](https://github.com/OpenRCT2/OpenRCT2/issues/5520))
 (You may wish to install Zenity or KDialog, see [#5521](https://github.com/OpenRCT2/OpenRCT2/issues/5521))
@@ -97,7 +95,7 @@ apk add git gcc g++ make cmake libzip-dev curl-dev nlohmann-json sdl2-dev fontco
 ### Solus
 Install these dependencies then build as normal:
 ```bash
-sudo eopkg install sdl2-devel curl-devel libspeex-devel fontconfig-devel libpng-devel openssl-devel libzip-devel libicu-devel mesalib-devel nlohmann-json
+sudo eopkg install sdl2-devel curl-devel fontconfig-devel libpng-devel openssl-devel libzip-devel libicu-devel mesalib-devel nlohmann-json
 ```
 
 ## Compiling
