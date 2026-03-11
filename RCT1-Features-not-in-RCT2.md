@@ -33,7 +33,7 @@ Steel mini coaster with steep tracks & reverse-incline launched shuttle mode | I
 Stand-up coaster with different banking angle & extra operating modes | Implemented as the Classic Stand-up Roller Coaster |
 Wooden twister roller coaster with different banking angle | Implemented as the Classic Wooden Twister Roller Coaster |
 ----                                        | --------                                           | -----
-RCT1 vehicles                               |                                                    | In Progress, only the Spinning Cars for the classic mini roller coaster are missing. Every other RCT1 vehicle has been implemented.
+RCT1 vehicles                               | All exclusive vehicles have been implemented. All vehicles with differing artwork are also implemented as import only objects used when importing S4 parks.|
 ---
 * [Some paths are not in RCT2.](https://www.reddit.com/r/rct/comments/2cb121/rct_1_footpaths_in_rct_2/) Also, RCT1 allowed the player to [mix and match supports](https://i.imgur.com/HEZ0OXA.jpg) and paths. RCT2 pairs paths with supports and a queue line. Additional paths that recreate the potential paths possible in RCT1 could be made and inserted into RCT2 with the Visual Pathmaker. (https://forums.rctspace.com/index.php?showtopic=8278)
 * Many ground types that were in RCT1, such as the rusted sides, are removed in RCT2 and instead added as walls. This removed some features such as using them for underground tunnels.
