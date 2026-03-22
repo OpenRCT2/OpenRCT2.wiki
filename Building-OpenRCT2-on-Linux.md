@@ -78,7 +78,7 @@ Then you need to `emerge` required libraries and in case portage gives shows som
 ### openSUSE
 Install dependencies:
 ```bash
-sudo zypper install SDL2-devel fontconfig libzip5 libzip-devel libpng16-devel libicu-devel curl libcurl-devel nlohmann_json openssl openssl-devel glibc zlib cmake gcc gcc-c++ fontconfig-devel
+sudo zypper install SDL2-devel fontconfig libzip5 libzip-devel libpng16-devel libicu-devel curl libcurl-devel nlohmann_json-devel openssl openssl-devel glibc zlib cmake gcc gcc-c++ fontconfig-devel
 ```
 
 #### Notes for Leap
