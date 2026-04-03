@@ -32,7 +32,7 @@ After running MSBuild once, you can continue development in Visual Studio by ope
 set platform=x64
 msbuild openrct2.proj /t:Clean
 msbuild openrct2.proj /t:Rebuild /p:Configuration=Release
-msbuild openrct2.proj /t:BuildG2
+msbuild openrct2.proj /t:BuildG2 /t:BuildTracks /t:BuildFonts /t:BuildPalettes
 ```
 
 # Configurations and Platform
