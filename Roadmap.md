@@ -14,8 +14,12 @@ The following roadmap outlines the significant changes or additions in each majo
 * New save format, SV6 limited to importing only
 * Some limits removed.
 
-#### 0.5
-As soon as one of the following projects is merged, the next version will be v0.5.0:
+#### 0.5 (released 12 April 2026)
+* New JavaScript engine (QuickJS)
+* All missing RCT1 objects ported
+
+#### 0.6
+As soon as one of the following projects is merged, the next version will be v0.6.0:
 * New Track Design Format (NTDF)
 * Graphics support in asset packs
 * Addition of proper sandbox games and support for adding new scenario campaigns
