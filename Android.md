@@ -176,13 +176,9 @@ adb shell am start \
 ```
 Following `commandLineArgs`, is the comma-seperated list of arguments for OpenRCT2.
 
-To read out the logs, you can run this on Windows:
+To read out the logs, you can run this in your terminal:
 ```
-adb logcat | findstr /i openrct2
-```
-Or this on MacOS/Linux:
-```
-adb logcat | grep --ignore-case openrct2
+adb logcat --regex="(?i)openrct2"
 ```
 
 More info regarding ABD [here](https://developer.android.com/studio/command-line/adb).
