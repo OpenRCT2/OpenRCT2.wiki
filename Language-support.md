@@ -74,7 +74,7 @@ F0       | 240      | đ            | ð            | ń
 F7       | 247      | ÷            | ÷            | ł
 F8       | 248      | ř            | ø            | ś
 FD       | 253      | ý            | ý            | ż
-FE       | 254      |              | þ            | ź
+FE       | 254      | ţ            | þ            | ź
 
 For the non-Latin languages, the following code pages are used:
   * Japanese: 932
