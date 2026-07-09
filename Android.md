@@ -90,6 +90,8 @@ The other folders and files are not used by OpenRCT2.
 
 **Result:** your `rct1` folder should look like the first and third screenshot in the reference image above.
 
+If RCT1 content does not show up, please refer to the [Original files](#original-files), [Paths](#paths), or [Configuration](#configuration) sections for more information. If the `rct1` and `rct2` folders are in the same directory, then their parent folder should have the same path as well.
+
 ## Savegames and other user content
 Your savegames will be saved in the automatically created `openrct2-user` folder in the root of your phone's main storage. You can also put downloaded parks, tracks, custom scenery and other custom content here.
 
@@ -130,9 +132,11 @@ If you get the following popup:
 3. Inside 'config.ini', find the `game_path` property.
 4. Ensure this is set to `"/sdcard/rct2"` or `"/storage/emulated/0/rct2"` (should work for most phones).
 
+Note: on most phones, `sdcard` refers to the internal storage instead of an external SD-card. It's a confusion quirk.
+
 Example of the final setting:
 ```
-game_path = "/storage/emulated/0/rct2"
+game_path = "/sdcard/rct2"
 ```
 
 Make very sure there are no typos in `rct2`. We've seen many times that people accidentally type it as `rtc2`, which is not the same as `rct2`!
