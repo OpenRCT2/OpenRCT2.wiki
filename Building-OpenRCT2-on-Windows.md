@@ -1,5 +1,5 @@
 # Requirements
-- Windows 7, 8, 10 or 11
+- Windows 10 or 11
 - Visual Studio 2022 (Enterprise, Professional, or [Community (Free)](https://www.visualstudio.com/products/visual-studio-community-vs))
 - Latest Visual Studio updates installed
 - At least 5 GB free disk space
