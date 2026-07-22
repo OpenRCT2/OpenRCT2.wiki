@@ -22,7 +22,9 @@ If you want to play an OpenRCT2 version older than v0.5.0, you'll also need:
 * [OpenRCT2 data assets](#installing-openrct2-on-android-prior-to-v050).
 
 ### RCT2 assets (required)
-The Android version (just like other versions) requires assets from the original RCT2 game to work. This means you need to copy the RCT2 installation folder to your phone.
+The Android version (just like other versions) requires assets from the original RCT2 game to work. This means you need to copy (parts of) the RCT2 desktop installation folder to your phone. 
+
+Only original RCT2 or RCT Classic **desktop** versions (from GOG, Steam, CD-ROM, etc.) are supported. It's not possible to use the Android or iOS version of RCT Classic, due to OS-limitations put up by Google and Apple respectively.
 
 There a few ways to get these files:
 * a) Install RCT2 on a Windows computer and navigate to the installation folder.
