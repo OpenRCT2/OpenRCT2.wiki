@@ -6,9 +6,9 @@ This guide will show how to dither images using Photoshop. For more information 
 * RCT2 Pal files (found below)
 
 ### Files:
-* [With Water](https://openrct2.github.io/files/palette_water.pal) - This should be used for any image being drawn in the intro scene, title screen, rollercoaster designer, or track manager as they will never have a different water palette.
+* [With Water](https://github.com/OpenRCT2/openrct2.github.io/raw/refs/heads/master/files/palette_water.pal) - This should be used for any image being drawn in the intro scene, title screen, rollercoaster designer, or track manager as they will never have a different water palette.
 
-* [Without Water](https://openrct2.github.io/files/palette_no_water.pal) - This should be used for any image being drawn in a scenario or the scenario editor since the water palette may be different.
+* [Without Water](https://github.com/OpenRCT2/openrct2.github.io/raw/refs/heads/master/files/palette_no_water.pal) - This should be used for any image being drawn in a scenario or the scenario editor since the water palette may be different.
 
 ### Instructions:
 * Download the RCT2 pal files.
