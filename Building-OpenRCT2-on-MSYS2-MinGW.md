@@ -15,7 +15,7 @@ Package          | Note(s)
 `mesa`           | Only for UI client, can be disabled.
 `cmake`          |
 `nlohmann-json`  | >= 3.6.0
-`duktape`        | Unless scripting is disabled.
+`QuickJS`        | Unless scripting is disabled. Included in the code.
 `benchmark`      | Optional. 
 `innoextract`    | Optional runtime dependency; used for GOG installer extraction during setup
 `libvorbis`      |
