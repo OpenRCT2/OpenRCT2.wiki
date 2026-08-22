@@ -17,7 +17,7 @@ Package          | Note(s)
 `icu`            | >= 59.0
 `zlib`           |
 `gl`             | Commonly provided by Mesa or GPU vendors; only for UI client, can be disabled.
-`duktape`        | Shipped with the code. Not used if scripting is disabled.
+`QuickJS`        | Shipped with the code. Not used if scripting is disabled.
 `cmake`          |
 `nlohmann-json`  | >= 3.9.0
 Google Benchmark | Optional.
