@@ -31,23 +31,23 @@ int32_t gNumGuests = 0;
 static int32_t _nextGuestIndex;
 
 /// Local function declarations
-static Peep* GetLastGuest();
+static Peep* getLastGuest();
 
-/// All functions should be Upper CamelCase (PascalCase)
+/// All functions should be lowerCamelCase.
 /// Only local functions need documentation (javadoc style)
 /// Global functions should have their documentation in the header file.
 
-static Peep* CreateGuest(const int32_t spawnIndex);
+static Peep* createGuest(const int32_t spawnIndex);
 {
     /// Arguments and local variables use camelCase
-    Entity* peepSprite = CreateEntity(spawnIndex);
+    Entity* peepSprite = createEntity(spawnIndex);
 }
 
 /**
  * Gets the last guest in the linked list of guests.
  * @return A reference to the last peep.
  */
-static Peep* GetLastGuest()
+static Peep* getLastGuest()
 {
     /// all braces must be on their own lines.
     if (gNumGuests == 0)
@@ -127,7 +127,7 @@ static const int32_t JumpingAnimation[] =
 /// Feel free to sign parts of the code with your name / user name
 
 // ~IntelOrca: This should be moved into Animation.cpp in the future.
-PeepAnimation CreateAnimation(const int32_t startFrameIndex, const int32_t length)
+PeepAnimation createAnimation(const int32_t startFrameIndex, const int32_t length)
 {
     PeepAnimation result;
     result.AnimationIndex = startFrameIndex;
@@ -137,13 +137,13 @@ PeepAnimation CreateAnimation(const int32_t startFrameIndex, const int32_t lengt
 
 /// If a function definition runs over the line length limit, the arguments
 /// should be broken up as follows:
-void ShowAnimation(int32_t columns,
+void showAnimation(int32_t columns,
                    int32_t rows,
                    int32_t isResizable)
 {
     /// Function calls with many arguments can be broken up like the following.
     /// The closing parenthesis should appear at the end of the last argument.
-    CreateWindow(
+    createWindow(
         gDefaultWindowX,
         gDefaultWindowY,
         columns * 200,
@@ -183,7 +183,7 @@ extern int32_t gNumGuests;
  * @param spawnIndex The index of the spawn spot to create the guest at.
  * @return A new peep.
  */
-Peep* CreateGuest(int32_t spawnIndex);
+Peep* createGuest(int32_t spawnIndex);
 
 /// Enums should be enum classes with specified types.
 enum class ClimateType : uint8_t
